@@ -42,7 +42,7 @@ Kurze Antworten. Was eine Installation genau zusagt, steht in ihrer Datenschutze
 
 ## Betrieb
 
-**Was brauche ich für eine eigene Installation?** Einen Webspace mit PHP 8.1 oder neuer, Apache mit `.htaccess` und HTTPS, keine Datenbank. Dazu einen API-Schlüssel bei einem KI-Anbieter und am eigenen Rechner git, Python und PHP zum Bauen. Alles in [Selbst hosten](SELF-HOSTING.md).
+**Was brauche ich für eine eigene Installation?** Einen Webspace mit PHP 8.5 oder neuer, Apache mit `.htaccess` und HTTPS, keine Datenbank. Dazu einen API-Schlüssel bei einem KI-Anbieter und am eigenen Rechner git, Python und PHP zum Bauen. Alles in [Selbst hosten](SELF-HOSTING.md).
 
 **Gibt es eine fertige ZIP-Datei zum Hochladen?** Nein. Das Paket entsteht am eigenen Rechner, weil der Paketbau deine Angaben für Impressum und Datenschutz einsetzt und vorher die Tests laufen lässt. Dafür braucht es ein Terminal. Wenig Erfahrung damit? Ein [KI-Assistent kann dich begleiten](INSTALLATION-MIT-KI.md).
 

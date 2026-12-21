@@ -9,7 +9,7 @@ Jugendliche bauen Schritt für Schritt einen Auftrag an ihre eigene KI, in siebe
 [![Version](https://img.shields.io/github/v/release/malziland/malziPROMPT?style=flat-square&label=Version&color=17677f)](https://github.com/malziland/malziPROMPT/releases/latest)
 [![Lizenz: MIT](https://img.shields.io/badge/Lizenz-MIT-17677f?style=flat-square)](LICENSE)
 [![Letzte Änderung](https://img.shields.io/github/last-commit/malziland/malziPROMPT?style=flat-square&label=Letzte%20%C3%84nderung&color=17677f)](https://github.com/malziland/malziPROMPT/commits/main)<br>
-[![PHP ab 8.1](https://img.shields.io/badge/PHP-ab%208.1-777BB4?style=flat-square&logo=php&logoColor=white)](docs/SELF-HOSTING.md#voraussetzungen)
+[![PHP ab 8.5](https://img.shields.io/badge/PHP-ab%208.5-777BB4?style=flat-square&logo=php&logoColor=white)](docs/SELF-HOSTING.md#voraussetzungen)
 [![Ohne Datenbank](https://img.shields.io/badge/Datenbank-keine-17677f?style=flat-square)](docs/ARCHITECTURE.md)
 [![PHPStan in der Prüfkette](https://img.shields.io/badge/PHPStan-in%20der%20Pr%C3%BCfkette-17677f?style=flat-square)](docs/VERIFICATION.md#die-prüfkette)
 [![Geheimnis-Suche mit gitleaks](https://img.shields.io/badge/gitleaks-Geheimnis--Suche-17677f?style=flat-square)](docs/VERIFICATION.md#die-prüfkette)
@@ -97,7 +97,7 @@ Das Gespräch liegt im Browser-Tab. Bei jedem Schritt schickt der Browser es an 
 
 ## Selbst betreiben
 
-**Das brauchst du:** einen einfachen Webspace mit PHP 8.1 oder neuer (mit `curl` und `mbstring`), HTTPS und Apache, der `.htaccess` auswertet. Keine Datenbank, kein Composer. Dazu einen eigenen API-Schlüssel bei Anthropic (oder, als Rückfall, bei Mistral) und am eigenen Rechner git, Python 3.9 oder neuer und PHP auf der Kommandozeile, denn gebaut wird dort.
+**Das brauchst du:** einen einfachen Webspace mit PHP 8.5 oder neuer (mit `curl` und `mbstring`), HTTPS und Apache, der `.htaccess` auswertet. Keine Datenbank, kein Composer. Dazu einen eigenen API-Schlüssel bei Anthropic (oder, als Rückfall, bei Mistral) und am eigenen Rechner git, Python 3.9 oder neuer und PHP auf der Kommandozeile, denn gebaut wird dort.
 
 | Schritt | Anleitung |
 |---|---|
@@ -114,7 +114,7 @@ Wenig technische Erfahrung? Ein KI-Assistent kann dich [Schritt für Schritt beg
 
 ### In fünf Minuten lokal
 
-Gebraucht werden git, Python 3.9 oder neuer und PHP 8.1 oder neuer auf der Kommandozeile (mit `curl` und `mbstring`). Kein Schlüssel, keine Kosten: Das Testpaket antwortet mit einer Schein-KI, die einige feste Beispiele kennt (etwa „Präsentation über London“; welche, steht im Kopf von [`lib/ki/schein_ki.php`](lib/ki/schein_ki.php)).
+Gebraucht werden git, Python 3.9 oder neuer und PHP 8.5 oder neuer auf der Kommandozeile (mit `curl` und `mbstring`). Kein Schlüssel, keine Kosten: Das Testpaket antwortet mit einer Schein-KI, die einige feste Beispiele kennt (etwa „Präsentation über London“; welche, steht im Kopf von [`lib/ki/schein_ki.php`](lib/ki/schein_ki.php)).
 
 ```bash
 git clone https://github.com/malziland/malziPROMPT.git
@@ -138,7 +138,7 @@ Verbindlich ist die Datenschutzerklärung der jeweiligen Installation. Die Vorla
 
 ## Technik und Qualität
 
-PHP 8.1 ohne Framework und ohne Zusatzpakete, Bauwerkzeuge in Python nur mit der Standardbibliothek, JavaScript ohne Framework. Die Seiten entstehen beim Bauen aus Vorlagen, mit eingebetteter Schrift und Content-Security-Policy.
+PHP 8.5 ohne Framework und ohne Zusatzpakete, Bauwerkzeuge in Python nur mit der Standardbibliothek, JavaScript ohne Framework. Die Seiten entstehen beim Bauen aus Vorlagen, mit eingebetteter Schrift und Content-Security-Policy.
 
 Jede Änderung durchläuft dieselbe Prüfkette, am eigenen Rechner wie in der CI auf der kleinsten und der neuesten unterstützten PHP-Version: Syntax, Riegel gegen wachsenden Code und gegen Privates, statische Analyse mit PHPStan, Bau von Test- und Upload-Paket, Server-Tests, goldene Ausgaben, Suche nach Schlüsseln mit gitleaks und ein Durchlauf im echten Browser bis zum fertigen Prompt. Sie kostet nichts: Schein-KI und Attrappe statt echter KI.
 

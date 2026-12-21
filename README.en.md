@@ -9,7 +9,7 @@ Teenagers build a request for their own AI step by step, in seven building block
 [![Version](https://img.shields.io/github/v/release/malziland/malziPROMPT?style=flat-square&label=Version&color=17677f)](https://github.com/malziland/malziPROMPT/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-17677f?style=flat-square)](LICENSE)
 [![Last change](https://img.shields.io/github/last-commit/malziland/malziPROMPT?style=flat-square&label=Last%20change&color=17677f)](https://github.com/malziland/malziPROMPT/commits/main)<br>
-[![PHP 8.1 or newer](https://img.shields.io/badge/PHP-8.1%2B-777BB4?style=flat-square&logo=php&logoColor=white)](docs/SELF-HOSTING.md#voraussetzungen)
+[![PHP 8.5 or newer](https://img.shields.io/badge/PHP-8.5%2B-777BB4?style=flat-square&logo=php&logoColor=white)](docs/SELF-HOSTING.md#voraussetzungen)
 [![No database](https://img.shields.io/badge/Database-none-17677f?style=flat-square)](docs/ARCHITECTURE.md)
 [![PHPStan in the test chain](https://img.shields.io/badge/PHPStan-in%20the%20test%20chain-17677f?style=flat-square)](docs/VERIFICATION.md#die-prüfkette)
 [![Secret scan with gitleaks](https://img.shields.io/badge/gitleaks-secret%20scan-17677f?style=flat-square)](docs/VERIFICATION.md#die-prüfkette)
@@ -99,7 +99,7 @@ The conversation lives in the browser tab. At each step the browser sends it to 
 
 ## Run your own
 
-**What you need:** simple web space with PHP 8.1 or newer (with `curl` and `mbstring`), HTTPS and Apache with `.htaccess` support. No database, no Composer. Plus your own API key at Anthropic (or, as the fallback, at Mistral), and on your own computer git, Python 3.9 or newer and PHP on the command line, because building happens there.
+**What you need:** simple web space with PHP 8.5 or newer (with `curl` and `mbstring`), HTTPS and Apache with `.htaccess` support. No database, no Composer. Plus your own API key at Anthropic (or, as the fallback, at Mistral), and on your own computer git, Python 3.9 or newer and PHP on the command line, because building happens there.
 
 | Step | Guide |
 |---|---|
@@ -116,7 +116,7 @@ Little technical experience? An AI assistant can [guide you step by step](docs/I
 
 ### Run it locally in five minutes
 
-Requirements: git, Python 3.9 or newer and PHP 8.1 or newer on the command line (with `curl` and `mbstring`). No API key, no cost: the test package answers with a fake AI that knows a few fixed examples (such as "Präsentation über London"; the list is at the top of [`lib/ki/schein_ki.php`](lib/ki/schein_ki.php)).
+Requirements: git, Python 3.9 or newer and PHP 8.5 or newer on the command line (with `curl` and `mbstring`). No API key, no cost: the test package answers with a fake AI that knows a few fixed examples (such as "Präsentation über London"; the list is at the top of [`lib/ki/schein_ki.php`](lib/ki/schein_ki.php)).
 
 ```bash
 git clone https://github.com/malziland/malziPROMPT.git
@@ -140,7 +140,7 @@ The privacy policy of each installation is binding. The template is [`web/datens
 
 ## Technology and quality
 
-PHP 8.1 without a framework and without extra packages, build tools in Python with the standard library only, JavaScript without a framework. The pages are built from templates, with embedded font and a Content Security Policy.
+PHP 8.5 without a framework and without extra packages, build tools in Python with the standard library only, JavaScript without a framework. The pages are built from templates, with embedded font and a Content Security Policy.
 
 Every change goes through the same test chain, locally as in CI on the smallest and the newest supported PHP version: syntax, guards against growing code and against private content, static analysis with PHPStan, building the test and upload packages, server tests, golden outputs, a key scan with gitleaks and a run in a real browser up to the finished prompt. It costs nothing: a fake AI and a stub instead of a real AI.
 

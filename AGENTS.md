@@ -1,6 +1,6 @@
 # AGENTS.md – Regeln für Mitwirkende und KI-Assistenten
 
-malziPROMPT: Web-Werkzeug für Jugendliche, das mit einer KI (Vorgabe Claude Haiku, umschaltbar auf Sonnet oder Mistral; Entscheidung [KI-Anbieter](docs/entscheidungen/ki-anbieter.md)) Schritt für Schritt einen Prompt in sieben Bausteinen baut. PHP 8.1+ ohne Composer und ohne Datenbank auf einfachem Webspace; Bauwerkzeuge in Python (nur Standardbibliothek). Oberfläche, Doku, Kommentare und Commits auf Deutsch.
+malziPROMPT: Web-Werkzeug für Jugendliche, das mit einer KI (Vorgabe Claude Haiku, umschaltbar auf Sonnet oder Mistral; Entscheidung [KI-Anbieter](docs/entscheidungen/ki-anbieter.md)) Schritt für Schritt einen Prompt in sieben Bausteinen baut. PHP 8.5+ ohne Composer und ohne Datenbank auf einfachem Webspace; Bauwerkzeuge in Python (nur Standardbibliothek). Oberfläche, Doku, Kommentare und Commits auf Deutsch.
 
 Diese Regeln gelten für Menschen und KI-Assistenten gleich. Wie man beiträgt, steht in [CONTRIBUTING.md](CONTRIBUTING.md).
 

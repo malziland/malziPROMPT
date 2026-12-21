@@ -8,7 +8,7 @@ Das Regelbuch des Servers ist groß. Ohne Grenze wächst es in wenigen Dateien w
 
 ## Entscheidung
 
-- **Ein PHP-Webspace genügt.** PHP 8.1 oder neuer mit cURL und OpenSSL, kein Composer, keine Datenbank, kein Dienst im Hintergrund. Einstieg ist eine Datei, [`web/api.php`](../../web/api.php). Zähler und Siegel-Geheimnis liegen als kleine Dateien in `intern/daten/` und werden mit Dateisperre geschrieben.
+- **Ein PHP-Webspace genügt.** PHP 8.5 oder neuer mit cURL und OpenSSL, kein Composer, keine Datenbank, kein Dienst im Hintergrund. Einstieg ist eine Datei, [`web/api.php`](../../web/api.php). Zähler und Siegel-Geheimnis liegen als kleine Dateien in `intern/daten/` und werden mit Dateisperre geschrieben.
 - **Drei Betriebsarten** über Einstellungen, ohne eigenen Code: offen mit Tagesdeckel, nur mit Workshop-Code (`code_pflicht`, `codes`) oder als eigene Installation mit eigenem Schlüssel. Die Werte stehen nur in [`web/intern/einstellungen.vorlage.php`](../../web/intern/einstellungen.vorlage.php).
 - **Ausgeliefert wird ein Paket.** [`werkzeuge/paket.py`](../../werkzeuge/paket.py) baut aus den Quellen den Ordner `dist/malziprompt/` zum Hochladen. Bauwerkzeuge sind Python mit Standardbibliothek; am Server läuft nur PHP.
 - **Kleine Dateien.** Höchstens 300 Zeilen je Datei und 50 Zeilen je Funktion, gezählt jede Zeile. Das gilt für PHP, JavaScript, Python, Shell, CSS und HTML-Vorlagen, auch für Tests. Ausgenommen sind Daten (Fallsammlungen, Lehrplandaten) und Doku.

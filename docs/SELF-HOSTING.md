@@ -11,7 +11,7 @@ Wer sich die Einrichtung allein nicht zutraut: [Installation mit KI-Hilfe](INSTA
 ## Voraussetzungen
 
 **Am Webspace**
-- PHP 8.1 oder neuer mit den Erweiterungen `curl` und `mbstring`
+- PHP 8.5 oder neuer mit den Erweiterungen `curl` und `mbstring`
 - Apache, der `.htaccess` auswertet (`mod_authz_core` für die Sperre von `intern/`, `mod_headers` für die Sicherheits-Kopfzeilen, `mod_rewrite` für die Weiterleitung auf HTTPS)
 - HTTPS für die eigene Adresse
 - Schreibrecht des Webservers im Ordner `intern/`
@@ -21,7 +21,7 @@ Läuft der Webspace mit nginx oder einem anderen Server ohne `.htaccess`, muss d
 
 **Am eigenen Rechner (zum Bauen)**
 - Python 3.9 oder neuer
-- PHP 8.1 oder neuer auf der Kommandozeile
+- PHP 8.5 oder neuer auf der Kommandozeile
 - git
 - für `werkzeuge/schluessel_eintragen.sh`: zsh (auf dem Mac vorhanden)
 - ein FTP- oder SFTP-Programm

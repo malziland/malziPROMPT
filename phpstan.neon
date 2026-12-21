@@ -6,5 +6,5 @@ parameters:
         - lib
         - web/api.php
     phpVersion:
-        min: 80100
+        min: 80500
         max: 80500

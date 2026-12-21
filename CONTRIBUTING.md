@@ -14,7 +14,7 @@ Drei Dinge sind Grundentscheidungen. Vorschläge, die daran rühren, bitte zuers
 
 ## Entwicklungsumgebung
 
-Gebraucht werden Python 3.9 oder neuer, PHP 8.1 oder neuer auf der Kommandozeile (mit `curl` und `mbstring`) und git. Für die ganze Prüfkette zusätzlich PHPStan (einmalig `sh werkzeuge/riegel/phpstan.sh --laden`), [gitleaks](https://github.com/gitleaks/gitleaks), Node.js und Google Chrome oder Chromium (Browser-Rauchtest; ein anderer Pfad über `CHROME=…`). Fehlt eines davon, ist die Prüfkette rot, wie in der CI. Composer und eine Datenbank braucht es nicht.
+Gebraucht werden Python 3.9 oder neuer, PHP 8.5 oder neuer auf der Kommandozeile (mit `curl` und `mbstring`) und git. Für die ganze Prüfkette zusätzlich PHPStan (einmalig `sh werkzeuge/riegel/phpstan.sh --laden`), [gitleaks](https://github.com/gitleaks/gitleaks), Node.js und Google Chrome oder Chromium (Browser-Rauchtest; ein anderer Pfad über `CHROME=…`). Fehlt eines davon, ist die Prüfkette rot, wie in der CI. Composer und eine Datenbank braucht es nicht.
 
 ```bash
 git clone https://github.com/malziland/malziPROMPT.git
@@ -87,7 +87,7 @@ Ein Beitrag ist fertig, wenn:
 - Oberfläche, Doku, Kommentare und Commit-Nachrichten auf Deutsch, mit österreichischen Begriffen (Schularbeit, Hausübung, Klasse statt Klassenarbeit, Hausaufgabe, Jahrgang). Bezeichner im Code ebenfalls deutsch, wie im Bestand.
 - Kurze Sätze, sachlich. Keine Belehrungen und keine Hinweise auf Beratungsstellen in den Texten für Jugendliche.
 - Commit-Nachrichten: eine Zeile mit Bereich und Inhalt, etwa `Server: Siegel über den Verlauf, Begrenzung je Absender`, bei Bedarf darunter ein Absatz zum Warum. Ein Commit, eine Sache.
-- PHP: `declare(strict_types=1)`, keine Sprachmerkmale über PHP 8.1 hinaus, keine Zusatzpakete.
+- PHP: `declare(strict_types=1)`, keine Sprachmerkmale über PHP 8.5 hinaus, keine Zusatzpakete.
 - Python: nur Standardbibliothek, Aufruf mit `python3 -I`.
 
 ## Pull Requests
