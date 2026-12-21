@@ -15,7 +15,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        php: ["8.1", "8.4"]
+        php: ["8.1", "8.6"]
     steps:
       # Actions auf den Commit gepinnt (Lieferkette); Dependabot hält SHA und Versionskommentar aktuell.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -28,7 +28,7 @@ jobs:
           coverage: none
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: "22"
+          node-version: "26"
       - name: gitleaks einrichten
         run: |
           # Prüfsumme aus gitleaks_8.30.1_checksums.txt der Veröffentlichung; ein verändertes Archiv bricht hier ab.
