@@ -53,14 +53,14 @@ pruefe('Mustermaschine greift: eine Eingabe, die die Backtrack-Grenze reißt (pc
     && $m_bt['vermerke'] === ['Konzept: ' . $m_bt_art] && str_contains($m_aus, 'malziPROMPT: Mustermaschine: Backtrack limit exhausted') && !str_contains($m_aus, 'Lernzettel über'),
     $m_aus);
 
-// Außerhalb der Prüfungen (Server-Ablauf): Testserver mit pcre.backtrack_limit=2 ohne JIT (eigene ini über PHP_INI_SCAN_DIR), sein
+// Außerhalb der Prüfungen (Server-Ablauf): Testserver mit pcre.backtrack_limit=2 ohne JIT (eigene ini über PHP_INI_SCAN_DIR, zusätzlich zum vorhandenen Ordner, sonst fehlen unter Linux die Erweiterungen), sein
 // Fehlerprotokoll in einer Datei. Erwartet: der Ausnahme-Handler von web/api.php antwortet 500 „muster“, das Protokoll nennt nur die Fehlerart.
 $o_m = kopie_mit([]);
 mkdir("$o_m/ini_muster");
 file_put_contents("$o_m/ini_muster/muster.ini", "pcre.jit=0\npcre.backtrack_limit=2\n");
 $port_m = freier_port();
 $p_m = proc_open(['php', '-S', "127.0.0.1:$port_m", '-t', $o_m], [1 => ['file', "$o_m/server.log", 'w'], 2 => ['file', "$o_m/server.log", 'a']], $pipes_m, null,
-    getenv() + ['PHP_INI_SCAN_DIR' => "$o_m/ini_muster"]);
+    ['PHP_INI_SCAN_DIR' => implode(PATH_SEPARATOR, array_filter([getenv('PHP_INI_SCAN_DIR') ?: PHP_CONFIG_FILE_SCAN_DIR, "$o_m/ini_muster"]))] + getenv());
 for ($i = 0; $i < 50 && !($v_m = @fsockopen('127.0.0.1', $port_m)); $i++) usleep(100000);
 if ($v_m) fclose($v_m);
 server_merken($p_m, "127.0.0.1:$port_m");
