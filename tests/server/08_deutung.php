@@ -76,7 +76,7 @@ $nn_soll = [[[1, 3], 'kürzer'], [[1, 3], 'aber auch bilder'], [[1, 3], 'bitte k
     [[2], '3 Beispiele dazu'], [[1], '3. Klasse'], null, [[1], '10 Fragen'], null, null,
     [[1], '10 bis 15 Minuten'], [[1], '3-4 Seiten'], [[2], '3 oder 4 Beispiele'], [[1, 2, 3], '']];
 $nn_php = array_map(fn($x) => ($r = nummern_text($x[0])) === null ? null : [$r['nr'], $r['text']], $nn_faelle);
-pruefe('Muster: „1 und 3 kürzer“ ist 1 und 3 mit „kürzer“, nicht 1 mit „3 kürzer“ (Rückschritt aus f61fd90)', $nn_php[0] === $nn_soll[0], json_encode($nn_php[0], JSON_UNESCAPED_UNICODE));
+pruefe('Muster: „1 und 3 kürzer“ ist 1 und 3 mit „kürzer“, nicht 1 mit „3 kürzer“', $nn_php[0] === $nn_soll[0], json_encode($nn_php[0], JSON_UNESCAPED_UNICODE));
 pruefe('Muster: alle Fälle in der Reihenfolge der Seite (Trenner zuerst, dann ohne Trenner)', $nn_php === $nn_soll, json_encode($nn_php, JSON_UNESCAPED_UNICODE));
 $fm = eingabe_muster($fs, '1 und 3 kürzer', false, nummern_text('1 und 3 kürzer'));
 pruefe('Muster ohne Deutung: „1 und 3 kürzer“ ergibt beide Sätze und „Kürzer.“', $fm['wert'] === 'Gib mir kurze Stichpunkte. Mach eine Tabelle. Kürzer.', $fm['wert']);

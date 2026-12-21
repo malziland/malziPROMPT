@@ -1,4 +1,4 @@
-# malziPROMPT: Zeichensatz, Dateitypen und Sicherheits-Kopfzeilen (World4You, Apache 2.4)
+# malziPROMPT: Zeichensatz, Dateitypen und Sicherheits-Kopfzeilen (Apache 2.4)
 AddDefaultCharset UTF-8
 AddCharset UTF-8 .html .txt .xml .webmanifest
 AddType application/manifest+json .webmanifest

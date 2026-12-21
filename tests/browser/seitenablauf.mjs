@@ -30,7 +30,7 @@ export async function deutungAbbrechen() {
   pruefe('„zurück“ während der Deutung: derselbe Schritt, Text wieder im Feld, angetippte Vorschläge noch markiert (Review P3)',
     deutungWartet
     && await warte(`!document.querySelector('.wartekarte')&&(${stand}).schritt===${schrittVorDeutung}&&document.querySelector('#grossfeld')?.value==='1, aber ohne Stress'&&document.querySelectorAll('.opt.an').length===2`, 3000), await js(zustand));
-  // Neuladen während einer Deutung: derselbe Schritt, Text und angetippte Vorschläge kommen wieder (Übergabe Nachtlauf, offen bis 0dc8150)
+  // Neuladen während einer Deutung: derselbe Schritt, Text und angetippte Vorschläge kommen wieder
   await bremse(true);
   await js(`(()=>{document.querySelector('#grossweiter').click();return true})()`);
   const deutungWartet2 = await warte(wartet, 3000);

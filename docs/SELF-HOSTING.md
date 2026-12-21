@@ -66,6 +66,7 @@ cp werkzeuge/betreiber.beispiel.json privat/betreiber.json   # dann die eigenen 
 | `web/.well-known/security.txt` | eigener Kontakt, eigene Adresse, eigenes Ablaufdatum |
 | `lib/regeln/deutung/woerter.php` | der feste Satz über den Kacheln der Startseite (`ZAEHLER_SATZ_FEST`): Er nennt die Zahl fertiger Prompts von malziprompt.at |
 | `web/icons/` | eigenes Icon in allen Größen (`favicon.svg` ist die Quelle) |
+| `web/dokumente/*.pdf` | Begleithefte von malziland mit Marke und Herausgeber: durch eigene ersetzen oder weglassen (Verweise in `web/index-vorlage.html` mitnehmen) |
 
 Mit `grep -rn "malzi" web/` lassen sich die Stellen unter `web/` finden. Die Schrift Poppins und die Lucide-Icons in `assets/` dürfen bleiben (siehe [LIZENZEN.md](LIZENZEN.md)).
 

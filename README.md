@@ -193,6 +193,8 @@ git rev-parse --short HEAD                   # im Repository, auf dem Stand des 
 
 Stimmt der Commit überein, wurde das Paket aus genau diesem Stand gebaut. Ein Zusatz `.geaendert` hieße: gebaut mit nicht committeten Änderungen; `--live` verweigert das. Dass die Dateien am Server seither unverändert sind, beweist das nicht.
 
+malziprompt.at läuft derzeit noch mit einem Stand aus der Zeit vor der Veröffentlichung; ab dem nächsten Upload trägt die Seite eine Kennung aus diesem Repository.
+
 ## Wie es entstanden ist
 
 Code und Doku von malziPROMPT sind mit Unterstützung des KI-Assistenten Claude Code (Anthropic) entstanden; jede Änderung läuft durch dieselbe Prüfkette wie jeder andere Beitrag. Warum es so gebaut ist, steht in den [Entscheidungen](docs/entscheidungen/README.md), was sich geändert hat, im [CHANGELOG](CHANGELOG.md). Die Versionsnummer steht in [`VERSION`](VERSION).

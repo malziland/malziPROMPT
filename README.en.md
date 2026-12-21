@@ -195,6 +195,8 @@ git rev-parse --short HEAD                   # in the repository, at the tagged 
 
 If the commit matches, the package was built from exactly this state. A suffix `.geaendert` would mean: built with uncommitted changes; `--live` refuses that. It does not prove that the files on the server are unchanged since.
 
+malziprompt.at currently still runs a build from before publication; from the next upload on, the site carries an identifier from this repository.
+
 ## How it was made
 
 Code and documentation of malziPROMPT were written with the help of the AI assistant Claude Code (Anthropic); every change goes through the same test chain as any other contribution. Why it is built this way is in the [decisions](docs/entscheidungen/README.md), what changed in the [CHANGELOG](CHANGELOG.md). The version number is in [`VERSION`](VERSION).

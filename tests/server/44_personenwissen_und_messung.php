@@ -124,7 +124,7 @@ pruefe('Prüfrunde 2 Gesamtprüfung: Aufteilung ersetzt kein Eckdatum, Korrektur
     && !passt_ziel('ich weiß dann, womit ich anfange') && passt_ziel('ich bekomm eine bessere note') && eingabe_ohne_aussage('nichts mehr')
     && zuordnung_stoff_offen(['stoff' => ['Gleichungen mit 2 Unbekannten'], 'offen' => []], ['ergaenzung' => 'gleichungen mit 2 unbekannten'], '') === []);
 
-// Prüfrunde 3 zur Gesamtprüfung (frischer Prüfer, eigene Randfälle gegen 13ddb15)
+// Randfälle aus einer unabhängigen Gesamtprüfung
 $r3_w = fn(array $x) => $x + ['idee' => 'präsentation über london auf englisch', 'aufgabe' => 'Erstell mir eine Präsentation über London.'];
 $r3_mat = ['idee' => 'kannst du meinen aufsatz verbessern', 'aufgabe' => 'Verbessere meinen Aufsatz.', 'klasse' => klassenwahl_wert('AHS', 5)];
 $r3_hg = fn(string $lage) => prompt_absaetze($r3_mat, ['aufgabe' => 'Verbessere meinen Aufsatz.', 'lage' => $lage, 'form' => 'Markiere Fehler.'])['HINTERGRUND'];

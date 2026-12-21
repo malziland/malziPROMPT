@@ -6,7 +6,7 @@ declare(strict_types=1);
 require TESTS . '/hilfen/beispiele/schlusspruefung.php';
 require TESTS . '/hilfen/beispiele/texte.php';
 
-// ---------- Nachprüfung zu 30b0b8f: Rückschritte aus der Änderung selbst (B1–B4, P1–P3) ----------
+// ---------- Nachprüfung der Grenzen: Rückschritte, die eine Änderung an den Grenzen selbst auslösen könnte ----------
 // Je Grundsatz ein Fall, der greifen muss, und einer, der nicht greifen darf. Erfundene Sätze.
 echo "\nNachprüfung B1–B4, P1–P3\n";
 $fh = 'Jede Folie hat einen Titel. Zu jedem Fachbegriff gibt es ein Beispiel.';
