@@ -1,0 +1,14 @@
+#!/bin/sh
+# Vor jedem Commit: PHP-Syntax der vorgemerkten Dateien und Geheimnis-Suche im vorgemerkten Stand.
+# Einschalten einmalig: git config core.hooksPath .githooks
+# Die volle Prüfkette (sh werkzeuge/pruefkette.sh) bleibt Pflicht vor jedem Commit (AGENTS.md, Regel 3).
+set -eu
+# geprüft wird der vorgemerkte Inhalt, nicht die Datei im Arbeitsbaum; quotePath aus, damit Namen mit Umlauten stimmen
+git -c core.quotePath=false diff --cached --name-only --diff-filter=ACMR | { grep -E '\.php$' || true; } | while IFS= read -r f; do
+  git show ":$f" | php -l >/dev/null || { echo "FEHLER Syntax: $f" >&2; exit 1; }
+done
+if command -v gitleaks >/dev/null 2>&1; then
+  gitleaks git --staged --config .gitleaks.toml --no-banner --redact . >/dev/null 2>&1 || { echo "FEHLER gitleaks hat im vorgemerkten Stand etwas gefunden" >&2; exit 1; }
+else
+  echo "FEHLER gitleaks nicht installiert" >&2; exit 1
+fi

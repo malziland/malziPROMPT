@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- malziPROMPT, Icon C „gelber Marker“ (gewählt 23.11.2026). P aus Poppins Bold als Umriss, damit keine Schrift nötig ist. -->
+  <rect width="512" height="512" rx="112" fill="#0b1519"/>
+  <g transform="translate(256 256) rotate(-6) translate(-256 -256)">
+    <clipPath id="k"><rect x="96" y="104" width="320" height="304" rx="56"/></clipPath>
+    <rect x="96" y="104" width="320" height="304" rx="56" fill="#f2e14b"/>
+    <rect x="96" y="380" width="320" height="28" fill="#000" fill-opacity=".18" clip-path="url(#k)"/>
+    <path transform="translate(173.625 330) scale(.25 -.25)" fill="#0b1519" d="M339 252H233V0H62V702H339Q423 702 481.0 673.0Q539 644 568.0 593.0Q597 542 597 476Q597 415 569.0 364.5Q541 314 483.0 283.0Q425 252 339 252ZM423 476Q423 518 399.0 541.0Q375 564 326 564H233V388H326Q375 388 399.0 411.0Q423 434 423 476Z"/>
+  </g>
+</svg>

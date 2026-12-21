@@ -1,0 +1,12 @@
+# Zeilenenden: im Repository immer LF, egal auf welchem Betriebssystem gearbeitet wird.
+* text=auto eol=lf
+
+# Binärdateien: Zeilenenden nie anfassen, keine Textvergleiche.
+*.woff2 binary
+*.woff binary
+*.png binary
+*.ico binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.zip binary

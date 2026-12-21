@@ -1,0 +1,13 @@
+/* Seitenaufbau: Handy zuerst, am Rechner eine Spalte in Handybreite */
+/* Bildschirm: oben die Frage, ganz unten der Footer, dazwischen nichts. Der Infoteil erscheint nur auf Wunsch. */
+.app{max-width:430px;margin:0 auto;min-height:100dvh;display:flex;flex-direction:column}
+.inhalt{flex:1;padding:20px 20px 28px}
+.js .ueber{display:none}
+.js .ueber.offen{display:block}
+
+/* Kopfzeile */
+.kopf{display:flex;justify-content:space-between;gap:10px;align-items:center;font-size:13px;color:#8fa3a8;min-height:24px}
+.kopf .wm{flex:none;color:#eef3f4;font-size:13px;font-weight:300;text-decoration:none}
+.kopf .wm b{font-weight:700;background:#f2e14b;color:#0b1519;padding:0 4px;border-radius:4px;margin-left:1px;box-shadow:inset 0 -2px 0 rgba(0,0,0,.18)}
+/* Abzeichen der gewählten Klasse rechts im Kopf (siehe uebergang.css), nur Anzeige */
+.abz{background:#15262d;color:#eef3f4;font-weight:700;font-size:12.5px;padding:4px 10px;border-radius:10px;box-shadow:inset 0 -3px 0 #0a1317;text-align:right;min-width:0;overflow-wrap:anywhere}

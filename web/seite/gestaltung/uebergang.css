@@ -1,0 +1,11 @@
+/* Übergang Klassenwahl → Idee: Klassenreihe klappt auf, Klasse federt,
+   Abzeichen fliegt in den Kopf, der Rest blendet aus, die Idee steigt zeilenweise auf. Ohne Bewegung: sofortiger Wechsel. */
+.auf{animation:auf .28s cubic-bezier(.2,.8,.3,1) both}
+@keyframes auf{from{opacity:0;transform:translateY(-8px)}}
+.feder{animation:feder .28s cubic-bezier(.3,1.6,.5,1)}
+@keyframes feder{40%{transform:scale(1.12)}}
+.raus-b{animation:raus-b .22s ease-in both}@keyframes raus-b{to{opacity:0}}
+.flieg{position:fixed;z-index:5;background:#f2e14b;color:#0b1519;font-weight:700;border-radius:14px;display:flex;align-items:center;justify-content:center;white-space:nowrap;pointer-events:none;transition:all .42s cubic-bezier(.5,0,.2,1)}
+.rein-b>*{animation:rein-b .38s cubic-bezier(.2,.8,.3,1) both}
+@keyframes rein-b{from{opacity:0;transform:translateY(18px)}}
+@media (prefers-reduced-motion: reduce){.auf,.feder,.raus-b,.rein-b>*{animation:none!important}}

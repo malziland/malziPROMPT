@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Sicherheitslücke melden
+    url: https://github.com/malziland/malziPROMPT/security/advisories/new
+    about: Bitte nicht öffentlich. Vertraulich über GitHub oder per E-Mail an info@malziland.at (siehe SECURITY.md).
+  - name: Anleitungen und häufige Fragen
+    url: https://github.com/malziland/malziPROMPT/blob/main/docs/HAEUFIGE-FRAGEN.md
+    about: Antworten zu Installation, Betrieb und Bedienung; Übersicht aller Anleitungen in docs/README.md.
+  - name: Fragen und Hilfe
+    url: https://github.com/malziland/malziPROMPT/blob/main/SUPPORT.md
+    about: Wohin mit welchen Fragen.

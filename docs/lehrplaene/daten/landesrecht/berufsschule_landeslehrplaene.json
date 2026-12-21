@@ -1,0 +1,899 @@
+[
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": 1,
+  "fach": "Politische Bildung",
+  "themen": [
+   "Schulrecht und Schulgemeinschaft",
+   "Berufsausbildungsgesetz",
+   "Kinder- und Jugendlichen-Beschäftigungsgesetz 1987",
+   "Interessenvertretungen",
+   "Arbeitsrecht",
+   "Sozialrecht",
+   "Soziale Beziehungen",
+   "Persönliche und gesellschaftliche Verantwortung",
+   "Medien und Manipulation",
+   "Künstliche Intelligenz",
+   "Generationenvertrag"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": 2,
+  "fach": "Politische Bildung",
+  "themen": [
+   "Demokratie",
+   "Politische Meinungsbildung",
+   "Politisches System Österreichs"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": 3,
+  "fach": "Politische Bildung",
+  "themen": [
+   "Politisches System der Europäischen Union",
+   "Öffentliche Verwaltung",
+   "Leistungen der öffentlichen Hand",
+   "Umfassende Landesverteidigung"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": 4,
+  "fach": "Politische Bildung",
+  "themen": [
+   "Lebenslanges Lernen",
+   "Zivilgesellschaftliches Engagement",
+   "Grund- und Menschenrechte",
+   "Internationale Zusammenarbeit"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": 1,
+  "fach": "Deutsch und Kommunikation",
+  "themen": [
+   "Aktives Zuhören",
+   "Verbale und nonverbale Signale",
+   "Kommunikationsebenen",
+   "Textverständnis",
+   "Verfassen unterschiedlicher Textsorten",
+   "Schreibrichtigkeit"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": 2,
+  "fach": "Deutsch und Kommunikation",
+  "themen": [
+   "Verbale und nonverbale Kommunikation",
+   "Gesprächsförderndes Verhalten",
+   "Gesprächs- und Umgangsformen",
+   "Fachsprache",
+   "Präsentationstechniken",
+   "Feedback",
+   "Allgemeiner Wortschatz und Fachwortschatz",
+   "Schriftliche Kommunikation",
+   "Verfassen unterschiedlicher Textsorten",
+   "Schreibrichtigkeit"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": 3,
+  "fach": "Deutsch und Kommunikation",
+  "themen": [
+   "Verbale und nonverbale Kommunikation",
+   "Gesprächs- und Umgangsformen",
+   "Fachsprache",
+   "Verfassen unterschiedlicher Textsorten",
+   "Schreibrichtigkeit"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": 4,
+  "fach": "Deutsch und Kommunikation",
+  "themen": [
+   "Verbale und nonverbale Kommunikation",
+   "Gesprächsförderndes Verhalten",
+   "Gesprächs- und Umgangsformen",
+   "Textsorten",
+   "Schriftliche Kommunikation",
+   "Verfassen unterschiedlicher Textsorten",
+   "Schreibrichtigkeit"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": 1,
+  "fach": "Berufsbezogene Fremdsprache",
+  "themen": [
+   "Persönliches Umfeld",
+   "Berufliches Umfeld",
+   "Berufsspezifische Fremdsprache",
+   "Fachtexte"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": 2,
+  "fach": "Berufsbezogene Fremdsprache",
+  "themen": [
+   "Persönliches Umfeld",
+   "Berufliches Umfeld",
+   "Berufsspezifische Fremdsprache",
+   "Fach- und Sachtexte"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": 3,
+  "fach": "Berufsbezogene Fremdsprache",
+  "themen": [
+   "Persönliches Umfeld",
+   "Berufliches Umfeld",
+   "Berufsspezifische Fremdsprache",
+   "Fach- und Sachtexte",
+   "Vorbereitung auf die Berufsreifeprüfung: Die Schülerinnen und Schüler, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu den einzelnen Kompetenzbereichen und den dazu gehörenden Lehrstoffinhalten lösen"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": 4,
+  "fach": "Berufsbezogene Fremdsprache",
+  "themen": [
+   "Persönliches Umfeld",
+   "Berufliches Umfeld",
+   "Berufsspezifische Fremdsprache",
+   "Fach- und Sachtexte"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": 1,
+  "fach": "Angewandte Wirtschaftslehre",
+  "themen": [
+   "Entlohnung",
+   "Private Haushaltsplanung",
+   "Unterstützungsangebote für Lehrlinge",
+   "Sparformen",
+   "Dokumente und Urkunden",
+   "Angebotsvergleiche",
+   "Preis-, Tarif- und Konditionsvergleiche",
+   "Verträge"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": 2,
+  "fach": "Angewandte Wirtschaftslehre",
+  "themen": [
+   "Privatkonkurs",
+   "Zahlungsverkehr",
+   "Fremdwährungen",
+   "Wohnraumbeschaffung",
+   "Finanzierungsformen",
+   "Verträge",
+   "Konsumentenschutz",
+   "Versicherungsverträge",
+   "Belege",
+   "Jahresabschluss"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": 3,
+  "fach": "Angewandte Wirtschaftslehre",
+  "themen": [
+   "Businessplan",
+   "Rechtliche und betriebliche Organisation",
+   "Marketing",
+   "Kosten",
+   "Preiskalkulation",
+   "Personalentwicklung",
+   "Europäischer Wirtschaftsraum und Arbeitsmarkt"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": 4,
+  "fach": "Angewandte Wirtschaftslehre",
+  "themen": [
+   "Entlohnung",
+   "Arbeitnehmerveranlagung",
+   "Volkswirtschaft",
+   "Wirtschaftspolitik",
+   "Globalisierung",
+   "Europäischer Wirtschaftsraum und Arbeitsmarkt"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": 1,
+  "fach": "Elektrotechnik und Angewandte Mathematik",
+  "themen": [
+   "Gleichstromkreis"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": 2,
+  "fach": "Elektrotechnik und Angewandte Mathematik",
+  "themen": [
+   "Wechselstromkreis",
+   "Drehstromkreis"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": 3,
+  "fach": "Elektrotechnik und Angewandte Mathematik",
+  "themen": [
+   "Gleichstromtechnik",
+   "Wechselstromtechnik",
+   "Dreiphasenwechselstromtechnik"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": 4,
+  "fach": "Elektrotechnik und Angewandte Mathematik",
+  "themen": [
+   "Wechselstromtechnik",
+   "Dreiphasenwechselstromtechnik",
+   "Projektspezifische Berechnungen"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": 1,
+  "fach": "Technologie",
+  "themen": [
+   "Bereitstellung, Verteilung, Steuerung und Nutzung von elektrischer Energie",
+   "Sicherheitsvorschriften",
+   "Umwelt-, Hygiene- und Qualitätsstandards",
+   "Gesundheitsförderung",
+   "Ergonomie"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": 2,
+  "fach": "Technologie",
+  "themen": [
+   "Verteilung, Steuerung und Nutzung von elektrischer Energie",
+   "Schutzmaßnahmen",
+   "Sicherheitsvorschriften",
+   "Umwelt-, Hygiene- und Qualitätsstandards",
+   "Gesundheitsförderung",
+   "Ergonomie"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": 3,
+  "fach": "Spezielle Technologie",
+  "themen": [
+   "Schutzmaßnahmen",
+   "Sicherheitsvorschriften",
+   "Umwelt-, Hygiene- und Qualitätsstandards",
+   "Gesundheitsförderung",
+   "Ergonomie",
+   "Elektrische Betriebsmittel",
+   "Elektrische Maschinen",
+   "Steuerungs- und Regelungstechnik",
+   "Gebäudeinstallation",
+   "Elektrische Maschinen und Geräte",
+   "Gebäudeautomation",
+   "Energieerzeugungsanlagen",
+   "Energieverteilungsanlagen",
+   "Anlagenautomation",
+   "Anlageninstallation"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": 4,
+  "fach": "Spezielle Technologie",
+  "themen": [
+   "Schutzmaßnahmen",
+   "Sicherheitsvorschriften",
+   "Umwelt-, Hygiene- und Qualitätsstandards",
+   "Gesundheitsförderung",
+   "Ergonomie",
+   "Elektrische Betriebsmittel",
+   "Projektkonzeption",
+   "Projektplanung",
+   "Gebäudeinstallation",
+   "Elektrische Maschinen und Geräte",
+   "Kommunikationstechnik",
+   "Gebäudeautomation",
+   "Blitzschutz",
+   "Energieerzeugungsanlagen",
+   "Energieverteilungsanlagen",
+   "Anlagenautomation",
+   "Anlageninstallation",
+   "Prozessleittechnik",
+   "Systeme im Rahmen von Smart Home Technologien",
+   "Systeme der Gebäudetechnik",
+   "Anlagen aus dem Bereich der Erneuerbaren Energie",
+   "Anlagen der Netzwerktechnik"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": 1,
+  "fach": "Elektrotechnisches Labor",
+  "themen": [
+   "Pläne",
+   "Stromkreise",
+   "Messtechnik",
+   "Sicherheitsvorschriften",
+   "Umwelt-, Hygiene- und Qualitätsstandards",
+   "Gesundheitsförderung",
+   "Ergonomie"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": 2,
+  "fach": "Elektrotechnisches Labor",
+  "themen": [
+   "Pläne",
+   "Stromkreise",
+   "Messtechnik",
+   "Sicherheitsvorschriften",
+   "Umwelt-, Hygiene- und Qualitätsstandards",
+   "Gesundheitsförderung",
+   "Ergonomie"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": 3,
+  "fach": "Elektrotechnisches Labor",
+  "themen": [
+   "Sicherheitsvorschriften",
+   "Umwelt-, Hygiene- und Qualitätsstandards",
+   "Gesundheitsförderung",
+   "Ergonomie",
+   "Messtechnik",
+   "Elektrische Betriebsmittel",
+   "Installationstechnik",
+   "Elektrische Maschinen",
+   "Steuerungstechnik",
+   "Steuer- und Regelungstechnik",
+   "Anlagendokumentation"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": 4,
+  "fach": "Elektrotechnisches Labor",
+  "themen": [
+   "Sicherheitsvorschriften",
+   "Umwelt-, Hygiene- und Qualitätsstandards",
+   "Gesundheitsförderung",
+   "Ergonomie",
+   "Projektdurchführung",
+   "Projektdokumentation",
+   "Projektpräsentation",
+   "Projektevaluation",
+   "Pläne",
+   "Steuer- und Regelungstechnik"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": null,
+  "fach": "Lebende Fremdsprache",
+  "themen": [
+   "Persönliches Umfeld",
+   "Literatur und Medien",
+   "Freies Kommunizieren",
+   "Kreatives Schreiben"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Freigegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben. Der Landeslehrplan ordnet diesen Lehrstoff keiner einzelnen Klasse zu."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": null,
+  "fach": "Deutsch",
+  "themen": [
+   "Aktives Zuhören",
+   "Verbale und nonverbale Signale",
+   "Kommunikationsebenen",
+   "Verbale und nonverbale Kommunikation",
+   "Gesprächsförderndes Verhalten",
+   "Gesprächs- und Umgangsformen",
+   "Präsentationstechniken",
+   "Stil- und Sprachebenen",
+   "Lesestrategien",
+   "Textinterpretation",
+   "Schriftliche Kommunikation",
+   "Verfassen und Lesen unterschiedlicher Textsorten",
+   "Umgang mit Informationsquellen",
+   "Orthografie und Grammatik"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Freigegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben. Der Landeslehrplan ordnet diesen Lehrstoff keiner einzelnen Klasse zu."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": null,
+  "fach": "Angewandte Mathematik",
+  "themen": [
+   "Zahlenmengen",
+   "Maßeinheiten",
+   "Prozentrechnung",
+   "Verhältnisrechnungen",
+   "Terme",
+   "Formeln",
+   "Gleichungen",
+   "Ungleichungen",
+   "Lineare Gleichungssysteme",
+   "Geometrie und Trigonometrie",
+   "Funktionstypen",
+   "Eigenschaften von Funktionen",
+   "Funktionsgleichungen",
+   "Beschreibende Statistik"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Freigegenstand",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben. Der Landeslehrplan ordnet diesen Lehrstoff keiner einzelnen Klasse zu."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": null,
+  "fach": "Bewegung und Sport",
+  "themen": [
+   "Übungen aus den Bereichen Turnen, Gymnastik, Leichtathletik und Sportmotorische Tests",
+   "Wettbewerbe und Spiele",
+   "Trendsportarten",
+   "Pantomime",
+   "Gefühle durch Bewegungen darstellen",
+   "Tanz",
+   "Musikgymnastik",
+   "Rhythmische Gymnastik und Akrobatik",
+   "Bergsport",
+   "Gleit- und Rollsport",
+   "Wassersport",
+   "Ballspiele",
+   "Sportveranstaltungen"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Unverbindliche Übung",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben. Der Landeslehrplan ordnet diesen Lehrstoff keiner einzelnen Klasse zu."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": null,
+  "fach": "Angewandte Informatik",
+  "themen": [
+   "Computerarbeitsplätze",
+   "Betriebssysteme",
+   "Datenschutz",
+   "Datensicherheit",
+   "Dateiverwaltung",
+   "Entsorgung",
+   "Schriftstücke",
+   "Besprechungs- und Präsentationsunterlagen",
+   "E-Mail",
+   "Dateien",
+   "Informationsmedien",
+   "Bildbearbeitung",
+   "Tabellenkalkulationssoftware",
+   "Datenbanken"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Unverbindliche Übung",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben. Der Landeslehrplan ordnet diesen Lehrstoff keiner einzelnen Klasse zu."
+ },
+ {
+  "schulart": "Berufsschule",
+  "schulstufe": null,
+  "klasse": null,
+  "fach": "Förderunterricht",
+  "themen": [
+   "Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheoretischen Unterrichtes",
+   "Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind"
+  ],
+  "quelle": {
+   "bgbl": "Verordnungsblatt der Bildungsdirektion für Burgenland, Jahrgang 2024, Stück 13, Nr. 68 (Zahl BD/PS-PD-2-691/3-2024)",
+   "anlage": "Anlage zu § 1 – Lehrberuf Elektrotechnik, Abschnitt XII",
+   "fassung": "Stammfassung, ausgegeben am 14. Juni 2024; in Kraft klassenweise aufsteigend (1. Klasse ab 05.10.2023, 2. Klasse ab 01.09.2024, weitere Klassen jeweils 1. September der Folgejahre); kundgemacht durch Anschlag an der Amtstafel der Sprengelberufsschule (§ 3)",
+   "url": "https://www.bildung-bgld.gv.at/fileadmin/user_upload/Downloads/Verordnungsblatt/2024/Stueck-13-2024.pdf",
+   "abgerufen": "2026-12-08"
+  },
+  "bundesland": "Burgenland",
+  "lehrberuf": "Elektrotechnik",
+  "kategorie": "Förderunterricht",
+  "hinweis": "Landeslehrplan (zusätzliche Lehrplanbestimmungen nach § 6 SchOG) zum Rahmenlehrplan des Bundes, BGBl. II Nr. 211/2016; Klasse = Klasse der Berufsschule, keine Schulstufe angegeben. Der Landeslehrplan ordnet diesen Lehrstoff keiner einzelnen Klasse zu."
+ }
+]

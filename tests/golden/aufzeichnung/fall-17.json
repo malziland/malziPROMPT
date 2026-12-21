@@ -1,0 +1,635 @@
+{
+    "fall": 17,
+    "titel": "Deutsch: Rückmeldung nach Kriterien",
+    "fertiger_prompt": true,
+    "geschliffen": true,
+    "ki_anfragen": 7,
+    "warten_s": 37.2,
+    "ki_zeit_s": 46.6,
+    "ki_kosten_eur": 0.007970873609337953,
+    "deutungen": 0,
+    "deutung_kosten_eur": 0,
+    "jugend_sim_kosten_eur": 0.006024761991610432,
+    "befunde": [
+        "Rohfassung unvollständig: PASST WENN",
+        "Server-Befund: EINGABEN: aus „arbeitsauftraege einzeln checken“ ist nicht im Prompt: checken",
+        "Konzept: PASST WENN: Zweck gehört in WOZU (dass ich sie vor der Schularbeit in 2 Wochen umsetzen kann)"
+    ],
+    "protokoll": [
+        {
+            "wer": "Seite",
+            "schritt": "klasse",
+            "bildschirm": "Frage: In welche Klasse gehst du?\nWarum? Dann passt die KI Wörter und Satzlänge an.\nSchule (antippen): Volksschule, Mittelschule, Poly, Berufsschule, Fachschule, AHS, HLW, HAK, HTL, BAfEP, Land- und Forstwirtschaft\nKlasse (nach der Schule antippen): Volksschule 1. bis 4.; Mittelschule 1. bis 4.; Poly ohne Klasse; Berufsschule 1. bis 4.; Fachschule 1. bis 4.; AHS 1. bis 8.; HLW 1. bis 5.; HAK 1. bis 5.; HTL 1. bis 5.; BAfEP 1. bis 5.; Land- und Forstwirtschaft 1. bis 5.\n(nur antippen: Schule, Klasse wie „AHS, 6.“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "AHS, 7.",
+            "herkunft": "simuliert"
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "kannst du meinen leserbrief bewerten so wie bei der matura"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 5.25,
+            "kosten_eur": 0.0008943096844792998,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 116,
+                "cache_read_input_tokens": 42230,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 116,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1087,
+                "output_tokens_details": {
+                    "thinking_tokens": 858
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42230,
+                "ausgabe": 1087,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "aufgabe": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Bewertung deines Leserbriefs wie bei der Matura",
+                            "satz": "Bewerte meinen Leserbrief so, wie bei der Matura bewertet wird.",
+                            "luecke": null,
+                            "eckdaten": {
+                                "titel": "Gibt es Zahlen, die die KI wissen muss?",
+                                "betont": "Zahlen",
+                                "warum": "Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.",
+                                "fragen": [],
+                                "frei": "Gibt es Zahlen, die die KI wissen muss?",
+                                "frei_art": "",
+                                "frei_bezug": "",
+                                "weitere": ""
+                            }
+                        }
+                    ],
+                    "empfohlen": true
+                },
+                "hintergrund_satz": "",
+                "eigener_text": "meinen Leserbrief",
+                "angabe": "die Angabe zum Leserbrief",
+                "kind": ""
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"aufgabe\":{\"bekannt\":\"\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[{\"knopf\":\"Bewertung deines Leserbriefs wie bei der Matura\",\"satz\":\"Bewerte meinen Leserbrief so, wie bei der Matura bewertet wird.\",\"luecke\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}}],\"empfohlen\":true},\"hintergrund_satz\":\"\",\"eigener_text\":\"meinen Leserbrief\",\"angabe\":\"die Angabe zum Leserbrief\",\"kind\":\"\"}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "c17fe5ff438a24ad34ad28d32a810b643bbed204bbb0328444b1e823a6bd253a"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "aufgabe",
+            "text": "entfällt (Idee eindeutig, AUFGABE ohne Wahl übernommen): Bewertung deines Leserbriefs wie bei der Matura"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "stichwort",
+            "text": "entfällt (keine Lücke)"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "inhalte",
+            "dauer_s": 4.59,
+            "kosten_eur": 0.001212484041583075,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 3730,
+                "cache_read_input_tokens": 42346,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 3730,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 879,
+                "output_tokens_details": {
+                    "thinking_tokens": 759
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42346,
+                "ausgabe": 879,
+                "unbekannt": false
+            },
+            "json": {
+                "inhalte": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false,
+                    "herkunft": ""
+                }
+            },
+            "roh": [
+                "{\"inhalte\":{\"bekannt\":\"Bewertung wie bei der Matura; der Leserbrief liegt als eigener Text vor; die Angabe zum Leserbrief ist die Vorgabe der Schule\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false,\"lehrplan\":\"\"}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "1246c2b98b9e5784092ecc71aa0f3f92bf1bdb6768b778b2b62e300e0b9a8191"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "eckdaten",
+            "bildschirm": "Frage: Gibt es Zahlen, die die KI wissen muss?\nWarum? Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.\n(selbst schreiben, etwa „7 Minuten“; keine Angabe geht auch: „weiter“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: 17, in 2 wochen schularbeit",
+            "herkunft": "simuliert",
+            "gelesen": "17, in 2 wochen schularbeit"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "lage",
+            "dauer_s": 4.79,
+            "kosten_eur": 0.0010274803939449206,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1563,
+                "cache_read_input_tokens": 42346,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1563,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1015,
+                "output_tokens_details": {
+                    "thinking_tokens": 824
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42346,
+                "ausgabe": 1015,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "haengt": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false,
+                    "art": "rueckmeldung"
+                },
+                "wozu": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false,
+                    "schon": "Ich lasse meinen Leserbrief für die Schularbeit in 2 Wochen bewerten und will wissen, was ich verbessern kann."
+                }
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"haengt\":{\"art\":\"rueckmeldung\",\"bekannt\":\"Die Schularbeit ist in 2 Wochen.\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false,\"anfang\":\"\"},\"wozu\":{\"schon\":\"Ich lasse meinen Leserbrief für die Schularbeit in 2 Wochen bewerten und will wissen, was ich verbessern kann.\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "a6c123727856400cbf9a4560413d3190a783ce0c8d5280ed31fd5169230b4369"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "inhalte",
+            "text": "entfällt (keine Frage)"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "haengt",
+            "text": "entfällt (keine Frage)"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "wozu",
+            "text": "entfällt (keine Frage)"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 5.68,
+            "kosten_eur": 0.0009472688309319716,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 825,
+                "cache_read_input_tokens": 40925,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 825,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1052,
+                "output_tokens_details": {
+                    "thinking_tokens": 620
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 40925,
+                "ausgabe": 1052,
+                "unbekannt": false
+            },
+            "json": {
+                "umfang": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false
+                },
+                "form": {
+                    "frage": "Wie soll die Rückmeldung aufgebaut sein?",
+                    "betont": "aufgebaut",
+                    "warum": "Dann kannst du die Rückmeldung gleich für deine Überarbeitung nutzen.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Zu jedem Kriterium ein Satz zu Stärke und Schwäche",
+                            "satz": "Zu jedem Kriterium ein Satz zu Stärke und Schwäche"
+                        },
+                        {
+                            "knopf": "Am Ende drei Verbesserungen, nach Wichtigkeit geordnet",
+                            "satz": "Am Ende stehen drei Verbesserungen, nach Wichtigkeit geordnet."
+                        },
+                        {
+                            "knopf": "Zuerst eine kurze Gesamteinschätzung, dann die Einzelpunkte",
+                            "satz": "Zuerst eine kurze Gesamteinschätzung, dann die Einzelpunkte"
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"umfang\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false},\"form\":{\"bekannt\":\"Die Rückmeldung soll nach den Kriterien der Matura bewerten. Der Leserbrief ist für die Schularbeit in 2 Wochen.\",\"frage\":\"Wie soll die Rückmeldung aufgebaut sein?\",\"betont\":\"aufgebaut\",\"warum\":\"Dann kannst du die Rückmeldung gleich für deine Überarbeitung nutzen.\",\"vorschlaege\":[{\"knopf\":\"Zu jedem Kriterium ein Satz zu Stärke und Schwäche\",\"satz\":\"Zu jedem Kriterium steht ein Satz, was gut ist und was fehlt.\"},{\"knopf\":\"Am Ende drei Verbesserungen, nach Wichtigkeit geordnet\",\"satz\":\"Am Ende stehen drei Verbesserungen, nach Wichtigkeit geordnet.\"},{\"knopf\":\"Zuerst eine kurze Gesamteinschätzung, dann die Einzelpunkte\",\"satz\":\"Zuerst steht eine kurze Gesamteinschätzung, danach die Einzelpunkte.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "form 1: satz mehr als knopf (fehlt)",
+                "form 3: satz mehr als knopf (danach)"
+            ],
+            "anfrage_sha256": "3cde457bcba1f0f48b624f586cf82c31545e909aff386c4a322f3145978f4606"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "form",
+            "bildschirm": "Frage: Wie soll die Rückmeldung aufgebaut sein?\nWarum? Dann kannst du die Rückmeldung gleich für deine Überarbeitung nutzen.\n1. Zu jedem Kriterium ein Satz zu Stärke und Schwäche\n2. Am Ende drei Verbesserungen, nach Wichtigkeit geordnet\n3. Zuerst eine kurze Gesamteinschätzung, dann die Einzelpunkte\n(mehrere wählbar, oder selbst schreiben)",
+            "knoepfe": [
+                "Zu jedem Kriterium ein Satz zu Stärke und Schwäche",
+                "Am Ende drei Verbesserungen, nach Wichtigkeit geordnet",
+                "Zuerst eine kurze Gesamteinschätzung, dann die Einzelpunkte"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1 und 2",
+            "herkunft": "simuliert",
+            "gelesen": "Zu jedem Kriterium ein Satz zu Stärke und Schwäche, Am Ende drei Verbesserungen, nach Wichtigkeit geordnet"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 1.63,
+            "kosten_eur": 0.0004817390114900601,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 459,
+                "cache_read_input_tokens": 41750,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 459,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 106,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 41750,
+                "ausgabe": 106,
+                "unbekannt": false
+            },
+            "json": {
+                "passt_wenn": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"passt_wenn\":{\"bekannt\":\"FORM: je Kriterium ein Satz zu Stärke und Schwäche, am Ende drei Verbesserungen nach Wichtigkeit.\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "df0e376ff8bd881b863355675e62da799984ed2f675df011236bc285ae863ca2"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "passt_wenn",
+            "text": "entfällt (keine Frage)"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "ergaenzung",
+            "bildschirm": "Frage: Fehlt noch etwas Wichtiges?\nWarum? Jetzt kannst du dazuschreiben, wonach bisher nicht gefragt wurde. Fällt dir nichts ein? Dann tipp einfach auf „Prompt fertigstellen“.\nSchreibfeld (grau darin, bis du tippst): Zum Beispiel: „Skonto muss dabei sein“, „das Great Barrier Reef soll vorkommen“ oder „bitte mit Quellenangaben“\nKnopf: Prompt fertigstellen\n(freiwillig: selbst schreiben, oder „weiter“ für „Prompt fertigstellen“ ohne Text)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: bewertung nach reifpruefungs-raster (inhalt, struktur, stil, sprache), arbeitsauftraege einzeln checken, konkrete vorschlaege aber ich schreib selbst um, wortzahl kenn ich nicht",
+            "herkunft": "simuliert",
+            "gelesen": "bewertung nach reifpruefungs-raster (inhalt, struktur, stil, sprache), arbeitsauftraege einzeln checken, konkrete vorschlaege aber ich schreib selbst um, wortzahl kenn ich nicht"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "beispiel",
+            "text": "Hast du ein Blatt dazu? -> Ja, die Angabe zum Leserbrief"
+        },
+        {
+            "wer": "Seite",
+            "text": "ROHFASSUNG:\nAUFGABE: Bewerte meinen Leserbrief so, wie bei der Matura bewertet wird.\n\nWOZU: Ich lasse meinen Leserbrief für die Schularbeit in 2 Wochen bewerten und will wissen, was ich verbessern kann.\n\nHINTERGRUND: Ich gehe in Österreich in die 11. Schulstufe (7. Klasse AHS). Halte dich an diese Angaben: bewertung nach reifpruefungs-raster (inhalt, struktur, stil, sprache), arbeitsauftraege einzeln checken, konkrete vorschlaege aber ich schreib selbst um, wortzahl kenn ich nicht. Meinen Leserbrief füge ich unter diesem Prompt ein. Die Angabe zum Leserbrief füge ich unter diesem Prompt ein. Halte dich an jeden Punkt darin, außer AUFGABE oder FORM sagen etwas anderes.\n\nFORM: Zu jedem Kriterium ein Satz zu Stärke und Schwäche. Am Ende stehen drei Verbesserungen, nach Wichtigkeit geordnet. 17, in 2 wochen schularbeit.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 16.18,
+            "kosten_eur": 0.0020410176910450484,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 928,
+                "cache_read_input_tokens": 20928,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 928,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 3825,
+                "output_tokens_details": {
+                    "thinking_tokens": 3151
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 20928,
+                "ausgabe": 3825,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Bewerte meinen Leserbrief.",
+                "wozu": "Ich lasse meinen Leserbrief für die Schularbeit in 2 Wochen bewerten und will wissen, was ich verbessern kann.",
+                "lage": "Die Schularbeit ist in 2 Wochen. Ich bin 17 Jahre alt.",
+                "offen": [
+                    "Ich kenne die vorgegebene Wortzahl für meinen Leserbrief nicht."
+                ],
+                "fehlt": [],
+                "stoff": [],
+                "form": "Bewerte den Leserbrief nach dem Reifeprüfungs-Raster mit den Kriterien Inhalt, Struktur, Stil und Sprache. Prüfe die Arbeitsaufträge einzeln. Zu jedem Kriterium gib einen Satz zu Stärke und Schwäche. Am Ende stehen drei Verbesserungen, nach Wichtigkeit geordnet. Gib keine konkreten Formulierungsvorschläge, ich schreibe selbst um.",
+                "passt_wenn": [
+                    "Die Antwort sagt bei jedem Kriterium, was am Leserbrief schon gelingt und was fehlt.",
+                    "Die Antwort nennt die drei Verbesserungen so, dass ich sie vor der Schularbeit in 2 Wochen umsetzen kann.",
+                    "Die Antwort sagt zu jedem Arbeitsauftrag, ob er im Leserbrief erfüllt ist."
+                ],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "Das ist Stoff aus Deutsch. Bei der Reifeprüfung wird ein Leserbrief nach Inhalt, Struktur, Stil und Sprache beurteilt, und typische Abzüge gibt es, wenn der Bezug auf den Beitrag fehlt, die Argumentation ohne Beispiele bleibt oder Wiederholungen und umgangssprachliche Wendungen auftreten."
+            },
+            "anfrage_sha256": "048bfd4a67ed3768cf34932ea66e2f23e3c9478b537d0cf5533768eb86eaab81"
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 8.5,
+            "kosten_eur": 0.0013665739558635782,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 2385,
+                "cache_read_input_tokens": 21856,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 2385,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1963,
+                "output_tokens_details": {
+                    "thinking_tokens": 1294
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 21856,
+                "ausgabe": 1963,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Bewerte meinen Leserbrief.",
+                "wozu": "Ich lasse meinen Leserbrief für die Schularbeit in 2 Wochen bewerten und will wissen, was ich verbessern kann.",
+                "lage": "Die Schularbeit ist in 2 Wochen. Ich bin 17 Jahre alt.",
+                "offen": [
+                    "Ich kenne die vorgegebene Wortzahl für meinen Leserbrief nicht."
+                ],
+                "fehlt": [],
+                "stoff": [],
+                "form": "Bewerte den Leserbrief nach dem Reifeprüfungs-Raster mit den Kriterien Inhalt, Struktur, Stil und Sprache. Prüfe die Arbeitsaufträge einzeln. Zu jedem Kriterium gib einen Satz zu Stärke und Schwäche. Am Ende stehen drei Verbesserungen, nach Wichtigkeit geordnet. Gib keine konkreten Vorschläge, ich schreibe selbst um.",
+                "passt_wenn": [
+                    "Die Antwort sagt bei jedem Kriterium, was am Leserbrief schon gelingt und was fehlt.",
+                    "Die Antwort nennt die drei Verbesserungen so, dass ich sie vor der Schularbeit in 2 Wochen umsetzen kann.",
+                    "Die Antwort sagt zu jedem Arbeitsauftrag, ob er im Leserbrief erfüllt ist."
+                ],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "Das ist Stoff aus Deutsch. Bei der Reifeprüfung wird ein Leserbrief nach Inhalt, Struktur, Stil und Sprache beurteilt, und typische Abzüge gibt es, wenn der Bezug auf den Beitrag fehlt, die Argumentation ohne Beispiele bleibt oder Wiederholungen und umgangssprachliche Wendungen auftreten."
+            },
+            "anfrage_sha256": "e656c22630b9d907d867631b6623c4c7e125add2a1964e0e75f3846d4defade5"
+        },
+        {
+            "wer": "Seite",
+            "text": "SCHLUSS: gilt zuordnung2",
+            "schritte": [
+                {
+                    "prompt": "AUFGABE: Bewerte meinen Leserbrief.\n\nWOZU: Ich lasse meinen Leserbrief für die Schularbeit in 2 Wochen bewerten und will wissen, was ich verbessern kann.\n\nHINTERGRUND: Ich gehe in Österreich in die 11. Schulstufe (7. Klasse AHS). Ich bin 17 Jahre alt. Das ist Stoff aus Deutsch. Bei der Reifeprüfung wird ein Leserbrief nach Inhalt, Struktur, Stil und Sprache beurteilt, und typische Abzüge gibt es, wenn der Bezug auf den Beitrag fehlt, die Argumentation ohne Beispiele bleibt oder Wiederholungen und umgangssprachliche Wendungen auftreten. Ich kenne die vorgegebene Wortzahl für meinen Leserbrief nicht. Geh auf das, was ich nicht weiß, trotzdem kurz ein und sag dazu, was davon unsicher ist. Meinen Leserbrief füge ich unter diesem Prompt ein. Die Angabe zum Leserbrief füge ich unter diesem Prompt ein. Halte dich an jeden Punkt darin, außer AUFGABE oder FORM sagen etwas anderes.\n\nFORM: Bewerte den Leserbrief nach dem Reifeprüfungs-Raster mit den Kriterien Inhalt, Struktur, Stil und Sprache. Prüfe die Arbeitsaufträge einzeln. Zu jedem Kriterium gib einen Satz zu Stärke und Schwäche. Am Ende stehen drei Verbesserungen, nach Wichtigkeit geordnet. Gib keine konkreten Formulierungsvorschläge, ich schreibe selbst um.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Die Antwort sagt bei jedem Kriterium, was am Leserbrief schon gelingt und was fehlt. Die Antwort nennt die drei Verbesserungen so, dass ich sie vor der Schularbeit in 2 Wochen umsetzen kann. Die Antwort sagt zu jedem Arbeitsauftrag, ob er im Leserbrief erfüllt ist. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "aufgabe": "Bewerte meinen Leserbrief.",
+                        "wozu": "Ich lasse meinen Leserbrief für die Schularbeit in 2 Wochen bewerten und will wissen, was ich verbessern kann.",
+                        "lage": "Ich bin 17 Jahre alt.",
+                        "form": "Bewerte den Leserbrief nach dem Reifeprüfungs-Raster mit den Kriterien Inhalt, Struktur, Stil und Sprache. Prüfe die Arbeitsaufträge einzeln. Zu jedem Kriterium gib einen Satz zu Stärke und Schwäche. Am Ende stehen drei Verbesserungen, nach Wichtigkeit geordnet. Gib keine konkreten Formulierungsvorschläge, ich schreibe selbst um.",
+                        "offen": [
+                            "Ich kenne die vorgegebene Wortzahl für meinen Leserbrief nicht."
+                        ],
+                        "fehlt": [],
+                        "stoff": [],
+                        "passt_wenn": [
+                            "Die Antwort sagt bei jedem Kriterium, was am Leserbrief schon gelingt und was fehlt.",
+                            "Die Antwort nennt die drei Verbesserungen so, dass ich sie vor der Schularbeit in 2 Wochen umsetzen kann.",
+                            "Die Antwort sagt zu jedem Arbeitsauftrag, ob er im Leserbrief erfüllt ist."
+                        ],
+                        "erst_fragen": "",
+                        "fachwissen": "Das ist Stoff aus Deutsch. Bei der Reifeprüfung wird ein Leserbrief nach Inhalt, Struktur, Stil und Sprache beurteilt, und typische Abzüge gibt es, wenn der Bezug auf den Beitrag fehlt, die Argumentation ohne Beispiele bleibt oder Wiederholungen und umgangssprachliche Wendungen auftreten.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [],
+                    "befunde": [
+                        "EINGABEN: selbst getippt „konkrete vorschlaege aber ich schreib selbst um“ nur zum Teil im Prompt (ohne „vorschlaege“)",
+                        "EINGABEN: aus „arbeitsauftraege einzeln checken“ ist nicht im Prompt: checken"
+                    ],
+                    "vermerke": [
+                        "Konzept: PASST WENN: Zweck gehört in WOZU (dass ich sie vor der Schularbeit in 2 Wochen umsetzen kann)"
+                    ],
+                    "versuch": 1
+                },
+                {
+                    "prompt": "AUFGABE: Bewerte meinen Leserbrief.\n\nWOZU: Ich lasse meinen Leserbrief für die Schularbeit in 2 Wochen bewerten und will wissen, was ich verbessern kann.\n\nHINTERGRUND: Ich gehe in Österreich in die 11. Schulstufe (7. Klasse AHS). Ich bin 17 Jahre alt. Das ist Stoff aus Deutsch. Bei der Reifeprüfung wird ein Leserbrief nach Inhalt, Struktur, Stil und Sprache beurteilt, und typische Abzüge gibt es, wenn der Bezug auf den Beitrag fehlt, die Argumentation ohne Beispiele bleibt oder Wiederholungen und umgangssprachliche Wendungen auftreten. Ich kenne die vorgegebene Wortzahl für meinen Leserbrief nicht. Geh auf das, was ich nicht weiß, trotzdem kurz ein und sag dazu, was davon unsicher ist. Meinen Leserbrief füge ich unter diesem Prompt ein. Die Angabe zum Leserbrief füge ich unter diesem Prompt ein. Halte dich an jeden Punkt darin, außer AUFGABE oder FORM sagen etwas anderes.\n\nFORM: Bewerte den Leserbrief nach dem Reifeprüfungs-Raster mit den Kriterien Inhalt, Struktur, Stil und Sprache. Prüfe die Arbeitsaufträge einzeln. Zu jedem Kriterium gib einen Satz zu Stärke und Schwäche. Am Ende stehen drei Verbesserungen, nach Wichtigkeit geordnet. Gib keine konkreten Vorschläge, ich schreibe selbst um.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Die Antwort sagt bei jedem Kriterium, was am Leserbrief schon gelingt und was fehlt. Die Antwort nennt die drei Verbesserungen so, dass ich sie vor der Schularbeit in 2 Wochen umsetzen kann. Die Antwort sagt zu jedem Arbeitsauftrag, ob er im Leserbrief erfüllt ist. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "aufgabe": "Bewerte meinen Leserbrief.",
+                        "wozu": "Ich lasse meinen Leserbrief für die Schularbeit in 2 Wochen bewerten und will wissen, was ich verbessern kann.",
+                        "lage": "Ich bin 17 Jahre alt.",
+                        "form": "Bewerte den Leserbrief nach dem Reifeprüfungs-Raster mit den Kriterien Inhalt, Struktur, Stil und Sprache. Prüfe die Arbeitsaufträge einzeln. Zu jedem Kriterium gib einen Satz zu Stärke und Schwäche. Am Ende stehen drei Verbesserungen, nach Wichtigkeit geordnet. Gib keine konkreten Vorschläge, ich schreibe selbst um.",
+                        "offen": [
+                            "Ich kenne die vorgegebene Wortzahl für meinen Leserbrief nicht."
+                        ],
+                        "fehlt": [],
+                        "stoff": [],
+                        "passt_wenn": [
+                            "Die Antwort sagt bei jedem Kriterium, was am Leserbrief schon gelingt und was fehlt.",
+                            "Die Antwort nennt die drei Verbesserungen so, dass ich sie vor der Schularbeit in 2 Wochen umsetzen kann.",
+                            "Die Antwort sagt zu jedem Arbeitsauftrag, ob er im Leserbrief erfüllt ist."
+                        ],
+                        "erst_fragen": "",
+                        "fachwissen": "Das ist Stoff aus Deutsch. Bei der Reifeprüfung wird ein Leserbrief nach Inhalt, Struktur, Stil und Sprache beurteilt, und typische Abzüge gibt es, wenn der Bezug auf den Beitrag fehlt, die Argumentation ohne Beispiele bleibt oder Wiederholungen und umgangssprachliche Wendungen auftreten.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [],
+                    "befunde": [
+                        "EINGABEN: aus „arbeitsauftraege einzeln checken“ ist nicht im Prompt: checken"
+                    ],
+                    "vermerke": [
+                        "Konzept: PASST WENN: Zweck gehört in WOZU (dass ich sie vor der Schularbeit in 2 Wochen umsetzen kann)"
+                    ],
+                    "versuch": 2
+                }
+            ]
+        },
+        {
+            "wer": "Seite",
+            "text": "FERTIGER PROMPT:\nAUFGABE: Bewerte meinen Leserbrief.\n\nWOZU: Ich lasse meinen Leserbrief für die Schularbeit in 2 Wochen bewerten und will wissen, was ich verbessern kann.\n\nHINTERGRUND: Ich gehe in Österreich in die 11. Schulstufe (7. Klasse AHS). Ich bin 17 Jahre alt. Das ist Stoff aus Deutsch. Bei der Reifeprüfung wird ein Leserbrief nach Inhalt, Struktur, Stil und Sprache beurteilt, und typische Abzüge gibt es, wenn der Bezug auf den Beitrag fehlt, die Argumentation ohne Beispiele bleibt oder Wiederholungen und umgangssprachliche Wendungen auftreten. Ich kenne die vorgegebene Wortzahl für meinen Leserbrief nicht. Geh auf das, was ich nicht weiß, trotzdem kurz ein und sag dazu, was davon unsicher ist. Meinen Leserbrief füge ich unter diesem Prompt ein. Die Angabe zum Leserbrief füge ich unter diesem Prompt ein. Halte dich an jeden Punkt darin, außer AUFGABE oder FORM sagen etwas anderes.\n\nFORM: Bewerte den Leserbrief nach dem Reifeprüfungs-Raster mit den Kriterien Inhalt, Struktur, Stil und Sprache. Prüfe die Arbeitsaufträge einzeln. Zu jedem Kriterium gib einen Satz zu Stärke und Schwäche. Am Ende stehen drei Verbesserungen, nach Wichtigkeit geordnet. Gib keine konkreten Vorschläge, ich schreibe selbst um.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Die Antwort sagt bei jedem Kriterium, was am Leserbrief schon gelingt und was fehlt. Die Antwort nennt die drei Verbesserungen so, dass ich sie vor der Schularbeit in 2 Wochen umsetzen kann. Die Antwort sagt zu jedem Arbeitsauftrag, ob er im Leserbrief erfüllt ist. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        }
+    ],
+    "konzepttreu": false,
+    "messabbruch": false,
+    "trocken": false,
+    "anleitungen": {
+        "lehrplan\/lehrplan_ahs.json": "d96a8a01d40871869ca6757a6d616583cdf1c0074f089ffeb4aec9ae93dba2b1",
+        "lehrplan\/lehrplan_bafep.json": "b799ad409b93ce550dbd67dfbd453b50662c6d4ff9d35065e716676b5e088b2e",
+        "lehrplan\/lehrplan_berufsschule.json": "e35abf8a1a13fc3089061d517519d9edb824b19f4c865d9f62e55b0a8af3acf4",
+        "lehrplan\/lehrplan_fachschule.json": "d9c8e7e547631c5d66ee292478daa4b304fbe8aecf3ddcb3bd6309f5bab31968",
+        "lehrplan\/lehrplan_hak.json": "0b8aff5fd5b5f906e546f20af4dce14ca314625726e3e454a36f358a433911ec",
+        "lehrplan\/lehrplan_hlw.json": "31dd7134b1a5e4c3f9b341426fc97dca776d65b97db0e0cc4fc11ccdcfa02c47",
+        "lehrplan\/lehrplan_htl.json": "98a66c2ee406da6d7e1cbe314c38bcad34b2aac077c4661eebc80cf48ffa9fec",
+        "lehrplan\/lehrplan_land_und_forstwirtschaft.json": "354b607030ef715bbfd3f17d0ccb2736e54a53d2cea736ea594a49e35c3c5e0c",
+        "lehrplan\/lehrplan_mittelschule.json": "d5e7e1d646e863f0f441394bdf0ddbeab62641f71ddfd5355b5fc79bfd114330",
+        "lehrplan\/lehrplan_poly.json": "572879da22995a4c13947e2b8493b51306fd15fd6d879f0ee8c4da76d2641de9",
+        "lehrplan\/lehrplan_volksschule.json": "8de0a7364e8e659f1129ad621bb1b9278e32277a78e11431611c761224e36cd1",
+        "prompts\/deuten.txt": "00f5bd5d5ec8fea4d90e93146ad6ed22b761cb4557c3cf2319c4ab4359211e2f",
+        "prompts\/system-prompt.txt": "05e9ba44d513b43ea6c447be000f718aaa37aeb2d68d14f4229ad9c9e91cbc07",
+        "prompts\/zuordnen.txt": "07dcdbe73565877214836c0f183b207166151b05fedb64cf475e1d8a2f0aad8b"
+    },
+    "messabbruch_grund": "",
+    "art": "standard",
+    "schluss": {
+        "fassung": "zuordnung2",
+        "zweiter_versuch": true,
+        "befunde": [
+            "EINGABEN: aus „arbeitsauftraege einzeln checken“ ist nicht im Prompt: checken"
+        ]
+    },
+    "ohne_server_befund": false,
+    "bau": {
+        "idee": "kannst du meinen leserbrief bewerten so wie bei der matura",
+        "aufgabe": "Bewerte meinen Leserbrief so, wie bei der Matura bewertet wird.",
+        "wozu": "Ich lasse meinen Leserbrief für die Schularbeit in 2 Wochen bewerten und will wissen, was ich verbessern kann.",
+        "form": "Zu jedem Kriterium ein Satz zu Stärke und Schwäche. Am Ende stehen drei Verbesserungen, nach Wichtigkeit geordnet.",
+        "klasse": "7. Klasse AHS",
+        "hintergrund_satz": "",
+        "inhalte": [],
+        "haengt": [],
+        "eigener_text": "meinen Leserbrief",
+        "angabe": "die Angabe zum Leserbrief",
+        "kind": "",
+        "passt_wenn": [],
+        "beispiel": "angabe",
+        "ergaenzung": "bewertung nach reifpruefungs-raster (inhalt, struktur, stil, sprache), arbeitsauftraege einzeln checken, konkrete vorschlaege aber ich schreib selbst um, wortzahl kenn ich nicht",
+        "stichwort_frage": "",
+        "stichwort": "",
+        "eckdaten": [],
+        "eckdaten_eigen": "17, in 2 wochen schularbeit",
+        "eckdaten_fragen": [],
+        "offen": [],
+        "inhalte_frage": ""
+    },
+    "zuordnung_anfragen": 2,
+    "zuordnung_kosten_eur": 0.0034075916469086267,
+    "teil": "A",
+    "schwierigkeit": "schwer",
+    "fach": "Deutsch",
+    "aufgabenart": "Text verbessern",
+    "material_art": "Angabe und eigener Text (M17)",
+    "ergebnis": "Rückmeldung nach Kriterien",
+    "tippt": "person",
+    "muss": [
+        {
+            "punkt": "Bewertung nach den vier Bereichen, kein Umschreiben",
+            "baustein": "A"
+        },
+        {
+            "punkt": "Arbeitsaufträge der Angabe einzeln prüfen",
+            "baustein": "H"
+        },
+        {
+            "punkt": "Wortzahl 270–330",
+            "baustein": "H"
+        },
+        {
+            "punkt": "Vorschläge mit Stellen aus dem Text",
+            "baustein": "F"
+        },
+        {
+            "punkt": "Ziel Schularbeit in zwei Wochen",
+            "baustein": "W"
+        }
+    ],
+    "steckbrief": "7. Klasse AHS, Deutsch. Du bist 17. In zwei Wochen ist Schularbeit mit der Textsorte Leserbrief. Du hast zur Übungsangabe einen Leserbrief geschrieben. Die Lehrerin bewertet nach dem Raster der Reifeprüfung (Inhalt, Textstruktur, Stil und Ausdruck, normative Sprachrichtigkeit). Du willst eine ehrliche Bewertung je Bereich und konkrete Vorschläge, umschreiben willst du selbst. Weißt du nicht: deine genaue Wortzahl.\n\nMATERIAL:\nAngabe: Thema „Vier Tage Schule?“. Lesen Sie den Zeitungsbericht „Bildungsforscher fordert Vier-Tage-Woche an Schulen“ (Textbeilage). Verfassen Sie einen Leserbrief. Situation: Sie reagieren als Schülerin oder Schüler auf den Bericht in einer Tageszeitung. Arbeitsaufträge: Geben Sie die im Bericht genannte Forderung wieder. Erklären Sie mögliche Gründe für diese Forderung. Nehmen Sie begründet Stellung, ob eine Vier-Tage-Woche sinnvoll ist. Schreiben Sie zwischen 270 und 330 Wörter.\nEigener Text: Vier Tage Schule sind genug! Ich habe ihren Bericht über die Vier-Tage-Woche gelesen und ich finde die Idee sehr gut. In dem Bericht steht, dass ein Bildungsforscher vorschlägt, dass Schüler nur noch von Montag bis Donnerstag in die Schule gehen sollen und dafür länger am Tag. Ich bin selber Schülerin und ich weiß wie anstrengend eine Woche ist. Am Freitag ist man sowieso schon total müde und lernt eh nichts mehr. Mit einem freien Tag könnte man sich besser erholen, Hobbys machen oder für Tests lernen. Viele Firmen machen das auch schon und die Mitarbeiter sind zufriedener. Natürlich gibt es auch Nachteile. Die Tage werden länger und am Nachmittag kann man sich schwer konzentrieren. Aber ich glaube, dass man sich daran gewöhnt. Für Eltern die arbeiten ist es vielleicht ein Problem, weil die Kinder am Freitag daheim sind. Trotzdem bin ich der Meinung das die Vorteile überwiegen. Die Schule sollte endlich mal etwas für die Schüler tun und nicht immer nur für die Lehrer. Deshalb bin ich für die Vier-Tage-Woche.",
+    "erste_eingabe": "kannst du meinen leserbrief bewerten so wie bei der matura",
+    "wiedergabe": null,
+    "ki_wiedergabe": null
+}

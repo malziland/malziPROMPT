@@ -1,0 +1,12 @@
+@font-face{font-family:'Poppins';font-weight:300;src:url(data:font/woff2;base64,{{F300}}) format('woff2')}
+@font-face{font-family:'Poppins';font-weight:400;src:url(data:font/woff2;base64,{{F400}}) format('woff2')}
+@font-face{font-family:'Poppins';font-weight:700;src:url(data:font/woff2;base64,{{F700}}) format('woff2')}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0;height:100%}
+body{background:#0b1519;color:#eef3f4;font-family:'Poppins',sans-serif;
+  background-image:radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px);background-size:18px 18px}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;text-align:left;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid #f2e14b;outline-offset:2px}
+.versteckt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}

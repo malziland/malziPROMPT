@@ -1,0 +1,45 @@
+Anlage 1 (Lehrplan Förderschwerpunkt Lernen): Sachunterricht (1, 2, 3, 4) ohne Themen
+Anlage 1 (Lehrplan Förderschwerpunkt Lernen): Vertiefung bzw. Ergänzung Eines Pflichtgegenstandes nur Verweis „Siehe die Lehrpläne der einzelnen Pflichtgegenstände im Abschnitt A. Ebenso sind Inhalte und Anregungen aus den …“
+Anlage 1 (Lehrplan Förderschwerpunkt Lernen): Bildnerisches Gestalten nur Verweis „Die Inhalte entsprechen dem Pflichtgegenstand mit Schwerpunktsetzungen gemäß den Interessen und Bedürfnissen der …“
+Anlage 1 (Lehrplan Förderschwerpunkt Lernen): Interessens- und Begabungsförderung (1, 2, 3, 4) ohne Themen
+Anlage 2 (Lehrplan Förderschwerpunkt Lernen): Geschichte und Politische Bildung (1, 2, 3, 4) ohne Themen
+Anlage 2 (Lehrplan Förderschwerpunkt Lernen): Vertiefung bzw. Ergänzung Eines Pflichtgegenstandes nur Verweis „Siehe die Lehrpläne der einzelnen Pflichtgegenstände im Abschnitt A. Ebenso sind Inhalte und Anregungen aus den …“
+Anlage 3 (Lehrplan Förderschwerpunkt Kognitive Entwicklung): Vertiefung bzw. Ergänzung Eines Pflichtgegenstandes nur Verweis „Siehe die Lehrpläne der einzelnen Pflichtgegenstände im Teil A. Ebenso sind Inhalte und Anregungen aus den Lehrplänen …“
+Anlage 3 (Lehrplan Förderschwerpunkt Kognitive Entwicklung): Bildnerisches Gestalten nur Verweis „Die Inhalte entsprechen dem Pflichtgegenstand mit Schwerpunktsetzungen gemäß den Interessen und Bedürfnissen der …“
+Anlage 3 (Lehrplan Förderschwerpunkt Kognitive Entwicklung): Allgemeine Interessens- und Begabungsförderung (1, 2, 3, 4, 5, 6, 7, 8, 9) ohne Themen
+Anlage 5 (Lehrplanzusatz Förderbereich Hören/Kommunikation): Österreichische Gebärdensprache (0, 1, 2, 3, 4, 5, 6, 7, 8) ohne Themen
+Anlage C 1 (Lehrplan der Allgemeinen Sonderschule): Deutsch in der Deutschförderklasse ohne Lehrstoff (Zeilen 11974-11982)
+Anlage C 2 (Lehrplan der Sonderschule für gehörlose Kinder): Mathematische Früherziehung ohne Lehrstoff (Zeilen 14165-14168)
+Anlage C 2 (Lehrplan der Sonderschule für gehörlose Kinder): Lebende Fremdsprache ohne Lehrstoff (Zeilen 14619-14670)
+Anlage C 2 (Lehrplan der Sonderschule für gehörlose Kinder): Mathematik ohne Lehrstoff (Zeilen 14670-14675)
+Anlage C 2 (Lehrplan der Sonderschule für gehörlose Kinder): Bildnerische Erziehung ohne Lehrstoff (Zeilen 14765-14767)
+Anlage C 2 (Lehrplan der Sonderschule für gehörlose Kinder): Technisches Werken / Textiles Werken ohne Lehrstoff (Zeilen 14767-14769)
+Anlage C 2 (Lehrplan der Sonderschule für gehörlose Kinder): FREIGEGENSTÄNDE, UNVERBINDLICHE ÜBUNGEN Darstellendes Spiel ohne Lehrstoff (Zeilen 14797-14801)
+Anlage C 2 (Lehrplan der Sonderschule für gehörlose Kinder): Deutsch in der Deutschförderklasse ohne Lehrstoff (Zeilen 14801-14803)
+Anlage C 2 (Lehrplan der Sonderschule für gehörlose Kinder): Weitere verbindliche Übungen ohne Lehrstoff (Zeilen 14803-14806)
+Anlage C 2 (Lehrplan der Sonderschule für gehörlose Kinder): Deutsch in der Deutschförderklasse ohne Lehrstoff (Zeilen 14806-14813)
+Anlage C 2 (Lehrplan der Sonderschule für gehörlose Kinder): Deutsch in der Deutschförderklasse ohne Lehrstoff (Zeilen 14813-14821)
+Anlage C 3 (Lehrplan der Sonderschule für blinde Kinder): Singen und Musizieren ohne Lehrstoff (Zeilen 17236-17241)
+Anlage C 3 (Lehrplan der Sonderschule für blinde Kinder): Bewegung und Sport, Spiel ohne Lehrstoff (Zeilen 17262-17275)
+Anlage C 3 (Lehrplan der Sonderschule für blinde Kinder): Sachunterricht ohne Lehrstoff (Zeilen 17275-17294)
+Anlage C 3 (Lehrplan der Sonderschule für blinde Kinder): Geschichte und Sozialkunde ohne Lehrstoff (Zeilen 17294-17297)
+Anlage C 3 (Lehrplan der Sonderschule für blinde Kinder): Geographie und Wirtschaftskunde ohne Lehrstoff (Zeilen 17297-17301)
+Anlage C 3 (Lehrplan der Sonderschule für blinde Kinder): Biologie und Umweltkunde ohne Lehrstoff (Zeilen 17301-17304)
+Anlage C 3 (Lehrplan der Sonderschule für blinde Kinder): Physik und Chemie ohne Lehrstoff (Zeilen 17304-17309)
+Anlage C 3 (Lehrplan der Sonderschule für blinde Kinder): Lebende Fremdsprache ohne Lehrstoff (Zeilen 17388-17398)
+Anlage C 3 (Lehrplan der Sonderschule für blinde Kinder): Mathematik ohne Lehrstoff (Zeilen 17398-17440)
+Anlage C 3 (Lehrplan der Sonderschule für blinde Kinder): Musikerziehung ohne Lehrstoff (Zeilen 17440-17449)
+Anlage C 3 (Lehrplan der Sonderschule für blinde Kinder): Bildnerische Erziehung ohne Lehrstoff (Zeilen 17449-17461)
+Anlage C 3 (Lehrplan der Sonderschule für blinde Kinder): Technisches / Textiles Werken ohne Lehrstoff (Zeilen 17461-17473)
+Anlage C 3 (Lehrplan der Sonderschule für blinde Kinder): Ernährung und Haushalt ohne Lehrstoff (Zeilen 17473-17491)
+Anlage C 3 (Lehrplan der Sonderschule für blinde Kinder): Bewegung und Sport ohne Lehrstoff (Zeilen 17491-17502)
+Anlage C 3 (Lehrplan der Sonderschule für blinde Kinder): Darstellendes Spiel ohne Lehrstoff (Zeilen 17538-17543)
+Anlage C 3 (Lehrplan der Sonderschule für blinde Kinder): Muttersprachlicher Unterricht ohne Lehrstoff (Zeilen 17543-17556)
+Anlage C 3 (Lehrplan der Sonderschule für blinde Kinder): Spielmusik ohne Lehrstoff (Zeilen 17556-17559)
+Anlage C 3 (Lehrplan der Sonderschule für blinde Kinder): A) VORSCHULSTUFE Deutsch in der Deutschförderklasse ohne Lehrstoff (Zeilen 17585-17587)
+Anlage C 3 (Lehrplan der Sonderschule für blinde Kinder): Weitere verbindliche Übungen ohne Lehrstoff (Zeilen 17587-17589)
+Anlage C 3 (Lehrplan der Sonderschule für blinde Kinder): B) GRUNDSTUFE I UND II Deutsch in der Deutschförderklasse ohne Lehrstoff (Zeilen 17589-17595)
+Anlage C 3 (Lehrplan der Sonderschule für blinde Kinder): C) SEKUNDARSTUFE I Deutsch in der Deutschförderklasse ohne Lehrstoff (Zeilen 17595-17603)
+Anlage C 4 (Lehrplan der Sonderschule für Kinder mit erhöhtem Förderbedarf): Deutschförderklassen ohne Lehrstoff (Zeilen 20756-20766)
+Anlage C 4 (Lehrplan der Sonderschule für Kinder mit erhöhtem Förderbedarf): Unverbindliche Übungen in Deutschförderklassen ohne Lehrstoff (Zeilen 20825-20829)
+Anlage C 5: kein eigener Lehrstoff; der Lehrplan verweist auf Volksschule, Mittelschule, Allgemeine Sonderschule (C 1) und Polytechnische Schule.

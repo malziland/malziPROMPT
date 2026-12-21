@@ -1,0 +1,18 @@
+PTS ohne Lehrstoff: 1. Soweit Keine Schulautonomen Lehrplanbestimmungen Bestehen:
+PTS ohne Lehrstoff: 2. Ermächtigung für Schulautonome Lehrplanbestimmungen:
+PTS ohne Lehrstoff: 3. Stundentafel der Deutschförderklassen einschliesslich der Orientierungsklasse:
+Berufsschule Anlage 60 (Immobilienkaufmann/immobilienkauffrau): (Schwerpunkte: Bauträger oder Makler oder Verwalter) ohne Lehrstoff
+Berufsschule Anlage 88 (Mechatronik): (Hauptmodule: Automatisierungstechnik oder Elektromaschinentechnik oder Fertigungstechnik oder IT-, Digitalsystem- und Netzwerktechnik oder Alternative Antriebstechnik oder Medizingerätetechnik ohne Lehrstoff
+Berufsschule Anlage 188 (Konditorei (ZUCKERBÄCKEREI)): (Schwerpunkte: Allgemeine Konditorei oder Patisserie) ohne Lehrstoff
+Berufsschule Anlage 199 (Glasverfahrenstechnik): (Schwerpunkte: Hohlglasproduktion oder Flachglasveredelung) ohne Lehrstoff
+Berufsschule Anlage 201 (Medienfachmann/medienfachfrau): (Schwerpunkte: Webdevelopment und audiovisuelle Medien (Audio, Video und Animation) oder Grafik, Print, Publishing und audiovisuelle Medien (Audio, Video und Animation) oder Online-Marketing oder Agenturdienstleistungen) ohne Lehrstoff
+Berufsschule Anlage 206 (Informationstechnologie): (Schwerpunkte: Betriebstechnik oder Systemtechnik) ohne Lehrstoff
+Berufsschule Anlage 211 (Betonbauspezialist/betonbauspezialistin): (Schwerpunkte: Konstruktiver Betonbau oder Stahlbetonhochbau) ohne Lehrstoff
+Berufsschule Anlage 214 (Hochbauspezialist/hochbauspezialistin): (Schwerpunkte: Neubau oder Sanierung) ohne Lehrstoff
+Berufsschule Anlage 218 (Tiefbauspezialist/tiefbauspezialistin): (Schwerpunkte: Verkehrswegebau oder Siedlungswasserbau oder Baumaschinenbetrieb oder Tunnelbautechnik) ohne Lehrstoff
+Berufsschule Anlage 221 (Buchbindetechnik und Postpresstechnologie): (Schwerpunkte: Buchbinder/Buchbinderin oder Buchfertigungstechnik oder Postpresstechnologie) ohne Lehrstoff
+Berufsschule Anlage 225 (Fertigungsmesstechnik): (Schwerpunkte: Produktmessung oder Produktionssteuerung) ohne Lehrstoff
+Berufsschule Anlage 227 (Kanzleiassistent/kanzleiassistentin): (Schwerpunkte: Rechtsanwaltskanzlei oder Notariatskanzlei) ohne Lehrstoff
+ALLGEMEIN Politische Bildung: 5 Fassungen, Haeufigkeiten [122, 84, 2, 1, 1]
+ALLGEMEIN Deutsch und Kommunikation: 1 Fassungen, Haeufigkeiten [210]
+ALLGEMEIN Berufsbezogene Fremdsprache: 2 Fassungen, Haeufigkeiten [168, 42]

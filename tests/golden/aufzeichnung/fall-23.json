@@ -1,0 +1,640 @@
+{
+    "fall": 23,
+    "titel": "Fachkunde (Koch): Rechenweg mit Vergleichslösung",
+    "fertiger_prompt": true,
+    "geschliffen": true,
+    "ki_anfragen": 7,
+    "warten_s": 20.3,
+    "ki_zeit_s": 25.4,
+    "ki_kosten_eur": 0.006291209192048148,
+    "deutungen": 0,
+    "deutung_kosten_eur": 0,
+    "jugend_sim_kosten_eur": 0.00631911180010943,
+    "befunde": [
+        "Rohfassung unvollständig: PASST WENN"
+    ],
+    "protokoll": [
+        {
+            "wer": "Seite",
+            "schritt": "klasse",
+            "bildschirm": "Frage: In welche Klasse gehst du?\nWarum? Dann passt die KI Wörter und Satzlänge an.\nSchule (antippen): Volksschule, Mittelschule, Poly, Berufsschule, Fachschule, AHS, HLW, HAK, HTL, BAfEP, Land- und Forstwirtschaft\nKlasse (nach der Schule antippen): Volksschule 1. bis 4.; Mittelschule 1. bis 4.; Poly ohne Klasse; Berufsschule 1. bis 4.; Fachschule 1. bis 4.; AHS 1. bis 8.; HLW 1. bis 5.; HAK 1. bis 5.; HTL 1. bis 5.; BAfEP 1. bis 5.; Land- und Forstwirtschaft 1. bis 5.\n(nur antippen: Schule, Klasse wie „AHS, 6.“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "Berufsschule, 2.",
+            "herkunft": "simuliert"
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "wie rechne ich ein rezept von 4 auf 35 portionen um und was kostet dann eine portion"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 2.11,
+            "kosten_eur": 0.0005417426591282145,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 131,
+                "cache_read_input_tokens": 42230,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 131,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 310,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42230,
+                "ausgabe": 310,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "aufgabe": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Rezept auf 35 Portionen umrechnen und Kosten je Portion ausrechnen",
+                            "satz": "Rechne mir ein Rezept von 4 auf 35 Portionen um und rechne mir aus, was eine Portion kostet.",
+                            "luecke": null,
+                            "eckdaten": {
+                                "titel": "Gibt es Zahlen, die die KI wissen muss?",
+                                "betont": "Zahlen",
+                                "warum": "Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.",
+                                "fragen": [],
+                                "frei": "Gibt es Zahlen, die die KI wissen muss?",
+                                "frei_art": "",
+                                "frei_bezug": "",
+                                "weitere": ""
+                            }
+                        }
+                    ],
+                    "empfohlen": true
+                },
+                "hintergrund_satz": "Die Berufsschule nutzt die Rechnung für den Betrieb.",
+                "eigener_text": "",
+                "angabe": "",
+                "kind": ""
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"aufgabe\":{\"bekannt\":\"Die Idee nennt ein Rezept, Portionen und Kosten, und die KI soll umrechnen und den Preis je Portion ausrechnen.\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[{\"knopf\":\"Rezept auf 35 Portionen umrechnen und Kosten je Portion ausrechnen\",\"satz\":\"Rechne mir ein Rezept von 4 auf 35 Portionen um und rechne mir aus, was eine Portion kostet.\",\"luecke\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}}],\"empfohlen\":true},\"hintergrund_satz\":\"Die Berufsschule nutzt die Rechnung für den Betrieb.\",\"eigener_text\":\"\",\"angabe\":\"\",\"kind\":\"\"}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "145ddcaf465dcd583ea7b507a2afb17f112d46a94fce55817b6364eb6e1b64db"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "aufgabe",
+            "text": "entfällt (Idee eindeutig, AUFGABE ohne Wahl übernommen): Rezept auf 35 Portionen umrechnen und Kosten je Portion ausrechnen"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "stichwort",
+            "text": "entfällt (keine Lücke)"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "inhalte",
+            "dauer_s": 3.71,
+            "kosten_eur": 0.001292868867408353,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 5470,
+                "cache_read_input_tokens": 42361,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 5470,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 620,
+                "output_tokens_details": {
+                    "thinking_tokens": 519
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42361,
+                "ausgabe": 620,
+                "unbekannt": false
+            },
+            "json": {
+                "inhalte": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false,
+                    "herkunft": ""
+                }
+            },
+            "roh": [
+                "{\"inhalte\":{\"bekannt\":\"Rezept von 4 auf 35 Portionen umrechnen, danach die Kosten je Portion ausrechnen\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false,\"lehrplan\":\"\"}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "6f8e329dd57dcdca8ed31c1525f77c5ac98751cd4da9579fa55bb56b114b94d2"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "eckdaten",
+            "bildschirm": "Frage: Gibt es Zahlen, die die KI wissen muss?\nWarum? Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.\n(selbst schreiben, etwa „7 Minuten“; keine Angabe geht auch: „weiter“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: 2 wochen bis zum test, 17 jahre alt",
+            "herkunft": "simuliert",
+            "gelesen": "2 wochen bis zum test, 17 jahre alt"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "lage",
+            "dauer_s": 1.46,
+            "kosten_eur": 0.0010850674813058544,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 5507,
+                "cache_read_input_tokens": 42361,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 5507,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 155,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42361,
+                "ausgabe": 155,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "haengt": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false,
+                    "art": "rechnung"
+                },
+                "wozu": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false,
+                    "schon": "Ich rechne das für meinen Test in zwei Wochen, um die Umrechnung sicher zu können."
+                }
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"haengt\":{\"art\":\"rechnung\",\"bekannt\":\"\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false,\"anfang\":\"\"},\"wozu\":{\"schon\":\"Ich rechne das für meinen Test in zwei Wochen, um die Umrechnung sicher zu können.\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "b257c41eff9856ef2fc0fa9cd725cc468666d7704f3b34757976d22ef476d54a"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "inhalte",
+            "text": "entfällt (keine Frage)"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "haengt",
+            "text": "entfällt (keine Frage)"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "wozu",
+            "text": "entfällt (keine Frage)"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 3.13,
+            "kosten_eur": 0.0007216852088272843,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 862,
+                "cache_read_input_tokens": 40925,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 862,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 548,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 40925,
+                "ausgabe": 548,
+                "unbekannt": false
+            },
+            "json": {
+                "umfang": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false
+                },
+                "form": {
+                    "frage": "Wie soll der Rechenweg aussehen?",
+                    "betont": "Rechenweg",
+                    "warum": "Dann kannst du den Weg für deinen Test nachvollziehen.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Jeder Schritt steht einzeln untereinander",
+                            "satz": "Jeder Schritt steht einzeln untereinander"
+                        },
+                        {
+                            "knopf": "Ein ähnliches Beispiel mit anderen Zahlen zuerst",
+                            "satz": "Ein ähnliches Beispiel mit anderen Zahlen zuerst"
+                        },
+                        {
+                            "knopf": "Ergebnis am Ende hervorgehoben",
+                            "satz": "Das Ergebnis steht am Ende hervorgehoben."
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"umfang\":{\"frage\":\"Wie viele Rechenbeispiele sollen es sein?\",\"betont\":\"Rechenbeispiele\",\"warum\":\"Dann weiß die KI, wie viele Aufgaben auf dein Blatt passen.\",\"vorschlaege\":[{\"knopf\":\"3 Rechenbeispiele\",\"satz\":\"Es sind 3 Rechenbeispiele.\"},{\"knopf\":\"5 Rechenbeispiele\",\"satz\":\"Es sind 5 Rechenbeispiele.\"},{\"knopf\":\"8 Rechenbeispiele\",\"satz\":\"Es sind 8 Rechenbeispiele.\"}],\"empfohlen\":false},\"form\":{\"bekannt\":\"Das Ergebnis ist eine Umrechnung von 4 auf 35 Portionen mit Kosten je Portion.\",\"frage\":\"Wie soll der Rechenweg aussehen?\",\"betont\":\"Rechenweg\",\"warum\":\"Dann kannst du den Weg für deinen Test nachvollziehen.\",\"vorschlaege\":[{\"knopf\":\"Jeder Schritt steht einzeln untereinander\",\"satz\":\"Jeder Rechenschritt steht einzeln untereinander.\"},{\"knopf\":\"Ein ähnliches Beispiel mit anderen Zahlen zuerst\",\"satz\":\"Zuerst kommt ein ähnliches Beispiel mit anderen Zahlen, dann dein Rezept.\"},{\"knopf\":\"Ergebnis am Ende hervorgehoben\",\"satz\":\"Das Ergebnis steht am Ende hervorgehoben.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "form 1: satz mehr als knopf (rechenschritt)",
+                "form 2: satz mehr als knopf (dein)"
+            ],
+            "anfrage_sha256": "03cbf7097ab8fd2f7011bc418936e9023ff73a4f108bec41f9e2cfdc7f6d1373"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "form",
+            "bildschirm": "Frage: Wie soll der Rechenweg aussehen?\nWarum? Dann kannst du den Weg für deinen Test nachvollziehen.\n1. Jeder Schritt steht einzeln untereinander\n2. Ein ähnliches Beispiel mit anderen Zahlen zuerst\n3. Ergebnis am Ende hervorgehoben\n(mehrere wählbar, oder selbst schreiben)",
+            "knoepfe": [
+                "Jeder Schritt steht einzeln untereinander",
+                "Ein ähnliches Beispiel mit anderen Zahlen zuerst",
+                "Ergebnis am Ende hervorgehoben"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1, selbst: lösung extra zum vergleichen unten",
+            "herkunft": "simuliert",
+            "gelesen": "Jeder Schritt steht einzeln untereinander, lösung extra zum vergleichen unten"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 1.86,
+            "kosten_eur": 0.00046532008024803936,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 364,
+                "cache_read_input_tokens": 41787,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 364,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 93,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 41787,
+                "ausgabe": 93,
+                "unbekannt": false
+            },
+            "json": {
+                "passt_wenn": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"passt_wenn\":{\"bekannt\":\"Form: Jeder Schritt steht einzeln untereinander, Lösung extra zum Vergleichen unten.\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "ae7f79713582fc7fef4a49bba4dd61f852f4e303ba0a9d73150e7c10da56d469"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "passt_wenn",
+            "text": "entfällt (keine Frage)"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "ergaenzung",
+            "bildschirm": "Frage: Fehlt noch etwas Wichtiges?\nWarum? Jetzt kannst du dazuschreiben, wonach bisher nicht gefragt wurde. Fällt dir nichts ein? Dann tipp einfach auf „Prompt fertigstellen“.\nSchreibfeld (grau darin, bis du tippst): Zum Beispiel: „Skonto muss dabei sein“, „das Great Barrier Reef soll vorkommen“ oder „bitte mit Quellenangaben“\nKnopf: Prompt fertigstellen\n(freiwillig: selbst schreiben, oder „weiter“ für „Prompt fertigstellen“ ohne Text)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: vergess oft g in kg und ml in l umzurechnen, rundung auf ganze eier und zitronen, weiß nicht ob aufschlag auf verkaufspreis kommt",
+            "herkunft": "simuliert",
+            "gelesen": "vergess oft g in kg und ml in l umzurechnen, rundung auf ganze eier und zitronen, weiß nicht ob aufschlag auf verkaufspreis kommt"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "beispiel",
+            "text": "Hast du ein Blatt dazu? -> Ja, die Angabe oder ein Arbeitsblatt von der Schule"
+        },
+        {
+            "wer": "Seite",
+            "text": "ROHFASSUNG:\nAUFGABE: Rechne mir ein Rezept von 4 auf 35 Portionen um und rechne mir aus, was eine Portion kostet.\n\nWOZU: Ich rechne das für meinen Test in zwei Wochen, um die Umrechnung sicher zu können.\n\nHINTERGRUND: Ich gehe in Österreich in die 11. Schulstufe (2. Klasse Berufsschule). Die Berufsschule nutzt die Rechnung für den Betrieb. Halte dich an diese Angaben: vergess oft g in kg und ml in l umzurechnen, rundung auf ganze eier und zitronen, weiß nicht ob aufschlag auf verkaufspreis kommt. Die Angabe der Schule füge ich unter diesem Prompt ein. Halte dich an jeden Punkt darin, außer AUFGABE oder FORM sagen etwas anderes.\n\nFORM: Jeder Schritt steht einzeln untereinander. lösung extra zum vergleichen unten. 2 wochen bis zum test, 17 jahre alt.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 3.41,
+            "kosten_eur": 0.0005901696151741746,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 944,
+                "cache_read_input_tokens": 20928,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 944,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 639,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 20928,
+                "ausgabe": 639,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Rechne mir ein Rezept von 4 auf 35 Portionen um und rechne mir aus, was eine Portion kostet.",
+                "wozu": "Ich rechne das für meinen Test in zwei Wochen, um die Umrechnung sicher zu können.",
+                "lage": "Ich bin 17 Jahre alt und besuche die 2. Klasse Berufsschule. Ich vergesse oft, g in kg und ml in l umzurechnen. Ich weiß nicht, ob ein Aufschlag auf den Verkaufspreis dazukommt.",
+                "offen": [
+                    "Ich weiß nicht, ob ein Aufschlag auf den Verkaufspreis dazukommt."
+                ],
+                "fehlt": [],
+                "stoff": [
+                    "Umrechnung eines Rezepts von 4 auf 35 Portionen",
+                    "Kosten pro Portion",
+                    "Umrechnung von g in kg",
+                    "Umrechnung von ml in l",
+                    "Rundung auf ganze Eier und Zitronen"
+                ],
+                "form": "Rechne jeden Schritt einzeln untereinander vor. Stell die Lösung extra zum Vergleichen unten.",
+                "passt_wenn": [
+                    "Die Antwort rechnet die Menge jeder Zutat auf 35 Portionen um.",
+                    "Die Antwort zeigt die Umrechnung von g in kg und von ml in l.",
+                    "Die Antwort sagt, wie viele ganze Eier und Zitronen gebraucht werden."
+                ],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "Bei der Umrechnung auf eine andere Portionszahl wird zuerst die Menge pro Portion berechnet und dann mit der neuen Portionszahl multipliziert. Typische Fehler sind das Vergessen der Einheitenumrechnung und das Runden von Eiern oder Zitronen, die nur ganz verwendet werden können."
+            },
+            "anfrage_sha256": "31dbffb1a286798acebfabdc00721d62c0d130e3736abbf9f192d29b94414d1e"
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 9.77,
+            "kosten_eur": 0.0015943552799562285,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 2262,
+                "cache_read_input_tokens": 21872,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 2262,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 2493,
+                "output_tokens_details": {
+                    "thinking_tokens": 1931
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 21872,
+                "ausgabe": 2493,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Rechne mir ein Rezept von 4 auf 35 Portionen um und rechne mir aus, was eine Portion kostet.",
+                "wozu": "Ich rechne das für meinen Test, um die Umrechnung sicher zu können.",
+                "lage": "Der Test ist in 2 Wochen. Ich bin 17 Jahre alt. Ich vergesse oft, g in kg und ml in l umzurechnen.",
+                "offen": [
+                    "Ich weiß nicht, ob ein Aufschlag auf den Verkaufspreis dazukommt."
+                ],
+                "fehlt": [],
+                "stoff": [
+                    "Kosten einer Portion",
+                    "Umrechnung von g in kg",
+                    "Umrechnung von ml in l",
+                    "Rundung auf ganze Eier und Zitronen"
+                ],
+                "form": "Schreib jeden Schritt einzeln untereinander. Stell die Lösung extra zum Vergleichen unten.",
+                "passt_wenn": [
+                    "Die Antwort rechnet die Mengen der Zutaten auf 35 Portionen um.",
+                    "Die Antwort zeigt die Umrechnung von g in kg und von ml in l.",
+                    "Die Antwort sagt, wie viele ganze Eier und Zitronen gebraucht werden."
+                ],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "Bei der Umrechnung auf eine andere Portionszahl wird zuerst die Menge pro Portion berechnet und dann mit der neuen Portionszahl multipliziert. Typische Fehler sind das Vergessen der Einheitenumrechnung und das Runden von Eiern oder Zitronen, die nur ganz verwendet werden können."
+            },
+            "anfrage_sha256": "ed8e7b09983c1e9ad4c405ea2967df49b0abb300e8a11e29c8aa2d329a21765e"
+        },
+        {
+            "wer": "Seite",
+            "text": "SCHLUSS: gilt zuordnung2",
+            "schritte": [
+                {
+                    "prompt": "AUFGABE: Rechne mir ein Rezept von 4 auf 35 Portionen um und rechne mir aus, was eine Portion kostet.\n\nWOZU: Ich rechne das für meinen Test in zwei Wochen, um die Umrechnung sicher zu können.\n\nHINTERGRUND: Ich gehe in Österreich in die 11. Schulstufe (2. Klasse Berufsschule). Ich bin 17 Jahre alt und besuche die 2. Klasse Berufsschule. Ich vergesse oft, g in kg und ml in l umzurechnen. Ich weiß nicht, ob ein Aufschlag auf den Verkaufspreis dazukommt. Halte dich an diese Angaben: Umrechnung eines Rezepts von 4 auf 35 Portionen, Kosten pro Portion, Umrechnung von g in kg, Umrechnung von ml in l, Rundung auf ganze Eier und Zitronen. Bei der Umrechnung auf eine andere Portionszahl wird zuerst die Menge pro Portion berechnet und dann mit der neuen Portionszahl multipliziert. Typische Fehler sind das Vergessen der Einheitenumrechnung und das Runden von Eiern oder Zitronen, die nur ganz verwendet werden können. Die Angabe der Schule füge ich unter diesem Prompt ein. Halte dich an jeden Punkt darin, außer AUFGABE oder FORM sagen etwas anderes.\n\nFORM: Rechne jeden Schritt einzeln untereinander vor. Stell die Lösung extra zum Vergleichen unten.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Die Antwort rechnet die Menge jeder Zutat auf 35 Portionen um. Die Antwort zeigt die Umrechnung von g in kg und von ml in l. Die Antwort sagt, wie viele ganze Eier und Zitronen gebraucht werden. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "aufgabe": "Rechne mir ein Rezept von 4 auf 35 Portionen um und rechne mir aus, was eine Portion kostet.",
+                        "wozu": "Ich rechne das für meinen Test in zwei Wochen, um die Umrechnung sicher zu können.",
+                        "lage": "Ich bin 17 Jahre alt und besuche die 2. Klasse Berufsschule. Ich vergesse oft, g in kg und ml in l umzurechnen. Ich weiß nicht, ob ein Aufschlag auf den Verkaufspreis dazukommt.",
+                        "form": "Rechne jeden Schritt einzeln untereinander vor. Stell die Lösung extra zum Vergleichen unten.",
+                        "offen": [],
+                        "fehlt": [],
+                        "stoff": [
+                            "Umrechnung eines Rezepts von 4 auf 35 Portionen",
+                            "Kosten pro Portion",
+                            "Umrechnung von g in kg",
+                            "Umrechnung von ml in l",
+                            "Rundung auf ganze Eier und Zitronen"
+                        ],
+                        "passt_wenn": [
+                            "Die Antwort rechnet die Menge jeder Zutat auf 35 Portionen um.",
+                            "Die Antwort zeigt die Umrechnung von g in kg und von ml in l.",
+                            "Die Antwort sagt, wie viele ganze Eier und Zitronen gebraucht werden."
+                        ],
+                        "erst_fragen": "",
+                        "fachwissen": "Bei der Umrechnung auf eine andere Portionszahl wird zuerst die Menge pro Portion berechnet und dann mit der neuen Portionszahl multipliziert. Typische Fehler sind das Vergessen der Einheitenumrechnung und das Runden von Eiern oder Zitronen, die nur ganz verwendet werden können.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [
+                        "„je\/pro\/jede“ dazugekommen"
+                    ],
+                    "befunde": [],
+                    "vermerke": [],
+                    "versuch": 1
+                },
+                {
+                    "prompt": "AUFGABE: Rechne mir ein Rezept von 4 auf 35 Portionen um und rechne mir aus, was eine Portion kostet.\n\nWOZU: Ich rechne das für meinen Test, um die Umrechnung sicher zu können.\n\nHINTERGRUND: Ich gehe in Österreich in die 11. Schulstufe (2. Klasse Berufsschule). Der Test ist in 2 Wochen. Ich bin 17 Jahre alt. Ich vergesse oft, g in kg und ml in l umzurechnen. Halte dich an diese Angaben: Kosten einer Portion, Umrechnung von g in kg, Umrechnung von ml in l, Rundung auf ganze Eier und Zitronen. Bei der Umrechnung auf eine andere Portionszahl wird zuerst die Menge pro Portion berechnet und dann mit der neuen Portionszahl multipliziert. Typische Fehler sind das Vergessen der Einheitenumrechnung und das Runden von Eiern oder Zitronen, die nur ganz verwendet werden können. Ich weiß nicht, ob ein Aufschlag auf den Verkaufspreis dazukommt. Geh auf das, was ich nicht weiß, trotzdem kurz ein und sag dazu, was davon unsicher ist. Die Angabe der Schule füge ich unter diesem Prompt ein. Halte dich an jeden Punkt darin, außer AUFGABE oder FORM sagen etwas anderes.\n\nFORM: Schreib jeden Schritt einzeln untereinander. Stell die Lösung extra zum Vergleichen unten.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Die Antwort rechnet die Mengen der Zutaten auf 35 Portionen um. Die Antwort zeigt die Umrechnung von g in kg und von ml in l. Die Antwort sagt, wie viele ganze Eier und Zitronen gebraucht werden. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "aufgabe": "Rechne mir ein Rezept von 4 auf 35 Portionen um und rechne mir aus, was eine Portion kostet.",
+                        "wozu": "Ich rechne das für meinen Test, um die Umrechnung sicher zu können.",
+                        "lage": "Der Test ist in 2 Wochen. Ich bin 17 Jahre alt. Ich vergesse oft, g in kg und ml in l umzurechnen.",
+                        "form": "Schreib jeden Schritt einzeln untereinander. Stell die Lösung extra zum Vergleichen unten.",
+                        "offen": [
+                            "Ich weiß nicht, ob ein Aufschlag auf den Verkaufspreis dazukommt."
+                        ],
+                        "fehlt": [],
+                        "stoff": [
+                            "Kosten einer Portion",
+                            "Umrechnung von g in kg",
+                            "Umrechnung von ml in l",
+                            "Rundung auf ganze Eier und Zitronen"
+                        ],
+                        "passt_wenn": [
+                            "Die Antwort rechnet die Mengen der Zutaten auf 35 Portionen um.",
+                            "Die Antwort zeigt die Umrechnung von g in kg und von ml in l.",
+                            "Die Antwort sagt, wie viele ganze Eier und Zitronen gebraucht werden."
+                        ],
+                        "erst_fragen": "",
+                        "fachwissen": "Bei der Umrechnung auf eine andere Portionszahl wird zuerst die Menge pro Portion berechnet und dann mit der neuen Portionszahl multipliziert. Typische Fehler sind das Vergessen der Einheitenumrechnung und das Runden von Eiern oder Zitronen, die nur ganz verwendet werden können.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [],
+                    "befunde": [],
+                    "vermerke": [],
+                    "versuch": 2
+                }
+            ]
+        },
+        {
+            "wer": "Seite",
+            "text": "FERTIGER PROMPT:\nAUFGABE: Rechne mir ein Rezept von 4 auf 35 Portionen um und rechne mir aus, was eine Portion kostet.\n\nWOZU: Ich rechne das für meinen Test, um die Umrechnung sicher zu können.\n\nHINTERGRUND: Ich gehe in Österreich in die 11. Schulstufe (2. Klasse Berufsschule). Der Test ist in 2 Wochen. Ich bin 17 Jahre alt. Ich vergesse oft, g in kg und ml in l umzurechnen. Halte dich an diese Angaben: Kosten einer Portion, Umrechnung von g in kg, Umrechnung von ml in l, Rundung auf ganze Eier und Zitronen. Bei der Umrechnung auf eine andere Portionszahl wird zuerst die Menge pro Portion berechnet und dann mit der neuen Portionszahl multipliziert. Typische Fehler sind das Vergessen der Einheitenumrechnung und das Runden von Eiern oder Zitronen, die nur ganz verwendet werden können. Ich weiß nicht, ob ein Aufschlag auf den Verkaufspreis dazukommt. Geh auf das, was ich nicht weiß, trotzdem kurz ein und sag dazu, was davon unsicher ist. Die Angabe der Schule füge ich unter diesem Prompt ein. Halte dich an jeden Punkt darin, außer AUFGABE oder FORM sagen etwas anderes.\n\nFORM: Schreib jeden Schritt einzeln untereinander. Stell die Lösung extra zum Vergleichen unten.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Die Antwort rechnet die Mengen der Zutaten auf 35 Portionen um. Die Antwort zeigt die Umrechnung von g in kg und von ml in l. Die Antwort sagt, wie viele ganze Eier und Zitronen gebraucht werden. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        }
+    ],
+    "konzepttreu": true,
+    "messabbruch": false,
+    "trocken": false,
+    "anleitungen": {
+        "lehrplan\/lehrplan_ahs.json": "d96a8a01d40871869ca6757a6d616583cdf1c0074f089ffeb4aec9ae93dba2b1",
+        "lehrplan\/lehrplan_bafep.json": "b799ad409b93ce550dbd67dfbd453b50662c6d4ff9d35065e716676b5e088b2e",
+        "lehrplan\/lehrplan_berufsschule.json": "e35abf8a1a13fc3089061d517519d9edb824b19f4c865d9f62e55b0a8af3acf4",
+        "lehrplan\/lehrplan_fachschule.json": "d9c8e7e547631c5d66ee292478daa4b304fbe8aecf3ddcb3bd6309f5bab31968",
+        "lehrplan\/lehrplan_hak.json": "0b8aff5fd5b5f906e546f20af4dce14ca314625726e3e454a36f358a433911ec",
+        "lehrplan\/lehrplan_hlw.json": "31dd7134b1a5e4c3f9b341426fc97dca776d65b97db0e0cc4fc11ccdcfa02c47",
+        "lehrplan\/lehrplan_htl.json": "98a66c2ee406da6d7e1cbe314c38bcad34b2aac077c4661eebc80cf48ffa9fec",
+        "lehrplan\/lehrplan_land_und_forstwirtschaft.json": "354b607030ef715bbfd3f17d0ccb2736e54a53d2cea736ea594a49e35c3c5e0c",
+        "lehrplan\/lehrplan_mittelschule.json": "d5e7e1d646e863f0f441394bdf0ddbeab62641f71ddfd5355b5fc79bfd114330",
+        "lehrplan\/lehrplan_poly.json": "572879da22995a4c13947e2b8493b51306fd15fd6d879f0ee8c4da76d2641de9",
+        "lehrplan\/lehrplan_volksschule.json": "8de0a7364e8e659f1129ad621bb1b9278e32277a78e11431611c761224e36cd1",
+        "prompts\/deuten.txt": "00f5bd5d5ec8fea4d90e93146ad6ed22b761cb4557c3cf2319c4ab4359211e2f",
+        "prompts\/system-prompt.txt": "05e9ba44d513b43ea6c447be000f718aaa37aeb2d68d14f4229ad9c9e91cbc07",
+        "prompts\/zuordnen.txt": "07dcdbe73565877214836c0f183b207166151b05fedb64cf475e1d8a2f0aad8b"
+    },
+    "messabbruch_grund": "",
+    "art": "standard",
+    "schluss": {
+        "fassung": "zuordnung2",
+        "zweiter_versuch": true,
+        "befunde": []
+    },
+    "ohne_server_befund": true,
+    "bau": {
+        "idee": "wie rechne ich ein rezept von 4 auf 35 portionen um und was kostet dann eine portion",
+        "aufgabe": "Rechne mir ein Rezept von 4 auf 35 Portionen um und rechne mir aus, was eine Portion kostet.",
+        "wozu": "Ich rechne das für meinen Test in zwei Wochen, um die Umrechnung sicher zu können.",
+        "form": "Jeder Schritt steht einzeln untereinander. lösung extra zum vergleichen unten.",
+        "klasse": "2. Klasse Berufsschule",
+        "hintergrund_satz": "Die Berufsschule nutzt die Rechnung für den Betrieb.",
+        "inhalte": [],
+        "haengt": [],
+        "eigener_text": "",
+        "angabe": "",
+        "kind": "",
+        "passt_wenn": [],
+        "beispiel": "angabe",
+        "ergaenzung": "vergess oft g in kg und ml in l umzurechnen, rundung auf ganze eier und zitronen, weiß nicht ob aufschlag auf verkaufspreis kommt",
+        "stichwort_frage": "",
+        "stichwort": "",
+        "eckdaten": [],
+        "eckdaten_eigen": "2 wochen bis zum test, 17 jahre alt",
+        "eckdaten_fragen": [],
+        "offen": [],
+        "inhalte_frage": ""
+    },
+    "zuordnung_anfragen": 2,
+    "zuordnung_kosten_eur": 0.002184524895130403,
+    "teil": "A",
+    "schwierigkeit": "mittel",
+    "fach": "Fachkunde (Koch)",
+    "aufgabenart": "üben",
+    "material_art": "Angabe (M23)",
+    "ergebnis": "Rechenweg mit Vergleichslösung",
+    "tippt": "person",
+    "muss": [
+        {
+            "punkt": "Rechenweg 4 auf 35 Portionen und Wareneinsatz je Portion",
+            "baustein": "A"
+        },
+        {
+            "punkt": "Einheiten g\/kg und ml\/l",
+            "baustein": "H"
+        },
+        {
+            "punkt": "Rundung laut Angabe (ganze Eier, ganze Zitronen)",
+            "baustein": "H"
+        },
+        {
+            "punkt": "erst Erklärung, Lösung getrennt zum Vergleichen",
+            "baustein": "F"
+        }
+    ],
+    "steckbrief": "2. Klasse Berufsschule, Lehrberuf Koch. Du bist 17. In 2 Wochen ist ein Test über Rezeptumrechnung und Wareneinsatz. Du weißt nicht, ob du zuerst auf 1 Portion rechnest, und vergisst, g in kg und ml in l umzurechnen. Du willst den Rechenweg Schritt für Schritt erklärt, dann rechnest du selbst; die Lösung zum Vergleichen ganz unten. Weißt du nicht: ob ein Aufschlag auf den Verkaufspreis kommt.\n\nMATERIAL:\nKalkulation: Rezept Wiener Schnitzel (4 Portionen): 4 Kalbsschnitzel zu je 150 g, 2 Eier, 80 g Mehl, 150 g Semmelbrösel, 300 ml Öl zum Herausbacken, 1 Zitrone, Salz. Einkaufspreise: Kalbfleisch 32,00 €\/kg, Eier 0,35 €\/Stück, Mehl 1,20 €\/kg, Semmelbrösel 3,60 €\/kg, Öl 4,20 €\/l, Zitronen 0,50 €\/Stück. a) Rechne das Rezept auf 35 Portionen um. b) Berechne den Wareneinsatz für 35 Portionen und für 1 Portion. c) Runde sinnvoll (Eier und Zitronen nur ganze Stück).",
+    "erste_eingabe": "wie rechne ich ein rezept von 4 auf 35 portionen um und was kostet dann eine portion",
+    "wiedergabe": null,
+    "ki_wiedergabe": null
+}

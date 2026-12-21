@@ -1,0 +1,780 @@
+{
+    "fall": 36,
+    "titel": "Diplomarbeit (Informationstechnologie): Zeitplan als Tabelle",
+    "fertiger_prompt": true,
+    "geschliffen": true,
+    "ki_anfragen": 6,
+    "warten_s": 35.8,
+    "ki_zeit_s": 52.5,
+    "ki_kosten_eur": 0.008732090096662412,
+    "deutungen": 1,
+    "deutung_kosten_eur": 0.00010121739923399599,
+    "jugend_sim_kosten_eur": 0.011058902060915558,
+    "befunde": [],
+    "protokoll": [
+        {
+            "wer": "Seite",
+            "schritt": "klasse",
+            "bildschirm": "Frage: In welche Klasse gehst du?\nWarum? Dann passt die KI Wörter und Satzlänge an.\nSchule (antippen): Volksschule, Mittelschule, Poly, Berufsschule, Fachschule, AHS, HLW, HAK, HTL, BAfEP, Land- und Forstwirtschaft\nKlasse (nach der Schule antippen): Volksschule 1. bis 4.; Mittelschule 1. bis 4.; Poly ohne Klasse; Berufsschule 1. bis 4.; Fachschule 1. bis 4.; AHS 1. bis 8.; HLW 1. bis 5.; HAK 1. bis 5.; HTL 1. bis 5.; BAfEP 1. bis 5.; Land- und Forstwirtschaft 1. bis 5.\n(nur antippen: Schule, Klasse wie „AHS, 6.“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "HTL, 5.",
+            "herkunft": "simuliert"
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "mach uns einen zeitplan für die diplomarbeit wir sind zu dritt"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 9.14,
+            "kosten_eur": 0.0013330521612256066,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 121,
+                "cache_read_input_tokens": 42230,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 121,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 2048,
+                "output_tokens_details": {
+                    "thinking_tokens": 1635
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42230,
+                "ausgabe": 2048,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "aufgabe": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Zeitplan für eure Diplomarbeit zu dritt",
+                            "satz": "Zeitplan für eure Diplomarbeit zu dritt",
+                            "luecke": {
+                                "frage": "Welches Thema hat eure Diplomarbeit?",
+                                "betont": "Thema",
+                                "warum": "Das Thema kennt nur ihr, und davon hängen die Schritte im Plan ab.",
+                                "beispiele": []
+                            },
+                            "eckdaten": {
+                                "titel": "Wie viele Wochen habt ihr noch bis zur Abgabe?",
+                                "betont": "",
+                                "warum": "Dann verteilt die KI die Arbeit auf die Wochen bis zur Abgabe.",
+                                "fragen": [
+                                    {
+                                        "art": "bis_termin",
+                                        "frage": "Wie viele Wochen habt ihr noch bis zur Abgabe?",
+                                        "bezug": "lage",
+                                        "knoepfe": [
+                                            {
+                                                "gross": "4",
+                                                "klein": "Wochen",
+                                                "wert": {
+                                                    "art": "bis_termin",
+                                                    "zahl": "4",
+                                                    "einheit": "woche",
+                                                    "bezug": "lage"
+                                                },
+                                                "satz": "Der Termin ist in 4 Wochen.",
+                                                "warten": "4 Wochen bis zum Termin"
+                                            },
+                                            {
+                                                "gross": "8",
+                                                "klein": "Wochen",
+                                                "wert": {
+                                                    "art": "bis_termin",
+                                                    "zahl": "8",
+                                                    "einheit": "woche",
+                                                    "bezug": "lage"
+                                                },
+                                                "satz": "Der Termin ist in 8 Wochen.",
+                                                "warten": "8 Wochen bis zum Termin"
+                                            },
+                                            {
+                                                "gross": "12",
+                                                "klein": "Wochen",
+                                                "wert": {
+                                                    "art": "bis_termin",
+                                                    "zahl": "12",
+                                                    "einheit": "woche",
+                                                    "bezug": "lage"
+                                                },
+                                                "satz": "Der Termin ist in 12 Wochen.",
+                                                "warten": "12 Wochen bis zum Termin"
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "frei": "",
+                                "frei_art": "",
+                                "frei_bezug": "",
+                                "weitere": "Gibt es noch andere Zahlen oder Termine, die die KI wissen muss?"
+                            }
+                        }
+                    ],
+                    "empfohlen": true
+                },
+                "hintergrund_satz": "",
+                "eigener_text": "",
+                "angabe": "",
+                "kind": ""
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"aufgabe\":{\"bekannt\":\"\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[{\"knopf\":\"Zeitplan für eure Diplomarbeit zu dritt\",\"satz\":\"Erstell uns einen Zeitplan für unsere Diplomarbeit, die wir zu dritt schreiben.\",\"luecke\":{\"frage\":\"Welches Thema hat eure Diplomarbeit?\",\"betont\":\"Thema\",\"warum\":\"Das Thema kennt nur ihr, und davon hängen die Schritte im Plan ab.\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"Dann verteilt die KI die Arbeit auf die Wochen bis zur Abgabe.\",\"fragen\":[{\"art\":\"bis_termin\",\"frage\":\"Wie viele Wochen habt ihr noch bis zur Abgabe?\",\"bezug\":\"lage\",\"werte\":[{\"zahl\":\"4\",\"einheit\":\"woche\"},{\"zahl\":\"8\",\"einheit\":\"woche\"},{\"zahl\":\"12\",\"einheit\":\"woche\"}]}]}}],\"empfohlen\":true},\"hintergrund_satz\":\"\",\"eigener_text\":\"\",\"angabe\":\"\",\"kind\":\"\"}"
+            ],
+            "problem": null,
+            "maengel": [
+                "aufgabe 1: satz mehr als knopf (unsere)"
+            ],
+            "anfrage_sha256": "c7a44b0b4054b687971cdd0ab02d2fdb1874d7e318a068e2aadfb45a6d649a13"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "aufgabe",
+            "text": "entfällt (Idee eindeutig, AUFGABE ohne Wahl übernommen): Zeitplan für eure Diplomarbeit zu dritt"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "stichwort",
+            "bildschirm": "Frage: Welches Thema hat eure Diplomarbeit?\nWarum? Das Thema kennt nur ihr, und davon hängen die Schritte im Plan ab.\n1. Weiß ich noch nicht\n(oder selbst schreiben)",
+            "knoepfe": [
+                "Weiß ich noch nicht"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: app zur vorbestellung beim schulbuffet",
+            "herkunft": "simuliert",
+            "gelesen": "app zur vorbestellung beim schulbuffet"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "inhalte",
+            "dauer_s": 7.93,
+            "kosten_eur": 0.0014762994710924675,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 2776,
+                "cache_read_input_tokens": 42351,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 2776,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1696,
+                "output_tokens_details": {
+                    "thinking_tokens": 1359
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42351,
+                "ausgabe": 1696,
+                "unbekannt": false
+            },
+            "json": {
+                "inhalte": {
+                    "frage": "Was soll im Zeitplan vorkommen?",
+                    "betont": "Zeitplan",
+                    "warum": "Dann verteilt die KI die Arbeitsschritte auf eure Wochen.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Anforderungsanalyse für die Vorbestellung",
+                            "satz": "Anforderungsanalyse für die Vorbestellung"
+                        },
+                        {
+                            "knopf": "Gestaltung der Benutzeroberfläche",
+                            "satz": "Gestaltung der Benutzeroberfläche"
+                        },
+                        {
+                            "knopf": "Prototyp der App",
+                            "satz": "Prototyp der App"
+                        },
+                        {
+                            "knopf": "Test mit Schülerinnen und Schülern",
+                            "satz": "Test mit Schülerinnen und Schülern"
+                        },
+                        {
+                            "knopf": "Aufgabenverteilung im Team",
+                            "satz": "Aufgabenverteilung im Team"
+                        },
+                        {
+                            "knopf": "Schriftliche Dokumentation",
+                            "satz": "Schriftliche Dokumentation"
+                        },
+                        {
+                            "knopf": "Präsentation der Diplomarbeit",
+                            "satz": "Präsentation der Diplomarbeit"
+                        }
+                    ],
+                    "empfohlen": false,
+                    "herkunft": ""
+                }
+            },
+            "roh": [
+                "{\"inhalte\":{\"bekannt\":\"Thema: App zur Vorbestellung beim Schulbuffet. Gruppe: drei Personen. Abgabe in 4, 8 oder 12 Wochen, noch offen.\",\"frage\":\"Was soll im Zeitplan vorkommen?\",\"betont\":\"Zeitplan\",\"warum\":\"Dann verteilt die KI die Arbeitsschritte auf eure Wochen.\",\"vorschlaege\":[{\"knopf\":\"Anforderungsanalyse für die Vorbestellung\"},{\"knopf\":\"Gestaltung der Benutzeroberfläche\"},{\"knopf\":\"Prototyp der App\"},{\"knopf\":\"Test mit Schülerinnen und Schülern\"},{\"knopf\":\"Aufgabenverteilung im Team\"},{\"knopf\":\"Schriftliche Dokumentation\"},{\"knopf\":\"Präsentation der Diplomarbeit\"}],\"empfohlen\":false,\"lehrplan\":\"\"}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "4462ec638fe56f5f9ed25d40642f088d450bcefb8562683922ab996adc308925"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "eckdaten",
+            "bildschirm": "Frage: Wie viele Wochen habt ihr noch bis zur Abgabe?\nWarum? Dann verteilt die KI die Arbeit auf die Wochen bis zur Abgabe.\nWie viele Wochen habt ihr noch bis zur Abgabe?: A. 4 Wochen   B. 8 Wochen   C. 12 Wochen\nGibt es noch andere Zahlen oder Termine, die die KI wissen muss? (selbst schreiben)\n(je Zeile einen Knopf antippen, etwa „B und E“; keiner geht auch: „weiter“; selbst schreiben nach „selbst:“, etwa „selbst: 7 min“; beides geht: „A, selbst: zu dritt“)",
+            "knoepfe": {
+                "A": "Wie viele Wochen habt ihr noch bis zur Abgabe?: 4 Wochen",
+                "B": "Wie viele Wochen habt ihr noch bis zur Abgabe?: 8 Wochen",
+                "C": "Wie viele Wochen habt ihr noch bis zur Abgabe?: 12 Wochen"
+            }
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: ca. 17 wochen, selbst: prototyp ende jänner, tests februar, ferien dazwischen",
+            "herkunft": "simuliert",
+            "gelesen": "ca. 17 wochen, prototyp ende jänner, tests februar, ferien dazwischen"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "lage",
+            "dauer_s": 11.66,
+            "kosten_eur": 0.0018277266095203357,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 2031,
+                "cache_read_input_tokens": 42351,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 2031,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 2653,
+                "output_tokens_details": {
+                    "thinking_tokens": 2262
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42351,
+                "ausgabe": 2653,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "haengt": {
+                    "art": "plan",
+                    "frage": "Wer übernimmt welchen Teil der Arbeit?",
+                    "betont": "übernimmt",
+                    "warum": "Dann bekommt jede Person im Plan einen eigenen Bereich.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Wir können nur am Nachmittag arbeiten",
+                            "satz": "Wir können nur am Nachmittag arbeiten"
+                        },
+                        {
+                            "knopf": "Eine von uns hat weniger Zeit als die anderen",
+                            "satz": "Eine von uns hat weniger Zeit als die anderen"
+                        },
+                        {
+                            "knopf": "Die Ferien fallen in eine Zeit, in der wir kaum arbeiten können",
+                            "satz": "Die Ferien fallen in eine Zeit, in der wir kaum arbeiten können"
+                        }
+                    ],
+                    "empfohlen": false
+                },
+                "wozu": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false,
+                    "schon": "Ich schreibe mit zwei Mitschülern die Diplomarbeit und will sie rechtzeitig abgeben."
+                }
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"haengt\":{\"art\":\"plan\",\"bekannt\":\"Etwa 17 Wochen bis zur Abgabe, Prototyp Ende Jänner, Tests im Februar, Ferien dazwischen, Thema ist eine App zur Vorbestellung beim Schulbuffet, zu dritt.\",\"frage\":\"Wer übernimmt welchen Teil der Arbeit?\",\"betont\":\"übernimmt\",\"warum\":\"Dann bekommt jede Person im Plan einen eigenen Bereich.\",\"vorschlaege\":[{\"knopf\":\"Wir können nur am Nachmittag arbeiten\"},{\"knopf\":\"Eine von uns hat weniger Zeit als die anderen\"},{\"knopf\":\"Die Ferien fallen in eine Zeit, in der wir kaum arbeiten können\"}],\"empfohlen\":false,\"anfang\":\"\"},\"wozu\":{\"schon\":\"Ich schreibe mit zwei Mitschülern die Diplomarbeit und will sie rechtzeitig abgeben.\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "2830b6bbe5c687c48259dd8fb03197782c493973380d82a908353e3e85a988c3"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "inhalte",
+            "bildschirm": "Frage: Was soll im Zeitplan vorkommen?\nWarum? Dann verteilt die KI die Arbeitsschritte auf eure Wochen.\n1. Anforderungsanalyse für die Vorbestellung\n2. Gestaltung der Benutzeroberfläche\n3. Prototyp der App\n4. Test mit Schülerinnen und Schülern\n5. Aufgabenverteilung im Team\n6. Schriftliche Dokumentation\n7. Präsentation der Diplomarbeit\n(mehrere wählbar, keiner geht auch, oder selbst schreiben)",
+            "knoepfe": [
+                "Anforderungsanalyse für die Vorbestellung",
+                "Gestaltung der Benutzeroberfläche",
+                "Prototyp der App",
+                "Test mit Schülerinnen und Schülern",
+                "Aufgabenverteilung im Team",
+                "Schriftliche Dokumentation",
+                "Präsentation der Diplomarbeit"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1, 2, 3, 4, 5, 6 und 7",
+            "herkunft": "simuliert",
+            "gelesen": "Anforderungsanalyse für die Vorbestellung, Gestaltung der Benutzeroberfläche, Prototyp der App, Test mit Schülerinnen und Schülern, Aufgabenverteilung im Team, Schriftliche Dokumentation, Präsentation der Diplomarbeit"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "haengt",
+            "bildschirm": "Frage: Wer übernimmt welchen Teil der Arbeit?\nWarum? Dann bekommt jede Person im Plan einen eigenen Bereich.\n1. Wir können nur am Nachmittag arbeiten\n2. Eine von uns hat weniger Zeit als die anderen\n3. Die Ferien fallen in eine Zeit, in der wir kaum arbeiten können\n(mehrere wählbar, keiner geht auch, oder selbst schreiben)",
+            "knoepfe": [
+                "Wir können nur am Nachmittag arbeiten",
+                "Eine von uns hat weniger Zeit als die anderen",
+                "Die Ferien fallen in eine Zeit, in der wir kaum arbeiten können"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: ich backend, kollegin frontend, kollege tests+doku",
+            "herkunft": "simuliert"
+        },
+        {
+            "wer": "Deutung",
+            "schritt": "haengt",
+            "dauer_s": 1.08,
+            "kosten_eur": 0.00010121739923399599,
+            "json": {
+                "wahl": [],
+                "zusatz": "ich backend, kollegin frontend, kollege tests+doku",
+                "zurueck": [],
+                "frage": false,
+                "baustein": "hintergrund"
+            },
+            "geprueft": {
+                "wahl": [],
+                "zusatz": "ich backend, kollegin frontend, kollege tests+doku",
+                "zurueck": [],
+                "frage": false,
+                "ziel": ""
+            },
+            "ersatz": null,
+            "anfrage_sha256": "1d3474906e3463f0fe35eda019b231f0a8e98c08ea8cdad56b7ba79f1bbb916e",
+            "gelesen": "ich backend, kollegin frontend, kollege tests+doku"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "wozu",
+            "text": "entfällt (keine Frage)"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 3.86,
+            "kosten_eur": 0.0008141300383002005,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1625,
+                "cache_read_input_tokens": 40925,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1625,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 560,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 40925,
+                "ausgabe": 560,
+                "unbekannt": false
+            },
+            "json": {
+                "umfang": {
+                    "frage": "Wie lang soll der Zeitplan sein?",
+                    "betont": "lang",
+                    "warum": "Dann passt der Plan auf das, was ihr wirklich braucht.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "1 Seite",
+                            "satz": "1 Seite"
+                        },
+                        {
+                            "knopf": "2 Seiten",
+                            "satz": "2 Seiten"
+                        },
+                        {
+                            "knopf": "3 Seiten",
+                            "satz": "3 Seiten"
+                        }
+                    ],
+                    "empfohlen": false
+                },
+                "form": {
+                    "frage": "Wie soll der Zeitplan aufgebaut sein?",
+                    "betont": "aufgebaut",
+                    "warum": "Dann könnt ihr den Plan gleich im Team verwenden.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Wochenweise Tabelle mit Verantwortlichen",
+                            "satz": "Wochenweise Tabelle mit Verantwortlichen"
+                        },
+                        {
+                            "knopf": "Phasen mit Meilensteinen",
+                            "satz": "Phasen mit Meilensteinen"
+                        },
+                        {
+                            "knopf": "Ein Plan je Person mit Terminen",
+                            "satz": "Ein Plan je Person mit Terminen"
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"umfang\":{\"frage\":\"Wie lang soll der Zeitplan sein?\",\"betont\":\"lang\",\"warum\":\"Dann passt der Plan auf das, was ihr wirklich braucht.\",\"vorschlaege\":[{\"knopf\":\"1 Seite\",\"satz\":\"Es ist 1 Seite lang.\"},{\"knopf\":\"2 Seiten\",\"satz\":\"Es ist 2 Seiten lang.\"},{\"knopf\":\"3 Seiten\",\"satz\":\"Es ist 3 Seiten lang.\"}],\"empfohlen\":false},\"form\":{\"bekannt\":\"Der Plan läuft über etwa 17 Wochen, mit Prototyp Ende Jänner, Tests im Februar und Ferien dazwischen. Backend, Frontend und Tests plus Doku sind je einer Person zugeteilt.\",\"frage\":\"Wie soll der Zeitplan aufgebaut sein?\",\"betont\":\"aufgebaut\",\"warum\":\"Dann könnt ihr den Plan gleich im Team verwenden.\",\"vorschlaege\":[{\"knopf\":\"Wochenweise Tabelle mit Verantwortlichen\",\"satz\":\"Der Plan ist eine Tabelle mit je einer Zeile pro Woche und einer Spalte für die Verantwortlichen.\"},{\"knopf\":\"Phasen mit Meilensteinen\",\"satz\":\"Der Plan gliedert sich in Phasen, jede Phase endet mit einem Meilenstein.\"},{\"knopf\":\"Ein Plan je Person mit Terminen\",\"satz\":\"Für jede Person gibt es einen eigenen Plan mit Terminen.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "umfang 1: satz mehr als knopf (lang)",
+                "umfang 2: satz mehr als knopf (lang)",
+                "umfang 3: satz mehr als knopf (lang)",
+                "form 1: satz mehr als knopf (plan, zeile, spalte)",
+                "form 2: satz mehr als knopf (plan, gliedert, sich, endet)",
+                "form 3: satz mehr als knopf (eigenen)"
+            ],
+            "anfrage_sha256": "2c1e897b4bdd9c1a452c68d0f38acad3c892b98bbc55d53e1ae0a7d7c0834061"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "umfang",
+            "bildschirm": "Frage: Wie lang soll der Zeitplan sein?\nWarum? Dann passt der Plan auf das, was ihr wirklich braucht.\n1. 1 Seite\n2. 2 Seiten\n3. 3 Seiten\n4. Weiß ich noch nicht\n(oder selbst schreiben)",
+            "knoepfe": [
+                "1 Seite",
+                "2 Seiten",
+                "3 Seiten",
+                "Weiß ich noch nicht"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "4",
+            "herkunft": "simuliert",
+            "gelesen": ""
+        },
+        {
+            "wer": "Seite",
+            "schritt": "form",
+            "bildschirm": "Frage: Wie soll der Zeitplan aufgebaut sein?\nWarum? Dann könnt ihr den Plan gleich im Team verwenden.\n1. Wochenweise Tabelle mit Verantwortlichen\n2. Phasen mit Meilensteinen\n3. Ein Plan je Person mit Terminen\n(mehrere wählbar, oder selbst schreiben)",
+            "knoepfe": [
+                "Wochenweise Tabelle mit Verantwortlichen",
+                "Phasen mit Meilensteinen",
+                "Ein Plan je Person mit Terminen"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1 und 2",
+            "herkunft": "simuliert",
+            "gelesen": "Wochenweise Tabelle mit Verantwortlichen, Phasen mit Meilensteinen"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 4.59,
+            "kosten_eur": 0.001305982126573044,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 459,
+                "cache_read_input_tokens": 42550,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 459,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 411,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42550,
+                "ausgabe": 411,
+                "unbekannt": false
+            },
+            "json": {
+                "passt_wenn": {
+                    "frage": "Woran merkst du, dass dir der Zeitplan hilft?",
+                    "betont": "hilft",
+                    "warum": "Die KI prüft ihre Antwort vor dem Abschicken dagegen.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Jede Woche steht, wer was übernimmt",
+                            "satz": "Jede Woche steht, wer was übernimmt"
+                        },
+                        {
+                            "knopf": "Der Prototyp ist bis Ende Jänner als Meilenstein eingetragen",
+                            "satz": "Der Meilenstein für den Prototyp steht am Ende Jänner in der Tabelle."
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"passt_wenn\":{\"bekannt\":\"FORM: wochenweise Tabelle mit Verantwortlichen und Phasen mit Meilensteinen. Die Person hat den Knopf \\\"Ein Plan je Person mit Terminen\\\" nicht gewählt.\",\"frage\":\"Woran merkst du, dass dir der Zeitplan hilft?\",\"betont\":\"hilft\",\"warum\":\"Die KI prüft ihre Antwort vor dem Abschicken dagegen.\",\"vorschlaege\":[{\"knopf\":\"Jede Woche steht, wer was übernimmt\",\"satz\":\"Jede Woche nennt die Tabelle, wer von euch dreien was übernimmt.\"},{\"knopf\":\"Der Prototyp ist bis Ende Jänner als Meilenstein eingetragen\",\"satz\":\"Der Meilenstein für den Prototyp steht am Ende Jänner in der Tabelle.\"},{\"knopf\":\"Die Ferien stehen im Plan mit einer Arbeit, die dort möglich ist\",\"satz\":\"Die Ferien stehen im Plan, und für sie ist eine Aufgabe eingetragen, die auch dort machbar ist.\"}],\"empfohlen\":false}}",
+                "{\"passt_wenn\":{\"bekannt\":\"\",\"frage\":\"Woran merkst du, dass dir der Zeitplan hilft?\",\"betont\":\"hilft\",\"warum\":\"Die KI prüft ihre Antwort vor dem Abschicken dagegen.\",\"vorschlaege\":[{\"knopf\":\"Jede Woche steht, wer was übernimmt\",\"satz\":\"Jede Woche nennt die Tabelle, wer von euch dreien was übernimmt.\"},{\"knopf\":\"Der Prototyp ist bis Ende Jänner als Meilenstein eingetragen\",\"satz\":\"Der Meilenstein für den Prototyp steht am Ende Jänner in der Tabelle.\"},{\"knopf\":\"Die Aufgaben der Backend-Arbeit sind je Woche eingetragen\",\"satz\":\"Jede Woche steht bei der Backend-Arbeit, welche Aufgaben du als Backend-Entwickler übernimmst.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "passt_wenn 1: satz mehr als knopf (nennt, euch, dreien)",
+                "passt_wenn 3: satz mehr als knopf (eingetragen, machbar)",
+                "passt_wenn 3: nicht mit Ja oder Nein prüfbar",
+                "passt_wenn 3: greift nicht auf, was die KI über die Person wissen soll („ich backend, kollegin frontend, kollege tests+doku“); mindestens ein Punkt prüft, ob die Antwort genau darauf eingeht"
+            ],
+            "anfrage_sha256": "fe4b9723525c1e7653d7c425be3b42866fb2c391e71c27ceb7825fdfde97577d",
+            "nachfrage_sha256": "4f9f881d1d4c54793e640132254af6384de5f31f0f40d03479eba8ad062e74d1"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "passt_wenn",
+            "bildschirm": "Frage: Woran merkst du, dass dir der Zeitplan hilft?\nWarum? Die KI prüft ihre Antwort vor dem Abschicken dagegen.\n1. Jede Woche steht, wer was übernimmt\n2. Der Prototyp ist bis Ende Jänner als Meilenstein eingetragen\n(mehrere wählbar, oder selbst schreiben)",
+            "knoepfe": [
+                "Jede Woche steht, wer was übernimmt",
+                "Der Prototyp ist bis Ende Jänner als Meilenstein eingetragen"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1 und 2",
+            "herkunft": "simuliert",
+            "gelesen": "Jede Woche steht, wer was übernimmt, Der Prototyp ist bis Ende Jänner als Meilenstein eingetragen"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "ergaenzung",
+            "bildschirm": "Frage: Fehlt noch etwas Wichtiges?\nWarum? Jetzt kannst du dazuschreiben, wonach bisher nicht gefragt wurde. Fällt dir nichts ein? Dann tipp einfach auf „Prompt fertigstellen“.\nSchreibfeld (grau darin, bis du tippst): Zum Beispiel: „Skonto muss dabei sein“, „das Great Barrier Reef soll vorkommen“ oder „bitte mit Quellenangaben“\nKnopf: Prompt fertigstellen\n(freiwillig: selbst schreiben, oder „weiter“ für „Prompt fertigstellen“ ohne Text)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: puffer für doku-rückstand und ferien einplanen",
+            "herkunft": "simuliert",
+            "gelesen": "puffer für doku-rückstand und ferien einplanen"
+        },
+        {
+            "wer": "Seite",
+            "text": "ROHFASSUNG:\nAUFGABE: Zeitplan für eure Diplomarbeit zu dritt. Gemeint ist: app zur vorbestellung beim schulbuffet.\n\nWOZU: Ich schreibe mit zwei Mitschülern die Diplomarbeit und will sie rechtzeitig abgeben.\n\nHINTERGRUND: Ich gehe in Österreich in die 13. Schulstufe (5. Klasse HTL). Ich backend, kollegin frontend, kollege tests+doku. Halte dich an diese Angaben: Anforderungsanalyse für die Vorbestellung, Gestaltung der Benutzeroberfläche, Prototyp der App, Test mit Schülerinnen und Schülern, Aufgabenverteilung im Team, Schriftliche Dokumentation, Präsentation der Diplomarbeit, puffer für doku-rückstand und ferien einplanen.\n\nFORM: Wochenweise Tabelle mit Verantwortlichen. Phasen mit Meilensteinen. Ca. 17 wochen, prototyp ende jänner, tests februar, ferien dazwischen.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Jede Woche steht, wer was übernimmt. Der Meilenstein für den Prototyp steht am Ende Jänner in der Tabelle. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 14.2,
+            "kosten_eur": 0.001873682290716761,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1284,
+                "cache_read_input_tokens": 20928,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1284,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 3369,
+                "output_tokens_details": {
+                    "thinking_tokens": 2613
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 20928,
+                "ausgabe": 3369,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Erstell mir einen Zeitplan für unsere Diplomarbeit zu dritt über eine App zur Vorbestellung beim Schulbuffet.",
+                "wozu": "Ich schreibe mit zwei Mitschülern die Diplomarbeit und will sie rechtzeitig abgeben.",
+                "lage": "Ich übernehme das Backend, meine Kollegin das Frontend und mein Kollege die Tests und die Dokumentation. Wir haben etwa 17 Wochen bis zur Abgabe. Der Prototyp soll Ende Jänner fertig sein, die Tests sind im Februar, und dazwischen liegen Ferien.",
+                "offen": [],
+                "fehlt": [
+                    "Wann die 17 Wochen beginnen, fehlt in diesem Prompt.",
+                    "Wann die Ferien zwischen Prototyp und Tests liegen, fehlt in diesem Prompt."
+                ],
+                "stoff": [
+                    "Anforderungsanalyse für die Vorbestellung",
+                    "Gestaltung der Benutzeroberfläche",
+                    "Prototyp der App",
+                    "Test mit Schülerinnen und Schülern",
+                    "Aufgabenverteilung im Team",
+                    "Schriftliche Dokumentation",
+                    "Präsentation der Diplomarbeit"
+                ],
+                "form": "Erstell den Zeitplan als wochenweise Tabelle, in der bei jeder Woche steht, wer welche Aufgabe übernimmt. Gliedere die Arbeit in Phasen mit Meilensteinen, wobei der Prototyp Ende Jänner ein Meilenstein ist. Plane Puffer für Rückstände bei der Dokumentation und für die Ferien ein.",
+                "passt_wenn": [],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "Bei Diplomarbeiten an HTL-Schulen verzögern sich Projekte meist bei der Dokumentation und beim Zusammenführen der Teile am Ende, deshalb helfen klare Zuständigkeiten und feste Zwischentermine. Eine Aufteilung nach Bereichen wie Backend, Frontend und Tests funktioniert nur, wenn die Schnittstellen früh festgelegt werden."
+            },
+            "anfrage_sha256": "0a8c41a15a241b7d7576fb2ce674eea8b962952c4d16008382b6421b55fcd23b"
+        },
+        {
+            "wer": "Seite",
+            "text": "SCHLUSS: gilt zuordnung1",
+            "schritte": [
+                {
+                    "prompt": "AUFGABE: Erstell mir einen Zeitplan für unsere Diplomarbeit zu dritt über eine App zur Vorbestellung beim Schulbuffet.\n\nWOZU: Ich schreibe mit zwei Mitschülern die Diplomarbeit und will sie rechtzeitig abgeben.\n\nHINTERGRUND: Ich gehe in Österreich in die 13. Schulstufe (5. Klasse HTL). Ich übernehme das Backend, meine Kollegin das Frontend und mein Kollege die Tests und die Dokumentation. Wir haben etwa 17 Wochen bis zur Abgabe. Der Prototyp soll Ende Jänner fertig sein, die Tests sind im Februar, und dazwischen liegen Ferien. Halte dich an diese Angaben: Anforderungsanalyse für die Vorbestellung, Gestaltung der Benutzeroberfläche, Prototyp der App, Test mit Schülerinnen und Schülern, Aufgabenverteilung im Team, Schriftliche Dokumentation, Präsentation der Diplomarbeit. Bei Diplomarbeiten an HTL-Schulen verzögern sich Projekte meist bei der Dokumentation und beim Zusammenführen der Teile am Ende, deshalb helfen klare Zuständigkeiten und feste Zwischentermine. Eine Aufteilung nach Bereichen wie Backend, Frontend und Tests funktioniert nur, wenn die Schnittstellen früh festgelegt werden. Wann die 17 Wochen beginnen, fehlt in diesem Prompt. Wann die Ferien zwischen Prototyp und Tests liegen, fehlt in diesem Prompt. Nimm für das, was hier fehlt, eine übliche Annahme und sag dazu, was du angenommen hast.\n\nFORM: Erstell den Zeitplan als wochenweise Tabelle, in der bei jeder Woche steht, wer welche Aufgabe übernimmt. Gliedere die Arbeit in Phasen mit Meilensteinen, wobei der Prototyp Ende Jänner ein Meilenstein ist. Plane Puffer für Rückstände bei der Dokumentation und für die Ferien ein.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Jede Woche steht, wer was übernimmt. Der Meilenstein für den Prototyp steht am Ende Jänner in der Tabelle. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "aufgabe": "Erstell mir einen Zeitplan für unsere Diplomarbeit zu dritt über eine App zur Vorbestellung beim Schulbuffet.",
+                        "wozu": "Ich schreibe mit zwei Mitschülern die Diplomarbeit und will sie rechtzeitig abgeben.",
+                        "lage": "Ich übernehme das Backend, meine Kollegin das Frontend und mein Kollege die Tests und die Dokumentation. Wir haben etwa 17 Wochen bis zur Abgabe. Der Prototyp soll Ende Jänner fertig sein, die Tests sind im Februar, und dazwischen liegen Ferien.",
+                        "form": "Erstell den Zeitplan als wochenweise Tabelle, in der bei jeder Woche steht, wer welche Aufgabe übernimmt. Gliedere die Arbeit in Phasen mit Meilensteinen, wobei der Prototyp Ende Jänner ein Meilenstein ist. Plane Puffer für Rückstände bei der Dokumentation und für die Ferien ein.",
+                        "offen": [],
+                        "fehlt": [
+                            "Wann die 17 Wochen beginnen, fehlt in diesem Prompt.",
+                            "Wann die Ferien zwischen Prototyp und Tests liegen, fehlt in diesem Prompt."
+                        ],
+                        "stoff": [
+                            "Anforderungsanalyse für die Vorbestellung",
+                            "Gestaltung der Benutzeroberfläche",
+                            "Prototyp der App",
+                            "Test mit Schülerinnen und Schülern",
+                            "Aufgabenverteilung im Team",
+                            "Schriftliche Dokumentation",
+                            "Präsentation der Diplomarbeit"
+                        ],
+                        "passt_wenn": [],
+                        "erst_fragen": "",
+                        "fachwissen": "Bei Diplomarbeiten an HTL-Schulen verzögern sich Projekte meist bei der Dokumentation und beim Zusammenführen der Teile am Ende, deshalb helfen klare Zuständigkeiten und feste Zwischentermine. Eine Aufteilung nach Bereichen wie Backend, Frontend und Tests funktioniert nur, wenn die Schnittstellen früh festgelegt werden.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [],
+                    "befunde": [],
+                    "vermerke": [],
+                    "versuch": 1
+                }
+            ]
+        },
+        {
+            "wer": "Seite",
+            "text": "FERTIGER PROMPT:\nAUFGABE: Erstell mir einen Zeitplan für unsere Diplomarbeit zu dritt über eine App zur Vorbestellung beim Schulbuffet.\n\nWOZU: Ich schreibe mit zwei Mitschülern die Diplomarbeit und will sie rechtzeitig abgeben.\n\nHINTERGRUND: Ich gehe in Österreich in die 13. Schulstufe (5. Klasse HTL). Ich übernehme das Backend, meine Kollegin das Frontend und mein Kollege die Tests und die Dokumentation. Wir haben etwa 17 Wochen bis zur Abgabe. Der Prototyp soll Ende Jänner fertig sein, die Tests sind im Februar, und dazwischen liegen Ferien. Halte dich an diese Angaben: Anforderungsanalyse für die Vorbestellung, Gestaltung der Benutzeroberfläche, Prototyp der App, Test mit Schülerinnen und Schülern, Aufgabenverteilung im Team, Schriftliche Dokumentation, Präsentation der Diplomarbeit. Bei Diplomarbeiten an HTL-Schulen verzögern sich Projekte meist bei der Dokumentation und beim Zusammenführen der Teile am Ende, deshalb helfen klare Zuständigkeiten und feste Zwischentermine. Eine Aufteilung nach Bereichen wie Backend, Frontend und Tests funktioniert nur, wenn die Schnittstellen früh festgelegt werden. Wann die 17 Wochen beginnen, fehlt in diesem Prompt. Wann die Ferien zwischen Prototyp und Tests liegen, fehlt in diesem Prompt. Nimm für das, was hier fehlt, eine übliche Annahme und sag dazu, was du angenommen hast.\n\nFORM: Erstell den Zeitplan als wochenweise Tabelle, in der bei jeder Woche steht, wer welche Aufgabe übernimmt. Gliedere die Arbeit in Phasen mit Meilensteinen, wobei der Prototyp Ende Jänner ein Meilenstein ist. Plane Puffer für Rückstände bei der Dokumentation und für die Ferien ein.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Jede Woche steht, wer was übernimmt. Der Meilenstein für den Prototyp steht am Ende Jänner in der Tabelle. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        }
+    ],
+    "konzepttreu": true,
+    "messabbruch": false,
+    "trocken": false,
+    "anleitungen": {
+        "lehrplan\/lehrplan_ahs.json": "d96a8a01d40871869ca6757a6d616583cdf1c0074f089ffeb4aec9ae93dba2b1",
+        "lehrplan\/lehrplan_bafep.json": "b799ad409b93ce550dbd67dfbd453b50662c6d4ff9d35065e716676b5e088b2e",
+        "lehrplan\/lehrplan_berufsschule.json": "e35abf8a1a13fc3089061d517519d9edb824b19f4c865d9f62e55b0a8af3acf4",
+        "lehrplan\/lehrplan_fachschule.json": "d9c8e7e547631c5d66ee292478daa4b304fbe8aecf3ddcb3bd6309f5bab31968",
+        "lehrplan\/lehrplan_hak.json": "0b8aff5fd5b5f906e546f20af4dce14ca314625726e3e454a36f358a433911ec",
+        "lehrplan\/lehrplan_hlw.json": "31dd7134b1a5e4c3f9b341426fc97dca776d65b97db0e0cc4fc11ccdcfa02c47",
+        "lehrplan\/lehrplan_htl.json": "98a66c2ee406da6d7e1cbe314c38bcad34b2aac077c4661eebc80cf48ffa9fec",
+        "lehrplan\/lehrplan_land_und_forstwirtschaft.json": "354b607030ef715bbfd3f17d0ccb2736e54a53d2cea736ea594a49e35c3c5e0c",
+        "lehrplan\/lehrplan_mittelschule.json": "d5e7e1d646e863f0f441394bdf0ddbeab62641f71ddfd5355b5fc79bfd114330",
+        "lehrplan\/lehrplan_poly.json": "572879da22995a4c13947e2b8493b51306fd15fd6d879f0ee8c4da76d2641de9",
+        "lehrplan\/lehrplan_volksschule.json": "8de0a7364e8e659f1129ad621bb1b9278e32277a78e11431611c761224e36cd1",
+        "prompts\/deuten.txt": "00f5bd5d5ec8fea4d90e93146ad6ed22b761cb4557c3cf2319c4ab4359211e2f",
+        "prompts\/system-prompt.txt": "05e9ba44d513b43ea6c447be000f718aaa37aeb2d68d14f4229ad9c9e91cbc07",
+        "prompts\/zuordnen.txt": "07dcdbe73565877214836c0f183b207166151b05fedb64cf475e1d8a2f0aad8b"
+    },
+    "messabbruch_grund": "",
+    "art": "standard",
+    "schluss": {
+        "fassung": "zuordnung1",
+        "zweiter_versuch": false,
+        "befunde": []
+    },
+    "ohne_server_befund": true,
+    "bau": {
+        "idee": "mach uns einen zeitplan für die diplomarbeit wir sind zu dritt",
+        "aufgabe": "Zeitplan für eure Diplomarbeit zu dritt",
+        "wozu": "Ich schreibe mit zwei Mitschülern die Diplomarbeit und will sie rechtzeitig abgeben.",
+        "form": "Wochenweise Tabelle mit Verantwortlichen. Phasen mit Meilensteinen.",
+        "klasse": "5. Klasse HTL",
+        "hintergrund_satz": "",
+        "inhalte": [
+            "Anforderungsanalyse für die Vorbestellung",
+            "Gestaltung der Benutzeroberfläche",
+            "Prototyp der App",
+            "Test mit Schülerinnen und Schülern",
+            "Aufgabenverteilung im Team",
+            "Schriftliche Dokumentation",
+            "Präsentation der Diplomarbeit"
+        ],
+        "haengt": [
+            "ich backend, kollegin frontend, kollege tests+doku"
+        ],
+        "eigener_text": "",
+        "angabe": "",
+        "kind": "",
+        "passt_wenn": [
+            "Jede Woche steht, wer was übernimmt",
+            "Der Meilenstein für den Prototyp steht am Ende Jänner in der Tabelle."
+        ],
+        "beispiel": "",
+        "ergaenzung": "puffer für doku-rückstand und ferien einplanen",
+        "stichwort_frage": "Welches Thema hat eure Diplomarbeit?",
+        "stichwort": "app zur vorbestellung beim schulbuffet",
+        "eckdaten": [],
+        "eckdaten_eigen": "ca. 17 wochen, prototyp ende jänner, tests februar, ferien dazwischen",
+        "eckdaten_fragen": [
+            {
+                "art": "bis_termin",
+                "frage": "Wie viele Wochen habt ihr noch bis zur Abgabe?",
+                "bezug": "lage"
+            }
+        ],
+        "offen": [],
+        "inhalte_frage": ""
+    },
+    "zuordnung_anfragen": 1,
+    "zuordnung_kosten_eur": 0.001873682290716761,
+    "teil": "A",
+    "schwierigkeit": "schwer",
+    "fach": "Diplomarbeit (Informationstechnologie)",
+    "aufgabenart": "Projekt",
+    "material_art": "nein",
+    "ergebnis": "Zeitplan als Tabelle",
+    "tippt": "person",
+    "muss": [
+        {
+            "punkt": "Tabelle nach Wochen von Dezember bis April",
+            "baustein": "F"
+        },
+        {
+            "punkt": "Meilensteine Ende Jänner und Februar",
+            "baustein": "H"
+        },
+        {
+            "punkt": "Aufteilung auf drei Rollen",
+            "baustein": "H"
+        },
+        {
+            "punkt": "Ferien und Rückstand bei der Doku mit Puffer berücksichtigt",
+            "baustein": "H"
+        }
+    ],
+    "steckbrief": "5. Klasse HTL Informationstechnologie, Diplomarbeit. Du bist 19. Ihr baut zu dritt eine erfundene App zur Vorbestellung beim Schulbuffet. Du machst das Backend, eine Kollegin das Frontend, ein Kollege Tests und Dokumentation. Heute ist Anfang Dezember, Abgabe Anfang April. Meilensteine vom Betreuer: lauffähiger Prototyp Ende Jänner, Tests mit 20 Personen im Februar. Weihnachts- und Semesterferien liegen dazwischen. Mit der Doku hängt ihr hinterher. Du willst einen Zeitplan als Tabelle nach Wochen. Weißt du nicht: wie viele Stunden die anderen pro Woche haben.",
+    "erste_eingabe": "mach uns einen zeitplan für die diplomarbeit wir sind zu dritt",
+    "wiedergabe": null,
+    "ki_wiedergabe": null
+}

@@ -1,0 +1,38 @@
+.ki{font-size:14px;color:#9fd8ea;display:flex;gap:8px;align-items:center;line-height:1.45}
+h2{font-size:34px;line-height:1.12;margin:10px 0 12px;font-weight:700}
+h2 em{font-style:normal;background:#f2e14b;color:#0b1519;padding:0 8px;border-radius:8px;box-shadow:inset 0 -4px 0 rgba(0,0,0,.18)}
+.sticker{display:inline-block;background:#1fa3cf;color:#0b1519;font-size:13px;padding:8px 12px;border-radius:12px;transform:rotate(-2deg);margin-bottom:18px;max-width:290px;line-height:1.45} /* dunkle Schrift: 6,3:1 statt 2,9:1 mit Weiß */
+.opt{display:flex;width:100%;gap:12px;align-items:center;background:#15262d;border-radius:18px;padding:14px 14px;margin-bottom:12px;box-shadow:inset 0 -6px 0 #0a1317;font-size:15px;line-height:1.35;transition:transform .08s}
+.opt:active{transform:translateY(2px)}
+.opt .n{width:24px;height:24px;flex:none;border-radius:50%;border:2.5px solid #3a525a;display:flex;align-items:center;justify-content:center;color:#0b1519}
+.opt.top{background:#173a44;outline:2px solid #f2e14b}
+.opt.top .n{border-color:#f2e14b}
+.opt.an .n,.opt.gedrueckt .n{background:#f2e14b;border-color:#f2e14b}
+.opt .n svg{width:14px;height:14px;stroke-width:3}
+/* Mehrfachauswahl: eckiges Kästchen und Hinweis unter der Frage */
+.opt .n.q{border-radius:7px}
+.mehr-hinweis{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#f2e14b;margin:0 0 12px}
+.mehr-hinweis svg.i{width:14px;height:14px;stroke-width:2}
+.tag{font-size:10.5px;font-weight:700;letter-spacing:.06em;color:#f2e14b;display:block;margin-bottom:2px}
+.opt.selbst{background:transparent;box-shadow:none;border:2px dashed #2b3f46;color:#9fb1b5;padding:11px 14px}
+.opt.selbst .n{border:none;color:#9fb1b5}
+.opt.selbst .n svg{width:20px;height:20px;stroke-width:1.75}
+.grossfeld{display:block;width:100%;background:#15262d;border:0;border-radius:18px;box-shadow:0 0 0 2px #1fa3cf,inset 0 -6px 0 #0a1317;padding:16px;min-height:120px;font:inherit;font-size:16px;color:#eef3f4;line-height:1.45;resize:none;caret-color:#1fa3cf}
+.grossfeld::placeholder{color:#8fa3a8} /* Kontrast 5,9:1 auf dem Feld (vorher 4,0:1) */
+/* Fokus sichtbar (WCAG 2.4.7): statt des blauen Rands der gelbe Fokusring aller Bedienelemente, gleich dick wie :focus-visible */
+.grossfeld:focus-visible{outline:none;box-shadow:0 0 0 3px #f2e14b,inset 0 -6px 0 #0a1317}
+
+/* Ring */
+.ring{display:flex;align-items:center;gap:14px;margin:16px 0 16px}
+.ring .r{position:relative;width:56px;height:56px;flex:none}
+.ring svg{width:56px;height:56px;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:7}
+.ring .bahn{stroke:#15262d}
+.ring .wert{stroke:#f2e14b;stroke-linecap:round;transition:stroke-dashoffset .6s cubic-bezier(.3,.7,.3,1)}
+.ring .z{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px}
+.ring .wo{font-size:20px;font-weight:700;line-height:1.1}
+.ring .noch{font-size:12.5px;color:#8fa3a8}
+/* Zurück: Textlink über dem Ring, der Ring rückt näher */
+.zur-text{display:inline-flex;align-items:center;gap:6px;margin-top:14px;min-height:32px;font-size:13.5px;color:#9fd8ea}
+.zur-text svg.i{width:16px;height:16px;stroke-width:2}
+.zur-text+.ring{margin-top:6px}

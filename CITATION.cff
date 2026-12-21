@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Wenn du malziPROMPT in einer Arbeit erwähnst, zitiere es bitte mit diesen Angaben."
+type: software
+title: "malziPROMPT"
+abstract: >-
+  Kostenloses Web-Werkzeug für Schülerinnen und Schüler in Österreich, in dem eine KI Schritt für Schritt
+  nachfragt und daraus einen Prompt in sieben Bausteinen baut (AUFGABE, WOZU, HINTERGRUND,
+  FORM, EHRLICHKEIT, PASST WENN, ERST FRAGEN). PHP ohne Datenbank, Gespräch nur im Browser-Tab.
+authors:
+  - family-names: "Krieger"
+    given-names: "Christoph"
+    affiliation: "malziland – learning | training | consulting e.U."
+  - name: "malziland – learning | training | consulting e.U."
+    country: AT
+    email: "info@malziland.at"
+    website: "https://malziland.at/"
+# Gleich mit der Datei VERSION halten (einzige zweite Stelle, das Format verlangt sie; siehe CONTRIBUTING.md).
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/malziland/malziPROMPT"
+url: "https://malziprompt.at/"
+keywords:
+  - prompt
+  - prompt engineering
+  - KI-Kompetenz
+  - Medienbildung
+  - Schule
+  - Jugendliche
+  - Claude
+  - PHP

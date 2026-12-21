@@ -1,0 +1,11 @@
+/* Klassenwahl (Entscheidung klassenwahl-und-lehrplan): erster Bildschirm ohne Ring, Schule als Knöpfe in zwei Spalten, darunter die Klassen der gewählten Schule, jede Reihe ohne Umbruch */
+.kopf+h2{margin-top:18px}
+.zw{font-size:12px;font-weight:700;letter-spacing:.06em;color:#8fa3a8;margin:4px 0 8px}
+.zw.lehrplan{display:inline-block;outline:2px solid #f2e14b;outline-offset:3px;border-radius:4px;margin:4px 3px 14px} /* Herkunft der Inhalte-Knöpfe aus dem Lehrplan (Entscheidung klassenwahl-und-lehrplan) */
+.chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;gap:10px;margin-bottom:16px}
+.chips>.chip:last-child:nth-child(odd){grid-column:1/-1}
+.chip{width:100%;background:#15262d;border-radius:14px;padding:12px 12px;box-shadow:inset 0 -5px 0 #0a1317;font-size:15px;text-align:center;min-width:0;overflow-wrap:anywhere;-webkit-hyphens:auto;hyphens:auto}
+.chip.an{background:#f2e14b;color:#0b1519;font-weight:700;box-shadow:inset 0 -5px 0 rgba(0,0,0,.2)}
+.zahlen{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px}
+.zahl{width:100%;background:#15262d;border-radius:14px;padding:12px 0;box-shadow:inset 0 -5px 0 #0a1317;font-size:18px;font-weight:700;text-align:center}
+.zahl.an{background:#f2e14b;color:#0b1519}

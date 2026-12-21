@@ -1,0 +1,231 @@
+{"f":"zuordnung_nur_befund_geaendert","e":[{"aufgabe":"Erstell mir einen Lernzettel über Vulkane.","wozu":"Ich lerne für den Test.","lage":"Ich habe 3 Tage Zeit. Mir fällt der Aufbau schwer.","stoff":["Aufbau eines Vulkans"],"form":"Gib mir eine Liste mit 10 Punkten.","passt_wenn":["Jeder Begriff ist erklärt."]},{"aufgabe":"Erstell mir einen Lernzettel über Vulkane.","wozu":"Ich lerne für den Test.","lage":"Ich habe 3 Tage Zeit. Mir fällt der Aufbau schwer.","stoff":["Aufbau eines Vulkans"],"form":"Gib mir eine Liste mit 10 Punkten.","passt_wenn":["Jeder Begriff ist erklärt."]},[]]}
+{"f":"zuordnung_nur_befund_geaendert","e":[{"aufgabe":"Erstell mir einen Lernzettel über Vulkane.","wozu":"Ich lerne für den Test.","lage":"Ich habe 3 Tage Zeit. Mir fällt der Aufbau schwer.","stoff":["Aufbau eines Vulkans"],"form":"Gib mir eine Liste mit 10 Punkten.","passt_wenn":["Jeder Begriff ist erklärt."]},{"aufgabe":"Erstell mir einen Lernzettel über Vulkane.","wozu":"Ich lerne für den Test.","lage":"Ich habe 3 Tage Zeit. Mir fällt der Schlot schwer.","stoff":["Aufbau eines Vulkans"],"form":"Gib mir eine Liste mit 10 Punkten.","passt_wenn":["Jeder Begriff ist erklärt."]},["erfunden: „Aufbau“"]]}
+{"f":"zuordnung_nur_befund_geaendert","e":[{"aufgabe":"Erstell mir einen Lernzettel über Vulkane.","wozu":"Ich lerne für den Test.","lage":"Ich habe 3 Tage Zeit. Mir fällt der Aufbau schwer.","stoff":["Aufbau eines Vulkans"],"form":"Gib mir eine Liste mit 10 Punkten.","passt_wenn":["Jeder Begriff ist erklärt."]},{"aufgabe":"Erstell mir einen Lernzettel über Vulkane.","wozu":"Ich halte ein Referat.","lage":"Ich habe 3 Tage Zeit. Mir fällt der Aufbau schwer.","stoff":["Aufbau eines Vulkans"],"form":"Gib mir eine Liste mit 10 Punkten.","passt_wenn":["Jeder Begriff ist erklärt."]},["erfunden: „Aufbau“"]]}
+{"f":"zuordnung_nur_befund_geaendert","e":[{"aufgabe":"Erstell mir einen Lernzettel über Vulkane.","wozu":"Ich lerne für den Test.","lage":"Ich habe 3 Tage Zeit. Mir fällt der Aufbau schwer.","stoff":["Aufbau eines Vulkans"],"form":"Gib mir eine Liste mit 10 Punkten.","passt_wenn":["Jeder Begriff ist erklärt."]},{"aufgabe":"Erstell mir einen Lernzettel über Vulkane.","wozu":"Ich lerne für den Test.","lage":"Ich habe 3 Tage Zeit. Mir fällt der Aufbau schwer.","stoff":["Aufbau eines Vulkans"],"form":"Gib mir eine Liste.","passt_wenn":["Jeder Begriff ist erklärt."]},["neue Zahl (10)"]]}
+{"f":"zuordnung_nur_befund_geaendert","e":[{"aufgabe":"Erstell mir einen Lernzettel über Vulkane.","wozu":"Ich lerne für den Test.","lage":"Ich habe 3 Tage Zeit. Mir fällt der Aufbau schwer.","stoff":["Aufbau eines Vulkans"],"form":"Gib mir eine Liste mit 10 Punkten.","passt_wenn":["Jeder Begriff ist erklärt."]},{"aufgabe":"Erstell mir einen Lernzettel über Vulkane.","wozu":"Ich lerne für den Test.","lage":"Ich habe 3 Tage Zeit. Mir fällt der Aufbau schwer.","stoff":["Aufbau eines Vulkans"],"form":"Gib mir eine Liste.","passt_wenn":["Jeder Begriff ist erklärt."]},["neue Zahl (3)"]]}
+{"f":"zuordnung_nur_befund_geaendert","e":[{"aufgabe":"Erstell mir einen Lernzettel über Vulkane.","wozu":"Ich lerne für den Test.","lage":"Ich habe 3 Tage Zeit. Mir fällt der Aufbau schwer.","stoff":["Aufbau eines Vulkans"],"form":"Gib mir eine Liste mit 10 Punkten.","passt_wenn":["Jeder Begriff ist erklärt."]},{"aufgabe":"erstell mir einen  Lernzettel über Vulkane","wozu":"Ich lerne für den Test.","lage":"Ich habe 3 Tage Zeit. Mir fällt der Aufbau schwer.","stoff":["Aufbau eines Vulkans"],"form":"Gib mir eine Liste mit 10 Punkten.","passt_wenn":["Jeder Begriff ist erklärt."]},[]]}
+{"f":"claude_koerper","e":["Anleitung",[{"role":"user","content":"Ich brauche einen Lernplan"},{"role":"assistant","content":[{"type":"text","text":"{\"a\":1}"}]},{"role":"user","content":"Für Mathe"}],500,null,[]]}
+{"f":"claude_koerper","e":["Anleitung",[{"role":"user","content":"Ich brauche einen Lernplan"},{"role":"assistant","content":[{"type":"text","text":"{\"a\":1}"}]},{"role":"user","content":"Für Mathe"}],500,{"type":"object","properties":{"x":{"type":"integer"}},"required":["x"]},[]]}
+{"f":"claude_koerper","e":["Anleitung",[{"role":"user","content":"Ich brauche einen Lernplan"},{"role":"assistant","content":[{"type":"text","text":"{\"a\":1}"}]},{"role":"user","content":"Für Mathe"}],500,null,{"claude_modell":"claude-sonnet-5-5","claude_aufwand":"high"}]}
+{"f":"claude_koerper","e":["Anleitung",[{"role":"user","content":"Ich brauche einen Lernplan"},{"role":"assistant","content":[{"type":"text","text":"{\"a\":1}"}]},{"role":"user","content":"Für Mathe"}],500,{"type":"object","properties":{"x":{"type":"integer"}},"required":["x"]},{"claude_modell":"claude-sonnet-5-5","claude_aufwand":"high"}]}
+{"f":"claude_koerper","e":["Anleitung",[{"role":"user","content":"Ich brauche einen Lernplan"},{"role":"assistant","content":[{"type":"text","text":"{\"a\":1}"}]},{"role":"user","content":"Für Mathe"}],500,null,{"claude_modell":"claude-haiku-5-5"}]}
+{"f":"claude_koerper","e":["Anleitung",[{"role":"user","content":"Ich brauche einen Lernplan"},{"role":"assistant","content":[{"type":"text","text":"{\"a\":1}"}]},{"role":"user","content":"Für Mathe"}],500,{"type":"object","properties":{"x":{"type":"integer"}},"required":["x"]},{"claude_modell":"claude-haiku-5-5"}]}
+{"f":"mistral_koerper","e":["Anleitung",[{"role":"user","content":"Ich brauche einen Lernplan"},{"role":"assistant","content":[{"type":"text","text":"{\"a\":1}"}]},{"role":"user","content":"Für Mathe"}],500,null,[],0.3]}
+{"f":"mistral_koerper","e":["Anleitung",[{"role":"user","content":"Ich brauche einen Lernplan"},{"role":"assistant","content":[{"type":"text","text":"{\"a\":1}"}]},{"role":"user","content":"Für Mathe"}],500,{"type":"object","properties":{"x":{"type":"integer"}},"required":["x"]},[],0.3]}
+{"f":"mistral_koerper","e":["Anleitung",[{"role":"user","content":"Ich brauche einen Lernplan"},{"role":"assistant","content":[{"type":"text","text":"{\"a\":1}"}]},{"role":"user","content":"Für Mathe"}],500,null,{"mistral_modell":"mistral-large-2512","mistral_denken":"low"},0.3]}
+{"f":"mistral_koerper","e":["Anleitung",[{"role":"user","content":"Ich brauche einen Lernplan"},{"role":"assistant","content":[{"type":"text","text":"{\"a\":1}"}]},{"role":"user","content":"Für Mathe"}],500,{"type":"object","properties":{"x":{"type":"integer"}},"required":["x"]},{"mistral_modell":"mistral-large-2512","mistral_denken":"low"},0.3]}
+{"f":"mistral_koerper","e":["Anleitung",[{"role":"user","content":"Ich brauche einen Lernplan"},{"role":"assistant","content":[{"type":"text","text":"{\"a\":1}"}]},{"role":"user","content":"Für Mathe"}],500,null,{"mistral_modell":"mistral-medium-3-5","mistral_denken":"low"},0.3]}
+{"f":"mistral_koerper","e":["Anleitung",[{"role":"user","content":"Ich brauche einen Lernplan"},{"role":"assistant","content":[{"type":"text","text":"{\"a\":1}"}]},{"role":"user","content":"Für Mathe"}],500,{"type":"object","properties":{"x":{"type":"integer"}},"required":["x"]},{"mistral_modell":"mistral-medium-3-5","mistral_denken":"low"},0.3]}
+{"f":"claude_antwort","e":[{"roh":false,"dauer":1.234,"status":0,"netz":7},"claude-haiku-5-5"]}
+{"f":"claude_antwort","e":[{"roh":false,"dauer":1.234,"status":0,"netz":28},"claude-haiku-5-5"]}
+{"f":"claude_antwort","e":[{"roh":"","dauer":1.234,"status":200,"netz":0},"claude-haiku-5-5"]}
+{"f":"claude_antwort","e":[{"roh":"<html>","dauer":1.234,"status":503,"netz":0},"claude-haiku-5-5"]}
+{"f":"claude_antwort","e":[{"roh":"{\"type\":\"error\",\"error\":{\"type\":\"overloaded <error>\"}}","dauer":1.234,"status":529,"netz":0},"claude-haiku-5-5"]}
+{"f":"claude_antwort","e":[{"roh":"{\"error\":{\"type\":\"invalid\"}}","dauer":1.234,"status":400,"netz":0},"claude-haiku-5-5"]}
+{"f":"claude_antwort","e":[{"roh":"{\"content\":[{\"type\":\"text\",\"text\":\"{}\"}],\"usage\":{\"input_tokens\":5,\"output_tokens\":2}}","dauer":1.234,"status":200,"netz":0},"claude-haiku-5-5"]}
+{"f":"claude_antwort","e":[{"roh":"{\"content\":[]}","dauer":1.234,"status":200,"netz":0},"claude-haiku-5-5"]}
+{"f":"mistral_antwort","e":[{"roh":false,"dauer":1.234,"status":0,"netz":7},"mistral-large-2512",true]}
+{"f":"mistral_antwort","e":[{"roh":false,"dauer":1.234,"status":0,"netz":7},"mistral-large-2512",false]}
+{"f":"mistral_antwort","e":[{"roh":false,"dauer":1.234,"status":0,"netz":28},"mistral-large-2512",true]}
+{"f":"mistral_antwort","e":[{"roh":false,"dauer":1.234,"status":0,"netz":28},"mistral-large-2512",false]}
+{"f":"mistral_antwort","e":[{"roh":"","dauer":1.234,"status":200,"netz":0},"mistral-large-2512",true]}
+{"f":"mistral_antwort","e":[{"roh":"","dauer":1.234,"status":200,"netz":0},"mistral-large-2512",false]}
+{"f":"mistral_antwort","e":[{"roh":"<html>","dauer":1.234,"status":503,"netz":0},"mistral-large-2512",true]}
+{"f":"mistral_antwort","e":[{"roh":"<html>","dauer":1.234,"status":503,"netz":0},"mistral-large-2512",false]}
+{"f":"mistral_antwort","e":[{"roh":"{\"type\":\"error\",\"error\":{\"type\":\"overloaded <error>\"}}","dauer":1.234,"status":529,"netz":0},"mistral-large-2512",true]}
+{"f":"mistral_antwort","e":[{"roh":"{\"type\":\"error\",\"error\":{\"type\":\"overloaded <error>\"}}","dauer":1.234,"status":529,"netz":0},"mistral-large-2512",false]}
+{"f":"mistral_antwort","e":[{"roh":"{\"error\":{\"type\":\"invalid\"}}","dauer":1.234,"status":400,"netz":0},"mistral-large-2512",true]}
+{"f":"mistral_antwort","e":[{"roh":"{\"error\":{\"type\":\"invalid\"}}","dauer":1.234,"status":400,"netz":0},"mistral-large-2512",false]}
+{"f":"mistral_antwort","e":[{"roh":"{\"choices\":[{\"message\":{\"content\":\"{}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":120,\"completion_tokens\":30,\"prompt_tokens_details\":{\"cached_tokens\":100}}}","dauer":1.234,"status":200,"netz":0},"mistral-large-2512",true]}
+{"f":"mistral_antwort","e":[{"roh":"{\"choices\":[{\"message\":{\"content\":\"{}\"},\"finish_reason\":\"stop\"}],\"usage\":{\"prompt_tokens\":120,\"completion_tokens\":30,\"prompt_tokens_details\":{\"cached_tokens\":100}}}","dauer":1.234,"status":200,"netz":0},"mistral-large-2512",false]}
+{"f":"mistral_antwort","e":[{"roh":"{\"choices\":[{\"message\":{\"content\":[{\"type\":\"text\",\"text\":\"a\"},{\"type\":\"thinking\"},{\"type\":\"text\",\"text\":\"b\"}]},\"finish_reason\":\"length\"}]}","dauer":1.234,"status":200,"netz":0},"mistral-large-2512",true]}
+{"f":"mistral_antwort","e":[{"roh":"{\"choices\":[{\"message\":{\"content\":[{\"type\":\"text\",\"text\":\"a\"},{\"type\":\"thinking\"},{\"type\":\"text\",\"text\":\"b\"}]},\"finish_reason\":\"length\"}]}","dauer":1.234,"status":200,"netz":0},"mistral-large-2512",false]}
+{"f":"mistral_antwort","e":[{"roh":"{\"choices\":[{\"finish_reason\":\"error\"}],\"usage\":{\"num_cached_tokens\":3}}","dauer":1.234,"status":200,"netz":0},"mistral-large-2512",true]}
+{"f":"mistral_antwort","e":[{"roh":"{\"choices\":[{\"finish_reason\":\"error\"}],\"usage\":{\"num_cached_tokens\":3}}","dauer":1.234,"status":200,"netz":0},"mistral-large-2512",false]}
+{"f":"lehrplan_treffer","e":[[{"woerter":["mathematik"],"themen":["Brüche und Dezimalzahlen","Lineare Funktionen"]},{"woerter":["deutsch"],"themen":["Erörterung schreiben"]},{"woerter":["geografie"],"themen":["Klimazonen der Erde"]},{"woerter":["mathematik","angewandte"],"themen":["Statistik"],"richtung":"HTL"}],["mathe"]]}
+{"f":"lehrplan_treffer","e":[[{"woerter":["mathematik"],"themen":["Brüche und Dezimalzahlen","Lineare Funktionen"]},{"woerter":["deutsch"],"themen":["Erörterung schreiben"]},{"woerter":["geografie"],"themen":["Klimazonen der Erde"]},{"woerter":["mathematik","angewandte"],"themen":["Statistik"],"richtung":"HTL"}],["deutschschularbeit"]]}
+{"f":"lehrplan_treffer","e":[[{"woerter":["mathematik"],"themen":["Brüche und Dezimalzahlen","Lineare Funktionen"]},{"woerter":["deutsch"],"themen":["Erörterung schreiben"]},{"woerter":["geografie"],"themen":["Klimazonen der Erde"]},{"woerter":["mathematik","angewandte"],"themen":["Statistik"],"richtung":"HTL"}],["klimazone"]]}
+{"f":"lehrplan_treffer","e":[[{"woerter":["mathematik"],"themen":["Brüche und Dezimalzahlen","Lineare Funktionen"]},{"woerter":["deutsch"],"themen":["Erörterung schreiben"]},{"woerter":["geografie"],"themen":["Klimazonen der Erde"]},{"woerter":["mathematik","angewandte"],"themen":["Statistik"],"richtung":"HTL"}],["funktion","bruch"]]}
+{"f":"lehrplan_treffer","e":[[{"woerter":["mathematik"],"themen":["Brüche und Dezimalzahlen","Lineare Funktionen"]},{"woerter":["deutsch"],"themen":["Erörterung schreiben"]},{"woerter":["geografie"],"themen":["Klimazonen der Erde"]},{"woerter":["mathematik","angewandte"],"themen":["Statistik"],"richtung":"HTL"}],["bewerbung"]]}
+{"f":"lehrplan_treffer","e":[[{"woerter":["mathematik"],"themen":["Brüche und Dezimalzahlen","Lineare Funktionen"]},{"woerter":["deutsch"],"themen":["Erörterung schreiben"]},{"woerter":["geografie"],"themen":["Klimazonen der Erde"]},{"woerter":["mathematik","angewandte"],"themen":["Statistik"],"richtung":"HTL"}],[]]}
+{"f":"lehrplan_treffer","e":[[{"woerter":["mathematik"],"themen":["Brüche und Dezimalzahlen","Lineare Funktionen"]},{"woerter":["deutsch"],"themen":["Erörterung schreiben"]},{"woerter":["geografie"],"themen":["Klimazonen der Erde"]},{"woerter":["mathematik","angewandte"],"themen":["Statistik"],"richtung":"HTL"}],["mathe","deutsch","erde"]]}
+{"f":"schein_redezeit","e":[]}
+{"f":"schein_start_beruf","e":[]}
+{"f":"schein_start_lernen","e":[]}
+{"f":"schein_start_bewerbung","e":[]}
+{"f":"schein_start_entscheidung","e":[]}
+{"f":"schein_start_london","e":[]}
+{"f":"schein_aufgabe","e":["Folien","Erstell mir Folien.",{"frage":""},{"warum":"","fragen":[]}]}
+{"f":"origin_eigen","e":["https://a.at","a.at",true]}
+{"f":"origin_eigen","e":["http://a.at","a.at",true]}
+{"f":"origin_eigen","e":["http://a.at","a.at",false]}
+{"f":"origin_eigen","e":["https://a.at","a.at",false]}
+{"f":"origin_eigen","e":["https://a.at:443","a.at",true]}
+{"f":"origin_eigen","e":["https://a.at:444","a.at",true]}
+{"f":"origin_eigen","e":["https://a.at:444","a.at:444",true]}
+{"f":"origin_eigen","e":["http://127.0.0.1:8765","127.0.0.1:8765",false]}
+{"f":"origin_eigen","e":["null","a.at",true]}
+{"f":"origin_eigen","e":["https://b.at","a.at",true]}
+{"f":"origin_eigen","e":["HTTPS://A.at","a.at",true]}
+{"f":"origin_eigen","e":["https://a.at.b.at","a.at",true]}
+{"f":"origin_eigen","e":["","a.at",true]}
+{"f":"origin_eigen","e":["http://a.at:80","a.at",false]}
+{"f":"nachrichten_pruefen","e":[[]]}
+{"f":"nachrichten_pruefen","e":[[{"role":"user","content":"a"}]]}
+{"f":"nachrichten_pruefen","e":[[{"role":"user","content":" "}]]}
+{"f":"nachrichten_pruefen","e":[[{"role":"user","content":5}]]}
+{"f":"nachrichten_pruefen","e":[[{"role":"user","content":"a\u0007"}]]}
+{"f":"nachrichten_pruefen","e":[[{"role":"user","content":"ääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääää"}]]}
+{"f":"nachrichten_pruefen","e":[[{"role":"user","content":"äääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääääää"}]]}
+{"f":"nachrichten_pruefen","e":[[{"role":"assistant","content":[{"type":"text","text":"x"}]}]]}
+{"f":"nachrichten_pruefen","e":[[{"role":"user","content":"a","z":1}]]}
+{"f":"nachrichten_pruefen","e":[["x"]]}
+{"f":"nachrichten_pruefen","e":[[{"role":"user"}]]}
+{"f":"nachrichten_pruefen","e":[[{"role":"user","content":"a"},{"role":"assistant","content":[{"type":"text","text":"x"}]}]]}
+{"f":"nachrichten_pruefen","e":[[{"role":"user","content":"a"},{"role":"assistant","content":[{"type":"text","text":"x"}]},{"role":"user","content":"b"}]]}
+{"f":"nachrichten_pruefen","e":[[{"role":"user","content":"a"},{"role":"assistant","content":[]},{"role":"user","content":"b"}]]}
+{"f":"nachrichten_pruefen","e":[[{"role":"user","content":"a"},{"role":"assistant","content":"x"},{"role":"user","content":"b"}]]}
+{"f":"nachrichten_pruefen","e":[[{"role":"user","content":"a"},{"role":"assistant","content":[{"type":"image"}]},{"role":"user","content":"b"}]]}
+{"f":"nachrichten_pruefen","e":[[{"role":"user","content":"a"},{"role":"assistant","content":[{"type":"text"}]},{"role":"user","content":"b"}]]}
+{"f":"nachrichten_pruefen","e":[[{"role":"user","content":"a"},{"role":"assistant","content":[{"type":"thinking"}]},{"role":"user","content":"b"}]]}
+{"f":"nachrichten_pruefen","e":[[{"role":"user","content":"a"},{"role":"assistant","content":[{"type":"text","text":"x"}]},{"role":"user","content":"a"},{"role":"assistant","content":[{"type":"text","text":"x"}]},{"role":"user","content":"a"},{"role":"assistant","content":[{"type":"text","text":"x"}]},{"role":"user","content":"a"},{"role":"assistant","content":[{"type":"text","text":"x"}]},{"role":"user","content":"a"},{"role":"assistant","content":[{"type":"text","text":"x"}]}]]}
+{"f":"nachrichten_pruefen","e":[[{"role":"user","content":"a"},{"role":"assistant","content":[{"type":"text","text":"x"}]},{"role":"user","content":"a"},{"role":"assistant","content":[{"type":"text","text":"x"}]},{"role":"user","content":"a"},{"role":"assistant","content":[{"type":"text","text":"x"}]},{"role":"user","content":"a"},{"role":"assistant","content":[{"type":"text","text":"x"}]},{"role":"user","content":"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"}]]}
+{"f":"nachrichten_pruefen","e":[[{"role":"user","content":"a"},{"role":"assistant","content":[{"type":"text","text":"x"}]},{"role":"user","content":"a"},{"role":"assistant","content":[{"type":"text","text":"x"}]},{"role":"user","content":"a"},{"role":"assistant","content":[{"type":"text","text":"x"}]},{"role":"user","content":"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"}]]}
+{"f":"aufruf_grenze","e":[{"antworten":1,"eur":0.5},{"eur":0.5,"minute":"","n":1},{"bauten":1,"antworten":1,"eur":0},[],{"code":"offen","max_bauten":null,"neuer_bau":true},0.1]}
+{"f":"aufruf_grenze","e":[{"antworten":2,"eur":0.5},{"eur":0.5,"minute":"","n":1},{"bauten":1,"antworten":1,"eur":0},{"tagesdeckel_antworten":2},{"code":"offen","max_bauten":null,"neuer_bau":true},0.1]}
+{"f":"aufruf_grenze","e":[{"antworten":1,"eur":0.5},{"eur":0.5,"minute":"","n":1},{"bauten":1,"antworten":1,"eur":0},{"tageslimit_eur":0.6},{"code":"offen","max_bauten":null,"neuer_bau":true},0.1]}
+{"f":"aufruf_grenze","e":[{"antworten":1,"eur":0.5},{"eur":0.5,"minute":"","n":1},{"bauten":1,"antworten":1,"eur":0},{"tageslimit_eur":0.6},{"code":"offen","max_bauten":null,"neuer_bau":true},0.100001]}
+{"f":"aufruf_grenze","e":[{"antworten":1,"eur":0.5},{"eur":0.5,"minute":"","n":1},{"bauten":1,"antworten":1,"eur":0},{"herkunft_tageslimit_eur":0.6},{"code":"offen","max_bauten":null,"neuer_bau":true},0.1]}
+{"f":"aufruf_grenze","e":[{"antworten":1,"eur":0.5},{"eur":0.5,"minute":"","n":1},{"bauten":1,"antworten":1,"eur":0},{"herkunft_tageslimit_eur":0.6},{"code":"offen","max_bauten":null,"neuer_bau":true},0.2]}
+{"f":"aufruf_grenze","e":[{"antworten":1,"eur":0.5},{"eur":0.5,"minute":"","n":1},{"bauten":1,"antworten":1,"eur":0},{"herkunft_tageslimit_eur":0.6},{"code":"A","max_bauten":2,"neuer_bau":true},0.2]}
+{"f":"aufruf_grenze","e":[{"antworten":1,"eur":0.5},{"eur":0.5,"minute":"","n":1},{"bauten":1,"antworten":1,"eur":0},{"herkunft_je_minute":1},{"code":"offen","max_bauten":null,"neuer_bau":true},0.1]}
+{"f":"aufruf_grenze","e":[{"antworten":1,"eur":0.5},{"eur":0.5,"minute":"","n":1},{"bauten":1,"antworten":1,"eur":0},{"herkunft_je_minute":2},{"code":"offen","max_bauten":null,"neuer_bau":true},0.1]}
+{"f":"aufruf_grenze","e":[{"antworten":1,"eur":0.5},{"eur":0.5,"minute":"","n":1},{"bauten":1,"antworten":1,"eur":0},{"herkunft_je_minute":0},{"code":"offen","max_bauten":null,"neuer_bau":true},0.1]}
+{"f":"aufruf_grenze","e":[{"antworten":1,"eur":0.5},{"eur":0.5,"minute":"","n":1},{"bauten":2,"antworten":1,"eur":0},[],{"code":"A","max_bauten":2,"neuer_bau":true},0.1]}
+{"f":"aufruf_grenze","e":[{"antworten":1,"eur":0.5},{"eur":0.5,"minute":"","n":1},{"bauten":2,"antworten":1,"eur":0},[],{"neuer_bau":false,"code":"A","max_bauten":2},0.1]}
+{"f":"aufruf_grenze","e":[{"antworten":1,"eur":0.5},{"eur":0.5,"minute":"","n":1},{"antworten":1000,"bauten":1,"eur":0},[],{"neuer_bau":false,"code":"A","max_bauten":2},0.1]}
+{"f":"antwort_bezug","e":[[{"role":"user","content":"lernzettel"}]]}
+{"f":"antwort_bezug","e":[[{"role":"user","content":"referat"},{"role":"assistant","content":[{"type":"text","text":"{}"}]},{"role":"user","content":"Gewählt:\nAUFGABE: x\nECKDATEN: 5 Minuten\nINHALTE: Big Ben"}]]}
+{"f":"antwort_bezug","e":[[{"role":"user","content":[{"type":"text","text":"a"},{"type":"text","text":"b"}]}]]}
+{"f":"antwort_daten","e":[{"content":[{"type":"thinking","thinking":""},{"type":"text","text":"{\"form\":{\"frage\":\"Wie?\",\"vorschlaege\":[{\"knopf\":\"Als {Liste}\",\"satz\":\"\"},{\"knopf\":\"Kurz\",\"satz\":\"Kurz\"}]}}"}]},{"required":["form"],"properties":{"form":{"type":"object"}}}]}
+{"f":"antwort_daten","e":[{"content":[{"type":"thinking","thinking":""},{"type":"text","text":"kein json"}]},{"required":["form"],"properties":{"form":{"type":"object"}}}]}
+{"f":"antwort_daten","e":[{"content":[{"type":"thinking","thinking":""},{"type":"text","text":"5"}]},{"required":["form"],"properties":{"form":{"type":"object"}}}]}
+{"f":"antwort_daten","e":[{"content":[{"type":"thinking","thinking":""},{"type":"text","text":"[]"}]},{"required":["form"],"properties":{"form":{"type":"object"}}}]}
+{"f":"ki_nachrichten","e":[{"nachrichten":[{"role":"user","content":"brüche"}],"klasse":"5. Klasse AHS","deuten":null,"bau":null}]}
+{"f":"ki_nachrichten","e":[{"deuten":{"x":1},"nachrichten":[{"role":"user","content":"brüche"}],"klasse":"5. Klasse AHS","bau":null}]}
+{"f":"ki_nachrichten","e":[{"bau":{"aufgabe":"Erstell mir Übungen zu Brüchen.","form":"Gib mir 10 Übungen.","klasse":"5. Klasse AHS","inhalte":["Kürzen"],"hintergrund_satz":"Ich verstehe das Kürzen nicht.","wozu":"Ich übe.","passt_wenn":["Jeder Begriff ist erklärt."],"beispiel":""},"nachrichten":[{"role":"user","content":"brüche"}],"klasse":"5. Klasse AHS","deuten":null}]}
+{"f":"ki_obergrenze","e":[{"anbieter":"mistral","eingabe_bytes":5000,"max_token":1000,"einst":{"claude_modell":"claude-haiku-5-5"}},1000,500]}
+{"f":"ki_reserve","e":[{"nachrichten":[{"role":"user","content":"brüche"}],"klasse":"5. Klasse AHS","deuten":null,"bau":null},{"anbieter":"mistral","eingabe_bytes":5000,"max_token":1000,"einst":{"claude_modell":"claude-haiku-5-5"}}]}
+{"f":"ki_reserve","e":[{"bau":{"aufgabe":"Erstell mir Übungen zu Brüchen.","form":"Gib mir 10 Übungen.","klasse":"5. Klasse AHS","inhalte":["Kürzen"],"hintergrund_satz":"Ich verstehe das Kürzen nicht.","wozu":"Ich übe.","passt_wenn":["Jeder Begriff ist erklärt."],"beispiel":""},"nachrichten":[{"role":"user","content":"brüche"}],"klasse":"5. Klasse AHS","deuten":null},{"anbieter":"mistral","eingabe_bytes":5000,"max_token":1000,"einst":{"claude_modell":"claude-haiku-5-5"}}]}
+{"f":"zuordnung_kosten","e":[{"anbieter":"mistral","eingabe_bytes":5000,"max_token":1000,"einst":{"claude_modell":"claude-haiku-5-5"}},1]}
+{"f":"zuordnung_kosten","e":[{"anbieter":"mistral","eingabe_bytes":5000,"max_token":1000,"einst":{"claude_modell":"claude-haiku-5-5"}},2]}
+{"f":"ki_obergrenze","e":[{"anbieter":"claude","eingabe_bytes":5000,"max_token":1000,"einst":{"claude_modell":"claude-haiku-5-5"}},1000,500]}
+{"f":"ki_reserve","e":[{"nachrichten":[{"role":"user","content":"brüche"}],"klasse":"5. Klasse AHS","deuten":null,"bau":null},{"anbieter":"claude","eingabe_bytes":5000,"max_token":1000,"einst":{"claude_modell":"claude-haiku-5-5"}}]}
+{"f":"ki_reserve","e":[{"bau":{"aufgabe":"Erstell mir Übungen zu Brüchen.","form":"Gib mir 10 Übungen.","klasse":"5. Klasse AHS","inhalte":["Kürzen"],"hintergrund_satz":"Ich verstehe das Kürzen nicht.","wozu":"Ich übe.","passt_wenn":["Jeder Begriff ist erklärt."],"beispiel":""},"nachrichten":[{"role":"user","content":"brüche"}],"klasse":"5. Klasse AHS","deuten":null},{"anbieter":"claude","eingabe_bytes":5000,"max_token":1000,"einst":{"claude_modell":"claude-haiku-5-5"}}]}
+{"f":"zuordnung_kosten","e":[{"anbieter":"claude","eingabe_bytes":5000,"max_token":1000,"einst":{"claude_modell":"claude-haiku-5-5"}},1]}
+{"f":"zuordnung_kosten","e":[{"anbieter":"claude","eingabe_bytes":5000,"max_token":1000,"einst":{"claude_modell":"claude-haiku-5-5"}},2]}
+{"f":"konto_reservieren","e":[{"einst":[],"herkunft":"h","code":"offen","tag":"2026-12-19","reserviert":0.5,"frei":0.5,"kosten":0},0.5]}
+{"f":"konto_reservieren","e":[{"einst":[],"herkunft":"h","code":"offen","tag":"2026-12-19","reserviert":0.5,"frei":0.5,"kosten":0},0.2]}
+{"f":"deutung_nur_gegenfrage","e":["was heißt das?"]}
+{"f":"deutung_nur_gegenfrage","e":["was heißt das? ich brauche 3 seiten über wale"]}
+{"f":"deutung_nur_gegenfrage","e":["3 seiten über wale"]}
+{"f":"deutung_wahl_absichern","e":[[1],[1],"mit bildern","1, mit bildern",{"vorschlaege":[{"knopf":"Kurzer Text","satz":"Schreib einen kurzen Text."},{"knopf":"Tabelle","satz":"Gib mir eine Tabelle."}]}]}
+{"f":"deutung_wahl_absichern","e":[[2],[],"eine tabelle","eine tabelle",{"vorschlaege":[{"knopf":"Kurzer Text","satz":"Schreib einen kurzen Text."},{"knopf":"Tabelle","satz":"Gib mir eine Tabelle."}]}]}
+{"f":"deutung_wahl_absichern","e":[[2],[],"keine tabelle","keine tabelle",{"vorschlaege":[{"knopf":"Kurzer Text","satz":"Schreib einen kurzen Text."},{"knopf":"Tabelle","satz":"Gib mir eine Tabelle."}]}]}
+{"f":"anschluss","e":["2001:db8:1:2::1"]}
+{"f":"anschluss","e":["2001:db8:1:2:ffff:1:2:3"]}
+{"f":"anschluss","e":["::ffff:192.0.2.7"]}
+{"f":"anschluss","e":["192.0.2.7"]}
+{"f":"anschluss","e":[""]}
+{"f":"anschluss","e":["unbekannt"]}
+{"f":"aufruf_grenze","e":[{"antworten":1,"eur":0.5},{"eur":0.5,"minute":"","n":1,"tag":1},{"bauten":1,"antworten":1,"eur":0},{"herkunft_je_tag":2},{"code":"offen","max_bauten":null,"neuer_bau":true},0.1]}
+{"f":"aufruf_grenze","e":[{"antworten":1,"eur":0.5},{"eur":0.5,"minute":"","n":1,"tag":2},{"bauten":1,"antworten":1,"eur":0},{"herkunft_je_tag":2},{"code":"offen","max_bauten":null,"neuer_bau":true},0.1]}
+{"f":"aufruf_grenze","e":[{"antworten":1,"eur":0.5},{"eur":0.5,"minute":"","n":1,"tag":3},{"bauten":1,"antworten":1,"eur":0},{"herkunft_je_tag":0},{"code":"offen","max_bauten":null,"neuer_bau":true},0.1]}
+{"f":"aufruf_grenze","e":[{"antworten":1,"eur":0.5},{"eur":0.5,"minute":"","n":1,"tag":2},{"bauten":1,"antworten":1,"eur":0},{"herkunft_je_tag":2},{"code":"A","max_bauten":5,"neuer_bau":true},0.1]}
+{"f":"deutung_felder_da","e":[null,{"required":["wahl","zusatz"]}]}
+{"f":"deutung_felder_da","e":[{"wahl":[1]},{"required":["wahl","zusatz"]}]}
+{"f":"deutung_felder_da","e":[{"zusatz":"","wahl":[1]},{"required":["wahl","zusatz"]}]}
+{"f":"deutung_felder_da","e":[{"zusatz":"","wahl":[1],"x":1},{"required":["wahl","zusatz"]}]}
+{"f":"schein_match","e":["/^(a+)b/u","aab"]}
+{"f":"schein_match","e":["/^(a+)b/u","xyz"]}
+{"f":"deuten_inhalt_schuetzen","e":["2, kapitel 3 und 4, 20% und die 2"]}
+{"f":"deuten_inhalt_schuetzen","e":["1 und 3"]}
+{"f":"deuten_inhalt_zurueck","e":["kapitel \ue003 und \ue004"]}
+{"f":"deuten_ohne_frage","e":["nur die stelle ändern, leere eingaben checken?"]}
+{"f":"deuten_ohne_frage","e":["mit beispielen, was meinst du damit?"]}
+{"f":"deuten_ohne_frage","e":["was heißt das?"]}
+{"f":"gezaehlte_sachen","e":["etwa 15 stück, max 6 folien"]}
+{"f":"gezaehlte_sachen","e":["3 und 4 kapitel"]}
+{"f":"gezaehlte_sachen","e":["keine Angabe"]}
+{"f":"gezaehlte_sachen","e":["10min"]}
+{"f":"eckdaten_satz_bezug","e":["Meine Arbeit ist 3 Seiten lang."]}
+{"f":"eckdaten_satz_bezug","e":["Die Antwort umfasst 10 Aufgaben."]}
+{"f":"eckdaten_satz_bezug","e":["Der Test ist in 1 Woche."]}
+{"f":"eckdaten_satz_bezug","e":["15 karten"]}
+{"f":"eckdaten_sachen_antwort","e":["etwa 15 stück, test ist in 2 wochen"]}
+{"f":"eckdaten_sachen_antwort","e":["das buch hat 200 seiten"]}
+{"f":"eckdaten_sachen_antwort","e":["Ich habe pro Tag 30 Minuten zum Lernen."]}
+{"f":"eckdaten_sachen_antwort","e":["Die Antwort umfasst 10 Aufgaben."]}
+{"f":"eckdaten_sachen_antwort","e":[""]}
+{"f":"gezaehlt_gleich","e":["kart","lernkart"]}
+{"f":"gezaehlt_gleich","e":["sätz","absätz"]}
+{"f":"gezaehlt_gleich","e":["tag","montag"]}
+{"f":"gezaehlt_gleich","e":["seit","seit"]}
+{"f":"eckdaten_zeile","e":["Gewählt:\nECKDATEN: 15 karten\nGewählt:\nECKDATEN: keine Angabe"]}
+{"f":"eckdaten_zeile","e":["ohne Zeile"]}
+{"f":"umfang_genannt","e":[[{"knopf":"20 Lernkarten"}],"Gewählt:\nECKDATEN: etwa 15 stück"]}
+{"f":"umfang_genannt","e":[[{"knopf":"2 Seiten"}],"Gewählt:\nECKDATEN: Meine Arbeit ist 3 Seiten lang."]}
+{"f":"umfang_genannt","e":[[],"x"]}
+{"f":"umfang_genannt","e":[[{"knopf":"10 Wochen"}],"Gewählt:\nECKDATEN: abgabe in 16 wochen"]}
+{"f":"umfang_bereinigen","e":[{"frage":"Wie viele?","vorschlaege":[{"knopf":"3 Seiten"},{"knopf":"Weiß ich noch nicht"}]},"Gewählt:\nECKDATEN: keine Angabe"]}
+{"f":"umfang_bereinigen","e":[{"frage":"Wie viele?","vorschlaege":[{"knopf":"5 Folien"}]},"Gewählt:\nECKDATEN: max 6 folien"]}
+{"f":"anfang_passt","e":["zeitplan für die diplomarbeit","Zeitplan"]}
+{"f":"anfang_passt","e":["mathe schularbeit","Lernplan für 5 Tage"]}
+{"f":"umfang_nur_menge","e":[[{"knopf":"15 Karten"},{"knopf":"20 Karten"},{"knopf":"Weiß ich noch nicht"}]]}
+{"f":"umfang_nur_menge","e":[[{"knopf":"5 Wochen mit Tagesplan"},{"knopf":"5 Wochen mit Wochenplan"}]]}
+{"f": "zeichen_formel", "e": ["2x + 3 = 7"]}
+{"f": "zeichen_formel", "e": ["?!"]}
+{"f": "zeichen_formel", "e": ["a² + b²"]}
+{"f": "zeichen_formel", "e": [""]}
+{"f": "ergebnis_art", "e": [[{"role": "user", "content": "x"}, {"role": "assistant", "content": "{\"haengt\":{\"art\":\"nachricht\"}}"}]]}
+{"f": "ergebnis_art", "e": [[]]}
+{"f": "umfang_nach_art", "e": [{"umfang": {"frage": "Wie viel?", "betont": "viel", "warum": "w", "vorschlaege": [{"knopf": "5 Seiten", "satz": "Es sind 5 Seiten."}], "empfohlen": false}}, [{"role": "user", "content": "x"}, {"role": "assistant", "content": "{\"haengt\":{\"art\":\"nachricht\"}}"}]]}
+{"f": "umfang_nach_art", "e": [{"umfang": {"frage": "Wie viel?", "betont": "viel", "warum": "w", "vorschlaege": [{"knopf": "5 Seiten", "satz": "Es sind 5 Seiten."}], "empfohlen": false}}, []]}
+{"f": "frage_nach_art", "e": [{"art": "lernen", "frage": "Wobei brauchst du Hilfe?", "betont": "Hilfe", "warum": "w", "vorschlaege": [{"knopf": "a", "satz": "a"}], "empfohlen": false, "anfang": "Ich fange bei null an"}]}
+{"f": "frage_nach_art", "e": [{"art": "nachricht", "frage": "Wobei brauchst du Hilfe?", "betont": "Hilfe", "warum": "w", "vorschlaege": [{"knopf": "a", "satz": "a"}], "empfohlen": false, "anfang": "Ich fange bei null an"}]}
+{"f": "frage_nach_art", "e": [{"art": "vortrag", "frage": "Wobei brauchst du Hilfe?", "betont": "Hilfe", "warum": "w", "vorschlaege": [{"knopf": "a", "satz": "a"}], "empfohlen": false, "anfang": "Ich fange bei null an"}]}
+{"f": "frage_nach_art", "e": [{"art": "entscheidung", "frage": "Wobei brauchst du Hilfe?", "betont": "Hilfe", "warum": "w", "vorschlaege": [{"knopf": "a", "satz": "a"}], "empfohlen": false, "anfang": "Ich fange bei null an"}]}
+{"f": "frage_nach_art", "e": [{"art": "anderes", "frage": "Wobei brauchst du Hilfe?", "betont": "Hilfe", "warum": "w", "vorschlaege": [{"knopf": "a", "satz": "a"}], "empfohlen": false, "anfang": "Ich fange bei null an"}]}
+{"f": "deutung_zeichen", "e": [{"schritt": "haengt", "frage": "Was fällt dir schwer?", "vorschlaege": [{"knopf": "Ich verwechsle Säure und Base"}], "gewaehlt": [], "eingabe": "h+ und oh-"}]}
+{"f": "deutung_zeichen", "e": [{"schritt": "inhalte", "frage": "Was fällt dir schwer?", "vorschlaege": [{"knopf": "Ich verwechsle Säure und Base"}], "gewaehlt": [], "eingabe": "b/d"}]}
+{"f": "deutung_zeichen", "e": [{"schritt": "form", "frage": "Was fällt dir schwer?", "vorschlaege": [{"knopf": "Ich verwechsle Säure und Base"}], "gewaehlt": [], "eingabe": "a und b"}]}
+{"f": "deutung_zeichen", "e": [{"schritt": "haengt", "frage": "Was fällt dir schwer?", "vorschlaege": [{"knopf": "Ich verwechsle Säure und Base"}], "gewaehlt": [], "eingabe": "ok"}]}
+{"f":"fehlt_mitgegeben","e":["Die Angabe zum Praxisbericht, an die sich die Antwort halten soll, fehlt in diesem Prompt.",{"beispiel":"angabe","angabe":"die Angabe zum Praxisbericht"}]}
+{"f":"fehlt_mitgegeben","e":["Wie viele Seiten die Angabe verlangt, fehlt in diesem Prompt.",{"beispiel":"angabe","angabe":"die Angabe zum Praxisbericht"}]}
+{"f":"fehlt_mitgegeben","e":["Mein Aufsatz fehlt in diesem Prompt.",{"eigener_text":"meinen Aufsatz"}]}
+{"f":"material_nachricht","e":["Schreib mir eine Mail an meine Lehrerin zu meiner Hausübung."]}
+{"f":"material_nachricht","e":["Verbessere meinen Brief an die Firma."]}
+{"f":"material_nachricht","e":["Erklär mir Bruchrechnen."]}
+{"f":"umfang_in_idee","e":[[{"knopf":"10 Minuten"}],"abschlussprojekt präsentieren 10 min, pv anlage\nGewählt:\nECKDATEN: zu zweit"]}
+{"f":"umfang_in_idee","e":[[{"knopf":"10 Minuten"}],"plan, ich lerne 10 min pro tag\nGewählt:\nECKDATEN: keine Angabe"]}
+{"f":"umfang_in_idee","e":[[{"knopf":"10 Minuten"}],"10 vokabeln lernen"]}
+{"f":"umfang_in_idee","e":[[],"x"]}
+{"f":"frage_bekannt","e":["was schon dasteht."]}
+{"f":"abgewaehlte_sachen","e":[["Ich verwechsle Mitose und Meiose","Ich habe wenig Zeit"],["Mitose und Meiose","Erbgänge"],["Erbgänge"]]}
+{"f":"abgewaehlte_sachen","e":[["Ich verwechsle Mitose und Meiose"],["Mitose und Meiose","Erbgänge"],[]]}
+{"f":"abgewaehlte_sachen","e":[[],[],[]]}
+{"f":"abgewaehlte_sachen","e":[["Ein paar waren schon in London","Ich spreche frei"],["London Eye","Big Ben"],["Big Ben"],"präsentation über london"]}
+{"f":"zuordnung_getippt_wort","e":[{"ergaenzung":"referat weimarer republik mit powerpoint"},"","HINTERGRUND: Ich halte ein Referat über die Weimarer Republik."]}
+{"f":"zuordnung_getippt_wort","e":[{"ergaenzung":"mail an lehrerin frau berger"},"","AUFGABE: Schreib mir eine Mail an meine Lehrerin."]}
+{"f":"zuordnung_getippt_wort","e":[{},"brüche für die SA","AUFGABE: Erstell mir Übungen zu Brüchen."]}
+{"f":"deuten_listen_ausschreiben","e":["1,3,4",5]}
+{"f":"deuten_listen_ausschreiben","e":["1-3 und 5",5]}
+{"f":"deuten_listen_ausschreiben","e":["2-4 seiten, 1,5 stunden",5]}
+{"f":"deuten_mit_zahlen","e":["","ich bin in der 3. klasse",[]]}
+{"f":"deuten_mit_zahlen","e":["","ich hab \ue002 geschwister",[]]}
+{"f":"deuten_mit_zahlen","e":["kurz","kurz, bin \ue001\ue004 jahre",[2]]}
+{"f":"deuten_zahl_ist_sache","e":["ich glaub ","3","",true]}
+{"f":"deuten_zahl_ist_sache","e":["kapitel ","3"," und 4",true]}
+{"f":"deuten_zahl_ist_sache","e":["ich hab ","2"," geschwister",true]}
+{"f":"deuten_zahl_ist_sache","e":["bin in der ","4","a",true]}
+{"f":"deuten_zahl_ist_sache","e":["tabelle (","1",")",true]}

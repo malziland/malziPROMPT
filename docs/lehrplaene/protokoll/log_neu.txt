@@ -1,0 +1,33 @@
+Volksschule: Lebende Fremdsprache ohne Stufenzuordnung (Zeilen 5345-5347)
+Volksschule: Englisch (bilingual) 4. Schulstufe ausgelassen, erst ab 1.9.2027 in Kraft (BGBl. II Nr. 204/2024, § 5 Abs. 31)
+AHS: Österreichische Gebärdensprache I (Anfänger) Stufe 6 2026/27 noch nicht in Kraft, ausgelassen
+AHS: Österreichische Gebärdensprache I (Anfänger) Stufe 7 2026/27 noch nicht in Kraft, ausgelassen
+AHS: Österreichische Gebärdensprache I (Anfänger) Stufe 8 2026/27 noch nicht in Kraft, ausgelassen
+AHS: Österreichische Gebärdensprache II (Fortgeschrittene) Stufe 6 2026/27 noch nicht in Kraft, ausgelassen
+AHS: Österreichische Gebärdensprache II (Fortgeschrittene) Stufe 7 2026/27 noch nicht in Kraft, ausgelassen
+AHS: Österreichische Gebärdensprache II (Fortgeschrittene) Stufe 8 2026/27 noch nicht in Kraft, ausgelassen
+AHS: Bewegung und Sport ohne Stufenzuordnung (Zeilen 14893-14895)
+AHS: Österreichische Gebärdensprache I (Anfänger) Stufe 6 2026/27 noch nicht in Kraft, ausgelassen
+AHS: Österreichische Gebärdensprache I (Anfänger) Stufe 7 2026/27 noch nicht in Kraft, ausgelassen
+AHS: Österreichische Gebärdensprache I (Anfänger) Stufe 8 2026/27 noch nicht in Kraft, ausgelassen
+AHS: Österreichische Gebärdensprache II (Fortgeschrittene) Stufe 6 2026/27 noch nicht in Kraft, ausgelassen
+AHS: Österreichische Gebärdensprache II (Fortgeschrittene) Stufe 7 2026/27 noch nicht in Kraft, ausgelassen
+AHS: Österreichische Gebärdensprache II (Fortgeschrittene) Stufe 8 2026/27 noch nicht in Kraft, ausgelassen
+AHS: Darstellende Geometrie ohne Stufenzuordnung (Zeilen 15566-15573)
+AHS: Musik ohne Stufenzuordnung (Zeilen 15573-15582)
+AHS: Kunst und Gestaltung ohne Stufenzuordnung (Zeilen 15582-15596)
+AHS: Ethik ohne Stufenzuordnung (Zeilen 15893-15900)
+AHS: Deutsch ohne Stufenzuordnung (Zeilen 15900-15914)
+AHS: Lebende Fremdsprache ohne Stufenzuordnung (Zeilen 15914-15950)
+AHS: Latein (vier- und sechsjährig) ohne Stufenzuordnung (Zeilen 15950-15962)
+AHS: Griechisch ohne Stufenzuordnung (Zeilen 15962-15974)
+AHS: Geschichte und Politische Bildung ohne Stufenzuordnung (Zeilen 15974-15988)
+AHS: Geographie und Wirtschaftliche Bildung ohne Stufenzuordnung (Zeilen 15988-16016)
+AHS: Mathematik ohne Stufenzuordnung (Zeilen 16016-16029)
+AHS: Biologie und Umweltbildung ohne Stufenzuordnung (Zeilen 16029-16180)
+AHS: Chemie Stufe 7 ohne Themen
+AHS: Physik ohne Stufenzuordnung (Zeilen 16197-16206)
+AHS: Darstellende Geometrie ohne Stufenzuordnung (Zeilen 16206-16227)
+AHS: Psychologie und Philosophie ohne Stufenzuordnung (Zeilen 16227-16235)
+AHS: Musik ohne Stufenzuordnung (Zeilen 16235-16269)
+AHS: Kunst und Gestaltung ohne Stufenzuordnung (Zeilen 16269-16304)

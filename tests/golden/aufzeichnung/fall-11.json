@@ -1,0 +1,679 @@
+{
+    "fall": 11,
+    "titel": "Biologie und Umweltbildung: Karteikarten",
+    "fertiger_prompt": true,
+    "geschliffen": true,
+    "ki_anfragen": 7,
+    "warten_s": 39.8,
+    "ki_zeit_s": 52,
+    "ki_kosten_eur": 0.009052471274849535,
+    "deutungen": 0,
+    "deutung_kosten_eur": 0,
+    "jugend_sim_kosten_eur": 0.007101610432245121,
+    "befunde": [],
+    "protokoll": [
+        {
+            "wer": "Seite",
+            "schritt": "klasse",
+            "bildschirm": "Frage: In welche Klasse gehst du?\nWarum? Dann passt die KI Wörter und Satzlänge an.\nSchule (antippen): Volksschule, Mittelschule, Poly, Berufsschule, Fachschule, AHS, HLW, HAK, HTL, BAfEP, Land- und Forstwirtschaft\nKlasse (nach der Schule antippen): Volksschule 1. bis 4.; Mittelschule 1. bis 4.; Poly ohne Klasse; Berufsschule 1. bis 4.; Fachschule 1. bis 4.; AHS 1. bis 8.; HLW 1. bis 5.; HAK 1. bis 5.; HTL 1. bis 5.; BAfEP 1. bis 5.; Land- und Forstwirtschaft 1. bis 5.\n(nur antippen: Schule, Klasse wie „AHS, 6.“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "AHS, 2.",
+            "herkunft": "simuliert"
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "mach mir karteikarten aus meiner mitschrift"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 4.04,
+            "kosten_eur": 0.0007637926317709283,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 111,
+                "cache_read_input_tokens": 42230,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 111,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 802,
+                "output_tokens_details": {
+                    "thinking_tokens": 573
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42230,
+                "ausgabe": 802,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "aufgabe": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Karteikarten aus meiner Mitschrift",
+                            "satz": "Erstell mir Karteikarten aus meiner Mitschrift.",
+                            "luecke": null,
+                            "eckdaten": {
+                                "titel": "Gibt es Zahlen, die die KI wissen muss?",
+                                "betont": "Zahlen",
+                                "warum": "Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.",
+                                "fragen": [],
+                                "frei": "Gibt es Zahlen, die die KI wissen muss?",
+                                "frei_art": "",
+                                "frei_bezug": "",
+                                "weitere": ""
+                            }
+                        }
+                    ],
+                    "empfohlen": true
+                },
+                "hintergrund_satz": "",
+                "eigener_text": "meine Mitschrift",
+                "angabe": "",
+                "kind": ""
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"aufgabe\":{\"bekannt\":\"Die Idee nennt Karteikarten und die Mitschrift als Material.\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[{\"knopf\":\"Karteikarten aus meiner Mitschrift\",\"satz\":\"Erstell mir Karteikarten aus meiner Mitschrift.\",\"luecke\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}}],\"empfohlen\":true},\"hintergrund_satz\":\"\",\"eigener_text\":\"meine Mitschrift\",\"angabe\":\"\",\"kind\":\"\"}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "feee092f92a60f4d72aeebd6009e08d16064329be1f63cba68852cdd0b026235"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "aufgabe",
+            "text": "entfällt (Idee eindeutig, AUFGABE ohne Wahl übernommen): Karteikarten aus meiner Mitschrift"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "stichwort",
+            "text": "entfällt (keine Lücke)"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "inhalte",
+            "dauer_s": 3.28,
+            "kosten_eur": 0.0010667608973189858,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 3460,
+                "cache_read_input_tokens": 42341,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 3460,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 627,
+                "output_tokens_details": {
+                    "thinking_tokens": 537
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42341,
+                "ausgabe": 627,
+                "unbekannt": false
+            },
+            "json": {
+                "inhalte": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false,
+                    "herkunft": ""
+                }
+            },
+            "roh": [
+                "{\"inhalte\":{\"bekannt\":\"Die Mitschrift liegt der KI vor, ihr Stoff steht darin.\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false,\"lehrplan\":\"\"}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "7160a8e580a6e7a9bdea035d545f1a3b89f8a6d85a721514d74aed5920ad74d0"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "eckdaten",
+            "bildschirm": "Frage: Gibt es Zahlen, die die KI wissen muss?\nWarum? Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.\n(selbst schreiben, etwa „7 Minuten“; keine Angabe geht auch: „weiter“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: etwa 15 stück",
+            "herkunft": "simuliert",
+            "gelesen": "etwa 15 stück"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "lage",
+            "dauer_s": 8.94,
+            "kosten_eur": 0.0016992841510122193,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 3485,
+                "cache_read_input_tokens": 42341,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 3485,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 2008,
+                "output_tokens_details": {
+                    "thinking_tokens": 1416
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42341,
+                "ausgabe": 2008,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "haengt": {
+                    "art": "material",
+                    "frage": "Was muss auf jeden Fall auf die Karten?",
+                    "betont": "Karten",
+                    "warum": "Dann legt die KI dort den Schwerpunkt.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Jahreszahlen merke ich mir schlecht",
+                            "satz": "Jahreszahlen merke ich mir schlecht"
+                        },
+                        {
+                            "knopf": "Begriffe, die ich in der Stunde nur halb verstanden habe, behalte ich nicht",
+                            "satz": "Begriffe, die ich in der Stunde nur halb verstanden habe, behalte ich nicht"
+                        },
+                        {
+                            "knopf": "Ich verwechsle Begriffe, die ähnlich klingen",
+                            "satz": "Ich verwechsle Begriffe, die ähnlich klingen"
+                        }
+                    ],
+                    "empfohlen": false
+                },
+                "wozu": {
+                    "schon": "",
+                    "frage": "Wofür lernst du mit den Karteikarten?",
+                    "betont": "lernst",
+                    "warum": "Dann passen die Karten zu deinem Anlass.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Ich lerne damit für den nächsten Test und will die Begriffe sicher wissen.",
+                            "satz": "Ich lerne damit für den nächsten Test und will die Begriffe aus der Mitschrift sicher wissen."
+                        },
+                        {
+                            "knopf": "Ich wiederhole damit vor der nächsten Stunde und will bei Fragen sofort antworten können.",
+                            "satz": "Ich wiederhole damit vor der nächsten Stunde und will bei Fragen sofort antworten können."
+                        },
+                        {
+                            "knopf": "Ich lerne damit für eine mündliche Prüfung und will den Stoff frei erzählen können.",
+                            "satz": "Ich lerne damit für eine mündliche Prüfung und will den Stoff frei erzählen können."
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"haengt\":{\"art\":\"material\",\"bekannt\":\"Die Karten kommen aus der Mitschrift, es sind etwa 15 Stück.\",\"frage\":\"Was muss auf jeden Fall auf die Karten?\",\"betont\":\"Karten\",\"warum\":\"Dann legt die KI dort den Schwerpunkt.\",\"vorschlaege\":[{\"knopf\":\"Jahreszahlen merke ich mir schlecht\"},{\"knopf\":\"Begriffe, die ich in der Stunde nur halb verstanden habe, behalte ich nicht\"},{\"knopf\":\"Ich verwechsle Begriffe, die ähnlich klingen\"}],\"empfohlen\":false,\"anfang\":\"\"},\"wozu\":{\"schon\":\"\",\"frage\":\"Wofür lernst du mit den Karteikarten?\",\"betont\":\"lernst\",\"warum\":\"Dann passen die Karten zu deinem Anlass.\",\"vorschlaege\":[{\"knopf\":\"Ich lerne damit für den nächsten Test und will die Begriffe sicher wissen.\",\"satz\":\"Ich lerne damit für den nächsten Test und will die Begriffe aus der Mitschrift sicher wissen.\"},{\"knopf\":\"Ich wiederhole damit vor der nächsten Stunde und will bei Fragen sofort antworten können.\",\"satz\":\"Ich wiederhole damit vor der nächsten Stunde und will bei Fragen der Lehrkraft sofort antworten können.\"},{\"knopf\":\"Ich lerne damit für eine mündliche Prüfung und will den Stoff frei erzählen können.\",\"satz\":\"Ich lerne damit für eine mündliche Prüfung und will den Stoff frei erzählen können.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "wozu 2: satz mehr als knopf (lehrkraft)"
+            ],
+            "anfrage_sha256": "b45cacc33a553be73780b4eaf3a2ee68cd7ac2928651dbdcdb1854cc94560319"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "inhalte",
+            "text": "entfällt (keine Frage)"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "haengt",
+            "bildschirm": "Frage: Was muss auf jeden Fall auf die Karten?\nWarum? Dann legt die KI dort den Schwerpunkt.\n1. Jahreszahlen merke ich mir schlecht\n2. Begriffe, die ich in der Stunde nur halb verstanden habe, behalte ich nicht\n3. Ich verwechsle Begriffe, die ähnlich klingen\n(mehrere wählbar, keiner geht auch, oder selbst schreiben)",
+            "knoepfe": [
+                "Jahreszahlen merke ich mir schlecht",
+                "Begriffe, die ich in der Stunde nur halb verstanden habe, behalte ich nicht",
+                "Ich verwechsle Begriffe, die ähnlich klingen"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "3",
+            "herkunft": "simuliert",
+            "gelesen": "Ich verwechsle Begriffe, die ähnlich klingen"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "wozu",
+            "bildschirm": "Frage: Wofür lernst du mit den Karteikarten?\nWarum? Dann passen die Karten zu deinem Anlass.\n1. Ich lerne damit für den nächsten Test und will die Begriffe sicher wissen.\n2. Ich wiederhole damit vor der nächsten Stunde und will bei Fragen sofort antworten können.\n3. Ich lerne damit für eine mündliche Prüfung und will den Stoff frei erzählen können.\n(oder selbst schreiben)",
+            "knoepfe": [
+                "Ich lerne damit für den nächsten Test und will die Begriffe sicher wissen.",
+                "Ich wiederhole damit vor der nächsten Stunde und will bei Fragen sofort antworten können.",
+                "Ich lerne damit für eine mündliche Prüfung und will den Stoff frei erzählen können."
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1",
+            "herkunft": "simuliert",
+            "gelesen": "Ich lerne damit für den nächsten Test und will die Begriffe sicher wissen."
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 7.08,
+            "kosten_eur": 0.00101999361663323,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1247,
+                "cache_read_input_tokens": 40925,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1247,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1106,
+                "output_tokens_details": {
+                    "thinking_tokens": 691
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 40925,
+                "ausgabe": 1106,
+                "unbekannt": false
+            },
+            "json": {
+                "umfang": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false
+                },
+                "form": {
+                    "frage": "Wie sollen die Karten aussehen?",
+                    "betont": "aussehen",
+                    "warum": "Dann kannst du die Karten gleich zum Lernen nutzen.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Vorne der Begriff, hinten die Erklärung in einem Satz",
+                            "satz": "Vorne steht der Begriff, hinten eine Erklärung in einem Satz."
+                        },
+                        {
+                            "knopf": "Ähnlich klingende Begriffe stehen auf einer Karte gegenüber",
+                            "satz": "Ähnlich klingende Begriffe stehen auf einer Karte gegenüber"
+                        },
+                        {
+                            "knopf": "Jede Karte beginnt mit einer Frage statt mit einem Begriff",
+                            "satz": "Jede Karte beginnt mit einer Frage statt mit einem Begriff"
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"umfang\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false},\"form\":{\"bekannt\":\"Etwa 15 Karten, zum Lernen für den nächsten Test, du verwechselst ähnlich klingende Begriffe.\",\"frage\":\"Wie sollen die Karten aussehen?\",\"betont\":\"aussehen\",\"warum\":\"Dann kannst du die Karten gleich zum Lernen nutzen.\",\"vorschlaege\":[{\"knopf\":\"Vorne der Begriff, hinten die Erklärung in einem Satz\",\"satz\":\"Vorne steht der Begriff, hinten eine Erklärung in einem Satz.\"},{\"knopf\":\"Ähnlich klingende Begriffe stehen auf einer Karte gegenüber\",\"satz\":\"Ähnlich klingende Begriffe stehen auf einer gemeinsamen Karte gegenüber, mit dem Unterschied dazwischen.\"},{\"knopf\":\"Jede Karte beginnt mit einer Frage statt mit einem Begriff\",\"satz\":\"Jede Karte beginnt mit einer Frage, die auf der Rückseite beantwortet wird.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "form 2: satz mehr als knopf (gemeinsamen, dazwischen)",
+                "form 3: satz mehr als knopf (rückseite, beantwortet)"
+            ],
+            "anfrage_sha256": "de8420779a69ba5ee07af40eaedbbab2eb4e87b754943b2b05164c754b361033"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "form",
+            "bildschirm": "Frage: Wie sollen die Karten aussehen?\nWarum? Dann kannst du die Karten gleich zum Lernen nutzen.\n1. Vorne der Begriff, hinten die Erklärung in einem Satz\n2. Ähnlich klingende Begriffe stehen auf einer Karte gegenüber\n3. Jede Karte beginnt mit einer Frage statt mit einem Begriff\n(mehrere wählbar, oder selbst schreiben)",
+            "knoepfe": [
+                "Vorne der Begriff, hinten die Erklärung in einem Satz",
+                "Ähnlich klingende Begriffe stehen auf einer Karte gegenüber",
+                "Jede Karte beginnt mit einer Frage statt mit einem Begriff"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "3",
+            "herkunft": "simuliert",
+            "gelesen": "Jede Karte beginnt mit einer Frage statt mit einem Begriff"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 10.120000000000001,
+            "kosten_eur": 0.0018605553529089914,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 392,
+                "cache_read_input_tokens": 42172,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 392,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 392,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42172,
+                "ausgabe": 392,
+                "unbekannt": false
+            },
+            "json": {
+                "passt_wenn": {
+                    "frage": "Woran merkst du, dass dir die Karten beim Lernen helfen?",
+                    "betont": "helfen",
+                    "warum": "Die KI prüft ihre Antwort vor dem Abschicken dagegen.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Jede Frage ist auf der Karte mit einer kurzen Antwort beantwortbar",
+                            "satz": "Jede Frage auf einer Karte ist mit einer kurzen Antwort beantwortbar."
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"passt_wenn\":{\"bekannt\":\"FORM: Jede Karte beginnt mit einer Frage statt mit einem Begriff. Die Karten sollen beim Lernen für den nächsten Test helfen. Verwechslung ähnlich klingender Begriffe.\",\"frage\":\"Woran merkst du, dass dir die Karten beim Lernen helfen?\",\"betont\":\"helfen\",\"warum\":\"Die KI prüft ihre Antwort vor dem Abschicken dagegen.\",\"vorschlaege\":[{\"knopf\":\"Ähnlich klingende Begriffe werden auf den Karten unterschieden\",\"satz\":\"Bei ähnlich klingenden Begriffen steht auf den Karten, woran man sie unterscheidet.\"},{\"knopf\":\"Jede Frage ist auf der Karte mit einer kurzen Antwort beantwortbar\",\"satz\":\"Jede Frage auf einer Karte ist mit einer kurzen Antwort beantwortbar.\"},{\"knopf\":\"Jede Karte hat nur einen Begriff\",\"satz\":\"Jede Karte hat nur einen Begriff.\"}],\"empfohlen\":false}}",
+                "{\"passt_wenn\":{\"bekannt\":\"\",\"frage\":\"Woran merkst du, dass dir die Karten beim Lernen helfen?\",\"betont\":\"helfen\",\"warum\":\"Die KI prüft ihre Antwort vor dem Abschicken dagegen.\",\"vorschlaege\":[{\"knopf\":\"Jede Karte mit ähnlich klingenden Begriffen nennt den Unterschied zum anderen Begriff\",\"satz\":\"Jede Karte, auf der ein ähnlich klingender Begriff vorkommt, nennt den Unterschied zu diesem Begriff.\"},{\"knopf\":\"Jede Frage ist auf der Karte mit einer kurzen Antwort beantwortbar\",\"satz\":\"Jede Frage auf einer Karte ist mit einer kurzen Antwort beantwortbar.\"},{\"knopf\":\"Mindestens eine Karte fragt nach einem Unterschied, der in der Mitschrift nah beieinandersteht\",\"satz\":\"Mindestens eine Karte fragt nach dem Unterschied zwischen zwei Begriffen, die in der Mitschrift nah beieinanderstehen.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "passt_wenn 1: satz mehr als knopf (woran)",
+                "passt_wenn 1: nicht mit Ja oder Nein prüfbar",
+                "passt_wenn 3: wiederholt nur, was die gewählte FORM festlegt; prüf stattdessen, ob die Antwort beim WOZU hilft"
+            ],
+            "anfrage_sha256": "b5e986e080598f3a01c490985e90e32184e2a4ee145356d7c6bac2c4a4032b48",
+            "nachfrage_sha256": "bf2ea59734d3f5f5e75a29cd838dcd05a7afaca887032369b07fcb056f9c7a39"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "passt_wenn",
+            "bildschirm": "Frage: Woran merkst du, dass dir die Karten beim Lernen helfen?\nWarum? Die KI prüft ihre Antwort vor dem Abschicken dagegen.\n1. Jede Frage ist auf der Karte mit einer kurzen Antwort beantwortbar\n(mehrere wählbar, oder selbst schreiben)",
+            "knoepfe": [
+                "Jede Frage ist auf der Karte mit einer kurzen Antwort beantwortbar"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1",
+            "herkunft": "simuliert",
+            "gelesen": "Jede Frage ist auf der Karte mit einer kurzen Antwort beantwortbar"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "ergaenzung",
+            "bildschirm": "Frage: Fehlt noch etwas Wichtiges?\nWarum? Jetzt kannst du dazuschreiben, wonach bisher nicht gefragt wurde. Fällt dir nichts ein? Dann tipp einfach auf „Prompt fertigstellen“.\nSchreibfeld (grau darin, bis du tippst): Zum Beispiel: „Skonto muss dabei sein“, „das Great Barrier Reef soll vorkommen“ oder „bitte mit Quellenangaben“\nKnopf: Prompt fertigstellen\n(freiwillig: selbst schreiben, oder „weiter“ für „Prompt fertigstellen“ ohne Text)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: test am mittwoch über insekten, nur aus meiner mitschrift, schwerpunkt vollst. gegen unvollst. verwandlung",
+            "herkunft": "simuliert",
+            "gelesen": "test am mittwoch über insekten, nur aus meiner mitschrift, schwerpunkt vollst. gegen unvollst. verwandlung"
+        },
+        {
+            "wer": "Seite",
+            "text": "ROHFASSUNG:\nAUFGABE: Erstell mir Karteikarten aus meiner Mitschrift.\n\nWOZU: Ich lerne damit für den nächsten Test und will die Begriffe aus der Mitschrift sicher wissen.\n\nHINTERGRUND: Ich gehe in Österreich in die 6. Schulstufe (2. Klasse AHS). Ich verwechsle Begriffe, die ähnlich klingen. Halte dich an diese Angaben: test am mittwoch über insekten, nur aus meiner mitschrift, schwerpunkt vollst. gegen unvollst. verwandlung. Meine Mitschrift füge ich unter diesem Prompt ein.\n\nFORM: Jede Karte beginnt mit einer Frage statt mit einem Begriff. Etwa 15 stück.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Jede Frage auf einer Karte ist mit einer kurzen Antwort beantwortbar. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 9.32,
+            "kosten_eur": 0.0012467444829472915,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 920,
+                "cache_read_input_tokens": 20928,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 920,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 2085,
+                "output_tokens_details": {
+                    "thinking_tokens": 1567
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 20928,
+                "ausgabe": 2085,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Erstell mir Karteikarten zu den Insekten aus meiner Mitschrift.",
+                "wozu": "Ich lerne damit für den Test am Mittwoch und will die Begriffe aus der Mitschrift sicher wissen.",
+                "lage": "Ich verwechsle Begriffe, die ähnlich klingen. Der Test ist am Mittwoch.",
+                "offen": [],
+                "fehlt": [],
+                "stoff": [
+                    "Insekten",
+                    "Vollständige Verwandlung",
+                    "Unvollständige Verwandlung"
+                ],
+                "form": "Erstell etwa 15 Karteikarten. Jede Karte beginnt mit einer Frage statt mit einem Begriff. Nimm den Inhalt nur aus meiner Mitschrift und lege den Schwerpunkt auf den Unterschied zwischen vollständiger und unvollständiger Verwandlung.",
+                "passt_wenn": [],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "Das ist Stoff aus Biologie und Umweltbildung. Bei der vollständigen Verwandlung, etwa beim Schmetterling oder Käfer, gibt es Ei, Larve, Puppe und Vollinsekt; bei der unvollständigen Verwandlung, etwa bei der Heuschrecke, gibt es kein Puppenstadium, die Larve ähnelt dem Vollinsekt. Verwechselt werden oft Larve und Puppe sowie die beiden Arten der Verwandlung."
+            },
+            "anfrage_sha256": "bb775b9b2efabae01671f4bd7ac5e5b2d2475cec493f11265a1e2a1649b2666f"
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 9.2,
+            "kosten_eur": 0.001395340142257888,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 2158,
+                "cache_read_input_tokens": 21848,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 2158,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 2083,
+                "output_tokens_details": {
+                    "thinking_tokens": 1569
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 21848,
+                "ausgabe": 2083,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Erstell mir Karteikarten zu den Insekten aus meiner Mitschrift.",
+                "wozu": "Ich lerne damit für den Test und will die Begriffe aus der Mitschrift sicher wissen.",
+                "lage": "Ich verwechsle Begriffe, die ähnlich klingen. Der Test ist am Mittwoch.",
+                "offen": [],
+                "fehlt": [],
+                "stoff": [
+                    "Insekten",
+                    "Vollständige Verwandlung",
+                    "Unvollständige Verwandlung"
+                ],
+                "form": "Erstell etwa 15 Stück Karteikarten. Jede Karte beginnt mit einer Frage statt mit einem Begriff. Nimm den Inhalt nur aus meiner Mitschrift und lege den Schwerpunkt auf den Unterschied zwischen vollständiger und unvollständiger Verwandlung.",
+                "passt_wenn": [],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "Das ist Stoff aus Biologie und Umweltbildung. Bei der vollständigen Verwandlung, etwa beim Schmetterling oder Käfer, gibt es Ei, Larve, Puppe und Vollinsekt; bei der unvollständigen Verwandlung, etwa bei der Heuschrecke, gibt es kein Puppenstadium, die Larve ähnelt dem Vollinsekt. Verwechselt werden oft Larve und Puppe sowie die beiden Arten der Verwandlung."
+            },
+            "anfrage_sha256": "191cc0a6c016513ca9d329026978e169e174032ff110af2b9e1a39fdbab637f6"
+        },
+        {
+            "wer": "Seite",
+            "text": "SCHLUSS: gilt zuordnung2",
+            "schritte": [
+                {
+                    "prompt": "AUFGABE: Erstell mir Karteikarten zu den Insekten aus meiner Mitschrift.\n\nWOZU: Ich lerne damit für den Test am Mittwoch und will die Begriffe aus der Mitschrift sicher wissen.\n\nHINTERGRUND: Ich gehe in Österreich in die 6. Schulstufe (2. Klasse AHS). Ich verwechsle Begriffe, die ähnlich klingen. Der Test ist am Mittwoch. Halte dich an diese Angaben: Insekten, Vollständige Verwandlung, Unvollständige Verwandlung. Das ist Stoff aus Biologie und Umweltbildung. Bei der vollständigen Verwandlung, etwa beim Schmetterling oder Käfer, gibt es Ei, Larve, Puppe und Vollinsekt; bei der unvollständigen Verwandlung, etwa bei der Heuschrecke, gibt es kein Puppenstadium, die Larve ähnelt dem Vollinsekt. Verwechselt werden oft Larve und Puppe sowie die beiden Arten der Verwandlung. Meine Mitschrift füge ich unter diesem Prompt ein.\n\nFORM: Erstell etwa 15 Karteikarten. Jede Karte beginnt mit einer Frage statt mit einem Begriff. Nimm den Inhalt nur aus meiner Mitschrift und lege den Schwerpunkt auf den Unterschied zwischen vollständiger und unvollständiger Verwandlung.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Jede Frage auf einer Karte ist mit einer kurzen Antwort beantwortbar. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "aufgabe": "Erstell mir Karteikarten zu den Insekten aus meiner Mitschrift.",
+                        "wozu": "Ich lerne damit für den Test am Mittwoch und will die Begriffe aus der Mitschrift sicher wissen.",
+                        "lage": "Ich verwechsle Begriffe, die ähnlich klingen. Der Test ist am Mittwoch.",
+                        "form": "Erstell etwa 15 Karteikarten. Jede Karte beginnt mit einer Frage statt mit einem Begriff. Nimm den Inhalt nur aus meiner Mitschrift und lege den Schwerpunkt auf den Unterschied zwischen vollständiger und unvollständiger Verwandlung.",
+                        "offen": [],
+                        "fehlt": [],
+                        "stoff": [
+                            "Insekten",
+                            "Vollständige Verwandlung",
+                            "Unvollständige Verwandlung"
+                        ],
+                        "passt_wenn": [],
+                        "erst_fragen": "",
+                        "fachwissen": "Das ist Stoff aus Biologie und Umweltbildung. Bei der vollständigen Verwandlung, etwa beim Schmetterling oder Käfer, gibt es Ei, Larve, Puppe und Vollinsekt; bei der unvollständigen Verwandlung, etwa bei der Heuschrecke, gibt es kein Puppenstadium, die Larve ähnelt dem Vollinsekt. Verwechselt werden oft Larve und Puppe sowie die beiden Arten der Verwandlung.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [],
+                    "befunde": [
+                        "EINGABEN: aus „etwa 15 stück“ ist nicht im Prompt: stück"
+                    ],
+                    "vermerke": [],
+                    "versuch": 1
+                },
+                {
+                    "prompt": "AUFGABE: Erstell mir Karteikarten zu den Insekten aus meiner Mitschrift.\n\nWOZU: Ich lerne damit für den Test und will die Begriffe aus der Mitschrift sicher wissen.\n\nHINTERGRUND: Ich gehe in Österreich in die 6. Schulstufe (2. Klasse AHS). Ich verwechsle Begriffe, die ähnlich klingen. Der Test ist am Mittwoch. Halte dich an diese Angaben: Insekten, Vollständige Verwandlung, Unvollständige Verwandlung. Das ist Stoff aus Biologie und Umweltbildung. Bei der vollständigen Verwandlung, etwa beim Schmetterling oder Käfer, gibt es Ei, Larve, Puppe und Vollinsekt; bei der unvollständigen Verwandlung, etwa bei der Heuschrecke, gibt es kein Puppenstadium, die Larve ähnelt dem Vollinsekt. Verwechselt werden oft Larve und Puppe sowie die beiden Arten der Verwandlung. Meine Mitschrift füge ich unter diesem Prompt ein.\n\nFORM: Erstell etwa 15 Stück Karteikarten. Jede Karte beginnt mit einer Frage statt mit einem Begriff. Nimm den Inhalt nur aus meiner Mitschrift und lege den Schwerpunkt auf den Unterschied zwischen vollständiger und unvollständiger Verwandlung.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Jede Frage auf einer Karte ist mit einer kurzen Antwort beantwortbar. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "aufgabe": "Erstell mir Karteikarten zu den Insekten aus meiner Mitschrift.",
+                        "wozu": "Ich lerne damit für den Test und will die Begriffe aus der Mitschrift sicher wissen.",
+                        "lage": "Ich verwechsle Begriffe, die ähnlich klingen. Der Test ist am Mittwoch.",
+                        "form": "Erstell etwa 15 Stück Karteikarten. Jede Karte beginnt mit einer Frage statt mit einem Begriff. Nimm den Inhalt nur aus meiner Mitschrift und lege den Schwerpunkt auf den Unterschied zwischen vollständiger und unvollständiger Verwandlung.",
+                        "offen": [],
+                        "fehlt": [],
+                        "stoff": [
+                            "Insekten",
+                            "Vollständige Verwandlung",
+                            "Unvollständige Verwandlung"
+                        ],
+                        "passt_wenn": [],
+                        "erst_fragen": "",
+                        "fachwissen": "Das ist Stoff aus Biologie und Umweltbildung. Bei der vollständigen Verwandlung, etwa beim Schmetterling oder Käfer, gibt es Ei, Larve, Puppe und Vollinsekt; bei der unvollständigen Verwandlung, etwa bei der Heuschrecke, gibt es kein Puppenstadium, die Larve ähnelt dem Vollinsekt. Verwechselt werden oft Larve und Puppe sowie die beiden Arten der Verwandlung.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [],
+                    "befunde": [],
+                    "vermerke": [],
+                    "versuch": 2
+                }
+            ]
+        },
+        {
+            "wer": "Seite",
+            "text": "FERTIGER PROMPT:\nAUFGABE: Erstell mir Karteikarten zu den Insekten aus meiner Mitschrift.\n\nWOZU: Ich lerne damit für den Test und will die Begriffe aus der Mitschrift sicher wissen.\n\nHINTERGRUND: Ich gehe in Österreich in die 6. Schulstufe (2. Klasse AHS). Ich verwechsle Begriffe, die ähnlich klingen. Der Test ist am Mittwoch. Halte dich an diese Angaben: Insekten, Vollständige Verwandlung, Unvollständige Verwandlung. Das ist Stoff aus Biologie und Umweltbildung. Bei der vollständigen Verwandlung, etwa beim Schmetterling oder Käfer, gibt es Ei, Larve, Puppe und Vollinsekt; bei der unvollständigen Verwandlung, etwa bei der Heuschrecke, gibt es kein Puppenstadium, die Larve ähnelt dem Vollinsekt. Verwechselt werden oft Larve und Puppe sowie die beiden Arten der Verwandlung. Meine Mitschrift füge ich unter diesem Prompt ein.\n\nFORM: Erstell etwa 15 Stück Karteikarten. Jede Karte beginnt mit einer Frage statt mit einem Begriff. Nimm den Inhalt nur aus meiner Mitschrift und lege den Schwerpunkt auf den Unterschied zwischen vollständiger und unvollständiger Verwandlung.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Jede Frage auf einer Karte ist mit einer kurzen Antwort beantwortbar. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        }
+    ],
+    "konzepttreu": true,
+    "messabbruch": false,
+    "trocken": false,
+    "anleitungen": {
+        "lehrplan\/lehrplan_ahs.json": "d96a8a01d40871869ca6757a6d616583cdf1c0074f089ffeb4aec9ae93dba2b1",
+        "lehrplan\/lehrplan_bafep.json": "b799ad409b93ce550dbd67dfbd453b50662c6d4ff9d35065e716676b5e088b2e",
+        "lehrplan\/lehrplan_berufsschule.json": "e35abf8a1a13fc3089061d517519d9edb824b19f4c865d9f62e55b0a8af3acf4",
+        "lehrplan\/lehrplan_fachschule.json": "d9c8e7e547631c5d66ee292478daa4b304fbe8aecf3ddcb3bd6309f5bab31968",
+        "lehrplan\/lehrplan_hak.json": "0b8aff5fd5b5f906e546f20af4dce14ca314625726e3e454a36f358a433911ec",
+        "lehrplan\/lehrplan_hlw.json": "31dd7134b1a5e4c3f9b341426fc97dca776d65b97db0e0cc4fc11ccdcfa02c47",
+        "lehrplan\/lehrplan_htl.json": "98a66c2ee406da6d7e1cbe314c38bcad34b2aac077c4661eebc80cf48ffa9fec",
+        "lehrplan\/lehrplan_land_und_forstwirtschaft.json": "354b607030ef715bbfd3f17d0ccb2736e54a53d2cea736ea594a49e35c3c5e0c",
+        "lehrplan\/lehrplan_mittelschule.json": "d5e7e1d646e863f0f441394bdf0ddbeab62641f71ddfd5355b5fc79bfd114330",
+        "lehrplan\/lehrplan_poly.json": "572879da22995a4c13947e2b8493b51306fd15fd6d879f0ee8c4da76d2641de9",
+        "lehrplan\/lehrplan_volksschule.json": "8de0a7364e8e659f1129ad621bb1b9278e32277a78e11431611c761224e36cd1",
+        "prompts\/deuten.txt": "00f5bd5d5ec8fea4d90e93146ad6ed22b761cb4557c3cf2319c4ab4359211e2f",
+        "prompts\/system-prompt.txt": "05e9ba44d513b43ea6c447be000f718aaa37aeb2d68d14f4229ad9c9e91cbc07",
+        "prompts\/zuordnen.txt": "07dcdbe73565877214836c0f183b207166151b05fedb64cf475e1d8a2f0aad8b"
+    },
+    "messabbruch_grund": "",
+    "art": "standard",
+    "schluss": {
+        "fassung": "zuordnung2",
+        "zweiter_versuch": true,
+        "befunde": []
+    },
+    "ohne_server_befund": true,
+    "bau": {
+        "idee": "mach mir karteikarten aus meiner mitschrift",
+        "aufgabe": "Erstell mir Karteikarten aus meiner Mitschrift.",
+        "wozu": "Ich lerne damit für den nächsten Test und will die Begriffe aus der Mitschrift sicher wissen.",
+        "form": "Jede Karte beginnt mit einer Frage statt mit einem Begriff.",
+        "klasse": "2. Klasse AHS",
+        "hintergrund_satz": "",
+        "inhalte": [],
+        "haengt": [
+            "Ich verwechsle Begriffe, die ähnlich klingen"
+        ],
+        "eigener_text": "meine Mitschrift",
+        "angabe": "",
+        "kind": "",
+        "passt_wenn": [
+            "Jede Frage auf einer Karte ist mit einer kurzen Antwort beantwortbar."
+        ],
+        "beispiel": "",
+        "ergaenzung": "test am mittwoch über insekten, nur aus meiner mitschrift, schwerpunkt vollst. gegen unvollst. verwandlung",
+        "stichwort_frage": "",
+        "stichwort": "",
+        "eckdaten": [],
+        "eckdaten_eigen": "etwa 15 stück",
+        "eckdaten_fragen": [],
+        "offen": [],
+        "inhalte_frage": ""
+    },
+    "zuordnung_anfragen": 2,
+    "zuordnung_kosten_eur": 0.0026420846252051796,
+    "teil": "A",
+    "schwierigkeit": "leicht",
+    "fach": "Biologie und Umweltbildung",
+    "aufgabenart": "Test vorbereiten",
+    "material_art": "Mitschrift (M11)",
+    "ergebnis": "Karteikarten",
+    "tippt": "person",
+    "muss": [
+        {
+            "punkt": "Karteikarten nur aus der Mitschrift",
+            "baustein": "A"
+        },
+        {
+            "punkt": "Frage vorne, Antwort hinten, etwa 15, druckbar",
+            "baustein": "F"
+        },
+        {
+            "punkt": "Schwerpunkt vollständige gegen unvollständige Verwandlung",
+            "baustein": "H"
+        },
+        {
+            "punkt": "Test am Mittwoch, Niveau 2. Klasse",
+            "baustein": "H"
+        }
+    ],
+    "steckbrief": "2. Klasse AHS, Biologie und Umweltbildung. Du bist 12. Test am Mittwoch über Insekten. Du verwechselst vollständige und unvollständige Verwandlung. Du willst Karteikarten zum Ausdrucken: Frage vorne, Antwort hinten, etwa 15 Stück, nur aus deiner Mitschrift. Weißt du nicht: ob Zeichnungen beim Test kommen.\n\nMATERIAL:\nInsekten 3.3. – Körper 3 Teile: Kopf, Brust, Hinterleib. 6 Beine (an der Brust!), meist 2 Paar Flügel. Außenskelett aus Chitin -> Häutung beim Wachsen. Facettenaugen = viele Einzelaugen. Fühler = riechen + tasten. Atmung durch Tracheen (Löcher am Hinterleib). Verwandlung: vollständig = Ei -> Larve -> Puppe -> fertiges Insekt (Schmetterling, Biene, Käfer). unvollständig = Ei -> Larve -> fertiges Insekt, KEINE Puppe, Larve sieht schon ähnlich aus (Heuschrecke, Libelle). Honigbiene: Königin (legt Eier), Arbeiterinnen (sammeln, Waben bauen, Brut pflegen), Drohnen (männlich). Schwänzeltanz = zeigt Richtung + Entfernung zur Futterquelle. Bestäubung wichtig für Obst!",
+    "erste_eingabe": "mach mir karteikarten aus meiner mitschrift",
+    "wiedergabe": null,
+    "ki_wiedergabe": null
+}

@@ -1,0 +1,32 @@
+# Schlüsselsuche für malziPROMPT. Erweitert die eingebauten Regeln von gitleaks um das, was sie nicht kennen:
+# Mistral-Schlüssel haben kein festes Präfix und fallen den Standardregeln durch (gemessen).
+title = "malziPROMPT"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "malziprompt-schluesseldatei"
+description = "Schlüsseldatei (nur die *.vorlage.php gehören ins Repository)"
+path = '''(^|/)schluessel(_[a-z]+)?\.php$'''
+
+[[rules]]
+id = "malziprompt-php-schluesselwert"
+description = "PHP-Datei gibt einen schlüsselartigen Wert zurück"
+regex = '''return\s+['"]([A-Za-z0-9_\-]{24,})['"]\s*;'''
+secretGroup = 1
+entropy = 3.5
+
+[[rules]]
+id = "mistral-api-key"
+description = "Mistral-API-Schlüssel neben dem Wort mistral"
+regex = '''(?i)mistral[^\n]{0,40}['"=:\s]([A-Za-z0-9]{32})\b'''
+secretGroup = 1
+entropy = 3.5
+
+[allowlist]
+description = "Testwerte"
+# api_test.php (frühere Testdatei unter tests mit Platzhalter-Schlüsseln der Attrappe) und die Testhilfe für Schlüsseldateien; Vorlagen sind nicht ausgenommen
+paths = ['''^tests/api_test\.php$''', '''^tests/hilfen/schluesseldateien\.php$''', '''^dist/''']
+# Fehlalarm der Standardregel generic-api-key auf das Lehrplan-Stichwort „Integration/Inklusion“ (docs/lehrplaene/daten/fachschule.json, 05.12.2026)
+regexes = ['''^Integration/Inklusion$''']

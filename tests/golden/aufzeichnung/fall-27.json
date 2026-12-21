@@ -1,0 +1,751 @@
+{
+    "fall": 27,
+    "titel": "Landwirtschaftliche Praxis: Gliederung mit Formulierungshilfen",
+    "fertiger_prompt": true,
+    "geschliffen": true,
+    "ki_anfragen": 7,
+    "warten_s": 54.8,
+    "ki_zeit_s": 68.7,
+    "ki_kosten_eur": 0.010820891847528725,
+    "deutungen": 1,
+    "deutung_kosten_eur": 0.00025920572679190225,
+    "jugend_sim_kosten_eur": 0.008909979937990153,
+    "befunde": [
+        "Rohfassung unvollständig: PASST WENN"
+    ],
+    "protokoll": [
+        {
+            "wer": "Seite",
+            "schritt": "klasse",
+            "bildschirm": "Frage: In welche Klasse gehst du?\nWarum? Dann passt die KI Wörter und Satzlänge an.\nSchule (antippen): Volksschule, Mittelschule, Poly, Berufsschule, Fachschule, AHS, HLW, HAK, HTL, BAfEP, Land- und Forstwirtschaft\nKlasse (nach der Schule antippen): Volksschule 1. bis 4.; Mittelschule 1. bis 4.; Poly ohne Klasse; Berufsschule 1. bis 4.; Fachschule 1. bis 4.; AHS 1. bis 8.; HLW 1. bis 5.; HAK 1. bis 5.; HTL 1. bis 5.; BAfEP 1. bis 5.; Land- und Forstwirtschaft 1. bis 5.\n(nur antippen: Schule, Klasse wie „AHS, 6.“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "Land- und Forstwirtschaft, 2.",
+            "herkunft": "simuliert"
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "ich muss einen praxisbericht über mein praktikum am bauernhof schreiben wie fang ich an"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 2.22,
+            "kosten_eur": 0.0005729755608243662,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 141,
+                "cache_read_input_tokens": 42230,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 141,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 376,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42230,
+                "ausgabe": 376,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "aufgabe": {
+                    "frage": "",
+                    "betont": "Praktikum",
+                    "warum": "Dann kann die KI die Gliederung auf dein Praktikum zuschneiden.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Gliederung mit Satzanfängen für meinen Praxisbericht",
+                            "satz": "Erstell mir eine Gliederung mit Satzanfängen für meinen Praxisbericht über mein Praktikum am Bauernhof.",
+                            "luecke": null,
+                            "eckdaten": {
+                                "titel": "Gibt es Zahlen, die die KI wissen muss?",
+                                "betont": "Zahlen",
+                                "warum": "Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.",
+                                "fragen": [],
+                                "frei": "Gibt es Zahlen, die die KI wissen muss?",
+                                "frei_art": "",
+                                "frei_bezug": "",
+                                "weitere": ""
+                            }
+                        }
+                    ],
+                    "empfohlen": true
+                },
+                "hintergrund_satz": "Der Praxisbericht ist für die land- und forstwirtschaftliche Schule.",
+                "eigener_text": "",
+                "angabe": "die Angabe zum Praxisbericht",
+                "kind": ""
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"aufgabe\":{\"bekannt\":\"Die Person muss einen Praxisbericht über ihr Praktikum am Bauernhof schreiben und fragt, wie sie anfangen soll.\",\"frage\":\"Welche Angaben zum Praktikum hast du?\",\"betont\":\"Praktikum\",\"warum\":\"Dann kann die KI die Gliederung auf dein Praktikum zuschneiden.\",\"vorschlaege\":[{\"knopf\":\"Gliederung mit Satzanfängen für meinen Praxisbericht\",\"satz\":\"Erstell mir eine Gliederung mit Satzanfängen für meinen Praxisbericht über mein Praktikum am Bauernhof.\",\"luecke\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}}],\"empfohlen\":true},\"hintergrund_satz\":\"Der Praxisbericht ist für die land- und forstwirtschaftliche Schule.\",\"eigener_text\":\"\",\"angabe\":\"die Angabe zum Praxisbericht\",\"kind\":\"\"}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "002b71bdb616d1315a9fc65900611458d07cfde4a382cfa91051506a609a453d"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "aufgabe",
+            "text": "entfällt (Idee eindeutig, AUFGABE ohne Wahl übernommen): Gliederung mit Satzanfängen für meinen Praxisbericht"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "stichwort",
+            "text": "entfällt (keine Lücke)"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "inhalte",
+            "dauer_s": 6.66,
+            "kosten_eur": 0.0013029910632865222,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 2346,
+                "cache_read_input_tokens": 42371,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 2346,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1423,
+                "output_tokens_details": {
+                    "thinking_tokens": 1153
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42371,
+                "ausgabe": 1423,
+                "unbekannt": false
+            },
+            "json": {
+                "inhalte": {
+                    "frage": "Was hast du am Bauernhof gemacht?",
+                    "betont": "gemacht",
+                    "warum": "Dann beschreibt der Bericht deine echten Tätigkeiten.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Melken",
+                            "satz": "Melken"
+                        },
+                        {
+                            "knopf": "Stallarbeit",
+                            "satz": "Stallarbeit"
+                        },
+                        {
+                            "knopf": "Füttern der Tiere",
+                            "satz": "Füttern der Tiere"
+                        },
+                        {
+                            "knopf": "Arbeit mit dem Traktor",
+                            "satz": "Arbeit mit dem Traktor"
+                        },
+                        {
+                            "knopf": "Arbeit auf dem Feld",
+                            "satz": "Arbeit auf dem Feld"
+                        },
+                        {
+                            "knopf": "Zaunbau",
+                            "satz": "Zaunbau"
+                        },
+                        {
+                            "knopf": "Arbeit im Wald",
+                            "satz": "Arbeit im Wald"
+                        },
+                        {
+                            "knopf": "Verkauf am Hofladen",
+                            "satz": "Verkauf am Hofladen"
+                        }
+                    ],
+                    "empfohlen": false,
+                    "herkunft": ""
+                }
+            },
+            "roh": [
+                "{\"inhalte\":{\"bekannt\":\"Praktikum am Bauernhof, Praxisbericht\",\"frage\":\"Was hast du am Bauernhof gemacht?\",\"betont\":\"gemacht\",\"warum\":\"Dann beschreibt der Bericht deine echten Tätigkeiten.\",\"vorschlaege\":[{\"knopf\":\"Melken\"},{\"knopf\":\"Stallarbeit\"},{\"knopf\":\"Füttern der Tiere\"},{\"knopf\":\"Arbeit mit dem Traktor\"},{\"knopf\":\"Arbeit auf dem Feld\"},{\"knopf\":\"Zaunbau\"},{\"knopf\":\"Arbeit im Wald\"},{\"knopf\":\"Verkauf am Hofladen\"}],\"empfohlen\":false,\"lehrplan\":\"\"}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "d30ff3712401932933566d445a6667adac7600c4657a6a826c33baf3977787bb"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "eckdaten",
+            "bildschirm": "Frage: Gibt es Zahlen, die die KI wissen muss?\nWarum? Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.\n(selbst schreiben, etwa „7 Minuten“; keine Angabe geht auch: „weiter“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: 6 wochen, 55 kühe, 40 ha grünland, 10 ha mais, 6 uhr stall, 4-6 seiten, 3 fotos, abgabe 3 wochen nach schulbeginn",
+            "herkunft": "simuliert",
+            "gelesen": "6 wochen, 55 kühe, 40 ha grünland, 10 ha mais, 6 uhr stall, 4-6 seiten, 3 fotos, abgabe 3 wochen nach schulbeginn"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "lage",
+            "dauer_s": 11.56,
+            "kosten_eur": 0.0018709967171256614,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 2437,
+                "cache_read_input_tokens": 42371,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 2437,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 2646,
+                "output_tokens_details": {
+                    "thinking_tokens": 2210
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42371,
+                "ausgabe": 2646,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "haengt": {
+                    "art": "lernen",
+                    "frage": "Wobei brauchst du beim Praxisbericht am meisten Hilfe?",
+                    "betont": "Hilfe",
+                    "warum": "Dann hilft dir die KI genau dort.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Ich weiß nicht, wie ich den Anfang schreibe",
+                            "satz": "Ich weiß nicht, wie ich den Anfang schreibe"
+                        },
+                        {
+                            "knopf": "Ich weiß nicht, welche Zahlen vom Betrieb in den Bericht gehören",
+                            "satz": "Ich weiß nicht, welche Zahlen vom Betrieb in den Bericht gehören"
+                        },
+                        {
+                            "knopf": "Ich bringe meine Erlebnisse nicht in eine sinnvolle Reihenfolge",
+                            "satz": "Ich bringe meine Erlebnisse nicht in eine sinnvolle Reihenfolge"
+                        },
+                        {
+                            "knopf": "Ich fange beim Praxisbericht bei null an",
+                            "satz": "Ich fange beim Praxisbericht bei null an"
+                        }
+                    ],
+                    "empfohlen": false
+                },
+                "wozu": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false,
+                    "schon": "Ich gebe meinen Praxisbericht 3 Wochen nach Schulbeginn ab und will ihn rechtzeitig fertig haben."
+                }
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"haengt\":{\"art\":\"lernen\",\"bekannt\":\"6 Wochen Praktikum am Bauernhof, 55 Kühe, 40 ha Grünland, 10 ha Mais, Stallbeginn um 6 Uhr, 4 bis 6 Seiten, 3 Fotos\",\"frage\":\"Wobei brauchst du beim Praxisbericht am meisten Hilfe?\",\"betont\":\"Hilfe\",\"warum\":\"Dann hilft dir die KI genau dort.\",\"vorschlaege\":[{\"knopf\":\"Ich weiß nicht, wie ich den Anfang schreibe\"},{\"knopf\":\"Ich weiß nicht, welche Zahlen vom Betrieb in den Bericht gehören\"},{\"knopf\":\"Ich bringe meine Erlebnisse nicht in eine sinnvolle Reihenfolge\"}],\"empfohlen\":false,\"anfang\":\"Ich fange beim Praxisbericht bei null an\"},\"wozu\":{\"schon\":\"Ich gebe meinen Praxisbericht 3 Wochen nach Schulbeginn ab und will ihn rechtzeitig fertig haben.\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "d70d2c0811aa82468c959ae5355b5ad28fddc2326bcff566009b55e68b9dd2c2"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "inhalte",
+            "bildschirm": "Frage: Was hast du am Bauernhof gemacht?\nWarum? Dann beschreibt der Bericht deine echten Tätigkeiten.\n1. Melken\n2. Stallarbeit\n3. Füttern der Tiere\n4. Arbeit mit dem Traktor\n5. Arbeit auf dem Feld\n6. Zaunbau\n7. Arbeit im Wald\n8. Verkauf am Hofladen\n(mehrere wählbar, keiner geht auch, oder selbst schreiben)",
+            "knoepfe": [
+                "Melken",
+                "Stallarbeit",
+                "Füttern der Tiere",
+                "Arbeit mit dem Traktor",
+                "Arbeit auf dem Feld",
+                "Zaunbau",
+                "Arbeit im Wald",
+                "Verkauf am Hofladen"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "2, 3, 4 und 5",
+            "herkunft": "simuliert",
+            "gelesen": "Stallarbeit, Füttern der Tiere, Arbeit mit dem Traktor, Arbeit auf dem Feld"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "haengt",
+            "bildschirm": "Frage: Wobei brauchst du beim Praxisbericht am meisten Hilfe?\nWarum? Dann hilft dir die KI genau dort.\n1. Ich weiß nicht, wie ich den Anfang schreibe\n2. Ich weiß nicht, welche Zahlen vom Betrieb in den Bericht gehören\n3. Ich bringe meine Erlebnisse nicht in eine sinnvolle Reihenfolge\n4. Ich fange beim Praxisbericht bei null an\n(mehrere wählbar, keiner geht auch, oder selbst schreiben)",
+            "knoepfe": [
+                "Ich weiß nicht, wie ich den Anfang schreibe",
+                "Ich weiß nicht, welche Zahlen vom Betrieb in den Bericht gehören",
+                "Ich bringe meine Erlebnisse nicht in eine sinnvolle Reihenfolge",
+                "Ich fange beim Praxisbericht bei null an"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1 und 3",
+            "herkunft": "simuliert",
+            "gelesen": "Ich weiß nicht, wie ich den Anfang schreibe, Ich bringe meine Erlebnisse nicht in eine sinnvolle Reihenfolge"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "wozu",
+            "text": "entfällt (keine Frage)"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 2.91,
+            "kosten_eur": 0.0007654568666788255,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1470,
+                "cache_read_input_tokens": 40925,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1470,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 492,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 40925,
+                "ausgabe": 492,
+                "unbekannt": false
+            },
+            "json": {
+                "umfang": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false
+                },
+                "form": {
+                    "frage": "Wie soll die Gliederung aufgebaut sein?",
+                    "betont": "Gliederung",
+                    "warum": "Dann kannst du direkt mit dem Schreiben beginnen.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Gliederung nach Tagen oder Wochen, mit Satzanfängen je Abschnitt",
+                            "satz": "Gliederung nach Tagen oder Wochen, mit Satzanfängen je Abschnitt"
+                        },
+                        {
+                            "knopf": "Gliederung nach Arbeitsbereichen mit Stall, Füttern, Traktor und Feld",
+                            "satz": "Gliederung nach Arbeitsbereichen mit Stall, Füttern, Traktor und Feld"
+                        },
+                        {
+                            "knopf": "Am Anfang ein Einstiegssatz, und zu jedem Abschnitt ein Hinweis, welche Fotos passen",
+                            "satz": "Am Anfang ein Einstiegssatz, und zu jedem Abschnitt ein Hinweis, welche Fotos passen"
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"umfang\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false},\"form\":{\"bekannt\":\"4-6 Seiten, 3 Fotos, Gliederung mit Satzanfängen, Hilfe beim Anfang und bei der Reihenfolge der Erlebnisse\",\"frage\":\"Wie soll die Gliederung aufgebaut sein?\",\"betont\":\"Gliederung\",\"warum\":\"Dann kannst du direkt mit dem Schreiben beginnen.\",\"vorschlaege\":[{\"knopf\":\"Gliederung nach Tagen oder Wochen, mit Satzanfängen je Abschnitt\",\"satz\":\"Die Gliederung ist nach Wochen aufgebaut, mit Satzanfängen für jeden Abschnitt.\"},{\"knopf\":\"Gliederung nach Arbeitsbereichen mit Stall, Füttern, Traktor und Feld\",\"satz\":\"Die Gliederung ist nach Arbeitsbereichen aufgebaut: Stallarbeit, Füttern, Traktor und Feld.\"},{\"knopf\":\"Am Anfang ein Einstiegssatz, und zu jedem Abschnitt ein Hinweis, welche Fotos passen\",\"satz\":\"Am Anfang steht ein Einstiegssatz, und zu jedem Abschnitt ist angegeben, welches Foto passt.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "form 1: satz mehr als knopf (aufgebaut, jeden)",
+                "form 2: satz mehr als knopf (aufgebaut)",
+                "form 3: satz mehr als knopf (angegeben, foto, passt)"
+            ],
+            "anfrage_sha256": "11613486e7e5a5e7853f5db3dc388ee8a1ab20d496feecc2e6a25328caac8d10"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "form",
+            "bildschirm": "Frage: Wie soll die Gliederung aufgebaut sein?\nWarum? Dann kannst du direkt mit dem Schreiben beginnen.\n1. Gliederung nach Tagen oder Wochen, mit Satzanfängen je Abschnitt\n2. Gliederung nach Arbeitsbereichen mit Stall, Füttern, Traktor und Feld\n3. Am Anfang ein Einstiegssatz, und zu jedem Abschnitt ein Hinweis, welche Fotos passen\n(mehrere wählbar, oder selbst schreiben)",
+            "knoepfe": [
+                "Gliederung nach Tagen oder Wochen, mit Satzanfängen je Abschnitt",
+                "Gliederung nach Arbeitsbereichen mit Stall, Füttern, Traktor und Feld",
+                "Am Anfang ein Einstiegssatz, und zu jedem Abschnitt ein Hinweis, welche Fotos passen"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: nach den 4 punkten der vorgabe (betriebsbeschreibung, tagesablauf, eine arbeit genau beschreiben, gelernt\/schwer)",
+            "herkunft": "simuliert"
+        },
+        {
+            "wer": "Deutung",
+            "schritt": "form",
+            "dauer_s": 2.6,
+            "kosten_eur": 0.00025920572679190225,
+            "json": null,
+            "geprueft": "Felder",
+            "ersatz": {
+                "wahl": [],
+                "zusatz": "nach den 4 punkten der vorgabe (betriebsbeschreibung, tagesablauf, eine arbeit genau beschreiben, gelernt\/schwer)",
+                "zurueck": [],
+                "frage": false,
+                "ziel": ""
+            },
+            "anfrage_sha256": "a6df22cda6c45e1596dc02a275f2ba208f1334d33f70b59b3ccd7623294a5493",
+            "gelesen": "nach den 4 punkten der vorgabe (betriebsbeschreibung, tagesablauf, eine arbeit genau beschreiben, gelernt\/schwer)"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 1.91,
+            "kosten_eur": 0.0005146361480941091,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 492,
+                "cache_read_input_tokens": 42395,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 492,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 157,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42395,
+                "ausgabe": 157,
+                "unbekannt": false
+            },
+            "json": {
+                "passt_wenn": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"passt_wenn\":{\"bekannt\":\"FORM: Gliederung nach den 4 Punkten der Vorgabe (Betriebsbeschreibung, Tagesablauf, eine Arbeit genau beschreiben, Gelerntes und Schweres). Die Person hat die anderen Gliederungsknöpfe nicht gewählt.\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "151d8db2f7d6e3855a0a2ce144aab18afdb929b22ef924d7eed37b29a7ebb2e9"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "passt_wenn",
+            "text": "entfällt (keine Frage)"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "ergaenzung",
+            "bildschirm": "Frage: Fehlt noch etwas Wichtiges?\nWarum? Jetzt kannst du dazuschreiben, wonach bisher nicht gefragt wurde. Fällt dir nichts ein? Dann tipp einfach auf „Prompt fertigstellen“.\nSchreibfeld (grau darin, bis du tippst): Zum Beispiel: „Skonto muss dabei sein“, „das Great Barrier Reef soll vorkommen“ oder „bitte mit Quellenangaben“\nKnopf: Prompt fertigstellen\n(freiwillig: selbst schreiben, oder „weiter“ für „Prompt fertigstellen“ ohne Text)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: kälbertränken genau beschreiben, brunst erkennen gelernt, früh aufstehen und traktor fahren war schwer, weiß nicht wie viel milch die kühe geben, lehrer kennt meinen stil ich schreib selbst",
+            "herkunft": "simuliert",
+            "gelesen": "kälbertränken genau beschreiben, brunst erkennen gelernt, früh aufstehen und traktor fahren war schwer, weiß nicht wie viel milch die kühe geben, lehrer kennt meinen stil ich schreib selbst"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "beispiel",
+            "text": "Hast du ein Blatt dazu? -> Ja, die Angabe zum Praxisbericht"
+        },
+        {
+            "wer": "Seite",
+            "text": "ROHFASSUNG:\nAUFGABE: Erstell mir eine Gliederung mit Satzanfängen für meinen Praxisbericht über mein Praktikum am Bauernhof.\n\nWOZU: Ich gebe meinen Praxisbericht 3 Wochen nach Schulbeginn ab und will ihn rechtzeitig fertig haben.\n\nHINTERGRUND: Ich gehe in Österreich in die 10. Schulstufe (2. Klasse land- und forstwirtschaftliche Schule). Der Praxisbericht ist für die land- und forstwirtschaftliche Schule. Ich weiß nicht, wie ich den Anfang schreibe. Ich bringe meine Erlebnisse nicht in eine sinnvolle Reihenfolge. Halte dich an diese Angaben: Stallarbeit; Füttern der Tiere; Arbeit mit dem Traktor; Arbeit auf dem Feld; kälbertränken genau beschreiben, brunst erkennen gelernt, früh aufstehen und traktor fahren war schwer, weiß nicht wie viel milch die kühe geben, lehrer kennt meinen stil ich schreib selbst. Die Angabe zum Praxisbericht füge ich unter diesem Prompt ein. Halte dich an jeden Punkt darin, außer AUFGABE oder FORM sagen etwas anderes.\n\nFORM: Nach den 4 punkten der vorgabe (betriebsbeschreibung, tagesablauf, eine arbeit genau beschreiben, gelernt\/schwer). 6 wochen, 55 kühe, 40 ha grünland, 10 ha mais, 6 uhr stall, 4-6 seiten, 3 fotos, abgabe 3 wochen nach schulbeginn.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 26.6,
+            "kosten_eur": 0.003357473098668612,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1229,
+                "cache_read_input_tokens": 20928,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1229,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 6637,
+                "output_tokens_details": {
+                    "thinking_tokens": 5691
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 20928,
+                "ausgabe": 6637,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Erstell mir eine Gliederung für meinen Praxisbericht über mein Praktikum am Bauernhof.",
+                "wozu": "Ich brauche den Praxisbericht für die Abgabe und will ihn rechtzeitig fertig haben.",
+                "lage": "Ich habe 6 Wochen auf dem Bauernhof gearbeitet. Der Hof hat 55 Kühe, 40 ha Grünland und 10 ha Mais. Mein Tag im Stall beginnt um 6 Uhr. Ich muss den Bericht 3 Wochen nach Schulbeginn abgeben. Der Bericht muss 4 bis 6 Seiten lang sein und 3 Fotos enthalten. Ich weiß nicht, wie ich den Anfang schreibe. Ich bringe meine Erlebnisse nicht in eine sinnvolle Reihenfolge. Früh aufstehen und Traktor fahren waren schwer für mich. Ich habe gelernt, die Brunst zu erkennen. Mein Lehrer kennt meinen Schreibstil.",
+                "offen": [
+                    "Ich weiß nicht, wie viel Milch die Kühe geben."
+                ],
+                "fehlt": [],
+                "stoff": [
+                    "Stallarbeit",
+                    "Füttern der Tiere",
+                    "Arbeit mit dem Traktor",
+                    "Arbeit auf dem Feld",
+                    "Kälbertränken"
+                ],
+                "form": "Gib mir eine Gliederung mit den 4 Punkten der Vorgabe in dieser Reihenfolge: Betriebsbeschreibung, Tagesablauf, eine Arbeit genau beschreiben, Gelerntes und Schwieriges. Beim Punkt eine Arbeit genau beschreiben nimmst du das Kälbertränken. Zu jedem Punkt gibst du nur Satzanfänge, den Text schreibe ich selbst.",
+                "passt_wenn": [
+                    "Die Antwort gibt einen Satzanfang für den Einstieg des Berichts.",
+                    "Die Antwort enthält einen Satzanfang zum Kälbertränken.",
+                    "Die Antwort ordnet Stallarbeit, Füttern der Tiere, Arbeit mit dem Traktor und Arbeit auf dem Feld den passenden Punkten zu.",
+                    "Die Gliederung zeigt, in welcher Reihenfolge die Erlebnisse im Bericht stehen."
+                ],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "Ein Praxisbericht beschreibt Betrieb und Tätigkeiten sachlich, meist in der Vergangenheit. Häufig werden Tagesabläufe nur aufgezählt, statt zu zeigen, was man dabei gelernt hat und was schwierig war."
+            },
+            "anfrage_sha256": "70be87a059606d7078bb91c78415827d5e4e8d4c0173d3589f1f684906c43a16"
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 14.26,
+            "kosten_eur": 0.002177156666058727,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 2564,
+                "cache_read_input_tokens": 22157,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 2564,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 3690,
+                "output_tokens_details": {
+                    "thinking_tokens": 2746
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 22157,
+                "ausgabe": 3690,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Erstell mir eine Gliederung für meinen Praxisbericht über mein Praktikum am Bauernhof.",
+                "wozu": "Ich brauche den Praxisbericht für die Abgabe und will ihn rechtzeitig fertig haben.",
+                "lage": "Ich habe 6 Wochen auf dem Bauernhof gearbeitet. Der Hof hat 55 Kühe, 40 ha Grünland und 10 ha Mais. Mein Tag im Stall beginnt um 6 Uhr. Ich muss den Bericht 3 Wochen nach Schulbeginn abgeben. Der Bericht muss 4 bis 6 Seiten lang sein und 3 Fotos enthalten. Ich weiß nicht, wie ich den Anfang schreibe. Ich bringe meine Erlebnisse nicht in eine sinnvolle Reihenfolge. Früh aufstehen und Traktor fahren waren schwer für mich. Ich habe gelernt, die Brunst zu erkennen. Mein Lehrer kennt meinen Schreibstil.",
+                "offen": [
+                    "Ich weiß nicht, wie viel Milch die Kühe geben."
+                ],
+                "fehlt": [],
+                "stoff": [
+                    "Stallarbeit",
+                    "Füttern der Tiere",
+                    "Arbeit mit dem Traktor",
+                    "Arbeit auf dem Feld",
+                    "Kälbertränken"
+                ],
+                "form": "Gib mir eine Gliederung mit den 4 Punkten der Vorgabe in dieser Reihenfolge: Betriebsbeschreibung, Tagesablauf, eine Arbeit genau beschreiben, Gelerntes und Schwieriges. Beim Punkt eine Arbeit genau beschreiben nimmst du das Kälbertränken. Zu jedem Punkt gibst du Satzanfänge, den Text schreibe ich selbst.",
+                "passt_wenn": [
+                    "Die Antwort gibt einen Satzanfang für den Einstieg des Berichts.",
+                    "Die Antwort enthält einen Satzanfang zum Kälbertränken.",
+                    "Die Antwort ordnet Stallarbeit, Füttern der Tiere, Arbeit mit dem Traktor und Arbeit auf dem Feld den passenden Punkten zu.",
+                    "Die Gliederung zeigt, in welcher Reihenfolge die Erlebnisse im Bericht stehen."
+                ],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "Ein Praxisbericht beschreibt Betrieb und Tätigkeiten sachlich, meist in der Vergangenheit. Häufig werden Tagesabläufe nur aufgezählt, statt zu zeigen, was man dabei gelernt hat und was schwierig war."
+            },
+            "anfrage_sha256": "56b1c58eea67be594817e0db9b2aa8ae08a6127c27a4a2a7503cee839bcd079b"
+        },
+        {
+            "wer": "Seite",
+            "text": "SCHLUSS: gilt zuordnung2",
+            "schritte": [
+                {
+                    "prompt": "AUFGABE: Erstell mir eine Gliederung für meinen Praxisbericht über mein Praktikum am Bauernhof.\n\nWOZU: Ich brauche den Praxisbericht für die Abgabe und will ihn rechtzeitig fertig haben.\n\nHINTERGRUND: Ich gehe in Österreich in die 10. Schulstufe (2. Klasse land- und forstwirtschaftliche Schule). Ich habe 6 Wochen auf dem Bauernhof gearbeitet. Der Hof hat 55 Kühe, 40 ha Grünland und 10 ha Mais. Mein Tag im Stall beginnt um 6 Uhr. Ich muss den Bericht 3 Wochen nach Schulbeginn abgeben. Der Bericht muss 4 bis 6 Seiten lang sein und 3 Fotos enthalten. Ich weiß nicht, wie ich den Anfang schreibe. Ich bringe meine Erlebnisse nicht in eine sinnvolle Reihenfolge. Früh aufstehen und Traktor fahren waren schwer für mich. Ich habe gelernt, die Brunst zu erkennen. Mein Lehrer kennt meinen Schreibstil. Halte dich an diese Angaben: Stallarbeit, Füttern der Tiere, Arbeit mit dem Traktor, Arbeit auf dem Feld, Kälbertränken. Ein Praxisbericht beschreibt Betrieb und Tätigkeiten sachlich, meist in der Vergangenheit. Häufig werden Tagesabläufe nur aufgezählt, statt zu zeigen, was man dabei gelernt hat und was schwierig war. Ich weiß nicht, wie viel Milch die Kühe geben. Geh auf das, was ich nicht weiß, trotzdem kurz ein und sag dazu, was davon unsicher ist. Die Angabe zum Praxisbericht füge ich unter diesem Prompt ein. Halte dich an jeden Punkt darin, außer AUFGABE oder FORM sagen etwas anderes.\n\nFORM: Gib mir eine Gliederung mit den 4 Punkten der Vorgabe in dieser Reihenfolge: Betriebsbeschreibung, Tagesablauf, eine Arbeit genau beschreiben, Gelerntes und Schwieriges. Beim Punkt eine Arbeit genau beschreiben nimmst du das Kälbertränken. Zu jedem Punkt gibst du nur Satzanfänge, den Text schreibe ich selbst.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Die Antwort gibt einen Satzanfang für den Einstieg des Berichts. Die Antwort enthält einen Satzanfang zum Kälbertränken. Die Antwort ordnet Stallarbeit, Füttern der Tiere, Arbeit mit dem Traktor und Arbeit auf dem Feld den passenden Punkten zu. Die Gliederung zeigt, in welcher Reihenfolge die Erlebnisse im Bericht stehen. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "aufgabe": "Erstell mir eine Gliederung für meinen Praxisbericht über mein Praktikum am Bauernhof.",
+                        "wozu": "Ich brauche den Praxisbericht für die Abgabe und will ihn rechtzeitig fertig haben.",
+                        "lage": "Ich habe 6 Wochen auf dem Bauernhof gearbeitet. Der Hof hat 55 Kühe, 40 ha Grünland und 10 ha Mais. Mein Tag im Stall beginnt um 6 Uhr. Ich muss den Bericht 3 Wochen nach Schulbeginn abgeben. Der Bericht muss 4 bis 6 Seiten lang sein und 3 Fotos enthalten. Ich weiß nicht, wie ich den Anfang schreibe. Ich bringe meine Erlebnisse nicht in eine sinnvolle Reihenfolge. Früh aufstehen und Traktor fahren waren schwer für mich. Ich habe gelernt, die Brunst zu erkennen. Mein Lehrer kennt meinen Schreibstil.",
+                        "form": "Gib mir eine Gliederung mit den 4 Punkten der Vorgabe in dieser Reihenfolge: Betriebsbeschreibung, Tagesablauf, eine Arbeit genau beschreiben, Gelerntes und Schwieriges. Beim Punkt eine Arbeit genau beschreiben nimmst du das Kälbertränken. Zu jedem Punkt gibst du nur Satzanfänge, den Text schreibe ich selbst.",
+                        "offen": [
+                            "Ich weiß nicht, wie viel Milch die Kühe geben."
+                        ],
+                        "fehlt": [],
+                        "stoff": [
+                            "Stallarbeit",
+                            "Füttern der Tiere",
+                            "Arbeit mit dem Traktor",
+                            "Arbeit auf dem Feld",
+                            "Kälbertränken"
+                        ],
+                        "passt_wenn": [
+                            "Die Antwort gibt einen Satzanfang für den Einstieg des Berichts.",
+                            "Die Antwort enthält einen Satzanfang zum Kälbertränken.",
+                            "Die Antwort ordnet Stallarbeit, Füttern der Tiere, Arbeit mit dem Traktor und Arbeit auf dem Feld den passenden Punkten zu.",
+                            "Die Gliederung zeigt, in welcher Reihenfolge die Erlebnisse im Bericht stehen."
+                        ],
+                        "erst_fragen": "",
+                        "fachwissen": "Ein Praxisbericht beschreibt Betrieb und Tätigkeiten sachlich, meist in der Vergangenheit. Häufig werden Tagesabläufe nur aufgezählt, statt zu zeigen, was man dabei gelernt hat und was schwierig war.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [
+                        "„nur“ dazugekommen"
+                    ],
+                    "befunde": [],
+                    "vermerke": [],
+                    "versuch": 1
+                },
+                {
+                    "prompt": "AUFGABE: Erstell mir eine Gliederung für meinen Praxisbericht über mein Praktikum am Bauernhof.\n\nWOZU: Ich brauche den Praxisbericht für die Abgabe und will ihn rechtzeitig fertig haben.\n\nHINTERGRUND: Ich gehe in Österreich in die 10. Schulstufe (2. Klasse land- und forstwirtschaftliche Schule). Ich habe 6 Wochen auf dem Bauernhof gearbeitet. Der Hof hat 55 Kühe, 40 ha Grünland und 10 ha Mais. Mein Tag im Stall beginnt um 6 Uhr. Ich muss den Bericht 3 Wochen nach Schulbeginn abgeben. Der Bericht muss 4 bis 6 Seiten lang sein und 3 Fotos enthalten. Ich weiß nicht, wie ich den Anfang schreibe. Ich bringe meine Erlebnisse nicht in eine sinnvolle Reihenfolge. Früh aufstehen und Traktor fahren waren schwer für mich. Ich habe gelernt, die Brunst zu erkennen. Mein Lehrer kennt meinen Schreibstil. Halte dich an diese Angaben: Stallarbeit, Füttern der Tiere, Arbeit mit dem Traktor, Arbeit auf dem Feld, Kälbertränken. Ein Praxisbericht beschreibt Betrieb und Tätigkeiten sachlich, meist in der Vergangenheit. Häufig werden Tagesabläufe nur aufgezählt, statt zu zeigen, was man dabei gelernt hat und was schwierig war. Ich weiß nicht, wie viel Milch die Kühe geben. Geh auf das, was ich nicht weiß, trotzdem kurz ein und sag dazu, was davon unsicher ist. Die Angabe zum Praxisbericht füge ich unter diesem Prompt ein. Halte dich an jeden Punkt darin, außer AUFGABE oder FORM sagen etwas anderes.\n\nFORM: Gib mir eine Gliederung mit den 4 Punkten der Vorgabe in dieser Reihenfolge: Betriebsbeschreibung, Tagesablauf, eine Arbeit genau beschreiben, Gelerntes und Schwieriges. Beim Punkt eine Arbeit genau beschreiben nimmst du das Kälbertränken. Zu jedem Punkt gibst du Satzanfänge, den Text schreibe ich selbst.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Die Antwort gibt einen Satzanfang für den Einstieg des Berichts. Die Antwort enthält einen Satzanfang zum Kälbertränken. Die Antwort ordnet Stallarbeit, Füttern der Tiere, Arbeit mit dem Traktor und Arbeit auf dem Feld den passenden Punkten zu. Die Gliederung zeigt, in welcher Reihenfolge die Erlebnisse im Bericht stehen. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "aufgabe": "Erstell mir eine Gliederung für meinen Praxisbericht über mein Praktikum am Bauernhof.",
+                        "wozu": "Ich brauche den Praxisbericht für die Abgabe und will ihn rechtzeitig fertig haben.",
+                        "lage": "Ich habe 6 Wochen auf dem Bauernhof gearbeitet. Der Hof hat 55 Kühe, 40 ha Grünland und 10 ha Mais. Mein Tag im Stall beginnt um 6 Uhr. Ich muss den Bericht 3 Wochen nach Schulbeginn abgeben. Der Bericht muss 4 bis 6 Seiten lang sein und 3 Fotos enthalten. Ich weiß nicht, wie ich den Anfang schreibe. Ich bringe meine Erlebnisse nicht in eine sinnvolle Reihenfolge. Früh aufstehen und Traktor fahren waren schwer für mich. Ich habe gelernt, die Brunst zu erkennen. Mein Lehrer kennt meinen Schreibstil.",
+                        "form": "Gib mir eine Gliederung mit den 4 Punkten der Vorgabe in dieser Reihenfolge: Betriebsbeschreibung, Tagesablauf, eine Arbeit genau beschreiben, Gelerntes und Schwieriges. Beim Punkt eine Arbeit genau beschreiben nimmst du das Kälbertränken. Zu jedem Punkt gibst du Satzanfänge, den Text schreibe ich selbst.",
+                        "offen": [
+                            "Ich weiß nicht, wie viel Milch die Kühe geben."
+                        ],
+                        "fehlt": [],
+                        "stoff": [
+                            "Stallarbeit",
+                            "Füttern der Tiere",
+                            "Arbeit mit dem Traktor",
+                            "Arbeit auf dem Feld",
+                            "Kälbertränken"
+                        ],
+                        "passt_wenn": [
+                            "Die Antwort gibt einen Satzanfang für den Einstieg des Berichts.",
+                            "Die Antwort enthält einen Satzanfang zum Kälbertränken.",
+                            "Die Antwort ordnet Stallarbeit, Füttern der Tiere, Arbeit mit dem Traktor und Arbeit auf dem Feld den passenden Punkten zu.",
+                            "Die Gliederung zeigt, in welcher Reihenfolge die Erlebnisse im Bericht stehen."
+                        ],
+                        "erst_fragen": "",
+                        "fachwissen": "Ein Praxisbericht beschreibt Betrieb und Tätigkeiten sachlich, meist in der Vergangenheit. Häufig werden Tagesabläufe nur aufgezählt, statt zu zeigen, was man dabei gelernt hat und was schwierig war.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [],
+                    "befunde": [],
+                    "vermerke": [],
+                    "versuch": 2
+                }
+            ]
+        },
+        {
+            "wer": "Seite",
+            "text": "FERTIGER PROMPT:\nAUFGABE: Erstell mir eine Gliederung für meinen Praxisbericht über mein Praktikum am Bauernhof.\n\nWOZU: Ich brauche den Praxisbericht für die Abgabe und will ihn rechtzeitig fertig haben.\n\nHINTERGRUND: Ich gehe in Österreich in die 10. Schulstufe (2. Klasse land- und forstwirtschaftliche Schule). Ich habe 6 Wochen auf dem Bauernhof gearbeitet. Der Hof hat 55 Kühe, 40 ha Grünland und 10 ha Mais. Mein Tag im Stall beginnt um 6 Uhr. Ich muss den Bericht 3 Wochen nach Schulbeginn abgeben. Der Bericht muss 4 bis 6 Seiten lang sein und 3 Fotos enthalten. Ich weiß nicht, wie ich den Anfang schreibe. Ich bringe meine Erlebnisse nicht in eine sinnvolle Reihenfolge. Früh aufstehen und Traktor fahren waren schwer für mich. Ich habe gelernt, die Brunst zu erkennen. Mein Lehrer kennt meinen Schreibstil. Halte dich an diese Angaben: Stallarbeit, Füttern der Tiere, Arbeit mit dem Traktor, Arbeit auf dem Feld, Kälbertränken. Ein Praxisbericht beschreibt Betrieb und Tätigkeiten sachlich, meist in der Vergangenheit. Häufig werden Tagesabläufe nur aufgezählt, statt zu zeigen, was man dabei gelernt hat und was schwierig war. Ich weiß nicht, wie viel Milch die Kühe geben. Geh auf das, was ich nicht weiß, trotzdem kurz ein und sag dazu, was davon unsicher ist. Die Angabe zum Praxisbericht füge ich unter diesem Prompt ein. Halte dich an jeden Punkt darin, außer AUFGABE oder FORM sagen etwas anderes.\n\nFORM: Gib mir eine Gliederung mit den 4 Punkten der Vorgabe in dieser Reihenfolge: Betriebsbeschreibung, Tagesablauf, eine Arbeit genau beschreiben, Gelerntes und Schwieriges. Beim Punkt eine Arbeit genau beschreiben nimmst du das Kälbertränken. Zu jedem Punkt gibst du Satzanfänge, den Text schreibe ich selbst.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Die Antwort gibt einen Satzanfang für den Einstieg des Berichts. Die Antwort enthält einen Satzanfang zum Kälbertränken. Die Antwort ordnet Stallarbeit, Füttern der Tiere, Arbeit mit dem Traktor und Arbeit auf dem Feld den passenden Punkten zu. Die Gliederung zeigt, in welcher Reihenfolge die Erlebnisse im Bericht stehen. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        }
+    ],
+    "konzepttreu": true,
+    "messabbruch": false,
+    "trocken": false,
+    "anleitungen": {
+        "lehrplan\/lehrplan_ahs.json": "d96a8a01d40871869ca6757a6d616583cdf1c0074f089ffeb4aec9ae93dba2b1",
+        "lehrplan\/lehrplan_bafep.json": "b799ad409b93ce550dbd67dfbd453b50662c6d4ff9d35065e716676b5e088b2e",
+        "lehrplan\/lehrplan_berufsschule.json": "e35abf8a1a13fc3089061d517519d9edb824b19f4c865d9f62e55b0a8af3acf4",
+        "lehrplan\/lehrplan_fachschule.json": "d9c8e7e547631c5d66ee292478daa4b304fbe8aecf3ddcb3bd6309f5bab31968",
+        "lehrplan\/lehrplan_hak.json": "0b8aff5fd5b5f906e546f20af4dce14ca314625726e3e454a36f358a433911ec",
+        "lehrplan\/lehrplan_hlw.json": "31dd7134b1a5e4c3f9b341426fc97dca776d65b97db0e0cc4fc11ccdcfa02c47",
+        "lehrplan\/lehrplan_htl.json": "98a66c2ee406da6d7e1cbe314c38bcad34b2aac077c4661eebc80cf48ffa9fec",
+        "lehrplan\/lehrplan_land_und_forstwirtschaft.json": "354b607030ef715bbfd3f17d0ccb2736e54a53d2cea736ea594a49e35c3c5e0c",
+        "lehrplan\/lehrplan_mittelschule.json": "d5e7e1d646e863f0f441394bdf0ddbeab62641f71ddfd5355b5fc79bfd114330",
+        "lehrplan\/lehrplan_poly.json": "572879da22995a4c13947e2b8493b51306fd15fd6d879f0ee8c4da76d2641de9",
+        "lehrplan\/lehrplan_volksschule.json": "8de0a7364e8e659f1129ad621bb1b9278e32277a78e11431611c761224e36cd1",
+        "prompts\/deuten.txt": "00f5bd5d5ec8fea4d90e93146ad6ed22b761cb4557c3cf2319c4ab4359211e2f",
+        "prompts\/system-prompt.txt": "05e9ba44d513b43ea6c447be000f718aaa37aeb2d68d14f4229ad9c9e91cbc07",
+        "prompts\/zuordnen.txt": "07dcdbe73565877214836c0f183b207166151b05fedb64cf475e1d8a2f0aad8b"
+    },
+    "messabbruch_grund": "",
+    "art": "standard",
+    "schluss": {
+        "fassung": "zuordnung2",
+        "zweiter_versuch": true,
+        "befunde": []
+    },
+    "ohne_server_befund": true,
+    "bau": {
+        "idee": "ich muss einen praxisbericht über mein praktikum am bauernhof schreiben wie fang ich an",
+        "aufgabe": "Erstell mir eine Gliederung mit Satzanfängen für meinen Praxisbericht über mein Praktikum am Bauernhof.",
+        "wozu": "Ich gebe meinen Praxisbericht 3 Wochen nach Schulbeginn ab und will ihn rechtzeitig fertig haben.",
+        "form": "nach den 4 punkten der vorgabe (betriebsbeschreibung, tagesablauf, eine arbeit genau beschreiben, gelernt\/schwer).",
+        "klasse": "2. Klasse land- und forstwirtschaftliche Schule",
+        "hintergrund_satz": "Der Praxisbericht ist für die land- und forstwirtschaftliche Schule.",
+        "inhalte": [
+            "Stallarbeit",
+            "Füttern der Tiere",
+            "Arbeit mit dem Traktor",
+            "Arbeit auf dem Feld"
+        ],
+        "haengt": [
+            "Ich weiß nicht, wie ich den Anfang schreibe",
+            "Ich bringe meine Erlebnisse nicht in eine sinnvolle Reihenfolge"
+        ],
+        "eigener_text": "",
+        "angabe": "die Angabe zum Praxisbericht",
+        "kind": "",
+        "passt_wenn": [],
+        "beispiel": "angabe",
+        "ergaenzung": "kälbertränken genau beschreiben, brunst erkennen gelernt, früh aufstehen und traktor fahren war schwer, weiß nicht wie viel milch die kühe geben, lehrer kennt meinen stil ich schreib selbst",
+        "stichwort_frage": "",
+        "stichwort": "",
+        "eckdaten": [],
+        "eckdaten_eigen": "6 wochen, 55 kühe, 40 ha grünland, 10 ha mais, 6 uhr stall, 4-6 seiten, 3 fotos, abgabe 3 wochen nach schulbeginn",
+        "eckdaten_fragen": [],
+        "offen": [],
+        "inhalte_frage": ""
+    },
+    "zuordnung_anfragen": 2,
+    "zuordnung_kosten_eur": 0.005534629764727339,
+    "teil": "A",
+    "schwierigkeit": "mittel",
+    "fach": "Landwirtschaftliche Praxis",
+    "aufgabenart": "Text schreiben",
+    "material_art": "Angabe (M27)",
+    "ergebnis": "Gliederung mit Formulierungshilfen",
+    "tippt": "person",
+    "muss": [
+        {
+            "punkt": "Gliederung nach den vier Punkten der Vorgabe",
+            "baustein": "A"
+        },
+        {
+            "punkt": "Fakten des Betriebs aus dem Steckbrief, nichts dazu erfunden",
+            "baustein": "H"
+        },
+        {
+            "punkt": "Hilfe zum Anfangen (Stichworte, Satzanfänge je Abschnitt), kein fertiger Bericht",
+            "baustein": "F"
+        },
+        {
+            "punkt": "4–6 Seiten, 3 beschriftete Fotos",
+            "baustein": "H"
+        }
+    ],
+    "steckbrief": "2. Klasse Fachschule für Land- und Forstwirtschaft. Du bist 16. Du warst im Sommer 6 Wochen auf Pflichtpraxis auf einem erfundenen Milchviehbetrieb: 55 Fleckviehkühe, Melkroboter, 40 ha Grünland, 10 ha Mais, eigene Kälberaufzucht; Betriebsführer, seine Frau, ein Sohn. Tag: 6 Uhr Stall, Kälber tränken, Futter nachschieben, Liegeboxen einstreuen, nachmittags Feldarbeit. Genau beschreiben willst du das Kälbertränken. Gelernt: Brunst erkennen. Schwer: früh aufstehen, Traktor mit Ladewagen fahren. Fotos hast du. Du schreibst nicht gern; der Lehrer kennt deinen Stil, den Text schreibst du selbst. Weißt du nicht: wie viel Milch die Kühe geben.\n\nMATERIAL:\nPraxisbericht Pflichtpraxis. Umfang 4 bis 6 Seiten (Schrift 12, Zeilenabstand 1,5) plus Deckblatt. Inhalt: 1. Betriebsbeschreibung (Lage, Größe, Betriebszweige, Familie\/Mitarbeiter, Maschinen). 2. Mein Tagesablauf (ein typischer Tag). 3. Eine Arbeit genau beschreiben (Arbeitsschritte, Geräte, worauf man achten muss). 4. Was habe ich gelernt, was war schwierig? Mindestens 3 eigene Fotos mit Beschriftung. Abgabe: 3 Wochen nach Schulbeginn.",
+    "erste_eingabe": "ich muss einen praxisbericht über mein praktikum am bauernhof schreiben wie fang ich an",
+    "wiedergabe": null,
+    "ki_wiedergabe": null
+}

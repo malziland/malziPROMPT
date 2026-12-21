@@ -1,0 +1,8 @@
+/* Lange deutsche Wörter: Trennung nach der Rechtschreibung aus dem Wörterbuch des Browsers (lang="de-AT"),
+   mit Trennstrich, nur bei Wörtern ab 8 Zeichen und mit mindestens 4 Zeichen vor und nach dem Strich. Kann ein Browser nicht trennen,
+   bricht overflow-wrap das Wort nur dann um, wenn es sonst über den Rand ragt. Der Strich steht nur in der Anzeige, nie im kopierten Text. */
+.sticker.anhaengen{display:block;transform:none;max-width:none;margin:14px 0 0}
+.opt>span:last-child,.ki>span,.pk,.sticker,.du{overflow-wrap:anywhere;min-width:0;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:8 4 4}
+h1,h2{overflow-wrap:break-word;min-width:0;-webkit-hyphens:manual;hyphens:manual;text-wrap:balance}
+h2 em{-webkit-box-decoration-break:clone;box-decoration-break:clone}
+h2:focus{outline:none}

@@ -1,0 +1,198 @@
+20009665 Anlage: Bildungsanstalt für Elementarpädagogik 10 {} ohne Themen
+20009665 Anlage: Bildungsanstalt für Elementarpädagogik 11 {} ohne Themen
+20009665 Anlage: Bildungsanstalt für Elementarpädagogik 12 {} ohne Themen
+20009665 Anlage: Bildungsanstalt für Elementarpädagogik 13 {} ohne Themen
+20009936 Anlage: Polytechnische Schule 9 {} ohne Themen
+20009936 Anlage Erweiterungsbereich: keine Einträge
+20009503 Anlage 1: AHS 10 {} ohne Themen
+20009503 Anlage 1: AHS 11 {} ohne Themen
+20009503 Anlage 1: AHS 12 {} ohne Themen
+20009503 Anlage 1: AHS 10 {} ohne Themen
+20009503 Anlage 1: AHS 11 {} ohne Themen
+20009503 Anlage 1: AHS 12 {} ohne Themen
+20009503 Anlage 1: AHS 13 {} ohne Themen
+20009503 Anlage 1, Wahlpflichtgegenstand katholische Religion: kein eigener Lehrstoff („Grundlage ist der Lehrplan des Pflichtgegenstandes Religion im betreffenden Semester“) – nicht erfasst.
+20009503 Anlage 2 (einjährige Übergangsstufe AHS): kein eigener Lehrstoff („Es gelten die Ziele, die Grundanliegen sowie die Kompetenzen, die im Lehrplan der Unterstufe … enthalten sind“) – nicht erfasst.
+20009533 Anlage 1: AHS 9 {} ohne Themen
+20009533 Anlage 1: AHS 10 {} ohne Themen
+20009533 Anlage 1: AHS 11 {} ohne Themen
+20009533 Anlage 1: AHS 12 {} ohne Themen
+20009533 Anlage 1: AHS 13 {} ohne Themen
+20009533 Anlage 2: Berufsbildende mittlere und höhere Schule 9 {} ohne Themen
+20009533 Anlage 2: Berufsbildende mittlere und höhere Schule 10 {} ohne Themen
+20009533 Anlage 2: Berufsbildende mittlere und höhere Schule 11 {} ohne Themen
+20009533 Anlage 2: Berufsbildende mittlere und höhere Schule 12 {} ohne Themen
+20009533 Anlage 2: Berufsbildende mittlere und höhere Schule 13 {} ohne Themen
+20010867 Anlage 3: AHS 9 {} ohne Themen
+20010867 Anlage 3: AHS 10 {} ohne Themen
+20010867 Anlage 3: AHS 11 {} ohne Themen
+20010867 Anlage 3: AHS 12 {} ohne Themen
+20010867 Anlage 3: AHS 13 {} ohne Themen
+20010867 Anlage 3: AHS 13 {'semester': 1} ohne Themen
+20010867 Anlage 3: AHS 13 {'semester': 2} ohne Themen
+20010867 Anlage 4: Berufsbildende mittlere und höhere Schule 9 {} ohne Themen
+20010867 Anlage 4: Berufsbildende mittlere und höhere Schule 10 {} ohne Themen
+20010867 Anlage 4: Berufsbildende mittlere und höhere Schule 11 {} ohne Themen
+20010867 Anlage 4: Berufsbildende mittlere und höhere Schule 12 {} ohne Themen
+20010867 Anlage 4: Berufsbildende mittlere und höhere Schule 13 {} ohne Themen
+20010867 Anlage 5: Berufsbildende mittlere und höhere Schule 9 {} ohne Themen
+20010867 Anlage 5: Berufsbildende mittlere und höhere Schule 10 {} ohne Themen
+20010867 Anlage 5: Berufsbildende mittlere und höhere Schule 11 {} ohne Themen
+20010867 Anlage 5: Berufsbildende mittlere und höhere Schule 12 {} ohne Themen
+20010867 Anlage 5: Berufsbildende mittlere und höhere Schule 13 {} ohne Themen
+20009660 Anlage: AHS 9 {} ohne Themen
+20009660 Anlage: AHS 10 {} ohne Themen
+20009660 Anlage: AHS 11 {} ohne Themen
+20009660 Anlage: AHS 12 {} ohne Themen
+20009660 Anlage: AHS 13 {} ohne Themen
+20009660 Anlage: AHS 13 {'semester': 1} ohne Themen
+20009660 Anlage: AHS 13 {'semester': 2} ohne Themen
+20006276 Anlage 1: Berufsbildende mittlere und höhere Schule 9 {} ohne Themen
+20006276 Anlage 1: Berufsbildende mittlere und höhere Schule 10 {} ohne Themen
+20006276 Anlage 1: Berufsbildende mittlere und höhere Schule 11 {} ohne Themen
+20006276 Anlage 1: Berufsbildende mittlere und höhere Schule 12 {} ohne Themen
+20006276 Anlage 1: Berufsbildende mittlere und höhere Schule 13 {} ohne Themen
+20006276 Anlage 2: Berufsbildende mittlere und höhere Schule 9 {} ohne Themen
+20006276 Anlage 2: Berufsbildende mittlere und höhere Schule 10 {} ohne Themen
+20006276 Anlage 2: Berufsbildende mittlere und höhere Schule 11 {} ohne Themen
+20006276 Anlage 2: Berufsbildende mittlere und höhere Schule 12 {} ohne Themen
+20006276 Anlage 2: Berufsbildende mittlere und höhere Schule 13 {} ohne Themen
+20003080 Anlage 6: Berufsbildende höhere Schule 10 {} ohne Themen
+20003080 Anlage 6: Berufsbildende höhere Schule 11 {} ohne Themen
+20003080 Anlage 6: Berufsbildende höhere Schule 12 {} ohne Themen
+20003080 Anlage 6: Berufsbildende höhere Schule 13 {} ohne Themen
+NICHT ERFASST 20003080 Anlage 7: Sonderformen der BHS: kein eigener Lehrstoff („Es gelten die in Anlage 6 Z 3 und 4 angeführten Kompetenzen, Themenbereiche und an den Kompetenzen orientierten Einzelthemen.“); Lehrstoff steht bei Anlage 6.
+20003080 Anlage 11: Fachschule 10 {} ohne Themen
+20003080 Anlage 11: Fachschule 11 {} ohne Themen
+20003080 Anlage 12: Fachschule 10 {} ohne Themen
+20003080 Anlage 12: Fachschule 11 {} ohne Themen
+20003080 Anlage 12: Fachschule 12 {} ohne Themen
+20003080 Anlage 15: Themen ohne Stufe verworfen (Stand {}): ['ORIENTIERTE EINZELTHEMEN']
+20003080 Anlage 15: Bildungsanstalt für Elementarpädagogik None {'sonderform': 'Aufbaulehrgang'} ohne Themen
+20003080 Anlage 15: Bildungsanstalt für Elementarpädagogik None {'sonderform': 'Aufbaulehrgang'} ohne Themen
+20003080 Anlage 15: Bildungsanstalt für Elementarpädagogik None {'sonderform': 'Aufbaulehrgang'} ohne Themen
+20003080 Anlage 17: Themen ohne Stufe verworfen (Stand {}): ['(Lehrstoff) I. Klasse']
+20003080 Anlage 17: Fachschule 9 {'semester': 1} ohne Themen
+20003080 Anlage 18: Höhere Lehranstalt (humanberuflich) 9 {} ohne Themen
+20003080 Anlage 18: Höhere Lehranstalt (humanberuflich) 9 {'semester': 1} ohne Themen
+20003080 Anlage 18: Höhere Lehranstalt (humanberuflich) 10 {} ohne Themen
+20003080 Anlage 18: Höhere Lehranstalt (humanberuflich) 11 {} ohne Themen
+20003080 Anlage 18: Höhere Lehranstalt (humanberuflich) 12 {} ohne Themen
+20003080 Anlage 18: Höhere Lehranstalt (humanberuflich) 13 {} ohne Themen
+20005883 Anlage 3: Schulen der Sekundarstufe II 9 {} ohne Themen
+20005883 Anlage 3: Schulen der Sekundarstufe II 10 {} ohne Themen
+20005883 Anlage 3: Schulen der Sekundarstufe II 11 {} ohne Themen
+20005883 Anlage 3: Schulen der Sekundarstufe II 12 {} ohne Themen
+20005883 Anlage 3: Schulen der Sekundarstufe II 13 {} ohne Themen
+20005883 Anlage 3: Schulen der Sekundarstufe II 13 {'semester': 1} ohne Themen
+20005883 Anlage 3: Schulen der Sekundarstufe II 13 {'semester': 2} ohne Themen
+20005887 Anlage: Volksschule 0 {} ohne Themen
+20003341 Anlage 2: Mittelschule None {'schulstufen': [5, 6, 7, 8]} ohne Themen
+20003341 Anlage 2: Schulen der Sekundarstufe II None {'schulstufen': [9, 10, 11, 12, 13]} ohne Themen
+20003341 Anlage 3: Mittelschule None {'schulstufen': [5, 6, 7, 8]} ohne Themen
+20003341 Anlage 3: Schulen der Sekundarstufe II None {'schulstufen': [9, 10, 11, 12, 13]} ohne Themen
+20008912 Anlage 3: Themen ohne Stufe verworfen (Stand {}): ['Allgemeine Bestimmungen und Kennzeichnung der wesentlichen Bereiche', 'Zusätzliche Bestimmungen für berufsbildende Schulen (Berufsschulen, berufsbildende mittlere und höhere Schulen, Kollegs, Schulen für Berufstätige und Sonderformen)', 'Zusätzliche Bestimmungen für Bildungsanstalten für Elementarpädagogik sowie für Bildungsanstalten für Sozialpädagogik sowie deren Sonderformen']
+NICHT ERFASST 20007378 Anlage 1: Allgemeine Bestimmungen der Lehrpläne für den islamischen Religionsunterricht (Bildungsziel, didaktische Grundsätze), kein Lehrstoff einer Stufe.
+20007378 Anlage 2: Themen ohne Stufe verworfen (Stand {}): ['der einzelnen Schulstufen']
+NICHT ERFASST 20007378 Anlage 8: Anhang mit Koran- und Hadith-Zitaten zu den Lehrplänen (Rezitationsprogramm), kein eigener Lehrstoff einer Stufe.
+20009528 Anlage: Mittelschule 8 {} ohne Themen
+20009528 Anlage: Schulen der Sekundarstufe II None {'semester_spanne': [3, 4, 5, 6, 7, 8], 'schulstufen': [10, 11, 12]} ohne Themen
+20009528 Anlage: Schulen der Sekundarstufe II 12 {} ohne Themen
+20009528 Anlage: Schulen der Sekundarstufe II 13 {} ohne Themen
+20008767 Anlage 3: AHS 10 {} ohne Themen
+20008767 Anlage 3: AHS 11 {} ohne Themen
+20008767 Anlage 3: AHS 12 {} ohne Themen
+20008767 Anlage 4: Fachschule 10 {} ohne Themen
+20008767 Anlage 4: Fachschule 11 {} ohne Themen
+20008767 Anlage 5: Berufsbildende höhere Schule 10 {} ohne Themen
+20008767 Anlage 5: Berufsbildende höhere Schule 11 {} ohne Themen
+20008767 Anlage 5: Berufsbildende höhere Schule 12 {} ohne Themen
+NICHT ERFASST 10009874: Lehrplan für den evangelischen Religionsunterricht an Hauptschulen und der AHS-Unterstufe (BGBl. Nr. 492/1993). Im RIS ohne Außerkrafttretensdatum; für denselben Geltungsbereich gibt es die Bekanntmachung BGBl. II Nr. 201/2002 (Gesetzesnummer 20001986) und seit 2020 BGBl. II Nr. 395/2019 Anlage 2 (20010867), auf die der AHS-Lehrplan verweist; eine ausdrückliche Aufhebung von 492/1993 habe ich nicht gefunden. Hauptschulen bestehen nicht mehr. Entscheidung offen.
+VERWEIS 10009275 (Volksschule und Sonderschulen): Abschnitt „Lehrpläne für den Religionsunterricht“ verweist nur auf eigene Bekanntmachungen oder ordnet sinngemäße Anwendung an – kein eigener Lehrstoff, nicht gesondert erfasst.
+VERWEIS 20007850 (Mittelschule): Abschnitt „Lehrpläne für den Religionsunterricht“ verweist nur auf eigene Bekanntmachungen oder ordnet sinngemäße Anwendung an – kein eigener Lehrstoff, nicht gesondert erfasst.
+VERWEIS 10010046 (Polytechnische Schule): Abschnitt „Lehrpläne für den Religionsunterricht“ verweist nur auf eigene Bekanntmachungen oder ordnet sinngemäße Anwendung an – kein eigener Lehrstoff, nicht gesondert erfasst.
+VERWEIS 10009286 (Minderheiten-Volksschulen): Abschnitt „Lehrpläne für den Religionsunterricht“ verweist nur auf eigene Bekanntmachungen oder ordnet sinngemäße Anwendung an – kein eigener Lehrstoff, nicht gesondert erfasst.
+VERWEIS 20005911 (Meister-, Werkmeister- und Bauhandwerkerschulen): Abschnitt „Lehrpläne für den Religionsunterricht“ verweist nur auf eigene Bekanntmachungen oder ordnet sinngemäße Anwendung an – kein eigener Lehrstoff, nicht gesondert erfasst.
+VERWEIS 10008594 (technische, gewerbliche und kunstgewerbliche Fachschulen): Abschnitt „Lehrpläne für den Religionsunterricht“ verweist nur auf eigene Bekanntmachungen oder ordnet sinngemäße Anwendung an – kein eigener Lehrstoff, nicht gesondert erfasst.
+VERWEIS 20009288 (HTL 2015): Abschnitt „Lehrpläne für den Religionsunterricht“ verweist nur auf eigene Bekanntmachungen oder ordnet sinngemäße Anwendung an – kein eigener Lehrstoff, nicht gesondert erfasst.
+VERWEIS 10008618 (HTL (alt)): Abschnitt „Lehrpläne für den Religionsunterricht“ verweist nur auf eigene Bekanntmachungen oder ordnet sinngemäße Anwendung an – kein eigener Lehrstoff, nicht gesondert erfasst.
+VERWEIS 10008880 (BASOP-Lehrgang): Abschnitt „Lehrpläne für den Religionsunterricht“ verweist nur auf eigene Bekanntmachungen oder ordnet sinngemäße Anwendung an – kein eigener Lehrstoff, nicht gesondert erfasst.
+VERWEIS 20011657 (Lehrgang für Früherziehung): Abschnitt „Lehrpläne für den Religionsunterricht“ verweist nur auf eigene Bekanntmachungen oder ordnet sinngemäße Anwendung an – kein eigener Lehrstoff, nicht gesondert erfasst.
+VERWEIS 20009975 (Kollegs BAfEP/BASOP): Abschnitt „Lehrpläne für den Religionsunterricht“ verweist nur auf eigene Bekanntmachungen oder ordnet sinngemäße Anwendung an – kein eigener Lehrstoff, nicht gesondert erfasst.
+VERWEIS 20012333 (Lehrgang BAfEP für BASOP-Absolventen): Abschnitt „Lehrpläne für den Religionsunterricht“ verweist nur auf eigene Bekanntmachungen oder ordnet sinngemäße Anwendung an – kein eigener Lehrstoff, nicht gesondert erfasst.
+VERWEIS 20009968 (Forstfachschule): Abschnitt „Lehrpläne für den Religionsunterricht“ verweist nur auf eigene Bekanntmachungen oder ordnet sinngemäße Anwendung an – kein eigener Lehrstoff, nicht gesondert erfasst.
+
+Übersicht (Gesetzesnummer, Anlage, Teil, Einträge, Themen):
+  20001606 | Anlage |  | 1 | 84
+  20009655 | Anlage |  | 1 | 16
+  10009666 | Anlage |  | 13 | 113
+  20011124 | Anlage |  | 2 | 32
+  20009666 | Anlage |  | 4 | 39
+  20009669 | Anlage |  | 4 | 37
+  20009665 | Anlage |  | 9 | 205
+  20009664 | Anlage |  | 9 | 209
+  20009936 | Anlage | Kernbereich | 1 | 36
+  20009936 | Anlage | Erweiterungsbereich | 0 | 0
+  20009503 | Anlage 1 | Pflichtgegenstand | 7 | 41
+  20009503 | Anlage 1 | Lehrplanzusatz Musik | 9 | 44
+  20009533 | Anlage 1 |  | 9 | 121
+  20009533 | Anlage 2 |  | 9 | 146
+  20010867 | Anlage 1 |  | 4 | 188
+  20010867 | Anlage 2 |  | 4 | 84
+  20010867 | Anlage 3 |  | 7 | 28
+  20010867 | Anlage 4 |  | 9 | 35
+  20010867 | Anlage 5 |  | 9 | 34
+  20001986 | Anlage |  | 4 | 84
+  20001732 | Anlage |  | 4 | 84
+  20009660 | Anlage |  | 7 | 28
+  20006276 | Anlage 1 |  | 9 | 35
+  20006276 | Anlage 2 |  | 9 | 34
+  20003080 | Anlage 1 |  | 1 | 12
+  20003080 | Anlage 2 |  | 4 | 24
+  20003080 | Anlage 3 |  | 4 | 28
+  20003080 | Anlage 4 |  | 8 | 98
+  20003080 | Anlage 5 |  | 1 | 12
+  20003080 | Anlage 6 |  | 9 | 229
+  20003080 Anlage 7 | - | nicht erfasst | 0 | 0
+  20003080 | Anlage 8 |  | 4 | 40
+  20003080 | Anlage 9 |  | 1 | 27
+  20003080 | Anlage 10 |  | 2 | 53
+  20003080 | Anlage 11 |  | 5 | 78
+  20003080 | Anlage 12 |  | 7 | 96
+  20003080 | Anlage 13 |  | 3 | 38
+  20003080 | Anlage 14 |  | 2 | 19
+  20003080 | Anlage 15 |  | 6 | 118
+  20003080 | Anlage 16 |  | 1 | 17
+  20003080 | Anlage 17 |  | 5 | 96
+  20003080 | Anlage 18 |  | 9 | 154
+  20005883 | Anlage 1 |  | 4 | 125
+  20005883 | Anlage 2 |  | 12 | 110
+  20005883 | Anlage 3 |  | 8 | 16
+  20006870 | Anlage |  | 5 | 117
+  20005887 | Anlage |  | 4 | 114
+  20003341 | Anlage 1 |  | 13 | 173
+  20003341 | Anlage 2 |  | 11 | 88
+  20003341 | Anlage 3 |  | 11 | 85
+  20003341 | Anlage 4 |  | 2 | 23
+  20008912 | Anlage 1 |  | 4 | 502
+  20008912 | Anlage 2 |  | 5 | 187
+  20008912 | Anlage 3 |  | 9 | 155
+  20007378 Anlage 1 | - | nicht erfasst | 0 | 0
+  20007378 | Anlage 2 |  | 4 | 132
+  20007378 | Anlage 3 |  | 4 | 208
+  20007378 | Anlage 4 |  | 1 | 67
+  20007378 | Anlage 5 |  | 4 | 50
+  20007378 | Anlage 6 |  | 5 | 193
+  20007378 | Anlage 7 |  | 8 | 537
+  20007378 Anlage 8 | - | nicht erfasst | 0 | 0
+  20009528 | Anlage |  | 16 | 396
+  20008767 | Anlage 1 |  | 5 | 64
+  20008767 | Anlage 2 |  | 4 | 41
+  20008767 | Anlage 3 |  | 7 | 32
+  20008767 | Anlage 4 |  | 5 | 16
+  20008767 | Anlage 5 |  | 10 | 38
+  20009935 | Anlage |  | 1 | 344
+  10009874 | - | nicht erfasst | 0 | 0
+  10008568 | Anlage A |  | 8 | 34
+  10009845 | Anlage A.1 |  | 1 | 16
+  10009845 | Anlage A.1 |  | 4 | 27

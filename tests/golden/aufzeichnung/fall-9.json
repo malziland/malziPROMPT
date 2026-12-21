@@ -1,0 +1,923 @@
+{
+    "fall": 9,
+    "titel": "Mathematik: Lernplan mit Übungsaufgaben",
+    "fertiger_prompt": true,
+    "geschliffen": true,
+    "ki_anfragen": 7,
+    "warten_s": 49.3,
+    "ki_zeit_s": 60.5,
+    "ki_kosten_eur": 0.011236280320992158,
+    "deutungen": 0,
+    "deutung_kosten_eur": 0,
+    "jugend_sim_kosten_eur": 0.013730660222505929,
+    "befunde": [
+        "Server-Befund: EINGABEN: aus „mathe schularbeit phytagoras in 5 tagen wie lern ich das am besten“ ist nicht im Prompt: besten"
+    ],
+    "protokoll": [
+        {
+            "wer": "Seite",
+            "schritt": "klasse",
+            "bildschirm": "Frage: In welche Klasse gehst du?\nWarum? Dann passt die KI Wörter und Satzlänge an.\nSchule (antippen): Volksschule, Mittelschule, Poly, Berufsschule, Fachschule, AHS, HLW, HAK, HTL, BAfEP, Land- und Forstwirtschaft\nKlasse (nach der Schule antippen): Volksschule 1. bis 4.; Mittelschule 1. bis 4.; Poly ohne Klasse; Berufsschule 1. bis 4.; Fachschule 1. bis 4.; AHS 1. bis 8.; HLW 1. bis 5.; HAK 1. bis 5.; HTL 1. bis 5.; BAfEP 1. bis 5.; Land- und Forstwirtschaft 1. bis 5.\n(nur antippen: Schule, Klasse wie „AHS, 6.“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "Mittelschule, 4.",
+            "herkunft": "simuliert"
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "mathe schularbeit phytagoras in 5 tagen wie lern ich das am besten"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 11,
+            "kosten_eur": 0.0016918885646543863,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 125,
+                "cache_read_input_tokens": 42230,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 125,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 2834,
+                "output_tokens_details": {
+                    "thinking_tokens": 1839
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42230,
+                "ausgabe": 2834,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "aufgabe": {
+                    "frage": "Was soll die KI für deine Mathe-Schularbeit machen?",
+                    "betont": "Schularbeit",
+                    "warum": "Dann weiß die KI, welches Ergebnis du brauchst.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Übungsaufgaben zum Satz des Pythagoras",
+                            "satz": "Erstell mir Übungsaufgaben zum Satz des Pythagoras.",
+                            "luecke": null,
+                            "eckdaten": {
+                                "titel": "Wie viele Übungsaufgaben brauchst du?",
+                                "betont": "",
+                                "warum": "Dann weiß die KI, wie viele Aufgaben auf das Blatt kommen.",
+                                "fragen": [
+                                    {
+                                        "art": "anzahl",
+                                        "frage": "Wie viele Übungsaufgaben brauchst du?",
+                                        "bezug": "antwort",
+                                        "knoepfe": [
+                                            {
+                                                "gross": "5",
+                                                "klein": "Aufgaben",
+                                                "wert": {
+                                                    "art": "anzahl",
+                                                    "zahl": "5",
+                                                    "einheit": "Aufgaben",
+                                                    "bezug": "antwort"
+                                                },
+                                                "satz": "Die Antwort umfasst 5 Aufgaben.",
+                                                "warten": "5 Aufgaben"
+                                            },
+                                            {
+                                                "gross": "10",
+                                                "klein": "Aufgaben",
+                                                "wert": {
+                                                    "art": "anzahl",
+                                                    "zahl": "10",
+                                                    "einheit": "Aufgaben",
+                                                    "bezug": "antwort"
+                                                },
+                                                "satz": "Die Antwort umfasst 10 Aufgaben.",
+                                                "warten": "10 Aufgaben"
+                                            },
+                                            {
+                                                "gross": "15",
+                                                "klein": "Aufgaben",
+                                                "wert": {
+                                                    "art": "anzahl",
+                                                    "zahl": "15",
+                                                    "einheit": "Aufgaben",
+                                                    "bezug": "antwort"
+                                                },
+                                                "satz": "Die Antwort umfasst 15 Aufgaben.",
+                                                "warten": "15 Aufgaben"
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "frei": "",
+                                "frei_art": "",
+                                "frei_bezug": "",
+                                "weitere": "Gibt es noch andere Zahlen oder Termine, die die KI wissen muss?"
+                            }
+                        },
+                        {
+                            "knopf": "Lernplan bis zur Schularbeit",
+                            "satz": "Lernplan bis zur Schularbeit",
+                            "luecke": null,
+                            "eckdaten": {
+                                "titel": "Wie viel Zeit hast du pro Tag zum Lernen?",
+                                "betont": "",
+                                "warum": "Dann verteilt die KI den Stoff auf deine Tage.",
+                                "fragen": [
+                                    {
+                                        "art": "lernzeit_pro_tag",
+                                        "frage": "Wie viel Zeit hast du pro Tag zum Lernen?",
+                                        "bezug": "lage",
+                                        "knoepfe": [
+                                            {
+                                                "gross": "15",
+                                                "klein": "Minuten",
+                                                "wert": {
+                                                    "art": "lernzeit_pro_tag",
+                                                    "zahl": "15",
+                                                    "einheit": "minute",
+                                                    "bezug": "lage"
+                                                },
+                                                "satz": "Ich habe pro Tag 15 Minuten zum Lernen.",
+                                                "warten": "15 Minuten pro Tag"
+                                            },
+                                            {
+                                                "gross": "30",
+                                                "klein": "Minuten",
+                                                "wert": {
+                                                    "art": "lernzeit_pro_tag",
+                                                    "zahl": "30",
+                                                    "einheit": "minute",
+                                                    "bezug": "lage"
+                                                },
+                                                "satz": "Ich habe pro Tag 30 Minuten zum Lernen.",
+                                                "warten": "30 Minuten pro Tag"
+                                            },
+                                            {
+                                                "gross": "60",
+                                                "klein": "Minuten",
+                                                "wert": {
+                                                    "art": "lernzeit_pro_tag",
+                                                    "zahl": "60",
+                                                    "einheit": "minute",
+                                                    "bezug": "lage"
+                                                },
+                                                "satz": "Ich habe pro Tag 60 Minuten zum Lernen.",
+                                                "warten": "60 Minuten pro Tag"
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "frei": "",
+                                "frei_art": "",
+                                "frei_bezug": "",
+                                "weitere": "Gibt es noch andere Zahlen oder Termine, die die KI wissen muss?"
+                            }
+                        },
+                        {
+                            "knopf": "Lernkarten zum Satz des Pythagoras",
+                            "satz": "Erstell mir Lernkarten zum Satz des Pythagoras.",
+                            "luecke": null,
+                            "eckdaten": {
+                                "titel": "Wie viele Lernkarten brauchst du?",
+                                "betont": "",
+                                "warum": "Dann weiß die KI, wie viele Karten sie schreibt.",
+                                "fragen": [
+                                    {
+                                        "art": "anzahl",
+                                        "frage": "Wie viele Lernkarten brauchst du?",
+                                        "bezug": "antwort",
+                                        "knoepfe": [
+                                            {
+                                                "gross": "10",
+                                                "klein": "Lernkarten",
+                                                "wert": {
+                                                    "art": "anzahl",
+                                                    "zahl": "10",
+                                                    "einheit": "Lernkarten",
+                                                    "bezug": "antwort"
+                                                },
+                                                "satz": "Die Antwort umfasst 10 Lernkarten.",
+                                                "warten": "10 Lernkarten"
+                                            },
+                                            {
+                                                "gross": "20",
+                                                "klein": "Lernkarten",
+                                                "wert": {
+                                                    "art": "anzahl",
+                                                    "zahl": "20",
+                                                    "einheit": "Lernkarten",
+                                                    "bezug": "antwort"
+                                                },
+                                                "satz": "Die Antwort umfasst 20 Lernkarten.",
+                                                "warten": "20 Lernkarten"
+                                            },
+                                            {
+                                                "gross": "30",
+                                                "klein": "Lernkarten",
+                                                "wert": {
+                                                    "art": "anzahl",
+                                                    "zahl": "30",
+                                                    "einheit": "Lernkarten",
+                                                    "bezug": "antwort"
+                                                },
+                                                "satz": "Die Antwort umfasst 30 Lernkarten.",
+                                                "warten": "30 Lernkarten"
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "frei": "",
+                                "frei_art": "",
+                                "frei_bezug": "",
+                                "weitere": "Gibt es noch andere Zahlen oder Termine, die die KI wissen muss?"
+                            }
+                        }
+                    ],
+                    "empfohlen": false
+                },
+                "hintergrund_satz": "Es ist für Mathe, die Schularbeit ist in 5 Tagen.",
+                "eigener_text": "",
+                "angabe": "die Buch- oder Heftseiten zum Satz des Pythagoras",
+                "kind": ""
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"aufgabe\":{\"bekannt\":\"Schularbeit in 5 Tagen zum Satz des Pythagoras, will wissen, wie sie am besten lernt\",\"frage\":\"Was soll die KI für deine Mathe-Schularbeit machen?\",\"betont\":\"Schularbeit\",\"warum\":\"Dann weiß die KI, welches Ergebnis du brauchst.\",\"vorschlaege\":[{\"knopf\":\"Übungsaufgaben zum Satz des Pythagoras\",\"satz\":\"Erstell mir Übungsaufgaben zum Satz des Pythagoras.\",\"luecke\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"Dann weiß die KI, wie viele Aufgaben auf das Blatt kommen.\",\"fragen\":[{\"art\":\"anzahl\",\"frage\":\"Wie viele Übungsaufgaben brauchst du?\",\"bezug\":\"antwort\",\"werte\":[{\"zahl\":\"5\",\"einheit\":\"Aufgaben\"},{\"zahl\":\"10\",\"einheit\":\"Aufgaben\"},{\"zahl\":\"15\",\"einheit\":\"Aufgaben\"}]}]}},{\"knopf\":\"Lernplan bis zur Schularbeit\",\"satz\":\"Erstell mir einen Lernplan für den Satz des Pythagoras bis zur Schularbeit.\",\"luecke\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"Dann verteilt die KI den Stoff auf deine Tage.\",\"fragen\":[{\"art\":\"lernzeit_pro_tag\",\"frage\":\"Wie viel Zeit hast du pro Tag zum Lernen?\",\"bezug\":\"lage\",\"werte\":[{\"zahl\":\"15\",\"einheit\":\"minute\"},{\"zahl\":\"30\",\"einheit\":\"minute\"},{\"zahl\":\"60\",\"einheit\":\"minute\"}]}]}},{\"knopf\":\"Lernkarten zum Satz des Pythagoras\",\"satz\":\"Erstell mir Lernkarten zum Satz des Pythagoras.\",\"luecke\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"Dann weiß die KI, wie viele Karten sie schreibt.\",\"fragen\":[{\"art\":\"anzahl\",\"frage\":\"Wie viele Lernkarten brauchst du?\",\"bezug\":\"antwort\",\"werte\":[{\"zahl\":\"10\",\"einheit\":\"Lernkarten\"},{\"zahl\":\"20\",\"einheit\":\"Lernkarten\"},{\"zahl\":\"30\",\"einheit\":\"Lernkarten\"}]}]}}],\"empfohlen\":false},\"hintergrund_satz\":\"Es ist für Mathe, die Schularbeit ist in 5 Tagen.\",\"eigener_text\":\"\",\"angabe\":\"die Buch- oder Heftseiten zum Satz des Pythagoras\",\"kind\":\"\"}"
+            ],
+            "problem": null,
+            "maengel": [
+                "aufgabe 2: satz mehr als knopf (satz, pythagoras)"
+            ],
+            "anfrage_sha256": "29ddc10b76134cc48eefb8d8d7998b01575af00c127416b82d1273d08db1fb0e"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "aufgabe",
+            "bildschirm": "Frage: Was soll die KI für deine Mathe-Schularbeit machen?\nWarum? Dann weiß die KI, welches Ergebnis du brauchst.\n1. Übungsaufgaben zum Satz des Pythagoras\n2. Lernplan bis zur Schularbeit\n3. Lernkarten zum Satz des Pythagoras\n(oder selbst schreiben)",
+            "knoepfe": [
+                "Übungsaufgaben zum Satz des Pythagoras",
+                "Lernplan bis zur Schularbeit",
+                "Lernkarten zum Satz des Pythagoras"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "2",
+            "herkunft": "simuliert",
+            "gelesen": "Lernplan bis zur Schularbeit"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "stichwort",
+            "text": "entfällt (keine Lücke)"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "inhalte",
+            "dauer_s": 5.39,
+            "kosten_eur": 0.0015497446653291995,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 5180,
+                "cache_read_input_tokens": 42355,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 5180,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1256,
+                "output_tokens_details": {
+                    "thinking_tokens": 881
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42355,
+                "ausgabe": 1256,
+                "unbekannt": false
+            },
+            "json": {
+                "inhalte": {
+                    "frage": "Was kommt bei der Schularbeit dran?",
+                    "betont": "Schularbeit",
+                    "warum": "Dann lernst du genau die Teile, die im Test vorkommen.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Formel a² + b² = c² im rechtwinkligen Dreieck",
+                            "satz": "Formel a² + b² = c² im rechtwinkligen Dreieck"
+                        },
+                        {
+                            "knopf": "Fehlende Seite im rechtwinkligen Dreieck berechnen",
+                            "satz": "Fehlende Seite im rechtwinkligen Dreieck berechnen"
+                        },
+                        {
+                            "knopf": "Umkehrung: prüfen, ob ein Dreieck rechtwinklig ist",
+                            "satz": "Umkehrung: prüfen, ob ein Dreieck rechtwinklig ist"
+                        },
+                        {
+                            "knopf": "Anwenden in ebenen Figuren, etwa Rechteck und Raute",
+                            "satz": "Anwenden in ebenen Figuren, etwa Rechteck und Raute"
+                        },
+                        {
+                            "knopf": "Raumdiagonale im Quader",
+                            "satz": "Raumdiagonale im Quader"
+                        },
+                        {
+                            "knopf": "Oberfläche von Pyramiden mit dem Satz berechnen",
+                            "satz": "Oberfläche von Pyramiden mit dem Satz berechnen"
+                        },
+                        {
+                            "knopf": "Quadratwurzeln ziehen und überschlagen",
+                            "satz": "Quadratwurzeln ziehen und überschlagen"
+                        }
+                    ],
+                    "empfohlen": false,
+                    "herkunft": "Aus dem Lehrplan 4. Klasse, Mathematik"
+                }
+            },
+            "roh": [
+                "{\"inhalte\":{\"bekannt\":\"Thema ist der Satz des Pythagoras, die Schularbeit ist in 5 Tagen.\",\"frage\":\"Was kommt bei der Schularbeit dran?\",\"betont\":\"Schularbeit\",\"warum\":\"Dann lernst du genau die Teile, die im Test vorkommen.\",\"vorschlaege\":[{\"knopf\":\"Formel a² + b² = c² im rechtwinkligen Dreieck\"},{\"knopf\":\"Fehlende Seite im rechtwinkligen Dreieck berechnen\"},{\"knopf\":\"Umkehrung: prüfen, ob ein Dreieck rechtwinklig ist\"},{\"knopf\":\"Anwenden in ebenen Figuren, etwa Rechteck und Raute\"},{\"knopf\":\"Raumdiagonale im Quader\"},{\"knopf\":\"Oberfläche von Pyramiden mit dem Satz berechnen\"},{\"knopf\":\"Quadratwurzeln ziehen und überschlagen\"}],\"empfohlen\":false,\"lehrplan\":\"Mathematik\"}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "4b4b43312051728987de4a6c3e084a01f7c3feb0a6edf0563a7f71ebdbd08ae8"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "eckdaten",
+            "bildschirm": "Frage: Wie viel Zeit hast du pro Tag zum Lernen?\nWarum? Dann verteilt die KI den Stoff auf deine Tage.\nWie viel Zeit hast du pro Tag zum Lernen?: A. 15 Minuten   B. 30 Minuten   C. 60 Minuten\nGibt es noch andere Zahlen oder Termine, die die KI wissen muss? (selbst schreiben)\n(je Zeile einen Knopf antippen, etwa „B und E“; keiner geht auch: „weiter“; selbst schreiben nach „selbst:“, etwa „selbst: 7 min“; beides geht: „A, selbst: zu dritt“)",
+            "knoepfe": {
+                "A": "Wie viel Zeit hast du pro Tag zum Lernen?: 15 Minuten",
+                "B": "Wie viel Zeit hast du pro Tag zum Lernen?: 30 Minuten",
+                "C": "Wie viel Zeit hast du pro Tag zum Lernen?: 60 Minuten"
+            }
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: 45 min",
+            "herkunft": "simuliert",
+            "gelesen": "45 min"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "lage",
+            "dauer_s": 6.13,
+            "kosten_eur": 0.0015972779500273572,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 5201,
+                "cache_read_input_tokens": 42355,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 5201,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1355,
+                "output_tokens_details": {
+                    "thinking_tokens": 975
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42355,
+                "ausgabe": 1355,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "haengt": {
+                    "art": "lernen",
+                    "frage": "Wobei brauchst du beim Satz des Pythagoras am meisten Hilfe?",
+                    "betont": "Hilfe",
+                    "warum": "Dann legt der Lernplan den Schwerpunkt genau dorthin.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Ich weiß nicht, welche Seite die Hypotenuse ist",
+                            "satz": "Ich weiß nicht, welche Seite die Hypotenuse ist"
+                        },
+                        {
+                            "knopf": "Bei Textaufgaben weiß ich nicht, wo ich anfangen soll",
+                            "satz": "Bei Textaufgaben weiß ich nicht, wo ich anfangen soll"
+                        },
+                        {
+                            "knopf": "Ich rechne Wurzeln nicht sicher aus",
+                            "satz": "Ich rechne Wurzeln nicht sicher aus"
+                        },
+                        {
+                            "knopf": "Ich fange beim Satz des Pythagoras bei null an",
+                            "satz": "Ich fange beim Satz des Pythagoras bei null an"
+                        }
+                    ],
+                    "empfohlen": false
+                },
+                "wozu": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false,
+                    "schon": "Ich lerne für die Mathe-Schularbeit und will den Satz des Pythagoras sicher können."
+                }
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"haengt\":{\"art\":\"lernen\",\"bekannt\":\"45 Minuten pro Tag, Schularbeit in 5 Tagen, Thema Satz des Pythagoras\",\"frage\":\"Wobei brauchst du beim Satz des Pythagoras am meisten Hilfe?\",\"betont\":\"Hilfe\",\"warum\":\"Dann legt der Lernplan den Schwerpunkt genau dorthin.\",\"vorschlaege\":[{\"knopf\":\"Ich weiß nicht, welche Seite die Hypotenuse ist\"},{\"knopf\":\"Bei Textaufgaben weiß ich nicht, wo ich anfangen soll\"},{\"knopf\":\"Ich rechne Wurzeln nicht sicher aus\"}],\"empfohlen\":false,\"anfang\":\"Ich fange beim Satz des Pythagoras bei null an\"},\"wozu\":{\"schon\":\"Ich lerne für die Mathe-Schularbeit und will den Satz des Pythagoras sicher können.\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "89f4035ffc899a339a1ca9ff952e5dd16fdaaa94852cd5a7573c73394d1cdf30"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "inhalte",
+            "bildschirm": "Frage: Was kommt bei der Schularbeit dran?\nWarum? Dann lernst du genau die Teile, die im Test vorkommen.\n1. Formel a² + b² = c² im rechtwinkligen Dreieck\n2. Fehlende Seite im rechtwinkligen Dreieck berechnen\n3. Umkehrung: prüfen, ob ein Dreieck rechtwinklig ist\n4. Anwenden in ebenen Figuren, etwa Rechteck und Raute\n5. Raumdiagonale im Quader\n6. Oberfläche von Pyramiden mit dem Satz berechnen\n7. Quadratwurzeln ziehen und überschlagen\n(mehrere wählbar, keiner geht auch, oder selbst schreiben)",
+            "knoepfe": [
+                "Formel a² + b² = c² im rechtwinkligen Dreieck",
+                "Fehlende Seite im rechtwinkligen Dreieck berechnen",
+                "Umkehrung: prüfen, ob ein Dreieck rechtwinklig ist",
+                "Anwenden in ebenen Figuren, etwa Rechteck und Raute",
+                "Raumdiagonale im Quader",
+                "Oberfläche von Pyramiden mit dem Satz berechnen",
+                "Quadratwurzeln ziehen und überschlagen"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1, 2 und 4",
+            "herkunft": "simuliert",
+            "gelesen": "Formel a² + b² = c² im rechtwinkligen Dreieck, Fehlende Seite im rechtwinkligen Dreieck berechnen, Anwenden in ebenen Figuren, etwa Rechteck und Raute"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "haengt",
+            "bildschirm": "Frage: Wobei brauchst du beim Satz des Pythagoras am meisten Hilfe?\nWarum? Dann legt der Lernplan den Schwerpunkt genau dorthin.\n1. Ich weiß nicht, welche Seite die Hypotenuse ist\n2. Bei Textaufgaben weiß ich nicht, wo ich anfangen soll\n3. Ich rechne Wurzeln nicht sicher aus\n4. Ich fange beim Satz des Pythagoras bei null an\n(mehrere wählbar, keiner geht auch, oder selbst schreiben)",
+            "knoepfe": [
+                "Ich weiß nicht, welche Seite die Hypotenuse ist",
+                "Bei Textaufgaben weiß ich nicht, wo ich anfangen soll",
+                "Ich rechne Wurzeln nicht sicher aus",
+                "Ich fange beim Satz des Pythagoras bei null an"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1 und 2",
+            "herkunft": "simuliert",
+            "gelesen": "Ich weiß nicht, welche Seite die Hypotenuse ist, Bei Textaufgaben weiß ich nicht, wo ich anfangen soll"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "wozu",
+            "text": "entfällt (keine Frage)"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 3.25,
+            "kosten_eur": 0.0009342741200072954,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 2743,
+                "cache_read_input_tokens": 40925,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 2743,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 544,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 40925,
+                "ausgabe": 544,
+                "unbekannt": false
+            },
+            "json": {
+                "umfang": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false
+                },
+                "form": {
+                    "frage": "Wie soll der Lernplan aussehen?",
+                    "betont": "aussehen",
+                    "warum": "Dann kannst du jeden Tag gleich loslegen.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Plan nach Tagen mit Lösungen getrennt am Ende",
+                            "satz": "Plan nach Tagen mit Lösungen getrennt am Ende"
+                        },
+                        {
+                            "knopf": "Jeder Tag mit einer Mini-Übung zu jedem Inhalt",
+                            "satz": "Jeder Tag mit einer Mini-Übung zu jedem Inhalt"
+                        },
+                        {
+                            "knopf": "Textaufgaben am Schluss, mit Schritten zum Anfangen",
+                            "satz": "Textaufgaben am Schluss, mit Schritten zum Anfangen"
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"umfang\":{\"frage\":\"Wie viele Tage hat dein Lernplan?\",\"betont\":\"Tage\",\"warum\":\"Dann weiß die KI, wie viele Tage der Plan braucht.\",\"vorschlaege\":[{\"knopf\":\"5 Tage\",\"satz\":\"Es sind 5 Tage.\"},{\"knopf\":\"4 Tage\",\"satz\":\"Es sind 4 Tage.\"},{\"knopf\":\"3 Tage\",\"satz\":\"Es sind 3 Tage.\"}],\"empfohlen\":true},\"form\":{\"bekannt\":\"Lernplan bis zur Schularbeit in 5 Tagen, 45 Minuten pro Tag, Inhalte und Schwerpunkte stehen fest.\",\"frage\":\"Wie soll der Lernplan aussehen?\",\"betont\":\"aussehen\",\"warum\":\"Dann kannst du jeden Tag gleich loslegen.\",\"vorschlaege\":[{\"knopf\":\"Plan nach Tagen mit Lösungen getrennt am Ende\",\"satz\":\"Der Plan ist nach Tagen gegliedert, und die Lösungen stehen getrennt am Ende.\"},{\"knopf\":\"Jeder Tag mit einer Mini-Übung zu jedem Inhalt\",\"satz\":\"Jeder Tag hat eine kurze Übung zu einem der Inhalte.\"},{\"knopf\":\"Textaufgaben am Schluss, mit Schritten zum Anfangen\",\"satz\":\"Die Textaufgaben kommen am Schluss, und jede zeigt die ersten Schritte zum Anfangen.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "form 1: satz mehr als knopf (gegliedert)",
+                "form 2: satz mehr als knopf (kurze)",
+                "form 3: satz mehr als knopf (zeigt)"
+            ],
+            "anfrage_sha256": "daae9d4e4f3612aa2dc8f9638f316b7fd99424655bb8fe194b15ceddae4ed950"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "form",
+            "bildschirm": "Frage: Wie soll der Lernplan aussehen?\nWarum? Dann kannst du jeden Tag gleich loslegen.\n1. Plan nach Tagen mit Lösungen getrennt am Ende\n2. Jeder Tag mit einer Mini-Übung zu jedem Inhalt\n3. Textaufgaben am Schluss, mit Schritten zum Anfangen\n(mehrere wählbar, oder selbst schreiben)",
+            "knoepfe": [
+                "Plan nach Tagen mit Lösungen getrennt am Ende",
+                "Jeder Tag mit einer Mini-Übung zu jedem Inhalt",
+                "Textaufgaben am Schluss, mit Schritten zum Anfangen"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1 und 3",
+            "herkunft": "simuliert",
+            "gelesen": "Plan nach Tagen mit Lösungen getrennt am Ende, Textaufgaben am Schluss, mit Schritten zum Anfangen"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 10.18,
+            "kosten_eur": 0.0022376436257523255,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 0,
+                "cache_read_input_tokens": 44071,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 0,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 441,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 44071,
+                "ausgabe": 441,
+                "unbekannt": false
+            },
+            "json": {
+                "passt_wenn": {
+                    "frage": "Woran merkst du, dass dir der Plan hilft?",
+                    "betont": "hilft",
+                    "warum": "Die KI prüft ihre Antwort vor dem Abschicken dagegen.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Der erste Tag beginnt mit der Hypotenuse",
+                            "satz": "Der erste Tag beginnt mit einer Erklärung, welche Seite die Hypotenuse ist."
+                        },
+                        {
+                            "knopf": "Jede Textaufgabe zeigt die ersten Schritte zum Anfangen",
+                            "satz": "Jede Textaufgabe zeigt die ersten Schritte zum Anfangen"
+                        },
+                        {
+                            "knopf": "Rechteck und Raute mit eingezeichnetem Dreieck",
+                            "satz": "Rechteck und Raute mit eingezeichnetem Dreieck"
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"passt_wenn\":{\"bekannt\":\"FORM: Plan nach Tagen, Lösungen getrennt am Ende, Textaufgaben am Schluss mit Schritten zum Anfangen. Inhalte: Formel, fehlende Seite, Anwenden in ebenen Figuren. Lage: 45 Minuten pro Tag, Schularbeit in 5 Tagen.\",\"frage\":\"Woran merkst du, dass dir der Plan hilft?\",\"betont\":\"hilft\",\"warum\":\"Die KI prüft ihre Antwort vor dem Abschicken dagegen.\",\"vorschlaege\":[{\"knopf\":\"Der erste Tag beginnt mit der Hypotenuse\",\"satz\":\"Der erste Tag beginnt mit einer Erklärung, welche Seite die Hypotenuse ist.\"},{\"knopf\":\"Jede Textaufgabe zeigt die ersten Schritte zum Anfangen\",\"satz\":\"Jede Textaufgabe zeigt die ersten Schritte, wie man anfängt.\"},{\"knopf\":\"Der letzte Tag ist eine Probe-Schularbeit\",\"satz\":\"Der letzte Tag enthält eine Probe-Schularbeit mit Aufgaben wie beim Test.\"}],\"empfohlen\":false}}",
+                "{\"passt_wenn\":{\"bekannt\":\"\",\"frage\":\"Woran merkst du, dass dir der Plan hilft?\",\"betont\":\"hilft\",\"warum\":\"Die KI prüft ihre Antwort vor dem Abschicken dagegen.\",\"vorschlaege\":[{\"knopf\":\"Der erste Tag beginnt mit der Hypotenuse\",\"satz\":\"Der erste Tag beginnt mit einer Erklärung, welche Seite die Hypotenuse ist.\"},{\"knopf\":\"Jede Textaufgabe zeigt die ersten Schritte zum Anfangen\",\"satz\":\"Jede Textaufgabe zeigt die ersten Schritte, wie man anfängt.\"},{\"knopf\":\"Rechteck und Raute mit eingezeichnetem Dreieck\",\"satz\":\"Bei den Aufgaben zu Rechteck und Raute steht, welches rechtwinklige Dreieck man einzeichnet.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "passt_wenn 2: satz mehr als knopf (anfängt)",
+                "passt_wenn 3: satz mehr als knopf (enthält, beim, test)",
+                "passt_wenn 3: greift nicht auf, was die KI über die Person wissen soll („Ich weiß nicht, welche Seite die Hypotenuse ist Bei Textaufgaben weiß ich nicht, wo ich anfangen soll“); mindestens ein Punkt prüft, ob die Antwort genau darauf eingeht",
+                "passt_wenn 3: prüft keine gewählte Sache; höchstens ein Prüfpunkt ist formal, mindestens 1 prüft, wie die Antwort bei einem gewählten Inhalt, der Antwort auf die Lücke oder der Lage hilft"
+            ],
+            "anfrage_sha256": "e45de5f1a637e4cd49dad1b0754392bb234be55ecac0974b806233bc504b1f9e",
+            "nachfrage_sha256": "5db67a5daefdc5129b693100033be309564a1ec5d9595f912310639548098afe"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "passt_wenn",
+            "bildschirm": "Frage: Woran merkst du, dass dir der Plan hilft?\nWarum? Die KI prüft ihre Antwort vor dem Abschicken dagegen.\n1. Der erste Tag beginnt mit der Hypotenuse\n2. Jede Textaufgabe zeigt die ersten Schritte zum Anfangen\n3. Rechteck und Raute mit eingezeichnetem Dreieck\n(mehrere wählbar, oder selbst schreiben)",
+            "knoepfe": [
+                "Der erste Tag beginnt mit der Hypotenuse",
+                "Jede Textaufgabe zeigt die ersten Schritte zum Anfangen",
+                "Rechteck und Raute mit eingezeichnetem Dreieck"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1 und 2",
+            "herkunft": "simuliert",
+            "gelesen": "Der erste Tag beginnt mit der Hypotenuse, Jede Textaufgabe zeigt die ersten Schritte zum Anfangen"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "ergaenzung",
+            "bildschirm": "Frage: Fehlt noch etwas Wichtiges?\nWarum? Jetzt kannst du dazuschreiben, wonach bisher nicht gefragt wurde. Fällt dir nichts ein? Dann tipp einfach auf „Prompt fertigstellen“.\nSchreibfeld (grau darin, bis du tippst): Zum Beispiel: „Skonto muss dabei sein“, „das Great Barrier Reef soll vorkommen“ oder „bitte mit Quellenangaben“\nKnopf: Prompt fertigstellen\n(freiwillig: selbst schreiben, oder „weiter“ für „Prompt fertigstellen“ ohne Text)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "gleichschenkeliges dreieck, textaufgaben (leiter, bildschirm), lösungsweg zum vergleichen, taschenrechner erlaubt",
+            "herkunft": "simuliert",
+            "gelesen": "gleichschenkeliges dreieck, textaufgaben (leiter, bildschirm), lösungsweg zum vergleichen, taschenrechner erlaubt"
+        },
+        {
+            "wer": "Seite",
+            "text": "ROHFASSUNG:\nAUFGABE: Lernplan bis zur Schularbeit.\n\nWOZU: Ich lerne für die Mathe-Schularbeit und will den Satz des Pythagoras sicher können.\n\nHINTERGRUND: Ich gehe in Österreich in die 8. Schulstufe (4. Klasse Mittelschule). Es ist für Mathe, die Schularbeit ist in 5 Tagen. Ich weiß nicht, welche Seite die Hypotenuse ist. Bei Textaufgaben weiß ich nicht, wo ich anfangen soll. Ich habe pro Tag 45 Minuten zum Lernen. Halte dich an diese Angaben: Formel a² + b² = c² im rechtwinkligen Dreieck; Fehlende Seite im rechtwinkligen Dreieck berechnen; Anwenden in ebenen Figuren, etwa Rechteck und Raute; gleichschenkeliges dreieck, textaufgaben (leiter, bildschirm), lösungsweg zum vergleichen, taschenrechner erlaubt.\n\nFORM: Plan nach Tagen mit Lösungen getrennt am Ende. Textaufgaben am Schluss, mit Schritten zum Anfangen.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Der erste Tag beginnt mit einer Erklärung, welche Seite die Hypotenuse ist. Jede Textaufgabe zeigt die ersten Schritte zum Anfangen. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 12.78,
+            "kosten_eur": 0.0016730621922305307,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1092,
+                "cache_read_input_tokens": 20928,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1092,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 2977,
+                "output_tokens_details": {
+                    "thinking_tokens": 2329
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 20928,
+                "ausgabe": 2977,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Erstell mir einen Lernplan für den Satz des Pythagoras.",
+                "wozu": "Ich lerne für die Mathe-Schularbeit und will den Satz des Pythagoras sicher können.",
+                "lage": "Die Schularbeit ist in 5 Tagen. Ich habe pro Tag 45 Minuten zum Lernen. Ich weiß nicht, welche Seite die Hypotenuse ist. Bei Textaufgaben weiß ich nicht, wo ich anfangen soll. Der Taschenrechner ist erlaubt.",
+                "offen": [],
+                "fehlt": [],
+                "stoff": [
+                    "Formel des Satzes des Pythagoras im rechtwinkligen Dreieck",
+                    "Fehlende Seite im rechtwinkligen Dreieck berechnen",
+                    "Anwenden in ebenen Figuren, etwa Rechteck und Raute",
+                    "Gleichschenkeliges Dreieck",
+                    "Textaufgaben, etwa Leiter und Bildschirm"
+                ],
+                "form": "Erstell den Plan nach Tagen, verteilt auf die 5 Tage. Setz die Textaufgaben an den Schluss und zeig bei jeder die ersten Schritte zum Anfangen. Stell die Lösungen mit Lösungsweg zum Vergleichen getrennt ans Ende.",
+                "passt_wenn": [],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "Das ist Stoff aus Mathematik. Beim Satz des Pythagoras liegt die Hypotenuse immer gegenüber dem rechten Winkel und ist die längste Seite, und das Quadrat über ihr entspricht der Summe der Quadrate über den beiden Katheten. Typische Fehler sind, die Hypotenuse mit einer Kathete zu verwechseln und beim Umformen die Wurzel zu vergessen."
+            },
+            "anfrage_sha256": "a1ef818abc97840c07b1251710e639f4a20b535903380a4eda55eeab2af68b07"
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 11.74,
+            "kosten_eur": 0.0015523892029910634,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 2310,
+                "cache_read_input_tokens": 22020,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 2310,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 2386,
+                "output_tokens_details": {
+                    "thinking_tokens": 1742
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 22020,
+                "ausgabe": 2386,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Erstell mir einen Lernplan für den Satz des Pythagoras.",
+                "wozu": "Ich lerne für die Mathe-Schularbeit und will den Satz des Pythagoras sicher können.",
+                "lage": "Die Schularbeit ist in 5 Tagen. Ich habe pro Tag 45 Minuten zum Lernen. Ich weiß nicht, welche Seite die Hypotenuse ist. Bei Textaufgaben weiß ich nicht, wo ich anfangen soll. Der Taschenrechner ist erlaubt.",
+                "offen": [],
+                "fehlt": [],
+                "stoff": [
+                    "Formel a² + b² = c² im rechtwinkligen Dreieck",
+                    "Fehlende Seite im rechtwinkligen Dreieck berechnen",
+                    "Anwenden in ebenen Figuren, etwa Rechteck und Raute",
+                    "Gleichschenkeliges Dreieck",
+                    "Textaufgaben, etwa Leiter und Bildschirm"
+                ],
+                "form": "Erstell den Plan nach Tagen, verteilt auf die 5 Tage. Setz die Textaufgaben an den Schluss und zeig bei jeder die ersten Schritte zum Anfangen. Stell die Lösungen mit Lösungsweg zum Vergleichen getrennt ans Ende.",
+                "passt_wenn": [],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "Das ist Stoff aus Mathematik. Beim Satz des Pythagoras liegt die Hypotenuse immer gegenüber dem rechten Winkel und ist die längste Seite, und das Quadrat über ihr entspricht der Summe der Quadrate über den beiden Katheten. Typische Fehler sind, die Hypotenuse mit einer Kathete zu verwechseln und beim Umformen die Wurzel zu vergessen."
+            },
+            "anfrage_sha256": "9d4a4ed7619bd347248adcda07a21072a4330bf0deb641771697f7857c233d57"
+        },
+        {
+            "wer": "Seite",
+            "text": "SCHLUSS: gilt zuordnung1",
+            "schritte": [
+                {
+                    "prompt": "AUFGABE: Erstell mir einen Lernplan für den Satz des Pythagoras.\n\nWOZU: Ich lerne für die Mathe-Schularbeit und will den Satz des Pythagoras sicher können.\n\nHINTERGRUND: Ich gehe in Österreich in die 8. Schulstufe (4. Klasse Mittelschule). Die Schularbeit ist in 5 Tagen. Ich habe pro Tag 45 Minuten zum Lernen. Ich weiß nicht, welche Seite die Hypotenuse ist. Bei Textaufgaben weiß ich nicht, wo ich anfangen soll. Der Taschenrechner ist erlaubt. Halte dich an diese Angaben: Formel des Satzes des Pythagoras im rechtwinkligen Dreieck; Fehlende Seite im rechtwinkligen Dreieck berechnen; Anwenden in ebenen Figuren, etwa Rechteck und Raute; Gleichschenkeliges Dreieck; Textaufgaben, etwa Leiter und Bildschirm. Das ist Stoff aus Mathematik. Beim Satz des Pythagoras liegt die Hypotenuse immer gegenüber dem rechten Winkel und ist die längste Seite, und das Quadrat über ihr entspricht der Summe der Quadrate über den beiden Katheten. Typische Fehler sind, die Hypotenuse mit einer Kathete zu verwechseln und beim Umformen die Wurzel zu vergessen.\n\nFORM: Erstell den Plan nach Tagen, verteilt auf die 5 Tage. Setz die Textaufgaben an den Schluss und zeig bei jeder die ersten Schritte zum Anfangen. Stell die Lösungen mit Lösungsweg zum Vergleichen getrennt ans Ende.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Der erste Tag beginnt mit einer Erklärung, welche Seite die Hypotenuse ist. Jede Textaufgabe zeigt die ersten Schritte zum Anfangen. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "aufgabe": "Erstell mir einen Lernplan für den Satz des Pythagoras.",
+                        "wozu": "Ich lerne für die Mathe-Schularbeit und will den Satz des Pythagoras sicher können.",
+                        "lage": "Die Schularbeit ist in 5 Tagen. Ich habe pro Tag 45 Minuten zum Lernen. Ich weiß nicht, welche Seite die Hypotenuse ist. Bei Textaufgaben weiß ich nicht, wo ich anfangen soll. Der Taschenrechner ist erlaubt.",
+                        "form": "Erstell den Plan nach Tagen, verteilt auf die 5 Tage. Setz die Textaufgaben an den Schluss und zeig bei jeder die ersten Schritte zum Anfangen. Stell die Lösungen mit Lösungsweg zum Vergleichen getrennt ans Ende.",
+                        "offen": [],
+                        "fehlt": [],
+                        "stoff": [
+                            "Formel des Satzes des Pythagoras im rechtwinkligen Dreieck",
+                            "Fehlende Seite im rechtwinkligen Dreieck berechnen",
+                            "Anwenden in ebenen Figuren, etwa Rechteck und Raute",
+                            "Gleichschenkeliges Dreieck",
+                            "Textaufgaben, etwa Leiter und Bildschirm"
+                        ],
+                        "passt_wenn": [],
+                        "erst_fragen": "",
+                        "fachwissen": "Das ist Stoff aus Mathematik. Beim Satz des Pythagoras liegt die Hypotenuse immer gegenüber dem rechten Winkel und ist die längste Seite, und das Quadrat über ihr entspricht der Summe der Quadrate über den beiden Katheten. Typische Fehler sind, die Hypotenuse mit einer Kathete zu verwechseln und beim Umformen die Wurzel zu vergessen.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [],
+                    "befunde": [
+                        "EINGABEN: aus „mathe schularbeit phytagoras in 5 tagen wie lern ich das am besten“ ist nicht im Prompt: besten"
+                    ],
+                    "vermerke": [],
+                    "versuch": 1
+                },
+                {
+                    "prompt": "AUFGABE: Erstell mir einen Lernplan für den Satz des Pythagoras.\n\nWOZU: Ich lerne für die Mathe-Schularbeit und will den Satz des Pythagoras sicher können.\n\nHINTERGRUND: Ich gehe in Österreich in die 8. Schulstufe (4. Klasse Mittelschule). Die Schularbeit ist in 5 Tagen. Ich habe pro Tag 45 Minuten zum Lernen. Ich weiß nicht, welche Seite die Hypotenuse ist. Bei Textaufgaben weiß ich nicht, wo ich anfangen soll. Der Taschenrechner ist erlaubt. Halte dich an diese Angaben: Formel a² + b² = c² im rechtwinkligen Dreieck; Fehlende Seite im rechtwinkligen Dreieck berechnen; Anwenden in ebenen Figuren, etwa Rechteck und Raute; Gleichschenkeliges Dreieck; Textaufgaben, etwa Leiter und Bildschirm. Das ist Stoff aus Mathematik. Beim Satz des Pythagoras liegt die Hypotenuse immer gegenüber dem rechten Winkel und ist die längste Seite, und das Quadrat über ihr entspricht der Summe der Quadrate über den beiden Katheten. Typische Fehler sind, die Hypotenuse mit einer Kathete zu verwechseln und beim Umformen die Wurzel zu vergessen.\n\nFORM: Erstell den Plan nach Tagen, verteilt auf die 5 Tage. Setz die Textaufgaben an den Schluss und zeig bei jeder die ersten Schritte zum Anfangen. Stell die Lösungen mit Lösungsweg zum Vergleichen getrennt ans Ende.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Der erste Tag beginnt mit einer Erklärung, welche Seite die Hypotenuse ist. Jede Textaufgabe zeigt die ersten Schritte zum Anfangen. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "aufgabe": "Erstell mir einen Lernplan für den Satz des Pythagoras.",
+                        "wozu": "Ich lerne für die Mathe-Schularbeit und will den Satz des Pythagoras sicher können.",
+                        "lage": "Die Schularbeit ist in 5 Tagen. Ich habe pro Tag 45 Minuten zum Lernen. Ich weiß nicht, welche Seite die Hypotenuse ist. Bei Textaufgaben weiß ich nicht, wo ich anfangen soll. Der Taschenrechner ist erlaubt.",
+                        "form": "Erstell den Plan nach Tagen, verteilt auf die 5 Tage. Setz die Textaufgaben an den Schluss und zeig bei jeder die ersten Schritte zum Anfangen. Stell die Lösungen mit Lösungsweg zum Vergleichen getrennt ans Ende.",
+                        "offen": [],
+                        "fehlt": [],
+                        "stoff": [
+                            "Formel a² + b² = c² im rechtwinkligen Dreieck",
+                            "Fehlende Seite im rechtwinkligen Dreieck berechnen",
+                            "Anwenden in ebenen Figuren, etwa Rechteck und Raute",
+                            "Gleichschenkeliges Dreieck",
+                            "Textaufgaben, etwa Leiter und Bildschirm"
+                        ],
+                        "passt_wenn": [],
+                        "erst_fragen": "",
+                        "fachwissen": "Das ist Stoff aus Mathematik. Beim Satz des Pythagoras liegt die Hypotenuse immer gegenüber dem rechten Winkel und ist die längste Seite, und das Quadrat über ihr entspricht der Summe der Quadrate über den beiden Katheten. Typische Fehler sind, die Hypotenuse mit einer Kathete zu verwechseln und beim Umformen die Wurzel zu vergessen.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [],
+                    "befunde": [
+                        "EINGABEN: aus „mathe schularbeit phytagoras in 5 tagen wie lern ich das am besten“ ist nicht im Prompt: besten"
+                    ],
+                    "vermerke": [],
+                    "versuch": 2
+                }
+            ]
+        },
+        {
+            "wer": "Seite",
+            "text": "FERTIGER PROMPT:\nAUFGABE: Erstell mir einen Lernplan für den Satz des Pythagoras.\n\nWOZU: Ich lerne für die Mathe-Schularbeit und will den Satz des Pythagoras sicher können.\n\nHINTERGRUND: Ich gehe in Österreich in die 8. Schulstufe (4. Klasse Mittelschule). Die Schularbeit ist in 5 Tagen. Ich habe pro Tag 45 Minuten zum Lernen. Ich weiß nicht, welche Seite die Hypotenuse ist. Bei Textaufgaben weiß ich nicht, wo ich anfangen soll. Der Taschenrechner ist erlaubt. Halte dich an diese Angaben: Formel des Satzes des Pythagoras im rechtwinkligen Dreieck; Fehlende Seite im rechtwinkligen Dreieck berechnen; Anwenden in ebenen Figuren, etwa Rechteck und Raute; Gleichschenkeliges Dreieck; Textaufgaben, etwa Leiter und Bildschirm. Das ist Stoff aus Mathematik. Beim Satz des Pythagoras liegt die Hypotenuse immer gegenüber dem rechten Winkel und ist die längste Seite, und das Quadrat über ihr entspricht der Summe der Quadrate über den beiden Katheten. Typische Fehler sind, die Hypotenuse mit einer Kathete zu verwechseln und beim Umformen die Wurzel zu vergessen.\n\nFORM: Erstell den Plan nach Tagen, verteilt auf die 5 Tage. Setz die Textaufgaben an den Schluss und zeig bei jeder die ersten Schritte zum Anfangen. Stell die Lösungen mit Lösungsweg zum Vergleichen getrennt ans Ende.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Der erste Tag beginnt mit einer Erklärung, welche Seite die Hypotenuse ist. Jede Textaufgabe zeigt die ersten Schritte zum Anfangen. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        }
+    ],
+    "konzepttreu": true,
+    "messabbruch": false,
+    "trocken": false,
+    "anleitungen": {
+        "lehrplan\/lehrplan_ahs.json": "d96a8a01d40871869ca6757a6d616583cdf1c0074f089ffeb4aec9ae93dba2b1",
+        "lehrplan\/lehrplan_bafep.json": "b799ad409b93ce550dbd67dfbd453b50662c6d4ff9d35065e716676b5e088b2e",
+        "lehrplan\/lehrplan_berufsschule.json": "e35abf8a1a13fc3089061d517519d9edb824b19f4c865d9f62e55b0a8af3acf4",
+        "lehrplan\/lehrplan_fachschule.json": "d9c8e7e547631c5d66ee292478daa4b304fbe8aecf3ddcb3bd6309f5bab31968",
+        "lehrplan\/lehrplan_hak.json": "0b8aff5fd5b5f906e546f20af4dce14ca314625726e3e454a36f358a433911ec",
+        "lehrplan\/lehrplan_hlw.json": "31dd7134b1a5e4c3f9b341426fc97dca776d65b97db0e0cc4fc11ccdcfa02c47",
+        "lehrplan\/lehrplan_htl.json": "98a66c2ee406da6d7e1cbe314c38bcad34b2aac077c4661eebc80cf48ffa9fec",
+        "lehrplan\/lehrplan_land_und_forstwirtschaft.json": "354b607030ef715bbfd3f17d0ccb2736e54a53d2cea736ea594a49e35c3c5e0c",
+        "lehrplan\/lehrplan_mittelschule.json": "d5e7e1d646e863f0f441394bdf0ddbeab62641f71ddfd5355b5fc79bfd114330",
+        "lehrplan\/lehrplan_poly.json": "572879da22995a4c13947e2b8493b51306fd15fd6d879f0ee8c4da76d2641de9",
+        "lehrplan\/lehrplan_volksschule.json": "8de0a7364e8e659f1129ad621bb1b9278e32277a78e11431611c761224e36cd1",
+        "prompts\/deuten.txt": "00f5bd5d5ec8fea4d90e93146ad6ed22b761cb4557c3cf2319c4ab4359211e2f",
+        "prompts\/system-prompt.txt": "05e9ba44d513b43ea6c447be000f718aaa37aeb2d68d14f4229ad9c9e91cbc07",
+        "prompts\/zuordnen.txt": "07dcdbe73565877214836c0f183b207166151b05fedb64cf475e1d8a2f0aad8b"
+    },
+    "messabbruch_grund": "",
+    "art": "standard",
+    "schluss": {
+        "fassung": "zuordnung1",
+        "zweiter_versuch": true,
+        "befunde": [
+            "EINGABEN: aus „mathe schularbeit phytagoras in 5 tagen wie lern ich das am besten“ ist nicht im Prompt: besten"
+        ]
+    },
+    "ohne_server_befund": false,
+    "bau": {
+        "idee": "mathe schularbeit phytagoras in 5 tagen wie lern ich das am besten",
+        "aufgabe": "Lernplan bis zur Schularbeit",
+        "wozu": "Ich lerne für die Mathe-Schularbeit und will den Satz des Pythagoras sicher können.",
+        "form": "Plan nach Tagen mit Lösungen getrennt am Ende. Textaufgaben am Schluss, mit Schritten zum Anfangen.",
+        "klasse": "4. Klasse Mittelschule",
+        "hintergrund_satz": "Es ist für Mathe, die Schularbeit ist in 5 Tagen.",
+        "inhalte": [
+            "Formel a² + b² = c² im rechtwinkligen Dreieck",
+            "Fehlende Seite im rechtwinkligen Dreieck berechnen",
+            "Anwenden in ebenen Figuren, etwa Rechteck und Raute"
+        ],
+        "haengt": [
+            "Ich weiß nicht, welche Seite die Hypotenuse ist",
+            "Bei Textaufgaben weiß ich nicht, wo ich anfangen soll"
+        ],
+        "eigener_text": "",
+        "angabe": "",
+        "kind": "",
+        "passt_wenn": [
+            "Der erste Tag beginnt mit einer Erklärung, welche Seite die Hypotenuse ist.",
+            "Jede Textaufgabe zeigt die ersten Schritte zum Anfangen"
+        ],
+        "beispiel": "",
+        "ergaenzung": "gleichschenkeliges dreieck, textaufgaben (leiter, bildschirm), lösungsweg zum vergleichen, taschenrechner erlaubt",
+        "stichwort_frage": "",
+        "stichwort": "",
+        "eckdaten": [],
+        "eckdaten_eigen": "45 min",
+        "eckdaten_fragen": [
+            {
+                "art": "lernzeit_pro_tag",
+                "frage": "Wie viel Zeit hast du pro Tag zum Lernen?",
+                "bezug": "lage"
+            }
+        ],
+        "offen": [],
+        "inhalte_frage": ""
+    },
+    "zuordnung_anfragen": 2,
+    "zuordnung_kosten_eur": 0.003225451395221594,
+    "teil": "A",
+    "schwierigkeit": "schwer",
+    "fach": "Mathematik",
+    "aufgabenart": "Test vorbereiten",
+    "material_art": "nein",
+    "ergebnis": "Lernplan mit Übungsaufgaben",
+    "tippt": "person",
+    "muss": [
+        {
+            "punkt": "Plan über 5 Tage zu je etwa 45 Minuten",
+            "baustein": "F"
+        },
+        {
+            "punkt": "Schwächen: Hypotenuse im gedrehten Dreieck, Einstieg in Textaufgaben",
+            "baustein": "H"
+        },
+        {
+            "punkt": "Inhalte: Hypotenuse\/Kathete, Textaufgaben, Rechteck, gleichschenkeliges Dreieck",
+            "baustein": "A"
+        },
+        {
+            "punkt": "Übungsaufgaben mit Lösungsweg zum Vergleichen",
+            "baustein": "F"
+        },
+        {
+            "punkt": "Niveau Standard AHS, Taschenrechner erlaubt",
+            "baustein": "H"
+        }
+    ],
+    "steckbrief": "4. Klasse Mittelschule, Mathematik, Leistungsniveau Standard AHS. Du bist 14. Schularbeit in 5 Tagen über den Satz des Pythagoras: Hypotenuse und Katheten berechnen, Textaufgaben (Leiter an der Wand, Bildschirmdiagonale), Rechteck und gleichschenkeliges Dreieck. Ist das Dreieck gedreht, findest du die Hypotenuse nicht; bei Textaufgaben weißt du nicht, wie anfangen. Taschenrechner ist erlaubt. Du hast etwa 45 Minuten am Tag. Du willst einen Plan für die 5 Tage mit Übungsaufgaben und Lösungswegen. Weißt du nicht: welche Buchaufgaben kommen.",
+    "erste_eingabe": "mathe schularbeit phytagoras in 5 tagen wie lern ich das am besten",
+    "wiedergabe": null,
+    "ki_wiedergabe": null
+}

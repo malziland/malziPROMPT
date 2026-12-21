@@ -1,0 +1,12 @@
+# Schlüssel nie ins Repository, nur die Vorlagen
+geheim/*
+!geheim/*.vorlage.php
+# Angaben des Betreibers für Impressum und Datenschutz (werkzeuge/paket.py setzt sie beim Bauen ein)
+privat/
+# gebaute Pakete (enthalten Schlüssel, Einstellungen, Zähler)
+dist/
+# gebaute Erzeuger-Seite für Icons (aus werkzeuge/icons_bauen.py)
+werkzeuge/icons-erzeugen.html
+.DS_Store
+# Python-Zwischendateien
+__pycache__/

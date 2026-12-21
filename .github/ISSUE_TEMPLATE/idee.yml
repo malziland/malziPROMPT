@@ -1,0 +1,32 @@
+name: Idee oder Rückmeldung aus dem Unterricht
+description: Ein Vorschlag, eine fehlende Kleinigkeit, eine Erfahrung aus der Klasse oder dem Workshop
+labels: [idee]
+body:
+  - type: textarea
+    id: worum
+    attributes:
+      label: Worum geht es?
+    validations:
+      required: true
+  - type: textarea
+    id: praxis
+    attributes:
+      label: Woran hat es in der Praxis gefehlt?
+      description: |
+        Am hilfreichsten sind Beobachtungen aus einer echten Einheit: Bei welcher Frage
+        sind die Jugendlichen hängen geblieben, was hätte geholfen?
+  - type: markdown
+    attributes:
+      value: |
+        **Drei Dinge bleiben, wie sie sind:** kein Konto, kein Speichern des Gesprächs am Server,
+        und malziPROMPT führt den Prompt nie selbst aus. Vorschläge, die daran rühren, brauchen
+        vorher eine Absprache, siehe [CONTRIBUTING](https://github.com/malziland/malziPROMPT/blob/main/CONTRIBUTING.md).
+
+        Änderungen, die man sieht (Aussehen, Wortlaut, Ablauf), werden zuerst als Entwurf gezeigt.
+  - type: checkboxes
+    id: keine-daten
+    attributes:
+      label: Bitte bestätigen
+      options:
+        - label: Ich habe keine echten Namen oder Daten von Schülerinnen und Schülern in diese Meldung geschrieben.
+          required: true

@@ -1,0 +1,484 @@
+HTL Art And Design: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 5100-5102
+HTL Art And Design: Darstellung und Komposition (Pflichtgegenstand) ohne Stufengliederung, Zeilen 5862-5864
+HTL Art And Design: Kunstgeschichte und Kulturphilosophie (Pflichtgegenstand) ohne Stufengliederung, Zeilen 6182-6184
+HTL Art And Design: Darstellung und Komposition (Pflichtgegenstand) ohne Stufengliederung, Zeilen 6607-6609
+HTL Art And Design: Kunstgeschichte und Kulturphilosophie (Pflichtgegenstand) ohne Stufengliederung, Zeilen 6684-6686
+HTL Art And Design: Kunstgeschichte und Kulturphilosophie (Pflichtgegenstand) ohne Stufengliederung, Zeilen 6906-6908
+HTL Bautechnik: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 10204-10206
+HTL Bautechnik: Baukonstruktion (Pflichtgegenstand) ohne Stufengliederung, Zeilen 10206-10208
+HTL Bautechnik: Tragwerke (Pflichtgegenstand) ohne Stufengliederung, Zeilen 10208-10210
+HTL Bautechnik: Baubetrieb und Baumanagement (Pflichtgegenstand) ohne Stufengliederung, Zeilen 10210-10212
+HTL Bautechnik: Infrastruktur (Pflichtgegenstand) ohne Stufengliederung, Zeilen 10260-10262
+HTL Bautechnik: Baupraxis und Produktionstechnik (Pflichtgegenstand) ohne Stufengliederung, Zeilen 10334-10336
+HTL Bautechnik: Baukonstruktion (Pflichtgegenstand) ohne Stufengliederung, Zeilen 10438-10440
+HTL Bautechnik: Tragwerke (Pflichtgegenstand) ohne Stufengliederung, Zeilen 10440-10442
+HTL Bautechnik: Baubetrieb und Baumanagement (Pflichtgegenstand) ohne Stufengliederung, Zeilen 10442-10444
+HTL Bautechnik: Darstellung und Gestaltung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 10444-10446
+HTL Bautechnik: Baupraxis und Produktionstechnik (Pflichtgegenstand) ohne Stufengliederung, Zeilen 10638-10640
+HTL Bautechnik: Baukonstruktion (Pflichtgegenstand) ohne Stufengliederung, Zeilen 10760-10762
+HTL Bautechnik: Tragwerke (Pflichtgegenstand) ohne Stufengliederung, Zeilen 10762-10764
+HTL Bautechnik: Darstellung und Gestaltung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 10851-10853
+HTL Bautechnik: Infrastruktur (Pflichtgegenstand) ohne Stufengliederung, Zeilen 10853-10855
+HTL Bautechnik: Baupraxis und Produktionstechnik (Pflichtgegenstand) ohne Stufengliederung, Zeilen 10909-10911
+HTL Bautechnik: Baukonstruktion (Pflichtgegenstand) ohne Stufengliederung, Zeilen 10974-10976
+HTL Bautechnik: Baubetrieb und Baumanagement (Pflichtgegenstand) ohne Stufengliederung, Zeilen 10988-10990
+HTL Bautechnik: Infrastruktur (Pflichtgegenstand) ohne Stufengliederung, Zeilen 11015-11017
+HTL Bautechnik: Baupraxis und Produktionstechnik (Pflichtgegenstand) ohne Stufengliederung, Zeilen 11091-11093
+HTL Bautechnik: Tragwerke (Pflichtgegenstand) ohne Stufengliederung, Zeilen 11370-11372
+HTL Bautechnik: Darstellung und Gestaltung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 11412-11414
+HTL Bautechnik: Baupraxis und Produktionstechnik (Pflichtgegenstand) ohne Stufengliederung, Zeilen 11574-11576
+HTL Biomedizin- und Gesundheitstechnik: Wirtschaft und Recht (Pflichtgegenstand) ohne Stufengliederung, Zeilen 12857-12859
+HTL Biomedizin- und Gesundheitstechnik: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 13750-13752
+HTL Chemieingenieure: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 17928-17930
+HTL Elektronik und Technische Informatik: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 20451-20453
+HTL Elektrotechnik: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 22533-22535
+HTL Flugtechnik: Englisch (Pflichtgegenstand) ohne Stufengliederung, Zeilen 23733-23735
+HTL Flugtechnik: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 24811-24813
+HTL Gebäudetechnik: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 27186-27188
+HTL Grafik- und Kommunikationsdesign: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 28796-28798
+HTL Informatik: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 30337-30339
+HTL Informationstechnologie: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 33126-33128
+HTL Informationstechnologie: Softwareentwicklung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 33128-33130
+HTL Informationstechnologie: Informationstechnische Projekte (Pflichtgegenstand) ohne Stufengliederung, Zeilen 33130-33132
+HTL Informationstechnologie: Informationssysteme (Pflichtgegenstand) ohne Stufengliederung, Zeilen 33132-33134
+HTL Informationstechnologie: Systemtechnik (Pflichtgegenstand) ohne Stufengliederung, Zeilen 33134-33136
+HTL Informationstechnologie: Medientechnik (Pflichtgegenstand) ohne Stufengliederung, Zeilen 33136-33138
+HTL Informationstechnologie: Computerpraktikum (Pflichtgegenstand) ohne Stufengliederung, Zeilen 33344-33346
+HTL Informationstechnologie: Softwareentwicklung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 33346-33348
+HTL Informationstechnologie: Informationstechnische Projekte (Pflichtgegenstand) ohne Stufengliederung, Zeilen 33348-33350
+HTL Informationstechnologie: Informationssysteme (Pflichtgegenstand) ohne Stufengliederung, Zeilen 33350-33352
+HTL Informationstechnologie: Systemtechnik (Pflichtgegenstand) ohne Stufengliederung, Zeilen 33352-33354
+HTL Informationstechnologie: Netzwerktechnik (Pflichtgegenstand) ohne Stufengliederung, Zeilen 33787-33789
+HTL Informationstechnologie: It-sicherheit (Pflichtgegenstand) ohne Stufengliederung, Zeilen 33789-33791
+HTL Informationstechnologie: Computerpraktikum (Pflichtgegenstand) ohne Stufengliederung, Zeilen 33791-33793
+HTL Innenarchitektur und Holztechnologien: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 35940-35942
+HTL Innenarchitektur und Holztechnologien: Darstellungstechniken (Pflichtgegenstand) ohne Stufengliederung, Zeilen 36061-36063
+HTL Innenarchitektur und Holztechnologien: Gestaltung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 36063-36065
+HTL Innenarchitektur und Holztechnologien: Fertigung und Produktion (Pflichtgegenstand) ohne Stufengliederung, Zeilen 36183-36197
+HTL Innenarchitektur und Holztechnologien: Fertigungstechnik und Produktionsinformatik (Pflichtgegenstand) ohne Stufengliederung, Zeilen 36197-36199
+HTL Innenarchitektur und Holztechnologien: Betriebswirtschaft und Projektmanagement (Pflichtgegenstand) ohne Stufengliederung, Zeilen 36199-36201
+HTL Innenarchitektur und Holztechnologien: Materialien und Prozesse (Pflichtgegenstand) ohne Stufengliederung, Zeilen 36516-36518
+HTL Innenarchitektur und Holztechnologien: Fertigung und Produktion (Pflichtgegenstand) ohne Stufengliederung, Zeilen 36518-36532
+HTL Innenarchitektur und Holztechnologien: Fertigungstechnik und Produktionsinformatik (Pflichtgegenstand) ohne Stufengliederung, Zeilen 36532-36534
+HTL Innenarchitektur und Holztechnologien: Betriebswirtschaft und Projektmanagement (Pflichtgegenstand) ohne Stufengliederung, Zeilen 36534-36536
+HTL Kunststoff- und Umwelttechnik: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 38367-38369
+HTL Lebensmitteltechnologie – Getreide- und Biotechnologie: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 40516-40518
+HTL Lebensmitteltechnologie – Lebensmittelsicherheit: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 42430-42432
+HTL Maschinenbau: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 45650-45652
+HTL Maschinenbau: Konstruktion und Projektmanagement (Pflichtgegenstand) ohne Stufengliederung, Zeilen 45652-45654
+HTL Maschinenbau: Technische Mechanik und Berechnung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 45654-45656
+HTL Maschinenbau: Werkstätte und Produktionstechnik (Pflichtgegenstand) ohne Stufengliederung, Zeilen 45972-45974
+HTL Maschinenbau: Konstruktion und Projektmanagement (Pflichtgegenstand) ohne Stufengliederung, Zeilen 45974-45976
+HTL Maschinenbau: Technische Mechanik und Berechnung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 45976-45978
+HTL Maschinenbau: Maschinen und Anlagen (Pflichtgegenstand) ohne Stufengliederung, Zeilen 46063-46065
+HTL Maschinenbau: Werkstätte und Produktionstechnik (Pflichtgegenstand) ohne Stufengliederung, Zeilen 46225-46227
+HTL Maschinenbau: Konstruktion und Projektmanagement (Pflichtgegenstand) ohne Stufengliederung, Zeilen 46227-46229
+HTL Maschinenbau: Technische Mechanik und Berechnung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 46229-46231
+HTL Maschinenbau: Fertigungstechnik (Pflichtgegenstand) ohne Stufengliederung, Zeilen 46231-46233
+HTL Maschinenbau: Maschinen und Anlagen (Pflichtgegenstand) ohne Stufengliederung, Zeilen 46233-46235
+HTL Maschinenbau: Werkstätte und Produktionstechnik (Pflichtgegenstand) ohne Stufengliederung, Zeilen 46562-46564
+HTL Maschinenbau: Konstruktion und Projektmanagement (Pflichtgegenstand) ohne Stufengliederung, Zeilen 46564-46566
+HTL Maschinenbau: Technische Mechanik und Berechnung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 46566-46568
+HTL Maschinenbau: Laboratorium (Pflichtgegenstand) ohne Stufengliederung, Zeilen 46814-46816
+HTL Maschinenbau: Werkstätte und Produktionstechnik (Pflichtgegenstand) ohne Stufengliederung, Zeilen 46816-46819
+HTL Maschinenbau: Konstruktion und Projektmanagement (Pflichtgegenstand) ohne Stufengliederung, Zeilen 46819-46821
+HTL Maschinenbau: Technische Mechanik und Berechnung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 46821-46823
+HTL Maschinenbau: Fertigungstechnik (Pflichtgegenstand) ohne Stufengliederung, Zeilen 46823-46825
+HTL Maschinenbau: Maschinen und Anlagen (Pflichtgegenstand) ohne Stufengliederung, Zeilen 46825-46827
+HTL Maschinenbau: Automatisierungstechnik (Pflichtgegenstand) ohne Stufengliederung, Zeilen 46827-46829
+HTL Maschinenbau: Konstruktion und Projektmanagement (Pflichtgegenstand) ohne Stufengliederung, Zeilen 47071-47073
+HTL Maschinenbau: Technische Mechanik und Berechnung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 47073-47075
+HTL Maschinenbau: Maschinen und Anlagen (Pflichtgegenstand) ohne Stufengliederung, Zeilen 47098-47100
+HTL Maschinenbau: Werkstätte und Produktionstechnik (Pflichtgegenstand) ohne Stufengliederung, Zeilen 47415-47417
+HTL Maschinenbau: Konstruktion und Projektmanagement (Pflichtgegenstand) ohne Stufengliederung, Zeilen 47417-47419
+HTL Maschinenbau: Technische Mechanik und Berechnung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 47419-47421
+HTL Maschinenbau: Fertigungstechnik (Pflichtgegenstand) ohne Stufengliederung, Zeilen 47421-47423
+HTL Maschinenbau: Maschinen und Anlagen (Pflichtgegenstand) ohne Stufengliederung, Zeilen 47423-47425
+HTL Maschinenbau: Automatisierungstechnik (Pflichtgegenstand) ohne Stufengliederung, Zeilen 47425-47427
+HTL Maschinenbau: Werkstätte und Produktionstechnik (Pflichtgegenstand) ohne Stufengliederung, Zeilen 47692-47695
+HTL Mechatronik: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 50977-50979
+HTL Medien: Lehrplan der Höheren Lehranstalt für Medien (Pflichtgegenstand) ohne Stufengliederung, Zeilen 51417-51419
+HTL Medien: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 53681-53683
+HTL Medien: Medientechnologie und Angewandte Informatik (Pflichtgegenstand) ohne Stufengliederung, Zeilen 53685-53688
+HTL Medien: Medientheorie und Kunstgeschichte (Pflichtgegenstand) ohne Stufengliederung, Zeilen 53688-53692
+HTL Medien: Mediengestaltung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 53692-53695
+HTL Medien: Medienproduktion (Pflichtgegenstand) ohne Stufengliederung, Zeilen 53695-53698
+HTL Medien: Medienprojekte (Pflichtgegenstand) ohne Stufengliederung, Zeilen 53698-53701
+HTL Medien: Medienwirtschaft (Pflichtgegenstand) ohne Stufengliederung, Zeilen 53701-53704
+HTL Medien: Medientechnologie und Angewandte Informatik (Pflichtgegenstand) ohne Stufengliederung, Zeilen 53705-53708
+HTL Medien: Medientheorie und Kunstgeschichte (Pflichtgegenstand) ohne Stufengliederung, Zeilen 53708-53712
+HTL Medien: Mediengestaltung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 53712-53715
+HTL Medien: Medienproduktion (Pflichtgegenstand) ohne Stufengliederung, Zeilen 53715-53718
+HTL Medien: Medienprojekte (Pflichtgegenstand) ohne Stufengliederung, Zeilen 53718-53721
+HTL Medien: Medienwirtschaft (Pflichtgegenstand) ohne Stufengliederung, Zeilen 53721-53724
+HTL Medien: Medienprojekte (Pflichtgegenstand) ohne Stufengliederung, Zeilen 54375-54377
+HTL Medien: Medienprojekte (Pflichtgegenstand) ohne Stufengliederung, Zeilen 54869-54871
+HTL Medieningenieure und Printmanagement: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 57576-57578
+HTL Metallische Werkstofftechnik: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 59350-59352
+HTL Metallurgie und Umwelttechnik: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 61155-61157
+HTL Wirtschaftsingenieure – Rohstoff- und Energietechnik: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 63230-63232
+HTL Wirtschaftsingenieure – Betriebsinformatik: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 65139-65141
+HTL Wirtschaftsingenieure – Holztechnik: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 67238-67240
+HTL Wirtschaftsingenieure – Logistik: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 69147-69149
+HTL Wirtschaftsingenieure – Maschinenbau: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 71005-71007
+HTL Wirtschaftsingenieure - Technisches Management: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 73022-73024
+HTL Wirtschaftsingenieure – Produktmanagement und Futuretecs: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 75031-75033
+HTL Wirtschaftsingenieure – Informationstechnologie und Smart Production: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 77148-77150
+HTL Technik in Medizin, Life Science und Sport: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 79874-79876
+HTL Material- und Umwelttechnologie: Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 82546-82548
+HTL Aviation Technology: Englisch (Pflichtgegenstand) ohne Stufengliederung, Zeilen 83680-83682
+HAK Handelsakademie (Basislehrplan): A.1 Stammbereich (Pflichtgegenstand) ohne Stufengliederung, Zeilen 1113-1114
+HAK Handelsakademie (Basislehrplan): Persönlichkeit und Bildungskarriere (Pflichtgegenstand) ohne Stufengliederung, Zeilen 1114-1117
+HAK Handelsakademie (Basislehrplan): Religion (Pflichtgegenstand) ohne Stufengliederung, Zeilen 1117-1119
+HAK Handelsakademie (Basislehrplan): Sprachen und Kommunikation (Pflichtgegenstand) ohne Stufengliederung, Zeilen 1374-1527
+HAK Handelsakademie (Basislehrplan): Entrepreneurship – Wirtschaft und Management (Pflichtgegenstand) ohne Stufengliederung, Zeilen 2651-2771
+HAK Handelsakademie (Basislehrplan): Gesellschaft und Kultur (Pflichtgegenstand) ohne Stufengliederung, Zeilen 4589-4592
+HAK Handelsakademie (Basislehrplan): Mathematik und Naturwissenschaften (Pflichtgegenstand) ohne Stufengliederung, Zeilen 4827-4879
+HAK Handelsakademie (Basislehrplan): Management für (schulautonomes Geschäftsfeld) (Ausbildungsschwerpunkt (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 7052-7054
+HAK Handelsakademie (Basislehrplan): Softwareentwicklung (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 7057-7100
+HAK Handelsakademie (Basislehrplan): Applikationsentwicklung für mobile Geräte (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 7100-7131
+HAK Handelsakademie (Basislehrplan): Desktop Publishing und Film (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 7131-7164
+HAK Handelsakademie (Basislehrplan): Netzwerkmanagement (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 7164-7205
+HAK Handelsakademie (Basislehrplan): Enterprise Resource Planning – Materialwirtschaft, Grundlagen (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 7205-7233
+HAK Handelsakademie (Basislehrplan): Enterprise Resource Planning – Materialwirtschaft, Vertiefung (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 7233-7273
+HAK Handelsakademie (Basislehrplan): Enterprise Resource Planning – Fertigung (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 7273-7301
+HAK Handelsakademie (Basislehrplan): Enterprise Resource Planning – Vertrieb, Grundlagen (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 7301-7329
+HAK Handelsakademie (Basislehrplan): Enterprise Resource Planning – Vertrieb, Vertiefung (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 7329-7365
+HAK Handelsakademie (Basislehrplan): Enterprise Resource Planning – Controlling, Grundlagen (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 7365-7396
+HAK Handelsakademie (Basislehrplan): Enterprise Resource Planning – Controlling, Vertiefung (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 7396-7432
+HAK Handelsakademie (Basislehrplan): Enterprise Resource Planning – Reporting (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 7432-7486
+HAK Handelsakademie (Basislehrplan): Enterprise Resource Planning – Customizing und Programmierung (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 7486-7517
+HAK Handelsakademie (Basislehrplan): Kreditmanagement (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 7517-7562
+HAK Handelsakademie (Basislehrplan): Risiko- und Bedarfsmanagement (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 7562-7597
+HAK Handelsakademie (Basislehrplan): Private Banking (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 7597-7636
+HAK Handelsakademie (Basislehrplan): Kostenrechnung in der Praxis (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 7636-7661
+HAK Handelsakademie (Basislehrplan): Unternehmensgründung (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 7661-7687
+HAK Handelsakademie (Basislehrplan): Unternehmensführung (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 7687-7722
+HAK Handelsakademie (Basislehrplan): Strategisches Controlling (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 7722-7745
+HAK Handelsakademie (Basislehrplan): Einnahmen-Ausgaben-Rechnung – Vertiefung (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 7745-7762
+HAK Handelsakademie (Basislehrplan): Arbeits- und Sozialrecht – Vertiefung (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 7762-7777
+HAK Handelsakademie (Basislehrplan): Entrepreneurship und Management – Sustainability und vernetztes Denken (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 7777-7814
+HAK Handelsakademie (Basislehrplan): Argumentationstraining für Wirtschaft und Gesellschaft (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 7814-7841
+HAK Handelsakademie (Basislehrplan): Interkulturelles Seminar (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 7841-7866
+HAK Handelsakademie (Basislehrplan): Internationale Messen und Ausstellungen in der Praxis (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 7866-7910
+HAK Handelsakademie (Basislehrplan): Kommunikation in Englisch einschließlich Wirtschaftssprache (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 7910-7955
+HAK Handelsakademie (Basislehrplan): Kommunikation in der Lebenden Fremdsprache (mit Bezeichnung der Fremdsprache) (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 7955-8008
+HAK Handelsakademie (Basislehrplan): Präsentation, Moderation und Verkauf (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 8008-8053
+HAK Handelsakademie (Basislehrplan): Journalistische Praxis (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 8053-8105
+HAK Handelsakademie (Basislehrplan): Betriebswirtschaftliche Simulation (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 8105-8132
+HAK Handelsakademie (Basislehrplan): Internationale Logistik (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 8132-8193
+HAK Handelsakademie (Basislehrplan): Abfallmanagement (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 8193-8226
+HAK Handelsakademie (Basislehrplan): Sicherheitsvertrauensperson (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 8226-8247
+HAK Handelsakademie (Basislehrplan): Qualitätsauditorin und Qualitätsauditor (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 8247-8274
+HAK Handelsakademie (Basislehrplan): Wissensmanagement (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 8274-8291
+HAK Handelsakademie – Digital Business: Lehrplan der Handelsakademie – Digital Business (Pflichtgegenstand) ohne Stufengliederung, Zeilen 8719-8720
+HAK Handelsakademie – Digital Business: A.1 Stammbereich (Pflichtgegenstand) ohne Stufengliederung, Zeilen 9609-9610
+HAK Handelsakademie – Digital Business: Persönlichkeit und Bildungskarriere (Pflichtgegenstand) ohne Stufengliederung, Zeilen 9610-9613
+HAK Handelsakademie – Digital Business: Religion (Pflichtgegenstand) ohne Stufengliederung, Zeilen 9613-9615
+HAK Handelsakademie – Digital Business: Sprachen und Kommunikation (Pflichtgegenstand) ohne Stufengliederung, Zeilen 9870-9964
+HAK Handelsakademie – Digital Business: Entrepreneurship – Wirtschaft und Management (Pflichtgegenstand) ohne Stufengliederung, Zeilen 10814-10934
+HAK Handelsakademie – Digital Business: Gesellschaft und Kultur (Pflichtgegenstand) ohne Stufengliederung, Zeilen 12438-12441
+HAK Handelsakademie – Digital Business: Mathematik und Naturwissenschaften (Pflichtgegenstand) ohne Stufengliederung, Zeilen 12674-12718
+HAK Handelsakademie – European and International Business: Iii (Pflichtgegenstand) ohne Stufengliederung, Zeilen 120-163
+HAK Handelsakademie – European and International Business: Persönlichkeit und Bildungskarriere (Pflichtgegenstand) ohne Stufengliederung, Zeilen 165-168
+HAK Handelsakademie – European and International Business: Religion (Pflichtgegenstand) ohne Stufengliederung, Zeilen 168-170
+HAK Handelsakademie – European and International Business: Sprachen und Kommunikation (Pflichtgegenstand) ohne Stufengliederung, Zeilen 258-344
+HAK Handelsakademie – European and International Business: Entrepreneurship – Wirtschaft und Management (Pflichtgegenstand) ohne Stufengliederung, Zeilen 1083-1150
+HAK Handelsakademie – European and International Business: Gesellschaft und Kultur (Pflichtgegenstand) ohne Stufengliederung, Zeilen 2031-2034
+HAK Handelsakademie – European and International Business: Mathematik und Naturwissenschaften (Pflichtgegenstand) ohne Stufengliederung, Zeilen 2207-2237
+HAK Handelsakademie – Kommunikation und Medieninformatik: Persönlichkeit und Bildungskarriere (Pflichtgegenstand) ohne Stufengliederung, Zeilen 148-151
+HAK Handelsakademie – Kommunikation und Medieninformatik: Religion (Pflichtgegenstand) ohne Stufengliederung, Zeilen 151-153
+HAK Handelsakademie – Kommunikation und Medieninformatik: Sprachen und Kommunikation (Pflichtgegenstand) ohne Stufengliederung, Zeilen 236-287
+HAK Handelsakademie – Kommunikation und Medieninformatik: Entrepreneurship – Wirtschaft und Management (Pflichtgegenstand) ohne Stufengliederung, Zeilen 797-864
+HAK Handelsakademie – Kommunikation und Medieninformatik: Volkswirtschaft (Pflichtgegenstand) ohne Stufengliederung, Zeilen 1869-1924
+HAK Handelsakademie – Kommunikation und Medieninformatik: Gesellschaft und Kultur (Pflichtgegenstand) ohne Stufengliederung, Zeilen 1924-1927
+HAK Handelsakademie – Kommunikation und Medieninformatik: Mathematik und Naturwissenschaften (Pflichtgegenstand) ohne Stufengliederung, Zeilen 2097-2125
+HAK Handelsakademie – Industrial Business: Industrial Business Training, Project (Pflichtgegenstand) ohne Stufengliederung, Zeilen 116-159
+HAK Handelsakademie – Industrial Business: Persönlichkeit und Bildungskarriere (Pflichtgegenstand) ohne Stufengliederung, Zeilen 161-164
+HAK Handelsakademie – Industrial Business: Religion (Pflichtgegenstand) ohne Stufengliederung, Zeilen 164-166
+HAK Handelsakademie – Industrial Business: Sprachen und Kommunikation (Pflichtgegenstand) ohne Stufengliederung, Zeilen 252-305
+HAK Handelsakademie – Industrial Business: Entrepreneurship – Wirtschaft und Management (Pflichtgegenstand) ohne Stufengliederung, Zeilen 810-877
+HAK Handelsakademie – Industrial Business: Gesellschaft und Kultur (Pflichtgegenstand) ohne Stufengliederung, Zeilen 1719-1722
+HAK Handelsakademie – Industrial Business: Mathematik und Naturwissenschaften (Pflichtgegenstand) ohne Stufengliederung, Zeilen 1891-1921
+HAK Handelsakademie – Industrial Business: Industrial Law (Pflichtgegenstand) ohne Stufengliederung, Zeilen 2858-2894
+HAK Handelsakademie – Industrial Business: Industrial English (Pflichtgegenstand) ohne Stufengliederung, Zeilen 2894-2929
+HAK Handelsakademie – Industrial Business: Industrial Design und 3-D Druck (Pflichtgegenstand) ohne Stufengliederung, Zeilen 2929-2961
+HAK Handelsakademie – Industrial Business: Enterprise Ressource Planning (Pflichtgegenstand) ohne Stufengliederung, Zeilen 2961-2965
+HAK Handelsakademie – Industrial Business: Organisations- und Produktionsmanagement (Pflichtgegenstand) ohne Stufengliederung, Zeilen 2965-3138
+HAK Handelsakademie – Industrial Business: Technologiemanagement (Pflichtgegenstand) ohne Stufengliederung, Zeilen 3138-3359
+HAK Handelsakademie – Industrial Business: Supply Chain Management (Pflichtgegenstand) ohne Stufengliederung, Zeilen 3359-3417
+HAK Handelsakademie – Industrial Business: Angewandte Mathematik – Industrie (Pflichtgegenstand) ohne Stufengliederung, Zeilen 3417-3497
+HAK Handelsakademie – Industrial Business: Wirtschaftsethik (Pflichtgegenstand) ohne Stufengliederung, Zeilen 3497-3555
+HAK Handelsakademie – Wirtschaft und Recht: Persönlichkeitsbildung und soziale (Pflichtgegenstand) ohne Stufengliederung, Zeilen 127-129
+HAK Handelsakademie – Wirtschaft und Recht: Englisch einschließlich (Pflichtgegenstand) ohne Stufengliederung, Zeilen 129-131
+HAK Handelsakademie – Wirtschaft und Recht: Officemanagement und angewandte (Pflichtgegenstand) ohne Stufengliederung, Zeilen 131-133
+HAK Handelsakademie – Wirtschaft und Recht: Politische Bildung und Geschichte (Pflichtgegenstand) ohne Stufengliederung, Zeilen 133-135
+HAK Handelsakademie – Wirtschaft und Recht: Internationale Wirtschafts- und (Pflichtgegenstand) ohne Stufengliederung, Zeilen 135-137
+HAK Handelsakademie – Wirtschaft und Recht: Mathematik und angewandte (Pflichtgegenstand) ohne Stufengliederung, Zeilen 137-139
+HAK Handelsakademie – Wirtschaft und Recht: Persönlichkeit und Bildungskarriere (Pflichtgegenstand) ohne Stufengliederung, Zeilen 176-179
+HAK Handelsakademie – Wirtschaft und Recht: Religion (Pflichtgegenstand) ohne Stufengliederung, Zeilen 179-181
+HAK Handelsakademie – Wirtschaft und Recht: Sprachen und Kommunikation (Pflichtgegenstand) ohne Stufengliederung, Zeilen 267-349
+HAK Handelsakademie – Wirtschaft und Recht: Entrepreneurship – Wirtschaft, Management und Recht (Pflichtgegenstand) ohne Stufengliederung, Zeilen 1027-1094
+HAK Handelsakademie – Wirtschaft und Recht: Gesellschaft und Kultur (Pflichtgegenstand) ohne Stufengliederung, Zeilen 1998-2001
+HAK Handelsakademie – Wirtschaft und Recht: Mathematik und Naturwissenschaften (Pflichtgegenstand) ohne Stufengliederung, Zeilen 2163-2193
+HAK Zweisprachige Handelsakademie: A.1 Stammbereich (Pflichtgegenstand) ohne Stufengliederung, Zeilen 26635-26636
+HAK Zweisprachige Handelsakademie: Persönlichkeit und Bildungskarriere (Pflichtgegenstand) ohne Stufengliederung, Zeilen 26636-26639
+HAK Zweisprachige Handelsakademie: Religion (Pflichtgegenstand) ohne Stufengliederung, Zeilen 26639-26641
+HAK Zweisprachige Handelsakademie: Sprachen und Kommunikation (Pflichtgegenstand) ohne Stufengliederung, Zeilen 26785-26938
+HAK Zweisprachige Handelsakademie: Wirtschaft und Management (Pflichtgegenstand) ohne Stufengliederung, Zeilen 27458-27460
+HAK Zweisprachige Handelsakademie: Gesellschaft und Kultur (Pflichtgegenstand) ohne Stufengliederung, Zeilen 27474-27475
+HAK Zweisprachige Handelsakademie: Mathematik und Naturwissenschaften (Pflichtgegenstand) ohne Stufengliederung, Zeilen 27481-27482
+HAK Zweisprachige Handelsakademie: Management für (schulautonomes Geschäftsfeld) (Ausbildungsschwerpunkt (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27511-27513
+HAK Zweisprachige Handelsakademie: Softwareentwicklung (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27515-27517
+HAK Zweisprachige Handelsakademie: Applikationsentwicklung für mobile Geräte (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27517-27519
+HAK Zweisprachige Handelsakademie: Desktop Publishing und Film (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27519-27521
+HAK Zweisprachige Handelsakademie: Netzwerkmanagement (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27521-27523
+HAK Zweisprachige Handelsakademie: Enterprise Resource Planning – Materialwirtschaft, Grundlagen (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27523-27525
+HAK Zweisprachige Handelsakademie: Enterprise Resource Planning – Materialwirtschaft, Vertiefung (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27525-27527
+HAK Zweisprachige Handelsakademie: Enterprise Resource Planning – Fertigung (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27527-27529
+HAK Zweisprachige Handelsakademie: Enterprise Resource Planning – Vertrieb, Grundlagen (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27529-27531
+HAK Zweisprachige Handelsakademie: Enterprise Resource Planning – Vertrieb, Vertiefung (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27531-27533
+HAK Zweisprachige Handelsakademie: Enterprise Resource Planning – Controlling, Grundlagen (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27533-27535
+HAK Zweisprachige Handelsakademie: Enterprise Resource Planning – Controlling, Vertiefung (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27535-27537
+HAK Zweisprachige Handelsakademie: Enterprise Resource Planning – Reporting (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27537-27539
+HAK Zweisprachige Handelsakademie: Enterprise Resource Planning – Customizing und Programmierung (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27539-27541
+HAK Zweisprachige Handelsakademie: Kreditmanagement (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27541-27543
+HAK Zweisprachige Handelsakademie: Risiko- und Bedarfsmanagement (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27543-27545
+HAK Zweisprachige Handelsakademie: Private Banking (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27545-27547
+HAK Zweisprachige Handelsakademie: Kostenrechnung in der Praxis (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27547-27549
+HAK Zweisprachige Handelsakademie: Unternehmensgründung (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27549-27551
+HAK Zweisprachige Handelsakademie: Unternehmensführung (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27551-27553
+HAK Zweisprachige Handelsakademie: Strategisches Controlling (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27553-27555
+HAK Zweisprachige Handelsakademie: Einnahmen-Ausgaben-Rechnung – Vertiefung (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27555-27557
+HAK Zweisprachige Handelsakademie: Arbeits- und Sozialrecht – Vertiefung (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27557-27559
+HAK Zweisprachige Handelsakademie: Entrepreneurship und Management – Sustainability und vernetztes Denken (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27559-27561
+HAK Zweisprachige Handelsakademie: Argumentationstraining für Wirtschaft und Gesellschaft (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27561-27563
+HAK Zweisprachige Handelsakademie: Interkulturelles Seminar (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27563-27565
+HAK Zweisprachige Handelsakademie: Internationale Messen und Ausstellungen in der Praxis (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27565-27567
+HAK Zweisprachige Handelsakademie: Kommunikation in Englisch einschließlich Wirtschaftssprache (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27567-27569
+HAK Zweisprachige Handelsakademie: Kommunikation in der Lebenden Fremdsprache (mit Bezeichnung der Fremdsprache) (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27569-27571
+HAK Zweisprachige Handelsakademie: Präsentation, Moderation und Verkauf (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27571-27573
+HAK Zweisprachige Handelsakademie: Journalistische Praxis (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27573-27575
+HAK Zweisprachige Handelsakademie: Betriebswirtschaftliche Simulation (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27575-27577
+HAK Zweisprachige Handelsakademie: Internationale Logistik (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27577-27579
+HAK Zweisprachige Handelsakademie: Abfallmanagement (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27579-27581
+HAK Zweisprachige Handelsakademie: Sicherheitsvertrauensperson (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27581-27583
+HAK Zweisprachige Handelsakademie: Qualitätsauditorin und Qualitätsauditor (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27583-27585
+HAK Zweisprachige Handelsakademie: Wissensmanagement (Seminar (schulautonomer Erweiterungsbereich)) ohne Stufengliederung, Zeilen 27585-27587
+Fachschule : Sprachkompetenz (Pflichtgegenstand) ohne Stufengliederung, Zeilen 52696-52716
+Fachschule : Sozialkompetenz und Persönlichkeitsentwicklung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 53196-53220
+Fachschule : Religion (Pflichtgegenstand) ohne Stufengliederung, Zeilen 53220-53222
+Fachschule : Wirtschaftskompetenz (Pflichtgegenstand) ohne Stufengliederung, Zeilen 53478-53532
+Fachschule : Gesellschaft und Umwelt (Pflichtgegenstand) ohne Stufengliederung, Zeilen 54081-54117
+HLW HLW – Fachrichtung Wasser- und Kommunalwirtschaft: Höhere Lehranstalt für Wirtschaftliche Berufe Fachrichtung „wasser- und Kommunalwirtschaft“ (Pflichtgegenstand) ohne Stufengliederung, Zeilen 1-2
+HLW HLW – Fachrichtung Wasser- und Kommunalwirtschaft: Unterrichtsgegenstände (Pflichtgegenstand) ohne Stufengliederung, Zeilen 355-356
+HLW HLW – Fachrichtung Wasser- und Kommunalwirtschaft: Sprache und Kommunikation (Pflichtgegenstand) ohne Stufengliederung, Zeilen 357-358
+HLW HLW – Fachrichtung Wasser- und Kommunalwirtschaft: Nachhaltige Wirtschaft und Recht (Pflichtgegenstand) ohne Stufengliederung, Zeilen 1314-1315
+HLW HLW – Fachrichtung Wasser- und Kommunalwirtschaft: Gesellschaft, Kunst und Kultur (Pflichtgegenstand) ohne Stufengliederung, Zeilen 1945-1946
+HLW HLW – Fachrichtung Wasser- und Kommunalwirtschaft: Naturwissenschaften und Mathematik (Pflichtgegenstand) ohne Stufengliederung, Zeilen 2220-2221
+HLW HLW – Fachrichtung Wasser- und Kommunalwirtschaft: Lebensraumgestaltung und Wasserbau (Pflichtgegenstand) ohne Stufengliederung, Zeilen 3100-3101
+Fachschule : Zweisprachige Einjährige Fachschule für Wirtschaftliche Berufe (Pflichtgegenstand) ohne Stufengliederung, Zeilen 1-2
+Fachschule : Unterrichtsgegenstände (Pflichtgegenstand) ohne Stufengliederung, Zeilen 186-187
+Fachschule : Allgemeinbildung, Sprache und Kreativität (Pflichtgegenstand) ohne Stufengliederung, Zeilen 240-241
+Fachschule : Wirtschaftliche Grundlagen (Pflichtgegenstand) ohne Stufengliederung, Zeilen 431-432
+Fachschule : Ernährung, Gesundheit und Gastronomie (Pflichtgegenstand) ohne Stufengliederung, Zeilen 525-526
+Fachschule : Iv Didaktische Grundsätze (Pflichtgegenstand) ohne Stufengliederung, Zeilen 24236-24410
+HLW A5: doppelter Abschnitt im RIS-Text entfernt: Ernährung und Lebensmitteltechnologie, Stufe 2
+HLW A5: doppelter Abschnitt im RIS-Text entfernt: Ernährung und Lebensmitteltechnologie, Stufe 3
+HLW A5: doppelter Abschnitt im RIS-Text entfernt: Ernährung und Lebensmitteltechnologie, Stufe 4
+HLW A5: doppelter Abschnitt im RIS-Text entfernt: Küchen- und Restaurantmanagement, Stufe 1
+HLW A5: doppelter Abschnitt im RIS-Text entfernt: Küchen- und Restaurantmanagement, Stufe 2
+HLW A5: doppelter Abschnitt im RIS-Text entfernt: Küchen- und Restaurantmanagement, Stufe 3
+HLW A5: doppelter Abschnitt im RIS-Text entfernt: Küchen- und Restaurantmanagement, Stufe 4
+HLW A5: doppelter Abschnitt im RIS-Text entfernt: Betriebsorganisation (mit Übungen), Stufe 1
+HLW A5: doppelter Abschnitt im RIS-Text entfernt: Betriebsorganisation (mit Übungen), Stufe 2
+A5 aus Stammfassung ergaenzt: ['Unternehmens- und Dienstleistungsmanagement']
+HLW Zweisprachige Höhere Lehranstalt für wirtschaftliche Berufe (Deutsch/Slowenisch): Betriebswirtschaft und (Pflichtgegenstand) ohne Stufengliederung, Zeilen 3-5
+HLW Zweisprachige Höhere Lehranstalt für wirtschaftliche Berufe (Deutsch/Slowenisch): Angewandtes (Pflichtgegenstand) ohne Stufengliederung, Zeilen 5-7
+HLW Zweisprachige Höhere Lehranstalt für wirtschaftliche Berufe (Deutsch/Slowenisch): Musik, Bildnerische Erziehung und (Pflichtgegenstand) ohne Stufengliederung, Zeilen 7-9
+HLW Zweisprachige Höhere Lehranstalt für wirtschaftliche Berufe (Deutsch/Slowenisch): Ernährung und (Pflichtgegenstand) ohne Stufengliederung, Zeilen 9-21
+HLW Zweisprachige Höhere Lehranstalt für wirtschaftliche Berufe (Deutsch/Slowenisch): Und Ernährung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 191-202
+HLW Zweisprachige Höhere Lehranstalt für wirtschaftliche Berufe (Deutsch/Slowenisch): Unterrichtsgegenstände (Pflichtgegenstand) ohne Stufengliederung, Zeilen 394-395
+HLW Zweisprachige Höhere Lehranstalt für wirtschaftliche Berufe (Deutsch/Slowenisch): Sprache und Kommunikation (Pflichtgegenstand) ohne Stufengliederung, Zeilen 469-470
+HLW Zweisprachige Höhere Lehranstalt für wirtschaftliche Berufe (Deutsch/Slowenisch): Wirtschaft (Pflichtgegenstand) ohne Stufengliederung, Zeilen 1862-1863
+HLW Zweisprachige Höhere Lehranstalt für wirtschaftliche Berufe (Deutsch/Slowenisch): NGOs. (Pflichtgegenstand) ohne Stufengliederung, Zeilen 2260-2277
+HLW Zweisprachige Höhere Lehranstalt für wirtschaftliche Berufe (Deutsch/Slowenisch): Gesellschaft, Kunst und Kultur (Pflichtgegenstand) ohne Stufengliederung, Zeilen 2423-2424
+HLW Zweisprachige Höhere Lehranstalt für wirtschaftliche Berufe (Deutsch/Slowenisch): Mathematik, Naturwissenschaften und Ernährung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 2872-2873
+HLW Zweisprachige Höhere Lehranstalt für wirtschaftliche Berufe (Deutsch/Slowenisch): Gastronomie und Hotellerie (Pflichtgegenstand) ohne Stufengliederung, Zeilen 3519-3520
+HLW A8 aus Stammfassung ergaenzt: ['Betriebswirtschaft und Projektmanagement', 'Englisch', 'Globalwirtschaft, Wirtschaftsgeografie und Volkswirtschaft', 'Rechnungswesen und Controlling', 'Recht', 'Zweite Lebende Fremdsprache']
+Fachschule : Wahlpflichtbereich: Spezialisierung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 53864-53866
+Höhere Lehranstalt (humanberuflich) : Wahlpflichtbereich: Spezialisierung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 61711-61713
+Höhere Lehranstalt (humanberuflich) : Höhere Lehranstalt für Hairstyling, Visagistik und Maskenbildnerei (Pflichtgegenstand) ohne Stufengliederung, Zeilen 1-2
+Höhere Lehranstalt (humanberuflich) : Betriebswirtschaft, Marketing sowie (Pflichtgegenstand) ohne Stufengliederung, Zeilen 4-6
+Höhere Lehranstalt (humanberuflich) : Grundlagen der Visagistik und (Pflichtgegenstand) ohne Stufengliederung, Zeilen 6-14
+Höhere Lehranstalt (humanberuflich) : Unterrichtsgegenstände (Pflichtgegenstand) ohne Stufengliederung, Zeilen 372-373
+Höhere Lehranstalt (humanberuflich) : Sprache und Kommunikation (Pflichtgegenstand) ohne Stufengliederung, Zeilen 375-376
+Höhere Lehranstalt (humanberuflich) : Naturwissenschaften und Mathematik (Pflichtgegenstand) ohne Stufengliederung, Zeilen 1237-1238
+Höhere Lehranstalt (humanberuflich) : Gesellschaft und Kultur (Pflichtgegenstand) ohne Stufengliederung, Zeilen 1665-1666
+Höhere Lehranstalt (humanberuflich) : Wirtschaft (Pflichtgegenstand) ohne Stufengliederung, Zeilen 1851-1852
+Höhere Lehranstalt (humanberuflich) : Hairstyling, Visagistik und Maskenbildnerei (Pflichtgegenstand) ohne Stufengliederung, Zeilen 2167-2168
+D1: doppelter Abschnitt im RIS-Text entfernt: Englisch, Stufe 1
+D1: doppelter Abschnitt im RIS-Text entfernt: Englisch, Stufe 2
+D1: doppelter Abschnitt im RIS-Text entfernt: Englisch, Stufe 3
+D1: doppelter Abschnitt im RIS-Text entfernt: Englisch, Stufe 4
+D1: doppelter Abschnitt im RIS-Text entfernt: Englisch, Stufe 5
+D1: doppelter Abschnitt im RIS-Text entfernt: Zweite Lebende Fremdsprache, Stufe 3
+D1: doppelter Abschnitt im RIS-Text entfernt: Zweite Lebende Fremdsprache, Stufe 4
+D1 aus Stammfassung ergaenzt: ['Angewandte Mathematik', 'Naturwissenschaften']
+Fachschule : Ergänzende Lernergebnisse des Pflichtgegenstandes Englisch (Pflichtgegenstand) ohne Stufengliederung, Zeilen 102938-102944
+Fachschule : Ergänzende Lernergebnisse des Pflichtgegenstandes Englisch (Pflichtgegenstand) ohne Stufengliederung, Zeilen 106063-106069
+Fachschule : Erweiterte Fachtheorie in der Pflege (Pflichtgegenstand) ohne Stufengliederung, Zeilen 107946-107951
+Höhere Lehranstalt (humanberuflich) : Höhere Lehranstalt für Pflege und Sozialbetreuung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 108658-108659
+Höhere Lehranstalt (humanberuflich) : Ausdruck, Sprache, Kommunikation (Pflichtgegenstand) ohne Stufengliederung, Zeilen 110126-110127
+Höhere Lehranstalt (humanberuflich) : Allgemeinbildung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 111521-111522
+Höhere Lehranstalt (humanberuflich) : Berufsspezifische Bildung I (Pflichtgegenstand) ohne Stufengliederung, Zeilen 113217-113218
+Höhere Lehranstalt (humanberuflich) : Fachrichtungen (Pflichtgegenstand) ohne Stufengliederung, Zeilen 113494-113495
+Höhere Lehranstalt (humanberuflich) : Berufsspezifische Bildung Ii (Pflichtgegenstand) ohne Stufengliederung, Zeilen 113496-113497
+Höhere Lehranstalt (humanberuflich) : Berufsspezifische Praxis (PFLICHTPRAKTIKUM) (Pflichtgegenstand) ohne Stufengliederung, Zeilen 113809-113860
+Höhere Lehranstalt (humanberuflich) : Berufsspezifische Praxis (PFLICHTPRAKTIKUM) (Pflichtgegenstand) ohne Stufengliederung, Zeilen 114857-114945
+Fachschule : LEHRPLAN DER FACHSCHULE für BAUTECHNIK mit Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 2765-3929
+Fachschule : Unternehmensführung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 4050-4052
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 4685-4688
+Fachschule : Vertiefung Allgemeinbildung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 4690-4692
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 4692-4694
+Fachschule : Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 4694-4696
+Fachschule : LEHRPLAN DER FACHSCHULE FÜR GEBÄUDETECHNIK mit Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 5735-6818
+Fachschule : Allgemeines Bildungsziel (Pflichtgegenstand) ohne Stufengliederung, Zeilen 6818-6820
+Fachschule : Unternehmensführung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 6874-6876
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 7787-7790
+Fachschule : Vertiefung Allgemeinbildung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 7792-7794
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 7794-7796
+Fachschule : Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 7796-7798
+Fachschule : Lehrplan der Fachschule für Glastechnik und Gestaltung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 8755-8756
+Fachschule : Unternehmensführung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 10172-10174
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 10862-10865
+Fachschule : Vertiefung Allgemeinbildung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 10867-10869
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 10869-10871
+Fachschule : Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 10871-10873
+Fachschule : Technologie-flachglas (Pflichtgegenstand) ohne Stufengliederung, Zeilen 11175-11216
+Fachschule : LEHRPLAN DER FACHSCHULE FÜR HOLZWIRTSCHAFT mit Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 12326-13802
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 14731-14734
+Fachschule : Vertiefung Allgemeinbildung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 14736-14738
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 14738-14740
+Fachschule : Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 14740-14742
+Fachschule : Unternehmensführung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 16527-16529
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 17291-17293
+Fachschule : Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 17293-17295
+Fachschule : Unternehmensführung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 19369-19371
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 20208-20210
+Fachschule : Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 20210-20212
+Fachschule : Stundentafeln (Pflichtgegenstand) ohne Stufengliederung, Zeilen 21499-22704
+Fachschule : Unternehmensführung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 22778-22780
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 24030-24033
+Fachschule : Vertiefung Allgemeinbildung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 24395-24397
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 24397-24399
+Fachschule : Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 24399-24401
+Fachschule : Unternehmensführung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 26049-26051
+Fachschule : Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 26418-26420
+Fachschule : Unternehmensführung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 27663-27665
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 28318-28320
+Fachschule : Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 28320-28322
+Fachschule : LEHRPLAN DER FACHSCHULE FÜR MALEREI UND GESTALTUNG mit Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 29206-30288
+Fachschule : Unternehmensführung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 30385-30387
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 31220-31223
+Fachschule : Vertiefung Allgemeinbildung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 31471-31473
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 31473-31475
+Fachschule : Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 31475-31477
+Fachschule : LEHRPLAN DER FACHSCHULE FÜR MASCHINENBAU mit Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 32394-34106
+Fachschule : Unternehmensführung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 34197-34199
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 34953-34956
+Fachschule : Vertiefung Allgemeinbildung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 34958-34960
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 34960-34962
+Fachschule : Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 34962-34964
+Fachschule : LEHRPLAN DER FACHSCHULE FÜR BILDHAUEREI mit Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 37052-38088
+Fachschule : Unternehmensführung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 38147-38149
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 38622-38625
+Fachschule : Vertiefung Allgemeinbildung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 38627-38629
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 38629-38631
+Fachschule : Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 38631-38633
+Fachschule : Unternehmensführung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 40380-40382
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 40966-40968
+Fachschule : Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 40968-40970
+Fachschule : LEHRPLAN DER FACHSCHULE FÜR MECHATRONIK mit Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 42185-43567
+Fachschule : Unternehmensführung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 43625-43627
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 44735-44738
+Fachschule : Vertiefung Allgemeinbildung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 44740-44742
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 44742-44744
+Fachschule : Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 44744-44746
+Fachschule : Lehrplan der Fachschule für Mediengestaltung und Digitale (Pflichtgegenstand) ohne Stufengliederung, Zeilen 46370-47634
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 48946-48949
+Fachschule : Vertiefung Allgemeinbildung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 48951-48953
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 48953-48955
+Fachschule : Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 48955-48957
+Fachschule : LEHRPLAN DER FACHSCHULE FÜR PRÄZISIONS- UND UHRENTECHNIK mit Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 50110-51380
+Fachschule : Unternehmensführung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 51434-51436
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 52430-52433
+Fachschule : Vertiefung Allgemeinbildung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 52435-52437
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 52437-52439
+Fachschule : Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 52439-52441
+Fachschule : LEHRPLAN DER FACHSCHULE FÜR STEINTECHNIK UND STEINGESTALTUNG mit Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 53587-54523
+Fachschule : Unternehmensführung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 54588-54590
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 55181-55184
+Fachschule : Vertiefung Allgemeinbildung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 55186-55188
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 55188-55190
+Fachschule : Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 55190-55192
+Fachschule : LEHRPLAN DER FACHSCHULE FÜR STREICH- UND SAITENINSTRUMENTENERZEUGUNG mit Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 56050-56961
+Fachschule : Unternehmensführung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 57030-57032
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 57816-57819
+Fachschule : Vertiefung Allgemeinbildung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 57821-57823
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 57823-57825
+Fachschule : Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 57825-57827
+Fachschule : LEHRPLAN DER FACHSCHULE FÜR TISCHLEREI mit Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 58721-59742
+Fachschule : Unternehmensführung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 59797-59799
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 60394-60397
+Fachschule : Vertiefung Allgemeinbildung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 60461-60463
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 60463-60465
+Fachschule : Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 60465-60467
+Fachschule : LEHRPLAN DER FACHSCHULE FÜR VERGOLDEN UND SCHRIFTDESIGN mit Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 61303-62232
+Fachschule : Unternehmensführung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 62288-62290
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 62813-62816
+Fachschule : Vertiefung Allgemeinbildung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 62818-62820
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 62820-62822
+Fachschule : Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 62822-62824
+Fachschule : Unternehmensführung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 64472-64474
+Fachschule : Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 64870-64872
+Fachschule : LEHRPLAN DER FACHSCHULE FÜR BÜCHSENMACHER mit Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 66062-67091
+Fachschule : Unternehmensführung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 67154-67156
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 67729-67732
+Fachschule : Vertiefung Allgemeinbildung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 67734-67736
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 67736-67738
+Fachschule : Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 67738-67740
+Fachschule : LEHRPLAN DER FACHSCHULE FÜR CHEMIE mit Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 68718-69863
+Fachschule : Unternehmensführung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 70054-70056
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 70701-70704
+Fachschule : Vertiefung Allgemeinbildung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 70842-70844
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 70844-70846
+Fachschule : Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 70846-70848
+TFS 1.4: doppelter Abschnitt im RIS-Text entfernt: Chemische Verfahrens- und Prozesstechnik, Stufe 1
+TFS 1.4: doppelter Abschnitt im RIS-Text entfernt: Chemische Verfahrens- und Prozesstechnik, Stufe 2
+Fachschule : Lehrplan der Fachschule für Chemische Technologie (Pflichtgegenstand) ohne Stufengliederung, Zeilen 71827-72905
+Fachschule : Unternehmensführung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 73101-73103
+Fachschule : Anorganische Chemie und Technologie – Laboratorium (Pflichtgegenstand) ohne Stufengliederung, Zeilen 73318-73358
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 73830-73833
+Fachschule : Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 73909-73911
+Fachschule : LEHRPLAN DER FACHSCHULE FÜR DRECHSLER mit Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 74768-75649
+Fachschule : Unternehmensführung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 75717-75719
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 76547-76550
+Fachschule : Vertiefung Allgemeinbildung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 76552-76554
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 76554-76556
+Fachschule : Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 76556-76558
+Fachschule : LEHRPLAN DER FACHSCHULE FÜR ELEKTRONIK UND TECHNISCHE INFORMATIK mit Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 77452-78655
+Fachschule : Unternehmensführung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 78754-78756
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 79603-79606
+Fachschule : Vertiefung Allgemeinbildung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 79608-79610
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 79610-79612
+Fachschule : Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 79612-79614
+Fachschule : LEHRPLAN DER FACHSCHULE FÜR ELEKTROTECHNIK mit Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 80865-81924
+Fachschule : Unternehmensführung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 81990-81992
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 82712-82715
+Fachschule : Vertiefung Allgemeinbildung (Pflichtgegenstand) ohne Stufengliederung, Zeilen 82717-82719
+Fachschule : Betriebspraxis (Pflichtgegenstand) ohne Stufengliederung, Zeilen 82719-82721
+Fachschule : Soziale und Personale Kompetenz (Verbindliche Übung) ohne Stufengliederung, Zeilen 82721-82723
+Technische Fachschule Anlage 1.9 (Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8
+Korrektur Jahrgang 3 laut Überschrift, aber 7. Semester -> Jahrgang 4
+Korrektur Jahrgang 5 laut Überschrift, aber 1. Semester -> Jahrgang 1

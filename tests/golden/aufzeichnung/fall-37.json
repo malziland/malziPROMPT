@@ -1,0 +1,696 @@
+{
+    "fall": 37,
+    "titel": "Deutsch: Mail an Lehrkraft",
+    "fertiger_prompt": true,
+    "geschliffen": true,
+    "ki_anfragen": 7,
+    "warten_s": 44.9,
+    "ki_zeit_s": 51.4,
+    "ki_kosten_eur": 0.008413136056903154,
+    "deutungen": 0,
+    "deutung_kosten_eur": 0,
+    "jugend_sim_kosten_eur": 0.006289339777494074,
+    "befunde": [
+        "Rohfassung unvollständig: PASST WENN",
+        "Server-Befund: EINGABEN: aus „an frau prof“ ist nicht im Prompt: frau, prof",
+        "Server-Befund: EINGABEN: aus „berger per schul-mail“ ist nicht im Prompt: berger"
+    ],
+    "protokoll": [
+        {
+            "wer": "Seite",
+            "schritt": "klasse",
+            "bildschirm": "Frage: In welche Klasse gehst du?\nWarum? Dann passt die KI Wörter und Satzlänge an.\nSchule (antippen): Volksschule, Mittelschule, Poly, Berufsschule, Fachschule, AHS, HLW, HAK, HTL, BAfEP, Land- und Forstwirtschaft\nKlasse (nach der Schule antippen): Volksschule 1. bis 4.; Mittelschule 1. bis 4.; Poly ohne Klasse; Berufsschule 1. bis 4.; Fachschule 1. bis 4.; AHS 1. bis 8.; HLW 1. bis 5.; HAK 1. bis 5.; HTL 1. bis 5.; BAfEP 1. bis 5.; Land- und Forstwirtschaft 1. bis 5.\n(nur antippen: Schule, Klasse wie „AHS, 6.“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "HLW, 1.",
+            "herkunft": "simuliert"
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "schreib eine mail an meine deutschlehrerin dass ich die hü später abgeb weil ich krank war"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 13.39,
+            "kosten_eur": 0.0022284242203173448,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 129,
+                "cache_read_input_tokens": 42230,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 129,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1496,
+                "output_tokens_details": {
+                    "thinking_tokens": 1190
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42230,
+                "ausgabe": 1496,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "aufgabe": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Mail an deine Deutschlehrerin zur Hausübung",
+                            "satz": "Schreib mir eine Mail an meine Deutschlehrerin zur Hausübung.",
+                            "luecke": {
+                                "frage": "Welche Hausübung?",
+                                "betont": "Hausübung",
+                                "warum": "Den genauen Titel oder das Thema kennst nur du.",
+                                "beispiele": []
+                            },
+                            "eckdaten": {
+                                "titel": "Gibt es Zahlen, die die KI wissen muss?",
+                                "betont": "Zahlen",
+                                "warum": "Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.",
+                                "fragen": [],
+                                "frei": "Gibt es Zahlen, die die KI wissen muss?",
+                                "frei_art": "",
+                                "frei_bezug": "",
+                                "weitere": ""
+                            }
+                        }
+                    ],
+                    "empfohlen": true
+                },
+                "hintergrund_satz": "",
+                "eigener_text": "",
+                "angabe": "",
+                "kind": ""
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"aufgabe\":{\"bekannt\":\"Die Mail soll an die Deutschlehrerin gehen, die Hausübung später abgeben, Grund ist Krankheit.\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[{\"knopf\":\"Mail an deine Deutschlehrerin wegen der Hausübung\",\"satz\":\"Schreib mir eine Mail an meine Deutschlehrerin, dass ich die Hausübung später abgebe, weil ich krank war.\",\"luecke\":{\"frage\":\"Welche Hausübung?\",\"betont\":\"Hausübung\",\"warum\":\"Den genauen Titel oder das Thema kennst nur du.\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}}],\"empfohlen\":true},\"hintergrund_satz\":\"\",\"eigener_text\":\"\",\"angabe\":\"\",\"kind\":\"\"}",
+                "{\"hinweis\":\"\",\"aufgabe\":{\"bekannt\":\"\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[{\"knopf\":\"Mail an deine Deutschlehrerin zur Hausübung\",\"satz\":\"Schreib mir eine Mail an meine Deutschlehrerin zur Hausübung.\",\"luecke\":{\"frage\":\"Welche Hausübung?\",\"betont\":\"Hausübung\",\"warum\":\"Den genauen Titel oder das Thema kennst nur du.\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}}],\"empfohlen\":true},\"hintergrund_satz\":\"\",\"eigener_text\":\"\",\"angabe\":\"\",\"kind\":\"\"}"
+            ],
+            "problem": null,
+            "maengel": [
+                "aufgabe 1: Konzept: Zweck gehört in WOZU (dass ich die Hausübung später abgebe, weil ich krank war)"
+            ],
+            "anfrage_sha256": "19a3f9c8adbeca5bf68d53b738a380a83630a7c8b76a59be8dbf9f326f6a4e65",
+            "nachfrage_sha256": "cb367d45aad3caa7ec2de75c9a4a267138c9cea5a3051c290256d815315cb9b2"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "aufgabe",
+            "text": "entfällt (Idee eindeutig, AUFGABE ohne Wahl übernommen): Mail an deine Deutschlehrerin zur Hausübung"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "stichwort",
+            "bildschirm": "Frage: Welche Hausübung?\nWarum? Den genauen Titel oder das Thema kennst nur du.\n1. Weiß ich noch nicht\n(oder selbst schreiben)",
+            "knoepfe": [
+                "Weiß ich noch nicht"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: inhaltsangabe",
+            "herkunft": "simuliert",
+            "gelesen": "inhaltsangabe"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "inhalte",
+            "dauer_s": 8.7,
+            "kosten_eur": 0.0013411818347619916,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1462,
+                "cache_read_input_tokens": 42359,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1462,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1728,
+                "output_tokens_details": {
+                    "thinking_tokens": 1365
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42359,
+                "ausgabe": 1728,
+                "unbekannt": false
+            },
+            "json": {
+                "inhalte": {
+                    "frage": "Was soll in der Mail drinstehen?",
+                    "betont": "drinstehen",
+                    "warum": "Dann schreibt die KI nur das, was deine Lehrerin wissen muss.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Eine Entschuldigung für die späte Abgabe",
+                            "satz": "Eine Entschuldigung für die späte Abgabe"
+                        },
+                        {
+                            "knopf": "Ein Hinweis, dass ein ärztlicher Nachweis vorhanden ist",
+                            "satz": "Ein Hinweis, dass ein ärztlicher Nachweis vorhanden ist"
+                        },
+                        {
+                            "knopf": "Ein Vorschlag für einen neuen Abgabetermin",
+                            "satz": "Ein Vorschlag für einen neuen Abgabetermin"
+                        },
+                        {
+                            "knopf": "Wann du wieder im Unterricht bist",
+                            "satz": "Wann du wieder im Unterricht bist"
+                        },
+                        {
+                            "knopf": "Dass du die Hausübung vollständig nachreichst",
+                            "satz": "Dass du die Hausübung vollständig nachreichst"
+                        },
+                        {
+                            "knopf": "Eine Bitte um Rückmeldung zum Termin",
+                            "satz": "Eine Bitte um Rückmeldung zum Termin"
+                        },
+                        {
+                            "knopf": "Die Frage, ob du etwas Zusätzliches nachholen sollst",
+                            "satz": "Die Frage, ob du etwas Zusätzliches nachholen sollst"
+                        }
+                    ],
+                    "empfohlen": false,
+                    "herkunft": ""
+                }
+            },
+            "roh": [
+                "{\"inhalte\":{\"bekannt\":\"Die Hausübung ist eine Inhaltsangabe. Du warst krank und willst sie später abgeben.\",\"frage\":\"Was soll in der Mail drinstehen?\",\"betont\":\"drinstehen\",\"warum\":\"Dann schreibt die KI nur das, was deine Lehrerin wissen muss.\",\"vorschlaege\":[{\"knopf\":\"Eine Entschuldigung für die späte Abgabe\"},{\"knopf\":\"Ein Hinweis, dass ein ärztlicher Nachweis vorhanden ist\"},{\"knopf\":\"Ein Vorschlag für einen neuen Abgabetermin\"},{\"knopf\":\"Wann du wieder im Unterricht bist\"},{\"knopf\":\"Dass du die Hausübung vollständig nachreichst\"},{\"knopf\":\"Eine Bitte um Rückmeldung zum Termin\"},{\"knopf\":\"Die Frage, ob du etwas Zusätzliches nachholen sollst\"}],\"empfohlen\":false,\"lehrplan\":\"\"}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "678d717b3c77347dbf0c202311b938f4b601fe569f437270e6dc169d11b296ea"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "eckdaten",
+            "bildschirm": "Frage: Gibt es Zahlen, die die KI wissen muss?\nWarum? Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.\n(selbst schreiben, etwa „7 Minuten“; keine Angabe geht auch: „weiter“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: 3 tage krank, bis freitag",
+            "herkunft": "simuliert",
+            "gelesen": "3 tage krank, bis freitag"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "lage",
+            "dauer_s": 1.53,
+            "kosten_eur": 0.0006360477840598213,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1492,
+                "cache_read_input_tokens": 42359,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1492,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 174,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42359,
+                "ausgabe": 174,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "haengt": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false,
+                    "art": "nachricht"
+                },
+                "wozu": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false,
+                    "schon": ""
+                }
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"haengt\":{\"art\":\"nachricht\",\"bekannt\":\"Du hast krank gefehlt: 3 Tage, und die Hausübung ist eine Inhaltsangabe, die du bis Freitag nachreichen willst.\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false,\"anfang\":\"\"},\"wozu\":{\"schon\":\"\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "cecebdcd0a0493f20652dfc481833e71d2e4d2a55cf1388223a8f63bb94c6dd0"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "inhalte",
+            "bildschirm": "Frage: Was soll in der Mail drinstehen?\nWarum? Dann schreibt die KI nur das, was deine Lehrerin wissen muss.\n1. Eine Entschuldigung für die späte Abgabe\n2. Ein Hinweis, dass ein ärztlicher Nachweis vorhanden ist\n3. Ein Vorschlag für einen neuen Abgabetermin\n4. Wann du wieder im Unterricht bist\n5. Dass du die Hausübung vollständig nachreichst\n6. Eine Bitte um Rückmeldung zum Termin\n7. Die Frage, ob du etwas Zusätzliches nachholen sollst\n(mehrere wählbar, keiner geht auch, oder selbst schreiben)",
+            "knoepfe": [
+                "Eine Entschuldigung für die späte Abgabe",
+                "Ein Hinweis, dass ein ärztlicher Nachweis vorhanden ist",
+                "Ein Vorschlag für einen neuen Abgabetermin",
+                "Wann du wieder im Unterricht bist",
+                "Dass du die Hausübung vollständig nachreichst",
+                "Eine Bitte um Rückmeldung zum Termin",
+                "Die Frage, ob du etwas Zusätzliches nachholen sollst"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "2, 3 und 5",
+            "herkunft": "simuliert",
+            "gelesen": "Ein Hinweis, dass ein ärztlicher Nachweis vorhanden ist, Ein Vorschlag für einen neuen Abgabetermin, Dass du die Hausübung vollständig nachreichst"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "haengt",
+            "text": "entfällt (keine Frage)"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "wozu",
+            "text": "entfällt (keine Frage)"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 2.72,
+            "kosten_eur": 0.0006445148641254787,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 873,
+                "cache_read_input_tokens": 40925,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 873,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 376,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 40925,
+                "ausgabe": 376,
+                "unbekannt": false
+            },
+            "json": {
+                "umfang": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false
+                },
+                "form": {
+                    "frage": "Wie soll die Mail aufgebaut sein?",
+                    "betont": "aufgebaut",
+                    "warum": "Dann ist die Mail gleich abschickbar.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Kurz und sachlich mit Anrede und Grußformel",
+                            "satz": "Die Mail ist kurz, sachlich und hat eine Anrede und eine Grußformel."
+                        },
+                        {
+                            "knopf": "Mit Betreff, der die Hausübung nennt",
+                            "satz": "Die Mail hat einen Betreff, der die Hausübung nennt."
+                        },
+                        {
+                            "knopf": "Mit Hinweis auf den Nachweis am Ende",
+                            "satz": "Mit Hinweis auf den Nachweis am Ende"
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"umfang\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false},\"form\":{\"bekannt\":\"Die Mail soll an die Deutschlehrerin gehen, Hausübung Inhaltsangabe, 3 Tage krank, Abgabe bis Freitag.\",\"frage\":\"Wie soll die Mail aufgebaut sein?\",\"betont\":\"aufgebaut\",\"warum\":\"Dann ist die Mail gleich abschickbar.\",\"vorschlaege\":[{\"knopf\":\"Kurz und sachlich mit Anrede und Grußformel\",\"satz\":\"Die Mail ist kurz, sachlich und hat eine Anrede und eine Grußformel.\"},{\"knopf\":\"Mit Betreff, der die Hausübung nennt\",\"satz\":\"Die Mail hat einen Betreff, der die Hausübung nennt.\"},{\"knopf\":\"Mit Hinweis auf den Nachweis am Ende\",\"satz\":\"Die Mail endet mit dem Hinweis auf den ärztlichen Nachweis.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "form 3: satz mehr als knopf (endet)"
+            ],
+            "anfrage_sha256": "3e46557e0e923072bbfbbfa26d882e1adaa712cf18e8531ddbe936de0c94ea1a"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "form",
+            "bildschirm": "Frage: Wie soll die Mail aufgebaut sein?\nWarum? Dann ist die Mail gleich abschickbar.\n1. Kurz und sachlich mit Anrede und Grußformel\n2. Mit Betreff, der die Hausübung nennt\n3. Mit Hinweis auf den Nachweis am Ende\n(mehrere wählbar, oder selbst schreiben)",
+            "knoepfe": [
+                "Kurz und sachlich mit Anrede und Grußformel",
+                "Mit Betreff, der die Hausübung nennt",
+                "Mit Hinweis auf den Nachweis am Ende"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1 und 2",
+            "herkunft": "simuliert",
+            "gelesen": "Kurz und sachlich mit Anrede und Grußformel, Mit Betreff, der die Hausübung nennt"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 2.15,
+            "kosten_eur": 0.0004794409994528543,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 391,
+                "cache_read_input_tokens": 41798,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 391,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 117,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 41798,
+                "ausgabe": 117,
+                "unbekannt": false
+            },
+            "json": {
+                "passt_wenn": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"passt_wenn\":{\"bekannt\":\"FORM: kurz, sachlich, Anrede, Grußformel, Betreff mit Hausübung. Die Person hat keinen Knopf aus früheren Fragen gewählt.\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "a2aeb6d078370bf03b5fc431d8e02580762fda47e8d06cbc8e879ae2016c4207"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "passt_wenn",
+            "text": "entfällt (keine Frage)"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "ergaenzung",
+            "bildschirm": "Frage: Fehlt noch etwas Wichtiges?\nWarum? Jetzt kannst du dazuschreiben, wonach bisher nicht gefragt wurde. Fällt dir nichts ein? Dann tipp einfach auf „Prompt fertigstellen“.\nSchreibfeld (grau darin, bis du tippst): Zum Beispiel: „Skonto muss dabei sein“, „das Great Barrier Reef soll vorkommen“ oder „bitte mit Quellenangaben“\nKnopf: Prompt fertigstellen\n(freiwillig: selbst schreiben, oder „weiter“ für „Prompt fertigstellen“ ohne Text)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: an frau prof. berger per schul-mail",
+            "herkunft": "simuliert",
+            "gelesen": "an frau prof. berger per schul-mail"
+        },
+        {
+            "wer": "Seite",
+            "text": "ROHFASSUNG:\nAUFGABE: Schreib mir eine Mail an meine Deutschlehrerin zur Hausübung. Gemeint ist: inhaltsangabe.\n\nWOZU: Wofür ich das Ergebnis brauche, sage ich dir, wenn du fragst.\n\nHINTERGRUND: Ich gehe in Österreich in die 9. Schulstufe (1. Klasse HLW). Halte dich an diese Angaben: Ein Hinweis, dass ein ärztlicher Nachweis vorhanden ist; Ein Vorschlag für einen neuen Abgabetermin; Dass du die Hausübung vollständig nachreichst; an frau prof. berger per schul-mail.\n\nFORM: Die Mail ist kurz, sachlich und hat eine Anrede und eine Grußformel. Die Mail hat einen Betreff, der die Hausübung nennt. 3 tage krank, bis freitag.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 15.41,
+            "kosten_eur": 0.0018649051614079884,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 891,
+                "cache_read_input_tokens": 20928,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 891,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 3448,
+                "output_tokens_details": {
+                    "thinking_tokens": 2877
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 20928,
+                "ausgabe": 3448,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Schreib mir eine Mail an meine Deutschlehrerin zur Hausübung Inhaltsangabe.",
+                "wozu": "Ich bitte damit meine Deutschlehrerin, die Hausübung später abgeben zu dürfen.",
+                "lage": "Ich war 3 Tage krank.",
+                "offen": [],
+                "fehlt": [],
+                "stoff": [
+                    "ärztlicher Nachweis vorhanden",
+                    "neuer Abgabetermin Freitag",
+                    "vollständige Nachreichung der Hausübung"
+                ],
+                "form": "Schreib die Mail kurz und sachlich mit einem Betreff, der die Hausübung Inhaltsangabe nennt, dann einer Anrede an meine Deutschlehrerin, dem Text und einer Grußformel. Der Text nennt zuerst den Grund, dann den Vorschlag für den neuen Abgabetermin und zuletzt die vollständige Nachreichung. Die Mail ist für den Versand per Schul-Mail gedacht.",
+                "passt_wenn": [
+                    "Die Mail nennt den ärztlichen Nachweis.",
+                    "Die Mail schlägt Freitag als neuen Abgabetermin vor.",
+                    "Die Mail sagt, dass die Hausübung vollständig nachgereicht wird."
+                ],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "Das ist Stoff aus Deutsch. Bei einer Mail an eine Lehrkraft wird meist kurz und höflich der Grund für die Verspätung genannt und ein konkreter Abgabetermin vorgeschlagen, und Schulen verlangen bei Krankheit oft einen Nachweis."
+            },
+            "anfrage_sha256": "34cbc332e2954a1a3e1429a80b24022087d19f9dc06e4e866b01c256c40d6d35"
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 7.49,
+            "kosten_eur": 0.0012186211927776762,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 2246,
+                "cache_read_input_tokens": 21819,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 2246,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1674,
+                "output_tokens_details": {
+                    "thinking_tokens": 1093
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 21819,
+                "ausgabe": 1674,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Schreib mir eine Mail an meine Deutschlehrerin zur Hausübung Inhaltsangabe.",
+                "wozu": "Ich bitte damit meine Deutschlehrerin, die Hausübung später abgeben zu dürfen.",
+                "lage": "Ich war 3 Tage krank.",
+                "offen": [],
+                "fehlt": [],
+                "stoff": [
+                    "ärztlicher Nachweis vorhanden",
+                    "neuer Abgabetermin Freitag",
+                    "vollständige Nachreichung der Hausübung"
+                ],
+                "form": "Schreib die Mail kurz und sachlich mit einem Betreff, der die Hausübung Inhaltsangabe nennt, dann einer Anrede an Frau Prof. Berger, dem Text und einer Grußformel. Der Text nennt zuerst den Grund, dann den Vorschlag für den neuen Abgabetermin und zuletzt die vollständige Nachreichung. Die Mail ist für den Versand per Schul-Mail an Frau Prof. Berger gedacht.",
+                "passt_wenn": [
+                    "Die Mail nennt den ärztlichen Nachweis.",
+                    "Die Mail schlägt Freitag als neuen Abgabetermin vor.",
+                    "Die Mail sagt, dass die Hausübung vollständig nachgereicht wird."
+                ],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "Das ist Stoff aus Deutsch. Bei einer Mail an eine Lehrkraft wird meist kurz und höflich der Grund für die Verspätung genannt und ein konkreter Abgabetermin vorgeschlagen, und Schulen verlangen bei Krankheit oft einen Nachweis."
+            },
+            "anfrage_sha256": "2fbc110f2ae0bf75fb9f14cff1e9aedd12c8af78c21791a31c7ea2ac0401d4da"
+        },
+        {
+            "wer": "Seite",
+            "text": "SCHLUSS: gilt zuordnung1",
+            "schritte": [
+                {
+                    "prompt": "AUFGABE: Schreib mir eine Mail an meine Deutschlehrerin zur Hausübung Inhaltsangabe.\n\nWOZU: Ich bitte damit meine Deutschlehrerin, die Hausübung später abgeben zu dürfen.\n\nHINTERGRUND: Ich gehe in Österreich in die 9. Schulstufe (1. Klasse HLW). Ich war 3 Tage krank. Halte dich an diese Angaben: ärztlicher Nachweis vorhanden, neuer Abgabetermin Freitag, vollständige Nachreichung der Hausübung. Das ist Stoff aus Deutsch. Bei einer Mail an eine Lehrkraft wird meist kurz und höflich der Grund für die Verspätung genannt und ein konkreter Abgabetermin vorgeschlagen, und Schulen verlangen bei Krankheit oft einen Nachweis.\n\nFORM: Schreib die Mail kurz und sachlich mit einem Betreff, der die Hausübung Inhaltsangabe nennt, dann einer Anrede an meine Deutschlehrerin, dem Text und einer Grußformel. Der Text nennt zuerst den Grund, dann den Vorschlag für den neuen Abgabetermin und zuletzt die vollständige Nachreichung. Die Mail ist für den Versand per Schul-Mail gedacht.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Die Mail nennt den ärztlichen Nachweis. Die Mail schlägt Freitag als neuen Abgabetermin vor. Die Mail sagt, dass die Hausübung vollständig nachgereicht wird. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "aufgabe": "Schreib mir eine Mail an meine Deutschlehrerin zur Hausübung Inhaltsangabe.",
+                        "wozu": "Ich bitte damit meine Deutschlehrerin, die Hausübung später abgeben zu dürfen.",
+                        "lage": "Ich war 3 Tage krank.",
+                        "form": "Schreib die Mail kurz und sachlich mit einem Betreff, der die Hausübung Inhaltsangabe nennt, dann einer Anrede an meine Deutschlehrerin, dem Text und einer Grußformel. Der Text nennt zuerst den Grund, dann den Vorschlag für den neuen Abgabetermin und zuletzt die vollständige Nachreichung. Die Mail ist für den Versand per Schul-Mail gedacht.",
+                        "offen": [],
+                        "fehlt": [],
+                        "stoff": [
+                            "ärztlicher Nachweis vorhanden",
+                            "neuer Abgabetermin Freitag",
+                            "vollständige Nachreichung der Hausübung"
+                        ],
+                        "passt_wenn": [
+                            "Die Mail nennt den ärztlichen Nachweis.",
+                            "Die Mail schlägt Freitag als neuen Abgabetermin vor.",
+                            "Die Mail sagt, dass die Hausübung vollständig nachgereicht wird."
+                        ],
+                        "erst_fragen": "",
+                        "fachwissen": "Das ist Stoff aus Deutsch. Bei einer Mail an eine Lehrkraft wird meist kurz und höflich der Grund für die Verspätung genannt und ein konkreter Abgabetermin vorgeschlagen, und Schulen verlangen bei Krankheit oft einen Nachweis.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [],
+                    "befunde": [
+                        "EINGABEN: aus „an frau prof“ ist nicht im Prompt: frau, prof",
+                        "EINGABEN: aus „berger per schul-mail“ ist nicht im Prompt: berger"
+                    ],
+                    "vermerke": [],
+                    "versuch": 1
+                },
+                {
+                    "prompt": "AUFGABE: Schreib mir eine Mail an meine Deutschlehrerin zur Hausübung Inhaltsangabe.\n\nWOZU: Ich bitte damit meine Deutschlehrerin, die Hausübung später abgeben zu dürfen.\n\nHINTERGRUND: Ich gehe in Österreich in die 9. Schulstufe (1. Klasse HLW). Ich war 3 Tage krank. Halte dich an diese Angaben: ärztlicher Nachweis vorhanden, neuer Abgabetermin Freitag, vollständige Nachreichung der Hausübung. Das ist Stoff aus Deutsch. Bei einer Mail an eine Lehrkraft wird meist kurz und höflich der Grund für die Verspätung genannt und ein konkreter Abgabetermin vorgeschlagen, und Schulen verlangen bei Krankheit oft einen Nachweis.\n\nFORM: Schreib die Mail kurz und sachlich mit einem Betreff, der die Hausübung Inhaltsangabe nennt, dann einer Anrede an Frau Prof. Berger, dem Text und einer Grußformel. Der Text nennt zuerst den Grund, dann den Vorschlag für den neuen Abgabetermin und zuletzt die vollständige Nachreichung. Die Mail ist für den Versand per Schul-Mail an Frau Prof. Berger gedacht.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Die Mail nennt den ärztlichen Nachweis. Die Mail schlägt Freitag als neuen Abgabetermin vor. Die Mail sagt, dass die Hausübung vollständig nachgereicht wird. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "aufgabe": "Schreib mir eine Mail an meine Deutschlehrerin zur Hausübung Inhaltsangabe.",
+                        "wozu": "Ich bitte damit meine Deutschlehrerin, die Hausübung später abgeben zu dürfen.",
+                        "lage": "Ich war 3 Tage krank.",
+                        "form": "Schreib die Mail kurz und sachlich mit einem Betreff, der die Hausübung Inhaltsangabe nennt, dann einer Anrede an Frau Prof. Berger, dem Text und einer Grußformel. Der Text nennt zuerst den Grund, dann den Vorschlag für den neuen Abgabetermin und zuletzt die vollständige Nachreichung. Die Mail ist für den Versand per Schul-Mail an Frau Prof. Berger gedacht.",
+                        "offen": [],
+                        "fehlt": [],
+                        "stoff": [
+                            "ärztlicher Nachweis vorhanden",
+                            "neuer Abgabetermin Freitag",
+                            "vollständige Nachreichung der Hausübung"
+                        ],
+                        "passt_wenn": [
+                            "Die Mail nennt den ärztlichen Nachweis.",
+                            "Die Mail schlägt Freitag als neuen Abgabetermin vor.",
+                            "Die Mail sagt, dass die Hausübung vollständig nachgereicht wird."
+                        ],
+                        "erst_fragen": "",
+                        "fachwissen": "Das ist Stoff aus Deutsch. Bei einer Mail an eine Lehrkraft wird meist kurz und höflich der Grund für die Verspätung genannt und ein konkreter Abgabetermin vorgeschlagen, und Schulen verlangen bei Krankheit oft einen Nachweis.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [],
+                    "befunde": [
+                        "FORM: Satzbruchstück („Berger, dem Text und einer Grußformel“)"
+                    ],
+                    "vermerke": [],
+                    "versuch": 2
+                }
+            ]
+        },
+        {
+            "wer": "Seite",
+            "text": "FERTIGER PROMPT:\nAUFGABE: Schreib mir eine Mail an meine Deutschlehrerin zur Hausübung Inhaltsangabe.\n\nWOZU: Ich bitte damit meine Deutschlehrerin, die Hausübung später abgeben zu dürfen.\n\nHINTERGRUND: Ich gehe in Österreich in die 9. Schulstufe (1. Klasse HLW). Ich war 3 Tage krank. Halte dich an diese Angaben: ärztlicher Nachweis vorhanden, neuer Abgabetermin Freitag, vollständige Nachreichung der Hausübung. Das ist Stoff aus Deutsch. Bei einer Mail an eine Lehrkraft wird meist kurz und höflich der Grund für die Verspätung genannt und ein konkreter Abgabetermin vorgeschlagen, und Schulen verlangen bei Krankheit oft einen Nachweis.\n\nFORM: Schreib die Mail kurz und sachlich mit einem Betreff, der die Hausübung Inhaltsangabe nennt, dann einer Anrede an meine Deutschlehrerin, dem Text und einer Grußformel. Der Text nennt zuerst den Grund, dann den Vorschlag für den neuen Abgabetermin und zuletzt die vollständige Nachreichung. Die Mail ist für den Versand per Schul-Mail gedacht.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Die Mail nennt den ärztlichen Nachweis. Die Mail schlägt Freitag als neuen Abgabetermin vor. Die Mail sagt, dass die Hausübung vollständig nachgereicht wird. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        }
+    ],
+    "konzepttreu": true,
+    "messabbruch": false,
+    "trocken": false,
+    "anleitungen": {
+        "lehrplan\/lehrplan_ahs.json": "d96a8a01d40871869ca6757a6d616583cdf1c0074f089ffeb4aec9ae93dba2b1",
+        "lehrplan\/lehrplan_bafep.json": "b799ad409b93ce550dbd67dfbd453b50662c6d4ff9d35065e716676b5e088b2e",
+        "lehrplan\/lehrplan_berufsschule.json": "e35abf8a1a13fc3089061d517519d9edb824b19f4c865d9f62e55b0a8af3acf4",
+        "lehrplan\/lehrplan_fachschule.json": "d9c8e7e547631c5d66ee292478daa4b304fbe8aecf3ddcb3bd6309f5bab31968",
+        "lehrplan\/lehrplan_hak.json": "0b8aff5fd5b5f906e546f20af4dce14ca314625726e3e454a36f358a433911ec",
+        "lehrplan\/lehrplan_hlw.json": "31dd7134b1a5e4c3f9b341426fc97dca776d65b97db0e0cc4fc11ccdcfa02c47",
+        "lehrplan\/lehrplan_htl.json": "98a66c2ee406da6d7e1cbe314c38bcad34b2aac077c4661eebc80cf48ffa9fec",
+        "lehrplan\/lehrplan_land_und_forstwirtschaft.json": "354b607030ef715bbfd3f17d0ccb2736e54a53d2cea736ea594a49e35c3c5e0c",
+        "lehrplan\/lehrplan_mittelschule.json": "d5e7e1d646e863f0f441394bdf0ddbeab62641f71ddfd5355b5fc79bfd114330",
+        "lehrplan\/lehrplan_poly.json": "572879da22995a4c13947e2b8493b51306fd15fd6d879f0ee8c4da76d2641de9",
+        "lehrplan\/lehrplan_volksschule.json": "8de0a7364e8e659f1129ad621bb1b9278e32277a78e11431611c761224e36cd1",
+        "prompts\/deuten.txt": "00f5bd5d5ec8fea4d90e93146ad6ed22b761cb4557c3cf2319c4ab4359211e2f",
+        "prompts\/system-prompt.txt": "05e9ba44d513b43ea6c447be000f718aaa37aeb2d68d14f4229ad9c9e91cbc07",
+        "prompts\/zuordnen.txt": "07dcdbe73565877214836c0f183b207166151b05fedb64cf475e1d8a2f0aad8b"
+    },
+    "messabbruch_grund": "",
+    "art": "standard",
+    "schluss": {
+        "fassung": "zuordnung1",
+        "zweiter_versuch": true,
+        "befunde": [
+            "EINGABEN: aus „an frau prof“ ist nicht im Prompt: frau, prof",
+            "EINGABEN: aus „berger per schul-mail“ ist nicht im Prompt: berger"
+        ]
+    },
+    "ohne_server_befund": false,
+    "bau": {
+        "idee": "schreib eine mail an meine deutschlehrerin dass ich die hü später abgeb weil ich krank war",
+        "aufgabe": "Schreib mir eine Mail an meine Deutschlehrerin zur Hausübung.",
+        "wozu": "",
+        "form": "Die Mail ist kurz, sachlich und hat eine Anrede und eine Grußformel. Die Mail hat einen Betreff, der die Hausübung nennt.",
+        "klasse": "1. Klasse HLW",
+        "hintergrund_satz": "",
+        "inhalte": [
+            "Ein Hinweis, dass ein ärztlicher Nachweis vorhanden ist",
+            "Ein Vorschlag für einen neuen Abgabetermin",
+            "Dass du die Hausübung vollständig nachreichst"
+        ],
+        "haengt": [],
+        "eigener_text": "",
+        "angabe": "",
+        "kind": "",
+        "passt_wenn": [],
+        "beispiel": "",
+        "ergaenzung": "an frau prof. berger per schul-mail",
+        "stichwort_frage": "Welche Hausübung?",
+        "stichwort": "inhaltsangabe",
+        "eckdaten": [],
+        "eckdaten_eigen": "3 tage krank, bis freitag",
+        "eckdaten_fragen": [],
+        "offen": [],
+        "inhalte_frage": ""
+    },
+    "zuordnung_anfragen": 2,
+    "zuordnung_kosten_eur": 0.003083526354185665,
+    "teil": "A",
+    "schwierigkeit": "leicht",
+    "fach": "Deutsch",
+    "aufgabenart": "Text schreiben",
+    "material_art": "nein",
+    "ergebnis": "Mail an Lehrkraft",
+    "tippt": "person",
+    "muss": [
+        {
+            "punkt": "Bitte um Nachreichen der Hausübung",
+            "baustein": "A"
+        },
+        {
+            "punkt": "Grund: drei Tage krank, Arztbestätigung",
+            "baustein": "H"
+        },
+        {
+            "punkt": "konkreter Vorschlag: bis Freitag",
+            "baustein": "H"
+        },
+        {
+            "punkt": "Betreff, höfliche Anrede, kurz",
+            "baustein": "F"
+        }
+    ],
+    "steckbrief": "1. Klasse HLW. Du bist 15. Die Deutsch-Hausübung (Inhaltsangabe) war gestern fällig; du warst drei Tage krank und hast eine Arztbestätigung. Du willst die Deutschlehrerin, Frau Prof. Berger (erfunden), per Schul-Mail fragen, ob du bis Freitag nachreichen darfst. Kurz und höflich. Weißt du nicht: ob die Krankmeldung schon eingetragen ist.",
+    "erste_eingabe": "schreib eine mail an meine deutschlehrerin dass ich die hü später abgeb weil ich krank war",
+    "wiedergabe": null,
+    "ki_wiedergabe": null
+}

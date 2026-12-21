@@ -1,0 +1,74 @@
+Landesrecht-Prüfung, Stichtag 2026-12-08, Start 2026-12-08 12:39:12, Daten daten/landesrecht/land_und_forstwirtschaft_landesrecht.json
+
+Burgenland 20001157 LBG40024101 Anl. 1 | LGBl.Nr. 76/2017 zuletzt geändert durch LGBl.Nr. 76/2021 | belegt
+Burgenland 20001157 LBG40019725 Anl. 2 | LGBl.Nr. 76/2017 | belegt
+Burgenland 20001157 LBG40019726 Anl. 3 | LGBl.Nr. 76/2017 | belegt
+Burgenland 20001157 LBG40024102 Anl. 4 | LGBl.Nr. 76/2017 zuletzt geändert durch LGBl.Nr. 76/2021 | belegt
+Burgenland 20001157 LBG40024103 Anl. 5 | LGBl.Nr. 76/2017 zuletzt geändert durch LGBl.Nr. 76/2021 | belegt
+Kärnten 20000290 LKT40018353 Anl. 1 | LGBl.Nr. 56/2016 zuletzt geändert durch LGBl.Nr. 70/2023 | belegt
+Salzburg 20000971 LSB40017518 Anl. 1 | LGBl Nr 73/2015 | belegt
+Salzburg 20000971 LSB40017521 Anl. 2 | LGBl Nr 73/2015 | belegt
+Salzburg 20000971 LSB40017520 Anl. 3 | LGBl Nr 73/2015 | belegt
+Salzburg 20000971 LSB40017522 Anl. 4 | LGBl Nr 73/2015 | belegt
+Tirol 20000950 LTI40049337 Anl. 1-1 | VBl. Tirol Nr. 72/2023 | belegt
+Tirol 20000950 LTI40049338 Anl. 1-2 | VBl. Tirol Nr. 72/2023 | belegt
+Tirol 20000950 LTI40049340 Anl. 2-1 | VBl. Tirol Nr. 72/2023 | belegt
+Tirol 20000950 LTI40049341 Anl. 2-2 | VBl. Tirol Nr. 72/2023 | belegt
+Tirol 20000950 LTI40049342 Anl. 2-3 | VBl. Tirol Nr. 72/2023 | belegt
+Tirol 20000950 LTI40050981 Anl. 2-4 | VBl. Tirol Nr. 72/2023 zuletzt geändert durch VBl. Tirol Nr. 69/2024 | belegt
+Steiermark 20000347 LST40033252 Anl. 4/A4 | LGBl. Nr. 64/2010 zuletzt geändert durch LGBl. Nr. 117/2024 | belegt
+Steiermark 20000347 LST40032842 Anl. 15/B11 | LGBl. Nr. 64/2010 zuletzt geändert durch LGBl. Nr. 72/2024 | belegt
+Oberösterreich 10000559 LOO40019184 Anl. 2 | LGBl.Nr. 92/1997 | belegt
+Vorarlberg 20001658 LVB40044022 Anl. 1 | BDVBl. Nr. 5/2021 zuletzt geändert durch BDVBl. Nr. 8/2024 | belegt
+Vorarlberg 20001659 LVB40044023 Anl. 1 | BDVBl. Nr. 5/2021 zuletzt geändert durch BDVBl. Nr. 8/2024 | belegt
+Vorarlberg 20001660 LVB40044026 Anl. 1 | BDVBl. Nr. 5/2021 zuletzt geändert durch BDVBl. Nr. 8/2024 | belegt
+Vorarlberg 20001661 LVB40044028 Anl. 1 | BDVBl. Nr. 5/2021 zuletzt geändert durch BDVBl. Nr. 8/2024 | belegt
+Niederösterreich 20001353 LNO40062904 Anl. 1 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062905 Anl. 2 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062906 Anl. 3 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062907 Anl. 4 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062908 Anl. 5 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062909 Anl. 6 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062910 Anl. 7 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062911 Anl. 8 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062912 Anl. 9 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062913 Anl. 10 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062914 Anl. 11 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062915 Anl. 12 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062916 Anl. 13 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062917 Anl. 14 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062918 Anl. 15 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062919 Anl. 16 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062920 Anl. 17 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062921 Anl. 18 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062922 Anl. 19 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062923 Anl. 20 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062924 Anl. 21 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062925 Anl. 22 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062926 Anl. 23 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062927 Anl. 24 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062928 Anl. 25 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062929 Anl. 26 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062930 Anl. 27 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062931 Anl. 28 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062932 Anl. 29 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062933 Anl. 30 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062934 Anl. 31 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062935 Anl. 32 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062936 Anl. 33 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062937 Anl. 34 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062938 Anl. 35 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062939 Anl. 36 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062940 Anl. 37 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062941 Anl. 38 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062942 Anl. 39 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062943 Anl. 40 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062944 Anl. 41 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062945 Anl. 42 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062946 Anl. 43 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062947 Anl. 44 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062948 Anl. 45 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062949 Anl. 46 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062950 Anl. 47 | LGBl. Nr. 53/2022 | belegt
+Niederösterreich 20001353 LNO40062951 Anl. 48 | LGBl. Nr. 53/2022 | belegt
+Steiermark 20000346 LST40007079 Anl. 1 | LGBl. Nr. 23/1999 zuletzt geändert durch LGBl. Nr. 79/2013 | belegt

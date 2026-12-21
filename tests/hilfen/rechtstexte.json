@@ -1,0 +1,11 @@
+{
+  "_zweck": "Stand-Datum der Rechtstexte, gepflegt zusammen mit der SHA-256 ihrer Vorlage (tests/server/19_hilfe_frage_und_form.php). Wer eine Vorlage ändert, sieht den Text durch, setzt dort den Stand und trägt hier Stand und neue Prüfsumme ein.",
+  "web/datenschutz-vorlage.html": {
+    "stand": "2026-12-19",
+    "sha256": "458105a4fe49f4d3f1873bef3b6a0b19414fcb0748072371535e8e296092678a"
+  },
+  "web/impressum-vorlage.html": {
+    "stand": "2026-12-19",
+    "sha256": "b81edb06e2875552c3e2bc857f76d75476bc53243290328993e5ff1b77709651"
+  }
+}

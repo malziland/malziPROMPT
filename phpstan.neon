@@ -1,0 +1,10 @@
+# PHPStan (Entscheidung aufbau): Typen- und Fehlerprüfung des Server-Codes, nur am Entwicklungsrechner und in der CI.
+# Die Stufe steigt mit jeder Phase der Sanierung, nie zurück. Aufruf: sh werkzeuge/riegel/phpstan.sh
+parameters:
+    level: 5
+    paths:
+        - lib
+        - web/api.php
+    phpVersion:
+        min: 80100
+        max: 80500

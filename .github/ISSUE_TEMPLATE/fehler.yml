@@ -1,0 +1,56 @@
+name: Fehler melden
+description: Etwas funktioniert nicht wie erwartet
+labels: [fehler]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke fürs Melden. Je genauer der Weg zum Fehler beschrieben ist, desto schneller
+        ist er behoben, und desto eher entsteht daraus ein Test, der ihn nicht wiederkommen lässt.
+
+        **Sicherheitslücken bitte nicht hier**, sondern wie in SECURITY.md beschrieben.
+  - type: textarea
+    id: was
+    attributes:
+      label: Was ist passiert?
+      description: Was hast du erwartet, was ist stattdessen passiert?
+    validations:
+      required: true
+  - type: textarea
+    id: weg
+    attributes:
+      label: Wie kommt man dorthin?
+      placeholder: |
+        1. malziprompt.at geöffnet
+        2. „Präsentation“ angetippt
+        3. bei „Wie viele Minuten hast du?“ eine eigene Zahl eingetippt
+        4. dann …
+    validations:
+      required: true
+  - type: input
+    id: geraet
+    attributes:
+      label: Gerät und Browser
+      placeholder: iPhone 15, Safari · Windows 11, Chrome · Chromebook
+    validations:
+      required: true
+  - type: input
+    id: fassung
+    attributes:
+      label: Fassung
+      description: Steht unter https://malziprompt.at/version.txt (bei eigener Installation unter deiner Adresse)
+      placeholder: malziPROMPT X.Y.Z+abc1234
+  - type: textarea
+    id: meldung
+    attributes:
+      label: Meldung auf dem Bildschirm
+      description: Wortlaut der Meldung, falls eine kam. Kein ganzes Gespräch einfügen.
+  - type: checkboxes
+    id: keine-daten
+    attributes:
+      label: Bitte bestätigen
+      options:
+        - label: Ich habe keine echten Namen oder Daten von Schülerinnen und Schülern in diese Meldung geschrieben, auch nicht in Bildschirmfotos.
+          required: true
+        - label: Ich habe keinen API-Schlüssel und keinen Inhalt aus intern/ eingefügt.
+          required: true

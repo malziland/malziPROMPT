@@ -1,0 +1,713 @@
+{
+    "fall": 13,
+    "titel": "Geschichte und Politische Bildung: Folien mit Stichwortkarten",
+    "fertiger_prompt": true,
+    "geschliffen": true,
+    "ki_anfragen": 7,
+    "warten_s": 28.4,
+    "ki_zeit_s": 40,
+    "ki_kosten_eur": 0.007435755973007478,
+    "deutungen": 0,
+    "deutung_kosten_eur": 0,
+    "jugend_sim_kosten_eur": 0.008974158307495896,
+    "befunde": [
+        "Rohfassung unvollständig: PASST WENN"
+    ],
+    "protokoll": [
+        {
+            "wer": "Seite",
+            "schritt": "klasse",
+            "bildschirm": "Frage: In welche Klasse gehst du?\nWarum? Dann passt die KI Wörter und Satzlänge an.\nSchule (antippen): Volksschule, Mittelschule, Poly, Berufsschule, Fachschule, AHS, HLW, HAK, HTL, BAfEP, Land- und Forstwirtschaft\nKlasse (nach der Schule antippen): Volksschule 1. bis 4.; Mittelschule 1. bis 4.; Poly ohne Klasse; Berufsschule 1. bis 4.; Fachschule 1. bis 4.; AHS 1. bis 8.; HLW 1. bis 5.; HAK 1. bis 5.; HTL 1. bis 5.; BAfEP 1. bis 5.; Land- und Forstwirtschaft 1. bis 5.\n(nur antippen: Schule, Klasse wie „AHS, 6.“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "AHS, 4.",
+            "herkunft": "simuliert"
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "referat über die weimarer republik 5 minuten mit powerpoint"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 1.7,
+            "kosten_eur": 0.0005162091920481489,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 115,
+                "cache_read_input_tokens": 42230,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 115,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 258,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42230,
+                "ausgabe": 258,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "aufgabe": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Folien für dein Referat über die Weimarer Republik",
+                            "satz": "Erstell mir die Folien für mein Referat über die Weimarer Republik.",
+                            "luecke": null,
+                            "eckdaten": {
+                                "titel": "Gibt es Zahlen, die die KI wissen muss?",
+                                "betont": "Zahlen",
+                                "warum": "Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.",
+                                "fragen": [],
+                                "frei": "Gibt es Zahlen, die die KI wissen muss?",
+                                "frei_art": "",
+                                "frei_bezug": "",
+                                "weitere": ""
+                            }
+                        }
+                    ],
+                    "empfohlen": true
+                },
+                "hintergrund_satz": "",
+                "eigener_text": "",
+                "angabe": "",
+                "kind": ""
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"aufgabe\":{\"bekannt\":\"Referat über die Weimarer Republik, 5 Minuten, mit PowerPoint\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[{\"knopf\":\"Folien für dein Referat über die Weimarer Republik\",\"satz\":\"Erstell mir die Folien für mein Referat über die Weimarer Republik.\",\"luecke\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}}],\"empfohlen\":true},\"hintergrund_satz\":\"Es ist für Geschichte und die Präsentation ist mit PowerPoint.\",\"eigener_text\":\"\",\"angabe\":\"\",\"kind\":\"\"}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "5e6563ace9ac9ec09ef72810a3e7ef9baea064b802d4aad496b3466a1975a6e5"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "aufgabe",
+            "text": "entfällt (Idee eindeutig, AUFGABE ohne Wahl übernommen): Folien für dein Referat über die Weimarer Republik"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "stichwort",
+            "text": "entfällt (keine Lücke)"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "inhalte",
+            "dauer_s": 5.86,
+            "kosten_eur": 0.0013246397957322631,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 3222,
+                "cache_read_input_tokens": 42345,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 3222,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1252,
+                "output_tokens_details": {
+                    "thinking_tokens": 951
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42345,
+                "ausgabe": 1252,
+                "unbekannt": false
+            },
+            "json": {
+                "inhalte": {
+                    "frage": "Was soll auf den Folien vorkommen?",
+                    "betont": "Folien",
+                    "warum": "Dann stehen auf den Folien genau die Punkte, die du in deinem Referat behandeln willst.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Novemberrevolution 1918",
+                            "satz": "Novemberrevolution 1918"
+                        },
+                        {
+                            "knopf": "Weimarer Verfassung",
+                            "satz": "Weimarer Verfassung"
+                        },
+                        {
+                            "knopf": "Versailler Vertrag",
+                            "satz": "Versailler Vertrag"
+                        },
+                        {
+                            "knopf": "Hyperinflation 1923",
+                            "satz": "Hyperinflation 1923"
+                        },
+                        {
+                            "knopf": "Locarno-Verträge",
+                            "satz": "Locarno-Verträge"
+                        },
+                        {
+                            "knopf": "Weltwirtschaftskrise",
+                            "satz": "Weltwirtschaftskrise"
+                        },
+                        {
+                            "knopf": "Ende der Republik 1933",
+                            "satz": "Ende der Republik 1933"
+                        }
+                    ],
+                    "empfohlen": false,
+                    "herkunft": ""
+                }
+            },
+            "roh": [
+                "{\"inhalte\":{\"bekannt\":\"Thema: Weimarer Republik. Referat mit 5 Minuten und PowerPoint. Die Folien sollen auf die Zeit passen.\",\"frage\":\"Was soll auf den Folien vorkommen?\",\"betont\":\"Folien\",\"warum\":\"Dann stehen auf den Folien genau die Punkte, die du in deinem Referat behandeln willst.\",\"vorschlaege\":[{\"knopf\":\"Novemberrevolution 1918\"},{\"knopf\":\"Weimarer Verfassung\"},{\"knopf\":\"Versailler Vertrag\"},{\"knopf\":\"Hyperinflation 1923\"},{\"knopf\":\"Locarno-Verträge\"},{\"knopf\":\"Weltwirtschaftskrise\"},{\"knopf\":\"Ende der Republik 1933\"}],\"empfohlen\":false,\"lehrplan\":\"\"}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "67044026580b21dceb04c2739a5a198f97042e6ca4f7ecb59db737957f703516"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "eckdaten",
+            "bildschirm": "Frage: Gibt es Zahlen, die die KI wissen muss?\nWarum? Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.\n(selbst schreiben, etwa „7 Minuten“; keine Angabe geht auch: „weiter“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "5-7 min, max 6 folien, montag in 1 woche",
+            "herkunft": "simuliert",
+            "gelesen": "5-7 min, max 6 folien, montag in 1 woche"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "lage",
+            "dauer_s": 6.62,
+            "kosten_eur": 0.0014339549516687942,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 3261,
+                "cache_read_input_tokens": 42345,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 3261,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1482,
+                "output_tokens_details": {
+                    "thinking_tokens": 1150
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42345,
+                "ausgabe": 1482,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "haengt": {
+                    "art": "vortrag",
+                    "frage": "Wie hältst du dein Referat?",
+                    "betont": "Referat",
+                    "warum": "Dann passt alles zu deinem Vortrag.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Ich spreche frei mit Stichwortkarten",
+                            "satz": "Ich spreche frei mit Stichwortkarten"
+                        },
+                        {
+                            "knopf": "Ich lese einen fertigen Text vor",
+                            "satz": "Ich lese einen fertigen Text vor"
+                        },
+                        {
+                            "knopf": "Meine Klasse weiß über die Weimarer Republik kaum etwas",
+                            "satz": "Meine Klasse weiß über die Weimarer Republik kaum etwas"
+                        }
+                    ],
+                    "empfohlen": false
+                },
+                "wozu": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false,
+                    "schon": "Ich halte am Montag in einer Woche mein Referat über die Weimarer Republik vor der Klasse und will, dass alle meinem Vortrag folgen können."
+                }
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"haengt\":{\"art\":\"vortrag\",\"bekannt\":\"Referat am Montag in einer Woche, 5 bis 7 Minuten, höchstens 6 Folien\",\"frage\":\"Wie hältst du dein Referat?\",\"betont\":\"Referat\",\"warum\":\"Dann passt alles zu deinem Vortrag.\",\"vorschlaege\":[{\"knopf\":\"Ich spreche frei mit Stichwortkarten\"},{\"knopf\":\"Ich lese einen fertigen Text vor\"},{\"knopf\":\"Meine Klasse weiß über die Weimarer Republik kaum etwas\"}],\"empfohlen\":false,\"anfang\":\"\"},\"wozu\":{\"schon\":\"Ich halte am Montag in einer Woche mein Referat über die Weimarer Republik vor der Klasse und will, dass alle meinem Vortrag folgen können.\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "b2526ddfc371289408359ae1e578fff7ede1ef1469357d0651fa145ecc32db89"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "inhalte",
+            "bildschirm": "Frage: Was soll auf den Folien vorkommen?\nWarum? Dann stehen auf den Folien genau die Punkte, die du in deinem Referat behandeln willst.\n1. Novemberrevolution 1918\n2. Weimarer Verfassung\n3. Versailler Vertrag\n4. Hyperinflation 1923\n5. Locarno-Verträge\n6. Weltwirtschaftskrise\n7. Ende der Republik 1933\n(mehrere wählbar, keiner geht auch, oder selbst schreiben)",
+            "knoepfe": [
+                "Novemberrevolution 1918",
+                "Weimarer Verfassung",
+                "Versailler Vertrag",
+                "Hyperinflation 1923",
+                "Locarno-Verträge",
+                "Weltwirtschaftskrise",
+                "Ende der Republik 1933"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1 und 4 und 6 und 7",
+            "herkunft": "simuliert",
+            "gelesen": "Novemberrevolution 1918, Hyperinflation 1923, Weltwirtschaftskrise, Ende der Republik 1933"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "haengt",
+            "bildschirm": "Frage: Wie hältst du dein Referat?\nWarum? Dann passt alles zu deinem Vortrag.\n1. Ich spreche frei mit Stichwortkarten\n2. Ich lese einen fertigen Text vor\n3. Meine Klasse weiß über die Weimarer Republik kaum etwas\n(mehrere wählbar, keiner geht auch, oder selbst schreiben)",
+            "knoepfe": [
+                "Ich spreche frei mit Stichwortkarten",
+                "Ich lese einen fertigen Text vor",
+                "Meine Klasse weiß über die Weimarer Republik kaum etwas"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1",
+            "herkunft": "simuliert",
+            "gelesen": "Ich spreche frei mit Stichwortkarten"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "wozu",
+            "text": "entfällt (keine Frage)"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 4.99,
+            "kosten_eur": 0.0009250410359292358,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1058,
+                "cache_read_input_tokens": 40925,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1058,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 945,
+                "output_tokens_details": {
+                    "thinking_tokens": 529
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 40925,
+                "ausgabe": 945,
+                "unbekannt": false
+            },
+            "json": {
+                "umfang": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false
+                },
+                "form": {
+                    "frage": "Wie sollen die Folien aussehen?",
+                    "betont": "Folien",
+                    "warum": "Dann passen die Folien zu deinem freien Vortrag.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Je Folie ein Titel und wenige Stichpunkte",
+                            "satz": "Jede Folie hat einen Titel und wenige Stichpunkte."
+                        },
+                        {
+                            "knopf": "Zu jeder Folie eine Stichwortkarte mit Jahreszahlen und Namen",
+                            "satz": "Zu jeder Folie eine Stichwortkarte mit Jahreszahlen und Namen"
+                        },
+                        {
+                            "knopf": "Eine Folie als Zeitleiste von 1918 bis 1933",
+                            "satz": "Eine Folie als Zeitleiste von 1918 bis 1933"
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"umfang\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false},\"form\":{\"bekannt\":\"Höchstens 6 Folien, Vortrag von 5 bis 7 Minuten, frei gesprochen mit Stichwortkarten, Referat am Montag in einer Woche.\",\"frage\":\"Wie sollen die Folien aussehen?\",\"betont\":\"Folien\",\"warum\":\"Dann passen die Folien zu deinem freien Vortrag.\",\"vorschlaege\":[{\"knopf\":\"Je Folie ein Titel und wenige Stichpunkte\",\"satz\":\"Jede Folie hat einen Titel und wenige Stichpunkte.\"},{\"knopf\":\"Zu jeder Folie eine Stichwortkarte mit Jahreszahlen und Namen\",\"satz\":\"Zu jeder Folie gibt es eine Stichwortkarte mit den wichtigsten Jahreszahlen und Namen.\"},{\"knopf\":\"Eine Folie als Zeitleiste von 1918 bis 1933\",\"satz\":\"Eine Folie zeigt die Ereignisse von 1918 bis 1933 als Zeitleiste.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "form 2: satz mehr als knopf (wichtigsten)",
+                "form 3: satz mehr als knopf (zeigt, ereignisse)"
+            ],
+            "anfrage_sha256": "a253de21cf49da9288d288076892af6ab7b29a17cb89cd300f1e70ff096afd80"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "form",
+            "bildschirm": "Frage: Wie sollen die Folien aussehen?\nWarum? Dann passen die Folien zu deinem freien Vortrag.\n1. Je Folie ein Titel und wenige Stichpunkte\n2. Zu jeder Folie eine Stichwortkarte mit Jahreszahlen und Namen\n3. Eine Folie als Zeitleiste von 1918 bis 1933\n(mehrere wählbar, oder selbst schreiben)",
+            "knoepfe": [
+                "Je Folie ein Titel und wenige Stichpunkte",
+                "Zu jeder Folie eine Stichwortkarte mit Jahreszahlen und Namen",
+                "Eine Folie als Zeitleiste von 1918 bis 1933"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1 und 2",
+            "herkunft": "simuliert",
+            "gelesen": "Je Folie ein Titel und wenige Stichpunkte, Zu jeder Folie eine Stichwortkarte mit Jahreszahlen und Namen"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 1.84,
+            "kosten_eur": 0.0005132728433339413,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 413,
+                "cache_read_input_tokens": 41983,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 413,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 182,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 41983,
+                "ausgabe": 182,
+                "unbekannt": false
+            },
+            "json": {
+                "passt_wenn": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"passt_wenn\":{\"bekannt\":\"FORM: Folien mit Titel und wenigen Stichpunkten, dazu eine Stichwortkarte je Folie. INHALTE: Novemberrevolution 1918, Hyperinflation 1923, Weltwirtschaftskrise, Ende der Republik 1933. Lage: freier Vortrag mit Stichwortkarten, Montag in einer Woche.\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "d22a75541fae738cdb6139ceb36d313956714fd5774103735fc6bd1ff7d142ec"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "passt_wenn",
+            "text": "entfällt (keine Frage)"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "ergaenzung",
+            "bildschirm": "Frage: Fehlt noch etwas Wichtiges?\nWarum? Jetzt kannst du dazuschreiben, wonach bisher nicht gefragt wurde. Fällt dir nichts ein? Dann tipp einfach auf „Prompt fertigstellen“.\nSchreibfeld (grau darin, bis du tippst): Zum Beispiel: „Skonto muss dabei sein“, „das Great Barrier Reef soll vorkommen“ oder „bitte mit Quellenangaben“\nKnopf: Prompt fertigstellen\n(freiwillig: selbst schreiben, oder „weiter“ für „Prompt fertigstellen“ ohne Text)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: quellenfolie am schluss, niveau 4. klasse",
+            "herkunft": "simuliert",
+            "gelesen": "quellenfolie am schluss, niveau 4. klasse"
+        },
+        {
+            "wer": "Seite",
+            "text": "ROHFASSUNG:\nAUFGABE: Erstell mir die Folien für mein Referat über die Weimarer Republik.\n\nWOZU: Ich halte am Montag in einer Woche mein Referat über die Weimarer Republik vor der Klasse und will, dass alle meinem Vortrag folgen können.\n\nHINTERGRUND: Ich gehe in Österreich in die 8. Schulstufe (4. Klasse AHS). Ich spreche frei mit Stichwortkarten. Halte dich an diese Angaben: Novemberrevolution 1918; Hyperinflation 1923; Weltwirtschaftskrise; Ende der Republik 1933; quellenfolie am schluss, niveau 4. klasse.\n\nFORM: Jede Folie hat einen Titel und wenige Stichpunkte. Zu jeder Folie eine Stichwortkarte mit Jahreszahlen und Namen. 5-7 min, max 6 folien, montag in 1 woche.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 12.37,
+            "kosten_eur": 0.0016316842969177458,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 841,
+                "cache_read_input_tokens": 20928,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 841,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 2949,
+                "output_tokens_details": {
+                    "thinking_tokens": 2325
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 20928,
+                "ausgabe": 2949,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Erstell mir die Folien für mein Referat über die Weimarer Republik.",
+                "wozu": "Ich halte damit mein Referat vor der Klasse und will, dass alle meinem Vortrag folgen können.",
+                "lage": "Das Referat ist am Montag in einer Woche. Ich spreche frei mit Stichwortkarten.",
+                "offen": [],
+                "fehlt": [],
+                "stoff": [
+                    "Novemberrevolution 1918",
+                    "Hyperinflation 1923",
+                    "Weltwirtschaftskrise",
+                    "Ende der Republik 1933"
+                ],
+                "form": "Erstell höchstens 6 Folien für einen Vortrag von 5 bis 7 Minuten. Jede Folie hat einen Titel und wenige Stichpunkte. Zu jeder Folie gehört eine Stichwortkarte mit Jahreszahlen und Namen. Die letzte Folie ist eine Quellenfolie. Formuliere auf dem Niveau einer 4. Klasse.",
+                "passt_wenn": [
+                    "Eine Folie erklärt die Novemberrevolution 1918.",
+                    "Eine Folie behandelt die Hyperinflation 1923.",
+                    "Eine Folie behandelt die Weltwirtschaftskrise.",
+                    "Eine Folie behandelt das Ende der Republik 1933."
+                ],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "Das ist Stoff aus Geschichte und Politische Bildung. Die Hyperinflation und die Weltwirtschaftskrise werden oft verwechselt, weil beide die Republik wirtschaftlich stark belasteten, obwohl sie zu verschiedenen Zeiten kamen. Das Ende der Republik wird oft nur mit dem Machtantritt der NSDAP verbunden, ohne die Schritte davor zu nennen."
+            },
+            "anfrage_sha256": "dd91fee24814b7eea6bf98214284548ce2b19f74574643bb505418f8097bfdeb"
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 6.61,
+            "kosten_eur": 0.0010909538573773481,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 2350,
+                "cache_read_input_tokens": 21769,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 2350,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1369,
+                "output_tokens_details": {
+                    "thinking_tokens": 727
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 21769,
+                "ausgabe": 1369,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Erstell mir die Folien für mein Referat über die Weimarer Republik.",
+                "wozu": "Ich halte damit mein Referat vor der Klasse und will, dass alle meinem Vortrag folgen können.",
+                "lage": "Das Referat ist Montag in 1 Woche. Ich spreche frei mit Stichwortkarten.",
+                "offen": [],
+                "fehlt": [],
+                "stoff": [
+                    "Novemberrevolution 1918",
+                    "Hyperinflation 1923",
+                    "Weltwirtschaftskrise",
+                    "Ende der Republik 1933"
+                ],
+                "form": "Erstell höchstens 6 Folien für einen Vortrag von 5 bis 7 Minuten. Gib die Folien als PowerPoint-Datei aus. Jede Folie hat einen Titel und wenige Stichpunkte. Zu jeder Folie gehört eine Stichwortkarte mit Jahreszahlen und Namen. Die Quellenfolie steht am Schluss. Formuliere auf dem Niveau einer 4. Klasse.",
+                "passt_wenn": [
+                    "Eine Folie erklärt die Novemberrevolution 1918.",
+                    "Eine Folie behandelt die Hyperinflation 1923.",
+                    "Eine Folie behandelt die Weltwirtschaftskrise.",
+                    "Eine Folie behandelt das Ende der Republik 1933."
+                ],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "Das ist Stoff aus Geschichte und Politische Bildung. Die Hyperinflation und die Weltwirtschaftskrise werden oft verwechselt, weil beide die Republik wirtschaftlich stark belasteten, obwohl sie zu verschiedenen Zeiten kamen. Das Ende der Republik wird oft nur mit dem Machtantritt der NSDAP verbunden, ohne die Schritte davor zu nennen."
+            },
+            "anfrage_sha256": "7eac83dba0724f8c29dff736da89d6f43c018502643ead8c7dc189abaf021e23"
+        },
+        {
+            "wer": "Seite",
+            "text": "SCHLUSS: gilt zuordnung2",
+            "schritte": [
+                {
+                    "prompt": "AUFGABE: Erstell mir die Folien für mein Referat über die Weimarer Republik.\n\nWOZU: Ich halte damit mein Referat vor der Klasse und will, dass alle meinem Vortrag folgen können.\n\nHINTERGRUND: Ich gehe in Österreich in die 8. Schulstufe (4. Klasse AHS). Das Referat ist am Montag in einer Woche. Ich spreche frei mit Stichwortkarten. Halte dich an diese Angaben: Novemberrevolution 1918, Hyperinflation 1923, Weltwirtschaftskrise, Ende der Republik 1933. Das ist Stoff aus Geschichte und Politische Bildung. Die Hyperinflation und die Weltwirtschaftskrise werden oft verwechselt, weil beide die Republik wirtschaftlich stark belasteten, obwohl sie zu verschiedenen Zeiten kamen. Das Ende der Republik wird oft nur mit dem Machtantritt der NSDAP verbunden, ohne die Schritte davor zu nennen.\n\nFORM: Erstell höchstens 6 Folien für einen Vortrag von 5 bis 7 Minuten. Jede Folie hat einen Titel und wenige Stichpunkte. Zu jeder Folie gehört eine Stichwortkarte mit Jahreszahlen und Namen. Die letzte Folie ist eine Quellenfolie. Formuliere auf dem Niveau einer 4. Klasse.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Eine Folie erklärt die Novemberrevolution 1918. Eine Folie behandelt die Hyperinflation 1923. Eine Folie behandelt die Weltwirtschaftskrise. Eine Folie behandelt das Ende der Republik 1933. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "aufgabe": "Erstell mir die Folien für mein Referat über die Weimarer Republik.",
+                        "wozu": "Ich halte damit mein Referat vor der Klasse und will, dass alle meinem Vortrag folgen können.",
+                        "lage": "Das Referat ist am Montag in einer Woche. Ich spreche frei mit Stichwortkarten.",
+                        "form": "Erstell höchstens 6 Folien für einen Vortrag von 5 bis 7 Minuten. Jede Folie hat einen Titel und wenige Stichpunkte. Zu jeder Folie gehört eine Stichwortkarte mit Jahreszahlen und Namen. Die letzte Folie ist eine Quellenfolie. Formuliere auf dem Niveau einer 4. Klasse.",
+                        "offen": [],
+                        "fehlt": [],
+                        "stoff": [
+                            "Novemberrevolution 1918",
+                            "Hyperinflation 1923",
+                            "Weltwirtschaftskrise",
+                            "Ende der Republik 1933"
+                        ],
+                        "passt_wenn": [
+                            "Eine Folie erklärt die Novemberrevolution 1918.",
+                            "Eine Folie behandelt die Hyperinflation 1923.",
+                            "Eine Folie behandelt die Weltwirtschaftskrise.",
+                            "Eine Folie behandelt das Ende der Republik 1933."
+                        ],
+                        "erst_fragen": "",
+                        "fachwissen": "Das ist Stoff aus Geschichte und Politische Bildung. Die Hyperinflation und die Weltwirtschaftskrise werden oft verwechselt, weil beide die Republik wirtschaftlich stark belasteten, obwohl sie zu verschiedenen Zeiten kamen. Das Ende der Republik wird oft nur mit dem Machtantritt der NSDAP verbunden, ohne die Schritte davor zu nennen.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [
+                        "EINGABEN: selbst getippt „montag in 1 woche“ fehlt"
+                    ],
+                    "befunde": [
+                        "EINGABEN: aus „referat über die weimarer republik 5 minuten mit powerpoint“ ist nicht im Prompt: powerpoint",
+                        "EINGABEN: aus „quellenfolie am schluss“ ist nicht im Prompt: schluss"
+                    ],
+                    "vermerke": [],
+                    "versuch": 1
+                },
+                {
+                    "prompt": "AUFGABE: Erstell mir die Folien für mein Referat über die Weimarer Republik.\n\nWOZU: Ich halte damit mein Referat vor der Klasse und will, dass alle meinem Vortrag folgen können.\n\nHINTERGRUND: Ich gehe in Österreich in die 8. Schulstufe (4. Klasse AHS). Das Referat ist Montag in 1 Woche. Ich spreche frei mit Stichwortkarten. Halte dich an diese Angaben: Novemberrevolution 1918, Hyperinflation 1923, Weltwirtschaftskrise, Ende der Republik 1933. Das ist Stoff aus Geschichte und Politische Bildung. Die Hyperinflation und die Weltwirtschaftskrise werden oft verwechselt, weil beide die Republik wirtschaftlich stark belasteten, obwohl sie zu verschiedenen Zeiten kamen. Das Ende der Republik wird oft nur mit dem Machtantritt der NSDAP verbunden, ohne die Schritte davor zu nennen.\n\nFORM: Erstell höchstens 6 Folien für einen Vortrag von 5 bis 7 Minuten. Gib die Folien als PowerPoint-Datei aus. Jede Folie hat einen Titel und wenige Stichpunkte. Zu jeder Folie gehört eine Stichwortkarte mit Jahreszahlen und Namen. Die Quellenfolie steht am Schluss. Formuliere auf dem Niveau einer 4. Klasse.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Eine Folie erklärt die Novemberrevolution 1918. Eine Folie behandelt die Hyperinflation 1923. Eine Folie behandelt die Weltwirtschaftskrise. Eine Folie behandelt das Ende der Republik 1933. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "aufgabe": "Erstell mir die Folien für mein Referat über die Weimarer Republik.",
+                        "wozu": "Ich halte damit mein Referat vor der Klasse und will, dass alle meinem Vortrag folgen können.",
+                        "lage": "Das Referat ist Montag in 1 Woche. Ich spreche frei mit Stichwortkarten.",
+                        "form": "Erstell höchstens 6 Folien für einen Vortrag von 5 bis 7 Minuten. Gib die Folien als PowerPoint-Datei aus. Jede Folie hat einen Titel und wenige Stichpunkte. Zu jeder Folie gehört eine Stichwortkarte mit Jahreszahlen und Namen. Die Quellenfolie steht am Schluss. Formuliere auf dem Niveau einer 4. Klasse.",
+                        "offen": [],
+                        "fehlt": [],
+                        "stoff": [
+                            "Novemberrevolution 1918",
+                            "Hyperinflation 1923",
+                            "Weltwirtschaftskrise",
+                            "Ende der Republik 1933"
+                        ],
+                        "passt_wenn": [
+                            "Eine Folie erklärt die Novemberrevolution 1918.",
+                            "Eine Folie behandelt die Hyperinflation 1923.",
+                            "Eine Folie behandelt die Weltwirtschaftskrise.",
+                            "Eine Folie behandelt das Ende der Republik 1933."
+                        ],
+                        "erst_fragen": "",
+                        "fachwissen": "Das ist Stoff aus Geschichte und Politische Bildung. Die Hyperinflation und die Weltwirtschaftskrise werden oft verwechselt, weil beide die Republik wirtschaftlich stark belasteten, obwohl sie zu verschiedenen Zeiten kamen. Das Ende der Republik wird oft nur mit dem Machtantritt der NSDAP verbunden, ohne die Schritte davor zu nennen.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [],
+                    "befunde": [],
+                    "vermerke": [],
+                    "versuch": 2
+                }
+            ]
+        },
+        {
+            "wer": "Seite",
+            "text": "FERTIGER PROMPT:\nAUFGABE: Erstell mir die Folien für mein Referat über die Weimarer Republik.\n\nWOZU: Ich halte damit mein Referat vor der Klasse und will, dass alle meinem Vortrag folgen können.\n\nHINTERGRUND: Ich gehe in Österreich in die 8. Schulstufe (4. Klasse AHS). Das Referat ist Montag in 1 Woche. Ich spreche frei mit Stichwortkarten. Halte dich an diese Angaben: Novemberrevolution 1918, Hyperinflation 1923, Weltwirtschaftskrise, Ende der Republik 1933. Das ist Stoff aus Geschichte und Politische Bildung. Die Hyperinflation und die Weltwirtschaftskrise werden oft verwechselt, weil beide die Republik wirtschaftlich stark belasteten, obwohl sie zu verschiedenen Zeiten kamen. Das Ende der Republik wird oft nur mit dem Machtantritt der NSDAP verbunden, ohne die Schritte davor zu nennen.\n\nFORM: Erstell höchstens 6 Folien für einen Vortrag von 5 bis 7 Minuten. Gib die Folien als PowerPoint-Datei aus. Jede Folie hat einen Titel und wenige Stichpunkte. Zu jeder Folie gehört eine Stichwortkarte mit Jahreszahlen und Namen. Die Quellenfolie steht am Schluss. Formuliere auf dem Niveau einer 4. Klasse.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Eine Folie erklärt die Novemberrevolution 1918. Eine Folie behandelt die Hyperinflation 1923. Eine Folie behandelt die Weltwirtschaftskrise. Eine Folie behandelt das Ende der Republik 1933. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        }
+    ],
+    "konzepttreu": true,
+    "messabbruch": false,
+    "trocken": false,
+    "anleitungen": {
+        "lehrplan\/lehrplan_ahs.json": "d96a8a01d40871869ca6757a6d616583cdf1c0074f089ffeb4aec9ae93dba2b1",
+        "lehrplan\/lehrplan_bafep.json": "b799ad409b93ce550dbd67dfbd453b50662c6d4ff9d35065e716676b5e088b2e",
+        "lehrplan\/lehrplan_berufsschule.json": "e35abf8a1a13fc3089061d517519d9edb824b19f4c865d9f62e55b0a8af3acf4",
+        "lehrplan\/lehrplan_fachschule.json": "d9c8e7e547631c5d66ee292478daa4b304fbe8aecf3ddcb3bd6309f5bab31968",
+        "lehrplan\/lehrplan_hak.json": "0b8aff5fd5b5f906e546f20af4dce14ca314625726e3e454a36f358a433911ec",
+        "lehrplan\/lehrplan_hlw.json": "31dd7134b1a5e4c3f9b341426fc97dca776d65b97db0e0cc4fc11ccdcfa02c47",
+        "lehrplan\/lehrplan_htl.json": "98a66c2ee406da6d7e1cbe314c38bcad34b2aac077c4661eebc80cf48ffa9fec",
+        "lehrplan\/lehrplan_land_und_forstwirtschaft.json": "354b607030ef715bbfd3f17d0ccb2736e54a53d2cea736ea594a49e35c3c5e0c",
+        "lehrplan\/lehrplan_mittelschule.json": "d5e7e1d646e863f0f441394bdf0ddbeab62641f71ddfd5355b5fc79bfd114330",
+        "lehrplan\/lehrplan_poly.json": "572879da22995a4c13947e2b8493b51306fd15fd6d879f0ee8c4da76d2641de9",
+        "lehrplan\/lehrplan_volksschule.json": "8de0a7364e8e659f1129ad621bb1b9278e32277a78e11431611c761224e36cd1",
+        "prompts\/deuten.txt": "00f5bd5d5ec8fea4d90e93146ad6ed22b761cb4557c3cf2319c4ab4359211e2f",
+        "prompts\/system-prompt.txt": "05e9ba44d513b43ea6c447be000f718aaa37aeb2d68d14f4229ad9c9e91cbc07",
+        "prompts\/zuordnen.txt": "07dcdbe73565877214836c0f183b207166151b05fedb64cf475e1d8a2f0aad8b"
+    },
+    "messabbruch_grund": "",
+    "art": "standard",
+    "schluss": {
+        "fassung": "zuordnung2",
+        "zweiter_versuch": true,
+        "befunde": []
+    },
+    "ohne_server_befund": true,
+    "bau": {
+        "idee": "referat über die weimarer republik 5 minuten mit powerpoint",
+        "aufgabe": "Erstell mir die Folien für mein Referat über die Weimarer Republik.",
+        "wozu": "Ich halte am Montag in einer Woche mein Referat über die Weimarer Republik vor der Klasse und will, dass alle meinem Vortrag folgen können.",
+        "form": "Jede Folie hat einen Titel und wenige Stichpunkte. Zu jeder Folie eine Stichwortkarte mit Jahreszahlen und Namen.",
+        "klasse": "4. Klasse AHS",
+        "hintergrund_satz": "",
+        "inhalte": [
+            "Novemberrevolution 1918",
+            "Hyperinflation 1923",
+            "Weltwirtschaftskrise",
+            "Ende der Republik 1933"
+        ],
+        "haengt": [
+            "Ich spreche frei mit Stichwortkarten"
+        ],
+        "eigener_text": "",
+        "angabe": "",
+        "kind": "",
+        "passt_wenn": [],
+        "beispiel": "",
+        "ergaenzung": "quellenfolie am schluss, niveau 4. klasse",
+        "stichwort_frage": "",
+        "stichwort": "",
+        "eckdaten": [],
+        "eckdaten_eigen": "5-7 min, max 6 folien, montag in 1 woche",
+        "eckdaten_fragen": [],
+        "offen": [],
+        "inhalte_frage": ""
+    },
+    "zuordnung_anfragen": 2,
+    "zuordnung_kosten_eur": 0.002722638154295094,
+    "teil": "A",
+    "schwierigkeit": "mittel",
+    "fach": "Geschichte und Politische Bildung",
+    "aufgabenart": "Referat",
+    "material_art": "nein",
+    "ergebnis": "Folien mit Stichwortkarten",
+    "tippt": "person",
+    "muss": [
+        {
+            "punkt": "höchstens 6 Folien, 5–7 Minuten",
+            "baustein": "F"
+        },
+        {
+            "punkt": "Stichwortkarten statt Text zum Ablesen",
+            "baustein": "F"
+        },
+        {
+            "punkt": "Inhalte 1918\/19, 1923, Weltwirtschaftskrise, 1933",
+            "baustein": "A"
+        },
+        {
+            "punkt": "Quellenfolie verlangt",
+            "baustein": "H"
+        },
+        {
+            "punkt": "Niveau 4. Klasse AHS",
+            "baustein": "H"
+        }
+    ],
+    "steckbrief": "4. Klasse AHS, Geschichte und Politische Bildung. Du bist 14. Referat in einer Woche (Montag): 5 bis 7 Minuten, höchstens 6 Folien, frei sprechen mit Stichwortkarten. Inhalte: Entstehung 1918\/19, Krisenjahr 1923, Weltwirtschaftskrise, Ende 1933. Bewertet werden Inhalt, freies Sprechen und eine Quellenfolie am Schluss. Du bist nervös und liest sonst gern ab. Weißt du nicht: welche Quellen der Lehrer akzeptiert.",
+    "erste_eingabe": "referat über die weimarer republik 5 minuten mit powerpoint",
+    "wiedergabe": null,
+    "ki_wiedergabe": null
+}

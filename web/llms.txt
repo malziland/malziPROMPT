@@ -1,0 +1,29 @@
+# malziPROMPT
+
+> Kostenloses Web-Werkzeug von malziland (Österreich), das Jugendliche mit einfachen Fragen Schritt für Schritt zu einem guten Prompt für eine KI führt. Für Schülerinnen und Schüler in Österreich, ohne Anmeldung, auf Deutsch.
+
+Ein Prompt ist der Auftrag, den man einer KI wie ChatGPT, Gemini, Claude oder Mistral gibt. malziPROMPT fragt zuerst nach Schule und Klasse (zum Antippen), dann, was gebraucht wird, und setzt daraus einen fertigen Prompt in sieben Bausteinen zusammen:
+
+1. AUFGABE: was die KI liefern soll
+2. WOZU: wofür das Ergebnis gebraucht wird
+3. HINTERGRUND: Klasse, Schule, was man schon kann, wo man hängt, und die eigenen Inhalte
+4. FORM: Länge, Aufbau, Sprache, Format (mehrere wählbar)
+5. EHRLICHKEIT: fixer Satz, damit die KI Unsicheres zugibt statt zu raten
+6. PASST WENN: prüfbare Punkte, an denen man ein gutes Ergebnis erkennt
+7. ERST FRAGEN: fixer Satz, damit die KI zuerst nachfragt, wenn ihr etwas Wichtiges fehlt, und sonst gleich loslegt; nur ein eigener Wunsch dazu ersetzt ihn
+
+Dazu kommt auf Wunsch ein BEISPIEL als Vorbild. Den fertigen Prompt kopiert man in die eigene KI.
+
+## Fakten
+
+- Adresse: https://malziprompt.at/
+- Anbieter: malziland – learning | training | consulting e.U., https://malziland.at/
+- Zielgruppe: Schülerinnen und Schüler aller Schulen und Klassen, von der Volksschule bis zur Matura, und alle, die mit ihnen arbeiten; Nutzung ab 14 Jahren laut Datenschutzerklärung
+- Kosten: kostenlos, kein Konto; pro Tag gibt es eine gemeinsame Obergrenze
+- KI im Hintergrund: Claude Haiku von Anthropic; Gespräche werden auf dem Server von malziPROMPT nicht gespeichert
+
+## Seiten
+
+- [malziPROMPT](https://malziprompt.at/): das Werkzeug, mit Fragen und Antworten
+- [Impressum](https://malziprompt.at/impressum.html)
+- [Datenschutz](https://malziprompt.at/datenschutz.html)

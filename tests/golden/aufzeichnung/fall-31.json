@@ -1,0 +1,676 @@
+{
+    "fall": 31,
+    "titel": "Wirtschaftsinformatik: Anleitung mit Beispieltabelle",
+    "fertiger_prompt": true,
+    "geschliffen": true,
+    "ki_anfragen": 6,
+    "warten_s": 31.5,
+    "ki_zeit_s": 43.9,
+    "ki_kosten_eur": 0.00848828652197702,
+    "deutungen": 0,
+    "deutung_kosten_eur": 0,
+    "jugend_sim_kosten_eur": 0.008669135509757432,
+    "befunde": [],
+    "protokoll": [
+        {
+            "wer": "Seite",
+            "schritt": "klasse",
+            "bildschirm": "Frage: In welche Klasse gehst du?\nWarum? Dann passt die KI Wörter und Satzlänge an.\nSchule (antippen): Volksschule, Mittelschule, Poly, Berufsschule, Fachschule, AHS, HLW, HAK, HTL, BAfEP, Land- und Forstwirtschaft\nKlasse (nach der Schule antippen): Volksschule 1. bis 4.; Mittelschule 1. bis 4.; Poly ohne Klasse; Berufsschule 1. bis 4.; Fachschule 1. bis 4.; AHS 1. bis 8.; HLW 1. bis 5.; HAK 1. bis 5.; HTL 1. bis 5.; BAfEP 1. bis 5.; Land- und Forstwirtschaft 1. bis 5.\n(nur antippen: Schule, Klasse wie „AHS, 6.“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "HAK, 3.",
+            "herkunft": "simuliert"
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "sverweis in excel erklären mit beispiel"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 6.98,
+            "kosten_eur": 0.001544300565383914,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 108,
+                "cache_read_input_tokens": 42230,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 108,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 275,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42230,
+                "ausgabe": 275,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "aufgabe": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [
+                        {
+                            "knopf": "SVERWEIS in Excel erklären",
+                            "satz": "SVERWEIS in Excel erklären",
+                            "luecke": null,
+                            "eckdaten": {
+                                "titel": "Gibt es Zahlen, die die KI wissen muss?",
+                                "betont": "Zahlen",
+                                "warum": "Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.",
+                                "fragen": [],
+                                "frei": "Gibt es Zahlen, die die KI wissen muss?",
+                                "frei_art": "",
+                                "frei_bezug": "",
+                                "weitere": ""
+                            }
+                        }
+                    ],
+                    "empfohlen": true
+                },
+                "hintergrund_satz": "Es ist für Excel.",
+                "eigener_text": "",
+                "angabe": "",
+                "kind": ""
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"aufgabe\":{\"bekannt\":\"Die Idee will eine Erklärung von SVERWEIS mit Beispiel in Excel.\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[{\"knopf\":\"Erklärung von SVERWEIS mit Beispiel\",\"satz\":\"Erklär mir SVERWEIS in Excel Schritt für Schritt an einem Beispiel mit Tabelle, wie ich es in der HAK brauchen kann.\",\"luecke\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}}],\"empfohlen\":true},\"hintergrund_satz\":\"Es ist für Excel.\",\"eigener_text\":\"\",\"angabe\":\"\",\"kind\":\"\"}",
+                "{\"hinweis\":\"\",\"aufgabe\":{\"bekannt\":\"\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[{\"knopf\":\"SVERWEIS in Excel erklären\",\"satz\":\"Erklär mir die Funktion SVERWEIS in Excel.\",\"luecke\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}}],\"empfohlen\":true},\"hintergrund_satz\":\"Es ist für Excel.\",\"eigener_text\":\"\",\"angabe\":\"\",\"kind\":\"\"}"
+            ],
+            "problem": null,
+            "maengel": [
+                "aufgabe 1: satz mehr als knopf (schritt, schritt, tabelle)",
+                "aufgabe 1: Konzept: Stil gehört in FORM (Schritt für Schritt)"
+            ],
+            "anfrage_sha256": "cbef912d4f8528febbaa84563196385f16f827a98bce4acfe872f7628d5f4684",
+            "nachfrage_sha256": "5bbdab9046571dc625a6bd82ee9bd67b537439e871b7357595fbf7210834f0c8"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "aufgabe",
+            "text": "entfällt (Idee eindeutig, AUFGABE ohne Wahl übernommen): SVERWEIS in Excel erklären"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "stichwort",
+            "text": "entfällt (keine Lücke)"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "inhalte",
+            "dauer_s": 5.3,
+            "kosten_eur": 0.0012374886011307677,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 2938,
+                "cache_read_input_tokens": 42338,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 2938,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1132,
+                "output_tokens_details": {
+                    "thinking_tokens": 789
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42338,
+                "ausgabe": 1132,
+                "unbekannt": false
+            },
+            "json": {
+                "inhalte": {
+                    "frage": "Was soll in der Erklärung zum SVERWEIS vorkommen?",
+                    "betont": "Erklärung",
+                    "warum": "Dann erklärt die KI genau die Teile, die du für deinen Unterricht brauchst.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Aufbau der Funktion mit den vier Argumenten",
+                            "satz": "Aufbau der Funktion mit den vier Argumenten"
+                        },
+                        {
+                            "knopf": "Suchkriterium und Suchbereich",
+                            "satz": "Suchkriterium und Suchbereich"
+                        },
+                        {
+                            "knopf": "Spaltenindex richtig zählen",
+                            "satz": "Spaltenindex richtig zählen"
+                        },
+                        {
+                            "knopf": "WAHR und FALSCH beim Bereich_Verweis",
+                            "satz": "WAHR und FALSCH beim Bereich_Verweis"
+                        },
+                        {
+                            "knopf": "Absolute Bezüge beim Kopieren",
+                            "satz": "Absolute Bezüge beim Kopieren"
+                        },
+                        {
+                            "knopf": "Fehlermeldung #NV und ihre Ursachen",
+                            "satz": "Fehlermeldung #NV und ihre Ursachen"
+                        },
+                        {
+                            "knopf": "Beispiel mit einer Preisliste",
+                            "satz": "Beispiel mit einer Preisliste"
+                        }
+                    ],
+                    "empfohlen": false,
+                    "herkunft": ""
+                }
+            },
+            "roh": [
+                "{\"inhalte\":{\"bekannt\":\"Erklärung mit Beispiel ist gewünscht, Thema ist SVERWEIS in Excel.\",\"frage\":\"Was soll in der Erklärung zum SVERWEIS vorkommen?\",\"betont\":\"Erklärung\",\"warum\":\"Dann erklärt die KI genau die Teile, die du für deinen Unterricht brauchst.\",\"vorschlaege\":[{\"knopf\":\"Aufbau der Funktion mit den vier Argumenten\"},{\"knopf\":\"Suchkriterium und Suchbereich\"},{\"knopf\":\"Spaltenindex richtig zählen\"},{\"knopf\":\"WAHR und FALSCH beim Bereich_Verweis\"},{\"knopf\":\"Absolute Bezüge beim Kopieren\"},{\"knopf\":\"Fehlermeldung #NV und ihre Ursachen\"},{\"knopf\":\"Beispiel mit einer Preisliste\"}],\"empfohlen\":false,\"lehrplan\":\"\"}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "c7a259bb4bfe49e68bb68e7f7af9ae29da2f86764bf8856b7f7a3358a096cfcb"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "eckdaten",
+            "bildschirm": "Frage: Gibt es Zahlen, die die KI wissen muss?\nWarum? Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.\n(selbst schreiben, etwa „7 Minuten“; keine Angabe geht auch: „weiter“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "weiter",
+            "herkunft": "simuliert",
+            "gelesen": ""
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "lage",
+            "dauer_s": 7.36,
+            "kosten_eur": 0.001463072223235455,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 2961,
+                "cache_read_input_tokens": 42338,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 2961,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1621,
+                "output_tokens_details": {
+                    "thinking_tokens": 1003
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42338,
+                "ausgabe": 1621,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "haengt": {
+                    "art": "lernen",
+                    "frage": "Wobei brauchst du bei SVERWEIS am meisten Hilfe?",
+                    "betont": "Hilfe",
+                    "warum": "Dann hilft dir die KI genau dort.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Ich verstehe nicht, wie die Formel aufgebaut ist",
+                            "satz": "Ich verstehe nicht, wie die Formel aufgebaut ist"
+                        },
+                        {
+                            "knopf": "Ich weiß nicht, welche Spalte in der Suchtabelle stehen muss",
+                            "satz": "Ich weiß nicht, welche Spalte in der Suchtabelle stehen muss"
+                        },
+                        {
+                            "knopf": "Ich verstehe nicht, was die letzte Angabe mit WAHR oder FALSCH bewirkt",
+                            "satz": "Ich verstehe nicht, was die letzte Angabe mit WAHR oder FALSCH bewirkt"
+                        },
+                        {
+                            "knopf": "Ich fange bei SVERWEIS bei null an",
+                            "satz": "Ich fange bei SVERWEIS bei null an"
+                        }
+                    ],
+                    "empfohlen": false
+                },
+                "wozu": {
+                    "schon": "",
+                    "frage": "Wofür brauchst du SVERWEIS?",
+                    "betont": "brauchst",
+                    "warum": "Dann passt das Beispiel zu dem, was du damit vorhast.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Ich lerne damit für den nächsten Test in der Schule und will SVERWEIS sicher anwenden können.",
+                            "satz": "Ich lerne damit für den nächsten Test in der Schule und will SVERWEIS sicher anwenden können."
+                        },
+                        {
+                            "knopf": "Ich brauche SVERWEIS für eine Tabelle im Ferialjob und will sie selbst bauen können.",
+                            "satz": "Ich brauche SVERWEIS für eine Tabelle im Ferialjob und will sie selbst bauen können."
+                        },
+                        {
+                            "knopf": "Ich lerne damit für die nächste Schularbeit und will Beispiele allein nachbauen können.",
+                            "satz": "Ich lerne damit für die nächste Schularbeit und will Beispiele allein nachbauen können."
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"haengt\":{\"art\":\"lernen\",\"bekannt\":\"\",\"frage\":\"Wobei brauchst du bei SVERWEIS am meisten Hilfe?\",\"betont\":\"Hilfe\",\"warum\":\"Dann hilft dir die KI genau dort.\",\"vorschlaege\":[{\"knopf\":\"Ich verstehe nicht, wie die Formel aufgebaut ist\"},{\"knopf\":\"Ich weiß nicht, welche Spalte in der Suchtabelle stehen muss\"},{\"knopf\":\"Ich verstehe nicht, was die letzte Angabe mit WAHR oder FALSCH bewirkt\"}],\"empfohlen\":false,\"anfang\":\"Ich fange bei SVERWEIS bei null an\"},\"wozu\":{\"schon\":\"\",\"frage\":\"Wofür brauchst du SVERWEIS?\",\"betont\":\"brauchst\",\"warum\":\"Dann passt das Beispiel zu dem, was du damit vorhast.\",\"vorschlaege\":[{\"knopf\":\"Ich lerne damit für den nächsten Test in der Schule und will SVERWEIS sicher anwenden können.\",\"satz\":\"Ich lerne damit für den nächsten Test in der Schule und will SVERWEIS sicher anwenden können.\"},{\"knopf\":\"Ich brauche SVERWEIS für eine Tabelle im Ferialjob und will sie selbst bauen können.\",\"satz\":\"Ich brauche SVERWEIS für eine Tabelle im Ferialjob und will sie selbst bauen können.\"},{\"knopf\":\"Ich lerne damit für die nächste Schularbeit und will Beispiele allein nachbauen können.\",\"satz\":\"Ich lerne damit für die nächste Schularbeit und will Beispiele allein nachbauen können.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "018d27b6cb2d465139b49754f8abb61abdb41d0cc28779ab4ef0668568bca180"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "inhalte",
+            "bildschirm": "Frage: Was soll in der Erklärung zum SVERWEIS vorkommen?\nWarum? Dann erklärt die KI genau die Teile, die du für deinen Unterricht brauchst.\n1. Aufbau der Funktion mit den vier Argumenten\n2. Suchkriterium und Suchbereich\n3. Spaltenindex richtig zählen\n4. WAHR und FALSCH beim Bereich_Verweis\n5. Absolute Bezüge beim Kopieren\n6. Fehlermeldung #NV und ihre Ursachen\n7. Beispiel mit einer Preisliste\n(mehrere wählbar, keiner geht auch, oder selbst schreiben)",
+            "knoepfe": [
+                "Aufbau der Funktion mit den vier Argumenten",
+                "Suchkriterium und Suchbereich",
+                "Spaltenindex richtig zählen",
+                "WAHR und FALSCH beim Bereich_Verweis",
+                "Absolute Bezüge beim Kopieren",
+                "Fehlermeldung #NV und ihre Ursachen",
+                "Beispiel mit einer Preisliste"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1, 4, 6, 7",
+            "herkunft": "simuliert",
+            "gelesen": "Aufbau der Funktion mit den vier Argumenten, WAHR und FALSCH beim Bereich_Verweis, Fehlermeldung #NV und ihre Ursachen, Beispiel mit einer Preisliste"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "haengt",
+            "bildschirm": "Frage: Wobei brauchst du bei SVERWEIS am meisten Hilfe?\nWarum? Dann hilft dir die KI genau dort.\n1. Ich verstehe nicht, wie die Formel aufgebaut ist\n2. Ich weiß nicht, welche Spalte in der Suchtabelle stehen muss\n3. Ich verstehe nicht, was die letzte Angabe mit WAHR oder FALSCH bewirkt\n4. Ich fange bei SVERWEIS bei null an\n(mehrere wählbar, keiner geht auch, oder selbst schreiben)",
+            "knoepfe": [
+                "Ich verstehe nicht, wie die Formel aufgebaut ist",
+                "Ich weiß nicht, welche Spalte in der Suchtabelle stehen muss",
+                "Ich verstehe nicht, was die letzte Angabe mit WAHR oder FALSCH bewirkt",
+                "Ich fange bei SVERWEIS bei null an"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "3",
+            "herkunft": "simuliert",
+            "gelesen": "Ich verstehe nicht, was die letzte Angabe mit WAHR oder FALSCH bewirkt"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "wozu",
+            "bildschirm": "Frage: Wofür brauchst du SVERWEIS?\nWarum? Dann passt das Beispiel zu dem, was du damit vorhast.\n1. Ich lerne damit für den nächsten Test in der Schule und will SVERWEIS sicher anwenden können.\n2. Ich brauche SVERWEIS für eine Tabelle im Ferialjob und will sie selbst bauen können.\n3. Ich lerne damit für die nächste Schularbeit und will Beispiele allein nachbauen können.\n(oder selbst schreiben)",
+            "knoepfe": [
+                "Ich lerne damit für den nächsten Test in der Schule und will SVERWEIS sicher anwenden können.",
+                "Ich brauche SVERWEIS für eine Tabelle im Ferialjob und will sie selbst bauen können.",
+                "Ich lerne damit für die nächste Schularbeit und will Beispiele allein nachbauen können."
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1",
+            "herkunft": "simuliert",
+            "gelesen": "Ich lerne damit für den nächsten Test in der Schule und will SVERWEIS sicher anwenden können."
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 3.33,
+            "kosten_eur": 0.0007823271931424403,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1418,
+                "cache_read_input_tokens": 40925,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1418,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 542,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 40925,
+                "ausgabe": 542,
+                "unbekannt": false
+            },
+            "json": {
+                "umfang": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false
+                },
+                "form": {
+                    "frage": "Wie soll die Erklärung aufgebaut sein?",
+                    "betont": "aufgebaut",
+                    "warum": "Dann kannst du die Erklärung gleich beim Lernen verwenden.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Erst die Formel mit den vier Argumenten, dann ein Beispiel mit der Preisliste Schritt für Schritt",
+                            "satz": "Erst die Formel mit den vier Argumenten, dann ein Beispiel mit der Preisliste Schritt für Schritt"
+                        },
+                        {
+                            "knopf": "WAHR und FALSCH am Beispiel gegenübergestellt, jeweils mit dem Ergebnis in einer Zelle",
+                            "satz": "WAHR und FALSCH am Beispiel gegenübergestellt, jeweils mit dem Ergebnis in einer Zelle"
+                        },
+                        {
+                            "knopf": "Am Ende eine Liste der #NV-Ursachen mit je einer Lösung",
+                            "satz": "Am Ende steht eine Liste der #NV-Ursachen, zu jeder Ursache eine Lösung."
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"umfang\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false},\"form\":{\"bekannt\":\"Der Stoff ist Aufbau der Funktion, WAHR und FALSCH beim Bereich_Verweis, #NV mit Ursachen und ein Beispiel mit einer Preisliste. Die Person verwechselt die Wirkung von WAHR und FALSCH.\",\"frage\":\"Wie soll die Erklärung aufgebaut sein?\",\"betont\":\"aufgebaut\",\"warum\":\"Dann kannst du die Erklärung gleich beim Lernen verwenden.\",\"vorschlaege\":[{\"knopf\":\"Erst die Formel mit den vier Argumenten, dann ein Beispiel mit der Preisliste Schritt für Schritt\",\"satz\":\"Zuerst kommt die Formel mit ihren vier Argumenten, danach ein Beispiel mit einer Preisliste Schritt für Schritt.\"},{\"knopf\":\"WAHR und FALSCH am Beispiel gegenübergestellt, jeweils mit dem Ergebnis in einer Zelle\",\"satz\":\"WAHR und FALSCH werden am Beispiel gegenübergestellt, jeweils mit dem Ergebnis, das in der Zelle erscheint.\"},{\"knopf\":\"Am Ende eine Liste der #NV-Ursachen mit je einer Lösung\",\"satz\":\"Am Ende steht eine Liste der #NV-Ursachen, zu jeder Ursache eine Lösung.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "form 1: satz mehr als knopf (zuerst, ihren, danach)",
+                "form 2: satz mehr als knopf (erscheint)"
+            ],
+            "anfrage_sha256": "92288ff617fc3ca713ca246912387de1f31cd7db89e4d4855dc9e94519061457"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "form",
+            "bildschirm": "Frage: Wie soll die Erklärung aufgebaut sein?\nWarum? Dann kannst du die Erklärung gleich beim Lernen verwenden.\n1. Erst die Formel mit den vier Argumenten, dann ein Beispiel mit der Preisliste Schritt für Schritt\n2. WAHR und FALSCH am Beispiel gegenübergestellt, jeweils mit dem Ergebnis in einer Zelle\n3. Am Ende eine Liste der #NV-Ursachen mit je einer Lösung\n(mehrere wählbar, oder selbst schreiben)",
+            "knoepfe": [
+                "Erst die Formel mit den vier Argumenten, dann ein Beispiel mit der Preisliste Schritt für Schritt",
+                "WAHR und FALSCH am Beispiel gegenübergestellt, jeweils mit dem Ergebnis in einer Zelle",
+                "Am Ende eine Liste der #NV-Ursachen mit je einer Lösung"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1, 2 und 3",
+            "herkunft": "simuliert",
+            "gelesen": "Erst die Formel mit den vier Argumenten, dann ein Beispiel mit der Preisliste Schritt für Schritt, WAHR und FALSCH am Beispiel gegenübergestellt, jeweils mit dem Ergebnis in einer Zelle, Am Ende eine Liste der #NV-Ursachen mit je einer Lösung"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 8.22,
+            "kosten_eur": 0.001736968812693781,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 585,
+                "cache_read_input_tokens": 42343,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 585,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 505,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42343,
+                "ausgabe": 505,
+                "unbekannt": false
+            },
+            "json": {
+                "passt_wenn": {
+                    "frage": "Woran merkst du, dass dir das Beispiel beim Lernen hilft?",
+                    "betont": "hilft",
+                    "warum": "Die KI prüft ihre Antwort vor dem Abschicken dagegen.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Die Preisliste im Beispiel hat eine Spalte, die der Formel zugeordnet ist",
+                            "satz": "Die Preisliste im Beispiel hat eine Spalte, die der Formel zugeordnet ist."
+                        },
+                        {
+                            "knopf": "Bei WAHR und FALSCH steht im Beispiel, was bei einer nicht gefundenen Zahl passiert",
+                            "satz": "Bei WAHR und FALSCH steht im Beispiel, was bei einer nicht gefundenen Zahl passiert."
+                        },
+                        {
+                            "knopf": "Jede #NV-Ursache nennt die Zelle, in der der Fehler liegt",
+                            "satz": "Jede #NV-Ursache nennt die Zelle, in der der Fehler liegt."
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"passt_wenn\":{\"bekannt\":\"FORM: Aufbau mit Formel, Preisbeispiel Schritt für Schritt, WAHR\/FALSCH gegenübergestellt, Liste der #NV-Ursachen mit Lösungen. INHALTE: vier Argumente, WAHR\/FALSCH, #NV, Preisliste. Nicht gewählt: Ferialjob-Tabelle, Schularbeit.\",\"frage\":\"Woran merkst du, dass dir das Beispiel beim Lernen hilft?\",\"betont\":\"hilft\",\"warum\":\"Die KI prüft ihre Antwort vor dem Abschicken dagegen.\",\"vorschlaege\":[{\"knopf\":\"Die Preisliste im Beispiel hat eine Spalte, die der Formel zugeordnet ist\",\"satz\":\"Die Preisliste im Beispiel hat eine Spalte, die der Formel zugeordnet ist.\"},{\"knopf\":\"Bei WAHR und FALSCH steht im Beispiel, was bei einer nicht gefundenen Zahl passiert\",\"satz\":\"Bei WAHR und FALSCH steht im Beispiel, was bei einer nicht gefundenen Zahl passiert.\"},{\"knopf\":\"Jede #NV-Ursache nennt die Zelle, in der der Fehler liegt\",\"satz\":\"Jede #NV-Ursache nennt die Zelle, in der der Fehler liegt.\"}],\"empfohlen\":false}}",
+                "{\"passt_wenn\":{\"bekannt\":\"\",\"frage\":\"Woran merkst du, dass dir das Beispiel beim Lernen hilft?\",\"betont\":\"hilft\",\"warum\":\"Die KI prüft ihre Antwort vor dem Abschicken dagegen.\",\"vorschlaege\":[{\"knopf\":\"Die Preisliste im Beispiel hat eine Spalte, die der Formel zugeordnet ist\",\"satz\":\"Die Preisliste im Beispiel hat eine Spalte, die der Formel zugeordnet ist.\"},{\"knopf\":\"Bei WAHR und FALSCH steht im Beispiel, was bei einer nicht gefundenen Zahl passiert\",\"satz\":\"Bei WAHR und FALSCH steht im Beispiel, was bei einer nicht gefundenen Zahl passiert.\"},{\"knopf\":\"Das Beispiel zeigt den Unterschied zwischen WAHR und FALSCH am Ergebnis\",\"satz\":\"Das Beispiel zeigt den Unterschied zwischen WAHR und FALSCH am Ergebnis.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "passt_wenn 3: greift nicht auf, was die KI über die Person wissen soll („Ich verstehe nicht, was die letzte Angabe mit WAHR oder FALSCH bewirkt“); mindestens ein Punkt prüft, ob die Antwort genau darauf eingeht"
+            ],
+            "anfrage_sha256": "871d01a0e4fd94f8f3681f6dd09bc9c49a0d77a71f93d4f561bfc3be19bc6488",
+            "nachfrage_sha256": "ad408ecfa4a565b5015541c5ef6eaaa94f45c9325dfaec0e41644312fb765253"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "passt_wenn",
+            "bildschirm": "Frage: Woran merkst du, dass dir das Beispiel beim Lernen hilft?\nWarum? Die KI prüft ihre Antwort vor dem Abschicken dagegen.\n1. Die Preisliste im Beispiel hat eine Spalte, die der Formel zugeordnet ist\n2. Bei WAHR und FALSCH steht im Beispiel, was bei einer nicht gefundenen Zahl passiert\n3. Jede #NV-Ursache nennt die Zelle, in der der Fehler liegt\n(mehrere wählbar, oder selbst schreiben)",
+            "knoepfe": [
+                "Die Preisliste im Beispiel hat eine Spalte, die der Formel zugeordnet ist",
+                "Bei WAHR und FALSCH steht im Beispiel, was bei einer nicht gefundenen Zahl passiert",
+                "Jede #NV-Ursache nennt die Zelle, in der der Fehler liegt"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1, 2 und 3",
+            "herkunft": "simuliert",
+            "gelesen": "Die Preisliste im Beispiel hat eine Spalte, die der Formel zugeordnet ist, Bei WAHR und FALSCH steht im Beispiel, was bei einer nicht gefundenen Zahl passiert, Jede #NV-Ursache nennt die Zelle, in der der Fehler liegt"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "ergaenzung",
+            "bildschirm": "Frage: Fehlt noch etwas Wichtiges?\nWarum? Jetzt kannst du dazuschreiben, wonach bisher nicht gefragt wurde. Fällt dir nichts ein? Dann tipp einfach auf „Prompt fertigstellen“.\nSchreibfeld (grau darin, bis du tippst): Zum Beispiel: „Skonto muss dabei sein“, „das Great Barrier Reef soll vorkommen“ oder „bitte mit Quellenangaben“\nKnopf: Prompt fertigstellen\n(freiwillig: selbst schreiben, oder „weiter“ für „Prompt fertigstellen“ ohne Text)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: deutsches excel mit strichpunkt, sverweis mit wenn, übungsaufgabe, klein und kurz",
+            "herkunft": "simuliert",
+            "gelesen": "deutsches excel mit strichpunkt, sverweis mit wenn, übungsaufgabe, klein und kurz"
+        },
+        {
+            "wer": "Seite",
+            "text": "ROHFASSUNG:\nAUFGABE: SVERWEIS in Excel erklären.\n\nWOZU: Ich lerne damit für den nächsten Test in der Schule und will SVERWEIS sicher anwenden können.\n\nHINTERGRUND: Ich gehe in Österreich in die 11. Schulstufe (3. Klasse HAK). Es ist für Excel. Ich verstehe nicht, was die letzte Angabe mit WAHR oder FALSCH bewirkt. Halte dich an diese Angaben: Aufbau der Funktion mit den vier Argumenten; WAHR und FALSCH beim Bereich_Verweis; Fehlermeldung #NV und ihre Ursachen; Beispiel mit einer Preisliste; deutsches excel mit strichpunkt, sverweis mit wenn, übungsaufgabe, klein und kurz.\n\nFORM: Erst die Formel mit den vier Argumenten, dann ein Beispiel mit der Preisliste Schritt für Schritt. WAHR und FALSCH am Beispiel gegenübergestellt, jeweils mit dem Ergebnis in einer Zelle. Am Ende steht eine Liste der #NV-Ursachen, zu jeder Ursache eine Lösung.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Die Preisliste im Beispiel hat eine Spalte, die der Formel zugeordnet ist. Bei WAHR und FALSCH steht im Beispiel, was bei einer nicht gefundenen Zahl passiert. Jede #NV-Ursache nennt die Zelle, in der der Fehler liegt. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 12.67,
+            "kosten_eur": 0.001724129126390662,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1072,
+                "cache_read_input_tokens": 20928,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1072,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 3094,
+                "output_tokens_details": {
+                    "thinking_tokens": 2414
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 20928,
+                "ausgabe": 3094,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Erklär mir den SVERWEIS in Excel.",
+                "wozu": "Ich lerne damit für den nächsten Test in der Schule und will SVERWEIS sicher anwenden können.",
+                "lage": "Es ist für Excel. Ich verstehe nicht, was die letzte Angabe mit WAHR oder FALSCH bewirkt.",
+                "offen": [],
+                "fehlt": [],
+                "stoff": [
+                    "Aufbau der Funktion mit den vier Argumenten",
+                    "WAHR und FALSCH beim Bereich_Verweis",
+                    "Fehlermeldung #NV und ihre Ursachen",
+                    "SVERWEIS in Kombination mit WENN"
+                ],
+                "form": "Erklär zuerst den Aufbau der Funktion mit den vier Argumenten, dann zeig den SVERWEIS Schritt für Schritt an einer Preisliste. Stell WAHR und FALSCH beim Bereich_Verweis am Beispiel gegenüber, jeweils mit dem Ergebnis in einer Zelle. Verwende die deutsche Excel-Schreibweise mit Strichpunkt als Trennzeichen. Am Ende steht eine Liste der #NV-Ursachen, zu jeder Ursache eine Lösung, danach eine Übungsaufgabe mit Lösung. Halte die Antwort klein und kurz.",
+                "passt_wenn": [],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "SVERWEIS sucht einen Wert in der ersten Spalte eines Bereichs und gibt einen Wert aus einer gewählten Spalte derselben Zeile zurück. Bei FALSCH wird exakt gesucht, bei WAHR ungefähr, dabei muss die Suchspalte aufsteigend sortiert sein. Typische Fehler sind unterschiedliche Schreibweisen wie Leerzeichen oder Text statt Zahl, die zur Fehlermeldung #NV führen."
+            },
+            "anfrage_sha256": "656227e89b345006f2c499e78bedbb3bd50b2240e6f31f96c31c9b16f4ef8e83"
+        },
+        {
+            "wer": "Seite",
+            "text": "SCHLUSS: gilt zuordnung1",
+            "schritte": [
+                {
+                    "prompt": "AUFGABE: Erklär mir den SVERWEIS in Excel.\n\nWOZU: Ich lerne damit für den nächsten Test in der Schule und will SVERWEIS sicher anwenden können.\n\nHINTERGRUND: Ich gehe in Österreich in die 11. Schulstufe (3. Klasse HAK). Es ist für Excel. Ich verstehe nicht, was die letzte Angabe mit WAHR oder FALSCH bewirkt. Halte dich an diese Angaben: Aufbau der Funktion mit den vier Argumenten, WAHR und FALSCH beim Bereich_Verweis, Fehlermeldung #NV und ihre Ursachen, SVERWEIS in Kombination mit WENN. SVERWEIS sucht einen Wert in der ersten Spalte eines Bereichs und gibt einen Wert aus einer gewählten Spalte derselben Zeile zurück. Bei FALSCH wird exakt gesucht, bei WAHR ungefähr, dabei muss die Suchspalte aufsteigend sortiert sein. Typische Fehler sind unterschiedliche Schreibweisen wie Leerzeichen oder Text statt Zahl, die zur Fehlermeldung #NV führen.\n\nFORM: Erklär zuerst den Aufbau der Funktion mit den vier Argumenten, dann zeig den SVERWEIS Schritt für Schritt an einer Preisliste. Stell WAHR und FALSCH beim Bereich_Verweis am Beispiel gegenüber, jeweils mit dem Ergebnis in einer Zelle. Verwende die deutsche Excel-Schreibweise mit Strichpunkt als Trennzeichen. Am Ende steht eine Liste der #NV-Ursachen, zu jeder Ursache eine Lösung, danach eine Übungsaufgabe mit Lösung. Halte die Antwort klein und kurz.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Die Preisliste im Beispiel hat eine Spalte, die der Formel zugeordnet ist. Bei WAHR und FALSCH steht im Beispiel, was bei einer nicht gefundenen Zahl passiert. Jede #NV-Ursache nennt die Zelle, in der der Fehler liegt. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "aufgabe": "Erklär mir den SVERWEIS in Excel.",
+                        "wozu": "Ich lerne damit für den nächsten Test in der Schule und will SVERWEIS sicher anwenden können.",
+                        "lage": "Es ist für Excel. Ich verstehe nicht, was die letzte Angabe mit WAHR oder FALSCH bewirkt.",
+                        "form": "Erklär zuerst den Aufbau der Funktion mit den vier Argumenten, dann zeig den SVERWEIS Schritt für Schritt an einer Preisliste. Stell WAHR und FALSCH beim Bereich_Verweis am Beispiel gegenüber, jeweils mit dem Ergebnis in einer Zelle. Verwende die deutsche Excel-Schreibweise mit Strichpunkt als Trennzeichen. Am Ende steht eine Liste der #NV-Ursachen, zu jeder Ursache eine Lösung, danach eine Übungsaufgabe mit Lösung. Halte die Antwort klein und kurz.",
+                        "offen": [],
+                        "fehlt": [],
+                        "stoff": [
+                            "Aufbau der Funktion mit den vier Argumenten",
+                            "WAHR und FALSCH beim Bereich_Verweis",
+                            "Fehlermeldung #NV und ihre Ursachen",
+                            "SVERWEIS in Kombination mit WENN"
+                        ],
+                        "passt_wenn": [],
+                        "erst_fragen": "",
+                        "fachwissen": "SVERWEIS sucht einen Wert in der ersten Spalte eines Bereichs und gibt einen Wert aus einer gewählten Spalte derselben Zeile zurück. Bei FALSCH wird exakt gesucht, bei WAHR ungefähr, dabei muss die Suchspalte aufsteigend sortiert sein. Typische Fehler sind unterschiedliche Schreibweisen wie Leerzeichen oder Text statt Zahl, die zur Fehlermeldung #NV führen.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [],
+                    "befunde": [],
+                    "vermerke": [],
+                    "versuch": 1
+                }
+            ]
+        },
+        {
+            "wer": "Seite",
+            "text": "FERTIGER PROMPT:\nAUFGABE: Erklär mir den SVERWEIS in Excel.\n\nWOZU: Ich lerne damit für den nächsten Test in der Schule und will SVERWEIS sicher anwenden können.\n\nHINTERGRUND: Ich gehe in Österreich in die 11. Schulstufe (3. Klasse HAK). Es ist für Excel. Ich verstehe nicht, was die letzte Angabe mit WAHR oder FALSCH bewirkt. Halte dich an diese Angaben: Aufbau der Funktion mit den vier Argumenten, WAHR und FALSCH beim Bereich_Verweis, Fehlermeldung #NV und ihre Ursachen, SVERWEIS in Kombination mit WENN. SVERWEIS sucht einen Wert in der ersten Spalte eines Bereichs und gibt einen Wert aus einer gewählten Spalte derselben Zeile zurück. Bei FALSCH wird exakt gesucht, bei WAHR ungefähr, dabei muss die Suchspalte aufsteigend sortiert sein. Typische Fehler sind unterschiedliche Schreibweisen wie Leerzeichen oder Text statt Zahl, die zur Fehlermeldung #NV führen.\n\nFORM: Erklär zuerst den Aufbau der Funktion mit den vier Argumenten, dann zeig den SVERWEIS Schritt für Schritt an einer Preisliste. Stell WAHR und FALSCH beim Bereich_Verweis am Beispiel gegenüber, jeweils mit dem Ergebnis in einer Zelle. Verwende die deutsche Excel-Schreibweise mit Strichpunkt als Trennzeichen. Am Ende steht eine Liste der #NV-Ursachen, zu jeder Ursache eine Lösung, danach eine Übungsaufgabe mit Lösung. Halte die Antwort klein und kurz.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Die Preisliste im Beispiel hat eine Spalte, die der Formel zugeordnet ist. Bei WAHR und FALSCH steht im Beispiel, was bei einer nicht gefundenen Zahl passiert. Jede #NV-Ursache nennt die Zelle, in der der Fehler liegt. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        }
+    ],
+    "konzepttreu": true,
+    "messabbruch": false,
+    "trocken": false,
+    "anleitungen": {
+        "lehrplan\/lehrplan_ahs.json": "d96a8a01d40871869ca6757a6d616583cdf1c0074f089ffeb4aec9ae93dba2b1",
+        "lehrplan\/lehrplan_bafep.json": "b799ad409b93ce550dbd67dfbd453b50662c6d4ff9d35065e716676b5e088b2e",
+        "lehrplan\/lehrplan_berufsschule.json": "e35abf8a1a13fc3089061d517519d9edb824b19f4c865d9f62e55b0a8af3acf4",
+        "lehrplan\/lehrplan_fachschule.json": "d9c8e7e547631c5d66ee292478daa4b304fbe8aecf3ddcb3bd6309f5bab31968",
+        "lehrplan\/lehrplan_hak.json": "0b8aff5fd5b5f906e546f20af4dce14ca314625726e3e454a36f358a433911ec",
+        "lehrplan\/lehrplan_hlw.json": "31dd7134b1a5e4c3f9b341426fc97dca776d65b97db0e0cc4fc11ccdcfa02c47",
+        "lehrplan\/lehrplan_htl.json": "98a66c2ee406da6d7e1cbe314c38bcad34b2aac077c4661eebc80cf48ffa9fec",
+        "lehrplan\/lehrplan_land_und_forstwirtschaft.json": "354b607030ef715bbfd3f17d0ccb2736e54a53d2cea736ea594a49e35c3c5e0c",
+        "lehrplan\/lehrplan_mittelschule.json": "d5e7e1d646e863f0f441394bdf0ddbeab62641f71ddfd5355b5fc79bfd114330",
+        "lehrplan\/lehrplan_poly.json": "572879da22995a4c13947e2b8493b51306fd15fd6d879f0ee8c4da76d2641de9",
+        "lehrplan\/lehrplan_volksschule.json": "8de0a7364e8e659f1129ad621bb1b9278e32277a78e11431611c761224e36cd1",
+        "prompts\/deuten.txt": "00f5bd5d5ec8fea4d90e93146ad6ed22b761cb4557c3cf2319c4ab4359211e2f",
+        "prompts\/system-prompt.txt": "05e9ba44d513b43ea6c447be000f718aaa37aeb2d68d14f4229ad9c9e91cbc07",
+        "prompts\/zuordnen.txt": "07dcdbe73565877214836c0f183b207166151b05fedb64cf475e1d8a2f0aad8b"
+    },
+    "messabbruch_grund": "",
+    "art": "standard",
+    "schluss": {
+        "fassung": "zuordnung1",
+        "zweiter_versuch": false,
+        "befunde": []
+    },
+    "ohne_server_befund": true,
+    "bau": {
+        "idee": "sverweis in excel erklären mit beispiel",
+        "aufgabe": "SVERWEIS in Excel erklären",
+        "wozu": "Ich lerne damit für den nächsten Test in der Schule und will SVERWEIS sicher anwenden können.",
+        "form": "Erst die Formel mit den vier Argumenten, dann ein Beispiel mit der Preisliste Schritt für Schritt. WAHR und FALSCH am Beispiel gegenübergestellt, jeweils mit dem Ergebnis in einer Zelle. Am Ende steht eine Liste der #NV-Ursachen, zu jeder Ursache eine Lösung.",
+        "klasse": "3. Klasse HAK",
+        "hintergrund_satz": "Es ist für Excel.",
+        "inhalte": [
+            "Aufbau der Funktion mit den vier Argumenten",
+            "WAHR und FALSCH beim Bereich_Verweis",
+            "Fehlermeldung #NV und ihre Ursachen",
+            "Beispiel mit einer Preisliste"
+        ],
+        "haengt": [
+            "Ich verstehe nicht, was die letzte Angabe mit WAHR oder FALSCH bewirkt"
+        ],
+        "eigener_text": "",
+        "angabe": "",
+        "kind": "",
+        "passt_wenn": [
+            "Die Preisliste im Beispiel hat eine Spalte, die der Formel zugeordnet ist.",
+            "Bei WAHR und FALSCH steht im Beispiel, was bei einer nicht gefundenen Zahl passiert.",
+            "Jede #NV-Ursache nennt die Zelle, in der der Fehler liegt."
+        ],
+        "beispiel": "",
+        "ergaenzung": "deutsches excel mit strichpunkt, sverweis mit wenn, übungsaufgabe, klein und kurz",
+        "stichwort_frage": "",
+        "stichwort": "",
+        "eckdaten": [],
+        "eckdaten_eigen": "",
+        "eckdaten_fragen": [],
+        "offen": [],
+        "inhalte_frage": ""
+    },
+    "zuordnung_anfragen": 1,
+    "zuordnung_kosten_eur": 0.001724129126390662,
+    "teil": "A",
+    "schwierigkeit": "leicht",
+    "fach": "Wirtschaftsinformatik",
+    "aufgabenart": "verstehen",
+    "material_art": "nein",
+    "ergebnis": "Anleitung mit Beispieltabelle",
+    "tippt": "person",
+    "muss": [
+        {
+            "punkt": "SVERWEIS, auch mit WENN",
+            "baustein": "A"
+        },
+        {
+            "punkt": "deutsches Excel: Funktionsnamen und Strichpunkt als Trennzeichen",
+            "baustein": "H"
+        },
+        {
+            "punkt": "#NV und das vierte Argument FALSCH",
+            "baustein": "H"
+        },
+        {
+            "punkt": "Beispieltabelle zum Nachbauen und Übungsaufgabe",
+            "baustein": "F"
+        }
+    ],
+    "steckbrief": "3. Klasse HAK, Wirtschaftsinformatik. Du bist 17. Übermorgen Test in Excel: SVERWEIS, auch zusammen mit WENN. Du bekommst oft #NV und weißt nicht, wofür das FALSCH am Ende ist. Excel ist auf Deutsch. Du willst eine Erklärung Schritt für Schritt mit einer kleinen Beispieltabelle zum Nachbauen und eine Übungsaufgabe. Weißt du nicht: ob XVERWEIS kommt.",
+    "erste_eingabe": "sverweis in excel erklären mit beispiel",
+    "wiedergabe": null,
+    "ki_wiedergabe": null
+}

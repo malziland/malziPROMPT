@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="malziPROMPT {{VERSION}}">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1519">
+<meta name="robots" content="noindex"><!-- fällt beim Livegang weg (paket.py, Schalter live) -->
+<title>malziPROMPT – Prompts für KI Schritt für Schritt bauen</title>
+<meta name="description" content="Kostenlos und ohne Anmeldung: malziPROMPT stellt dir einfache Fragen und baut daraus einen guten Prompt für ChatGPT, Gemini, Claude oder Mistral.">
+<link rel="canonical" href="https://malziprompt.at/">
+<meta name="author" content="malziland">
+<meta name="application-name" content="malziPROMPT">
+<meta name="apple-mobile-web-app-title" content="malziPROMPT">
+<link rel="icon" href="icons/favicon.ico" sizes="48x48">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_AT">
+<meta property="og:site_name" content="malziPROMPT">
+<meta property="og:url" content="https://malziprompt.at/">
+<meta property="og:title" content="malziPROMPT">
+<meta property="og:description" content="Bau dir in 7 Bausteinen einen guten Prompt für deine KI.">
+<meta property="og:image" content="https://malziprompt.at/icons/teilen-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="malziPROMPT: Bau dir in 7 Bausteinen einen guten Prompt für deine KI.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "@id": "https://malziprompt.at/#app", "name": "malziPROMPT", "url": "https://malziprompt.at/", "description": "Kostenloses Werkzeug, das mit einfachen Fragen Schritt für Schritt zu einem guten Prompt für eine KI führt, in sieben Bausteinen: Aufgabe, Wozu, Hintergrund, Form, Ehrlichkeit, Passt wenn und Erst fragen.", "applicationCategory": "EducationalApplication", "operatingSystem": "Alle (im Browser)", "inLanguage": "de-AT", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "image": "https://malziprompt.at/icons/teilen-1200x630.png", "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "publisher": {"@id": "https://malziland.at/#organisation"}}, {"@type": "Organization", "@id": "https://malziland.at/#organisation", "name": "malziland – learning | training | consulting e.U.", "alternateName": "malziland", "url": "https://malziland.at/"}, {"@type": "FAQPage", "@id": "https://malziprompt.at/#fragen", "mainEntity": [{"@type": "Question", "name": "Was ist malziPROMPT?", "acceptedAnswer": {"@type": "Answer", "text": "Ein kostenloses Werkzeug, das dich mit einfachen Fragen zu einem guten Prompt für eine KI führt. Gemacht von malziland für Jugendliche in Österreich, die KI in der Schule und beim Lernen nutzen."}}, {"@type": "Question", "name": "Was ist ein Prompt?", "acceptedAnswer": {"@type": "Answer", "text": "Der Auftrag, den du einer KI wie ChatGPT, Gemini, Claude oder Mistral gibst. Steht darin, was du brauchst, wofür und in welcher Form, muss die KI weniger raten."}}, {"@type": "Question", "name": "Aus welchen Bausteinen besteht ein guter Prompt?", "acceptedAnswer": {"@type": "Answer", "text": "Aus sieben: Aufgabe, Wozu, Hintergrund, Form, Ehrlichkeit, Passt wenn und Erst fragen. Wenn du willst, kommt ein Beispiel als Vorbild dazu."}}, {"@type": "Question", "name": "Kostet malziPROMPT etwas? Brauche ich ein Konto?", "acceptedAnswer": {"@type": "Answer", "text": "Nein und nein. Pro Tag gibt es eine Obergrenze für alle zusammen. Ist sie erreicht, geht es am nächsten Tag weiter."}}, {"@type": "Question", "name": "Mit welcher KI funktioniert der Prompt?", "acceptedAnswer": {"@type": "Answer", "text": "Mit jeder Chat-KI. Du kopierst den fertigen Prompt hinein und schickst ihn ab."}}, {"@type": "Question", "name": "Welche KI stellt bei malziPROMPT die Fragen?", "acceptedAnswer": {"@type": "Answer", "text": "Claude Haiku von der Firma Anthropic. Was du eintippst, wird dafür an Anthropic geschickt und dort bis zu 30 Tage aufgehoben. Auf dem Server von malziPROMPT wird das Gespräch nicht gespeichert."}}]}]}</script>
+<style>
+{{SEITE gestaltung/grundlagen.css}}
+
+{{SEITE gestaltung/aufbau.css}}
+{{SEITE gestaltung/infoteil.css}}
+{{SEITE gestaltung/fusszeile.css}}
+{{SEITE gestaltung/schritt.css}}
+
+{{SEITE gestaltung/fertig.css}}
+{{SEITE gestaltung/umbruch.css}}
+{{SEITE gestaltung/klassenwahl.css}}
+{{SEITE gestaltung/eckdaten.css}}
+{{SEITE gestaltung/uebergang.css}}
+</style>
+</head>
+<body>
+<div class="app">
+  <main class="inhalt" id="inhalt"></main>
+  <!-- Ansagen für Bildschirmleser: Warten und neue Frage höflich, Fehler sofort. Immer im Dokument, damit Änderungen gehört werden. -->
+  <div class="versteckt" id="ansage" role="status" aria-live="polite" aria-atomic="true"></div>
+  <div class="versteckt" id="alarm" role="alert" aria-live="assertive" aria-atomic="true"></div>
+  <section class="ueber" id="ueber" aria-labelledby="ueber-titel">
+  <button type="button" class="zu" id="ueber-zu" aria-label="Schließen" aria-controls="ueber">Schließen <span aria-hidden="true">✕</span></button>
+  <h1 id="ueber-titel">malziPROMPT: Bau dir einen guten Prompt für deine KI</h1>
+  <p>Ein Prompt ist der Auftrag, den du einer KI gibst. Je klarer er ist, desto besser die Antwort. malziPROMPT fragt dich Schritt für Schritt, was du brauchst, und setzt daraus einen fertigen Prompt in sieben Bausteinen zusammen: Aufgabe, Wozu, Hintergrund, Form, Ehrlichkeit, Passt wenn und Erst fragen. Den Prompt kopierst du in deine KI. Kostenlos, ohne Anmeldung.</p>
+  <h2>Fragen und Antworten</h2>
+  <h3>Was ist malziPROMPT?</h3>
+  <p>Ein kostenloses Werkzeug, das dich mit einfachen Fragen zu einem guten Prompt für eine KI führt. Gemacht von malziland für Jugendliche in Österreich, die KI in der Schule und beim Lernen nutzen.</p>
+  <h3>Was ist ein Prompt?</h3>
+  <p>Der Auftrag, den du einer KI wie ChatGPT, Gemini, Claude oder Mistral gibst. Steht darin, was du brauchst, wofür und in welcher Form, muss die KI weniger raten.</p>
+  <h3>Aus welchen Bausteinen besteht ein guter Prompt?</h3>
+  <p>Aus sieben: Aufgabe, Wozu, Hintergrund, Form, Ehrlichkeit, Passt wenn und Erst fragen. Wenn du willst, kommt ein Beispiel als Vorbild dazu.</p>
+  <h3>Kostet malziPROMPT etwas? Brauche ich ein Konto?</h3>
+  <p>Nein und nein. Pro Tag gibt es eine Obergrenze für alle zusammen. Ist sie erreicht, geht es am nächsten Tag weiter.</p>
+  <h3>Mit welcher KI funktioniert der Prompt?</h3>
+  <p>Mit jeder Chat-KI. Du kopierst den fertigen Prompt hinein und schickst ihn ab.</p>
+  <h3>Welche KI stellt bei malziPROMPT die Fragen?</h3>
+  <p>Claude Haiku von der Firma Anthropic. Was du eintippst, wird dafür an Anthropic geschickt und dort bis zu 30 Tage aufgehoben. Auf dem Server von malziPROMPT wird das Gespräch nicht gespeichert.</p>
+  <button type="button" class="zu-unten" id="ueber-zu-unten" aria-controls="ueber">Zurück zum Prompt</button>
+</section>
+  <footer class="fuss"><p class="zahl-bau" id="zahl-bau" hidden></p><nav class="kacheln" aria-label="Mehr wissen"><a class="kachel" id="fuss-ueber" href="#ueber"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><b>Was ist malzi&shy;PROMPT?</b></a><a class="kachel" href="dokumente/prompts-in-bausteinen-kurzanleitung.pdf" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg><b>Kurz&shy;anleitung</b><i>PDF</i></a><a class="kachel" href="dokumente/prompts-in-bausteinen-konzept-und-belege.pdf" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg><b>Hand&shy;buch</b><i>PDF</i></a></nav><div class="recht"><a href="impressum.html">Impressum</a><span aria-hidden="true">·</span><a href="datenschutz.html">Datenschutz</a></div><div class="copy">© 2026 malziPROMPT · powered by <a class="marke" href="https://malziland.at/">malziland</a></div></footer>
+</div>
+<noscript><p style="padding:20px">malziPROMPT braucht JavaScript. Schalte es in deinem Browser ein.</p></noscript>
+
+
+<script>
+{{SEITE programm/grundlagen.js}}
+
+{{SEITE programm/schritte.js}}
+
+{{SEITE programm/zustand.js}}
+
+{{SEITE programm/oberflaeche.js}}
+{{SEITE programm/verbindung.js}}
+
+{{SEITE programm/schreibfeld.js}}
+
+{{SEITE programm/start.js}}
+{{SEITE programm/fussbereich.js}}
+{{SEITE programm/klassenwahl.js}}
+{{SEITE programm/idee.js}}
+
+{{SEITE programm/schrittfolge.js}}
+{{SEITE programm/vorschlaege.js}}
+{{SEITE programm/stichwort.js}}
+{{SEITE programm/abschlussfrage.js}}
+{{SEITE programm/eckdaten.js}}
+{{SEITE programm/zurueck.js}}
+{{SEITE programm/eingabe.js}}
+
+{{SEITE programm/deutung.js}}
+{{SEITE programm/auswahl.js}}
+{{SEITE programm/anfragen.js}}
+
+{{SEITE programm/fertig.js}}
+
+{{SEITE programm/code_und_grenzen.js}}
+
+{{SEITE programm/ki_fragen.js}}
+
+{{SEITE programm/los.js}}
+</script>
+</body>
+</html>

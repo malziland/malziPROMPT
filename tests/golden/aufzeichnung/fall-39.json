@@ -1,0 +1,718 @@
+{
+    "fall": 39,
+    "titel": "Schullaufbahn (Pflichtpraktikum): Abwägung mit Empfehlung",
+    "fertiger_prompt": true,
+    "geschliffen": true,
+    "ki_anfragen": 6,
+    "warten_s": 43,
+    "ki_zeit_s": 61.2,
+    "ki_kosten_eur": 0.009979431880357468,
+    "deutungen": 1,
+    "deutung_kosten_eur": 0.0001521703447018056,
+    "jugend_sim_kosten_eur": 0.013644152836038665,
+    "befunde": [
+        "Konzept: HINTERGRUND: Wunsch gehört in AUFGABE (Ich will später Eventmanagement studieren)"
+    ],
+    "protokoll": [
+        {
+            "wer": "Seite",
+            "schritt": "klasse",
+            "bildschirm": "Frage: In welche Klasse gehst du?\nWarum? Dann passt die KI Wörter und Satzlänge an.\nSchule (antippen): Volksschule, Mittelschule, Poly, Berufsschule, Fachschule, AHS, HLW, HAK, HTL, BAfEP, Land- und Forstwirtschaft\nKlasse (nach der Schule antippen): Volksschule 1. bis 4.; Mittelschule 1. bis 4.; Poly ohne Klasse; Berufsschule 1. bis 4.; Fachschule 1. bis 4.; AHS 1. bis 8.; HLW 1. bis 5.; HAK 1. bis 5.; HTL 1. bis 5.; BAfEP 1. bis 5.; Land- und Forstwirtschaft 1. bis 5.\n(nur antippen: Schule, Klasse wie „AHS, 6.“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "HLW, 3.",
+            "herkunft": "simuliert"
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "pflichtpraktikum hotel in tirol oder eventagentur in wien was soll ich nehmen"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 7.47,
+            "kosten_eur": 0.0011322040853547328,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 127,
+                "cache_read_input_tokens": 42230,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 127,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1606,
+                "output_tokens_details": {
+                    "thinking_tokens": 1353
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42230,
+                "ausgabe": 1606,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "aufgabe": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Hotel in Tirol gegen Eventagentur in Wien abwägen",
+                            "satz": "Hotel in Tirol gegen Eventagentur in Wien abwägen",
+                            "luecke": null,
+                            "eckdaten": {
+                                "titel": "Gibt es Zahlen, die die KI wissen muss?",
+                                "betont": "Zahlen",
+                                "warum": "Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.",
+                                "fragen": [],
+                                "frei": "Gibt es Zahlen, die die KI wissen muss?",
+                                "frei_art": "",
+                                "frei_bezug": "",
+                                "weitere": ""
+                            }
+                        }
+                    ],
+                    "empfohlen": true
+                },
+                "hintergrund_satz": "",
+                "eigener_text": "",
+                "angabe": "die Angabe zum Pflichtpraktikum",
+                "kind": ""
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"aufgabe\":{\"bekannt\":\"\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[{\"knopf\":\"Hotel in Tirol gegen Eventagentur in Wien abwägen\",\"satz\":\"Wäge für mich ab, ob das Pflichtpraktikum im Hotel in Tirol oder in der Eventagentur in Wien besser zu mir passt.\",\"luecke\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}}],\"empfohlen\":true},\"hintergrund_satz\":\"\",\"eigener_text\":\"\",\"angabe\":\"die Angabe zum Pflichtpraktikum\",\"kind\":\"\"}"
+            ],
+            "problem": null,
+            "maengel": [
+                "aufgabe 1: satz mehr als knopf (wäge, besser, passt)"
+            ],
+            "anfrage_sha256": "24ce13059b81b475f56d97e10d63af6c2aa48b4571815f4ae6c81a45da10ac22"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "aufgabe",
+            "text": "entfällt (Idee eindeutig, AUFGABE ohne Wahl übernommen): Hotel in Tirol gegen Eventagentur in Wien abwägen"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "stichwort",
+            "text": "entfällt (keine Lücke)"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "inhalte",
+            "dauer_s": 5.72,
+            "kosten_eur": 0.001122989239467445,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1592,
+                "cache_read_input_tokens": 42357,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1592,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1217,
+                "output_tokens_details": {
+                    "thinking_tokens": 919
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42357,
+                "ausgabe": 1217,
+                "unbekannt": false
+            },
+            "json": {
+                "inhalte": {
+                    "frage": "Worauf willst du die beiden Praktika vergleichen?",
+                    "betont": "vergleichen",
+                    "warum": "Dann wägt die KI nach genau deinen Punkten ab.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Bezahlung",
+                            "satz": "Bezahlung"
+                        },
+                        {
+                            "knopf": "Arbeitszeiten",
+                            "satz": "Arbeitszeiten"
+                        },
+                        {
+                            "knopf": "Anfahrt und Wohnen",
+                            "satz": "Anfahrt und Wohnen"
+                        },
+                        {
+                            "knopf": "Aufgaben im Praktikum",
+                            "satz": "Aufgaben im Praktikum"
+                        },
+                        {
+                            "knopf": "Was man dabei lernt",
+                            "satz": "Was man dabei lernt"
+                        },
+                        {
+                            "knopf": "Freizeit und Wochenende",
+                            "satz": "Freizeit und Wochenende"
+                        },
+                        {
+                            "knopf": "Chancen auf eine spätere Stelle",
+                            "satz": "Chancen auf eine spätere Stelle"
+                        }
+                    ],
+                    "empfohlen": false,
+                    "herkunft": ""
+                }
+            },
+            "roh": [
+                "{\"inhalte\":{\"bekannt\":\"Die beiden Möglichkeiten sind das Hotel in Tirol und die Eventagentur in Wien. Sonst ist nichts genannt.\",\"frage\":\"Worauf willst du die beiden Praktika vergleichen?\",\"betont\":\"vergleichen\",\"warum\":\"Dann wägt die KI nach genau deinen Punkten ab.\",\"vorschlaege\":[{\"knopf\":\"Bezahlung\"},{\"knopf\":\"Arbeitszeiten\"},{\"knopf\":\"Anfahrt und Wohnen\"},{\"knopf\":\"Aufgaben im Praktikum\"},{\"knopf\":\"Was man dabei lernt\"},{\"knopf\":\"Freizeit und Wochenende\"},{\"knopf\":\"Chancen auf eine spätere Stelle\"}],\"empfohlen\":false,\"lehrplan\":\"\"}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "faf92cbd1353f5ebb527f19e094293617f66426e2328e5a4b0144aa1b70c74e8"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "eckdaten",
+            "bildschirm": "Frage: Gibt es Zahlen, die die KI wissen muss?\nWarum? Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.\n(selbst schreiben, etwa „7 Minuten“; keine Angabe geht auch: „weiter“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: 12 wochen, 1100€ und 900€ netto, 5 stunden weg, ende nächster woche, bis 23 uhr",
+            "herkunft": "simuliert",
+            "gelesen": "12 wochen, 1100€ und 900€ netto, 5 stunden weg, ende nächster woche, bis 23 uhr"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "lage",
+            "dauer_s": 14.78,
+            "kosten_eur": 0.0026813377712930878,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1654,
+                "cache_read_input_tokens": 42357,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1654,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 2379,
+                "output_tokens_details": {
+                    "thinking_tokens": 1606
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42357,
+                "ausgabe": 2379,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "haengt": {
+                    "art": "entscheidung",
+                    "frage": "Was soll die KI über dich wissen, damit sie zwischen Hotel und Eventagentur abwägt?",
+                    "betont": "abwägt",
+                    "warum": "Dann wägt die KI für deine Lage ab.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Ich verdiene lieber bald eigenes Geld",
+                            "satz": "Ich verdiene lieber bald eigenes Geld"
+                        },
+                        {
+                            "knopf": "Ich fahre lieber nicht jeden Tag lange zur Arbeit",
+                            "satz": "Ich fahre lieber nicht jeden Tag lange zur Arbeit"
+                        },
+                        {
+                            "knopf": "Ich weiß noch nicht, worauf es mir dabei ankommt",
+                            "satz": "Ich weiß noch nicht, worauf es mir dabei ankommt"
+                        }
+                    ],
+                    "empfohlen": false
+                },
+                "wozu": {
+                    "schon": "",
+                    "frage": "Was willst du mit deiner Wahl erreichen?",
+                    "betont": "erreichen",
+                    "warum": "Dann passt die Abwägung zu deinem Ziel.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Ich entscheide mich zwischen Tirol und Wien und will den Platz nehmen, bei dem ich am meisten lerne.",
+                            "satz": "Ich entscheide mich zwischen Hotel in Tirol und Eventagentur in Wien und will den Platz nehmen, bei dem ich am meisten lerne."
+                        },
+                        {
+                            "knopf": "Ich entscheide mich zwischen Tirol und Wien und will den Platz nehmen, mit dem ich bald eigenes Geld verdiene.",
+                            "satz": "Ich entscheide mich zwischen Hotel in Tirol und Eventagentur in Wien und will den Platz nehmen, mit dem ich bald eigenes Geld verdiene."
+                        },
+                        {
+                            "knopf": "Ich entscheide mich zwischen Tirol und Wien und will den Platz nehmen, der mir für meinen späteren Beruf am meisten bringt.",
+                            "satz": "Ich entscheide mich zwischen Hotel in Tirol und Eventagentur in Wien und will den Platz nehmen, der mir für meinen späteren Beruf am meisten bringt."
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"haengt\":{\"art\":\"entscheidung\",\"bekannt\":\"12 Wochen, 1100 € und 900 € netto, 5 Stunden Weg, Frist Ende nächster Woche\",\"frage\":\"Was soll die KI über dich wissen, damit sie zwischen Hotel und Eventagentur abwägt?\",\"betont\":\"abwägt\",\"warum\":\"Dann wägt die KI für deine Lage ab.\",\"vorschlaege\":[{\"knopf\":\"Ich verdiene lieber bald eigenes Geld\"},{\"knopf\":\"Ich will später Veranstaltungen organisieren und lerne dafür gern Neues\"},{\"knopf\":\"Ich fahre lieber nicht jeden Tag lange zur Arbeit\"}],\"empfohlen\":false,\"anfang\":\"Ich weiß noch nicht, worauf es mir dabei ankommt\"},\"wozu\":{\"schon\":\"\",\"frage\":\"Was willst du mit deiner Wahl erreichen?\",\"betont\":\"erreichen\",\"warum\":\"Dann passt die Abwägung zu deinem Ziel.\",\"vorschlaege\":[{\"knopf\":\"Ich entscheide mich zwischen Tirol und Wien und will den Platz nehmen, bei dem ich am meisten lerne.\",\"satz\":\"Ich entscheide mich zwischen Hotel in Tirol und Eventagentur in Wien und will den Platz nehmen, bei dem ich am meisten lerne.\"},{\"knopf\":\"Ich entscheide mich zwischen Tirol und Wien und will den Platz nehmen, mit dem ich bald eigenes Geld verdiene.\",\"satz\":\"Ich entscheide mich zwischen Hotel in Tirol und Eventagentur in Wien und will den Platz nehmen, mit dem ich bald eigenes Geld verdiene.\"},{\"knopf\":\"Ich entscheide mich zwischen Tirol und Wien und will den Platz nehmen, der mir für meinen späteren Beruf am meisten bringt.\",\"satz\":\"Ich entscheide mich zwischen Hotel in Tirol und Eventagentur in Wien und will den Platz nehmen, der mir für meinen späteren Beruf am meisten bringt.\"}],\"empfohlen\":false}}",
+                "{\"hinweis\":\"\",\"aufgabe\":{\"bekannt\":\"\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[{\"knopf\":\"Hotel in Tirol gegen Eventagentur in Wien abwägen\",\"satz\":\"Hotel in Tirol gegen Eventagentur in Wien abwägen\",\"luecke\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}}],\"empfohlen\":true},\"hintergrund_satz\":\"\",\"eigener_text\":\"\",\"angabe\":\"die Angabe zum Pflichtpraktikum\",\"kind\":\"\"}"
+            ],
+            "problem": null,
+            "maengel": [
+                "haengt 2: Konzept: Wunsch gehört in AUFGABE (Ich will später Veranstaltungen organisieren und lerne dafür gern Neues)"
+            ],
+            "anfrage_sha256": "86bb5acb5dad87d5872fcc98b03f873df9c35b49b7f54ee904b5d49aff3680ea",
+            "nachfrage_sha256": "a9022d8bf761b943662051c6be75013959ddb941251b4c84856f1db082a14a29"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "inhalte",
+            "bildschirm": "Frage: Worauf willst du die beiden Praktika vergleichen?\nWarum? Dann wägt die KI nach genau deinen Punkten ab.\n1. Bezahlung\n2. Arbeitszeiten\n3. Anfahrt und Wohnen\n4. Aufgaben im Praktikum\n5. Was man dabei lernt\n6. Freizeit und Wochenende\n7. Chancen auf eine spätere Stelle\n(mehrere wählbar, keiner geht auch, oder selbst schreiben)",
+            "knoepfe": [
+                "Bezahlung",
+                "Arbeitszeiten",
+                "Anfahrt und Wohnen",
+                "Aufgaben im Praktikum",
+                "Was man dabei lernt",
+                "Freizeit und Wochenende",
+                "Chancen auf eine spätere Stelle"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1, 2, 3, 4, 5 und 7",
+            "herkunft": "simuliert",
+            "gelesen": "Bezahlung, Arbeitszeiten, Anfahrt und Wohnen, Aufgaben im Praktikum, Was man dabei lernt, Chancen auf eine spätere Stelle"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "haengt",
+            "bildschirm": "Frage: Was soll die KI über dich wissen, damit sie zwischen Hotel und Eventagentur abwägt?\nWarum? Dann wägt die KI für deine Lage ab.\n1. Ich verdiene lieber bald eigenes Geld\n2. Ich fahre lieber nicht jeden Tag lange zur Arbeit\n3. Ich weiß noch nicht, worauf es mir dabei ankommt\n(mehrere wählbar, keiner geht auch, oder selbst schreiben)",
+            "knoepfe": [
+                "Ich verdiene lieber bald eigenes Geld",
+                "Ich fahre lieber nicht jeden Tag lange zur Arbeit",
+                "Ich weiß noch nicht, worauf es mir dabei ankommt"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "2, selbst: will später eventmanagement studieren",
+            "herkunft": "simuliert"
+        },
+        {
+            "wer": "Deutung",
+            "schritt": "haengt",
+            "dauer_s": 2.86,
+            "kosten_eur": 0.0001521703447018056,
+            "json": {
+                "wahl": [],
+                "zusatz": "will später eventmanagement studieren",
+                "zurueck": [],
+                "frage": false,
+                "baustein": "hintergrund"
+            },
+            "geprueft": {
+                "wahl": [],
+                "zusatz": "will später eventmanagement studieren",
+                "zurueck": [],
+                "frage": false,
+                "ziel": ""
+            },
+            "ersatz": null,
+            "anfrage_sha256": "9686559fc64807fd4154bf76bfa63a45bd7671c9f379de2c1bc72123be92cefc",
+            "gelesen": "Ich fahre lieber nicht jeden Tag lange zur Arbeit, will später eventmanagement studieren"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "wozu",
+            "bildschirm": "Frage: Was willst du mit deiner Wahl erreichen?\nWarum? Dann passt die Abwägung zu deinem Ziel.\n1. Ich entscheide mich zwischen Tirol und Wien und will den Platz nehmen, bei dem ich am meisten lerne.\n2. Ich entscheide mich zwischen Tirol und Wien und will den Platz nehmen, mit dem ich bald eigenes Geld verdiene.\n3. Ich entscheide mich zwischen Tirol und Wien und will den Platz nehmen, der mir für meinen späteren Beruf am meisten bringt.\n(oder selbst schreiben)",
+            "knoepfe": [
+                "Ich entscheide mich zwischen Tirol und Wien und will den Platz nehmen, bei dem ich am meisten lerne.",
+                "Ich entscheide mich zwischen Tirol und Wien und will den Platz nehmen, mit dem ich bald eigenes Geld verdiene.",
+                "Ich entscheide mich zwischen Tirol und Wien und will den Platz nehmen, der mir für meinen späteren Beruf am meisten bringt."
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "3",
+            "herkunft": "simuliert",
+            "gelesen": "Ich entscheide mich zwischen Tirol und Wien und will den Platz nehmen, der mir für meinen späteren Beruf am meisten bringt."
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 3.77,
+            "kosten_eur": 0.0008761398869232172,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1605,
+                "cache_read_input_tokens": 40925,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1605,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 701,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 40925,
+                "ausgabe": 701,
+                "unbekannt": false
+            },
+            "json": {
+                "umfang": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false
+                },
+                "form": {
+                    "frage": "Wie soll die Abwägung aufgebaut sein?",
+                    "betont": "aufgebaut",
+                    "warum": "Dann kannst du den Vergleich schnell lesen und vergleichen.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Tabelle mit beiden Möglichkeiten, danach Empfehlung",
+                            "satz": "Tabelle mit beiden Möglichkeiten, danach Empfehlung"
+                        },
+                        {
+                            "knopf": "Je Punkt ein kurzer Absatz mit beiden Seiten",
+                            "satz": "Je Punkt ein kurzer Absatz mit beiden Seiten"
+                        },
+                        {
+                            "knopf": "Zuerst die Pro und Contra je Möglichkeit, dann die Empfehlung",
+                            "satz": "Zuerst die Pro und Contra je Möglichkeit, dann die Empfehlung"
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"umfang\":{\"frage\":\"Wie viel soll die KI für dich abwägen?\",\"betont\":\"abwägen\",\"warum\":\"Dann weiß die KI, wie ausführlich der Vergleich sein soll.\",\"vorschlaege\":[{\"knopf\":\"1 Seite\",\"satz\":\"Es ist 1 Seite.\"},{\"knopf\":\"2 Seiten\",\"satz\":\"Es sind 2 Seiten.\"},{\"knopf\":\"3 Seiten\",\"satz\":\"Es sind 3 Seiten.\"}],\"empfohlen\":true},\"form\":{\"bekannt\":\"Die Antwort vergleicht Hotel in Tirol und Eventagentur in Wien anhand von Bezahlung, Arbeitszeiten, Anfahrt und Wohnen, Aufgaben, Lernen und späteren Chancen.\",\"frage\":\"Wie soll die Abwägung aufgebaut sein?\",\"betont\":\"aufgebaut\",\"warum\":\"Dann kannst du den Vergleich schnell lesen und vergleichen.\",\"vorschlaege\":[{\"knopf\":\"Tabelle mit beiden Möglichkeiten, danach Empfehlung\",\"satz\":\"Die Antwort beginnt mit einer Tabelle, in der beide Möglichkeiten nebeneinanderstehen, und endet mit einer Empfehlung, welche zu meiner Lage passt, mit Begründung.\"},{\"knopf\":\"Je Punkt ein kurzer Absatz mit beiden Seiten\",\"satz\":\"Zu jedem Punkt steht ein kurzer Absatz, der beide Möglichkeiten gegenüberstellt, und am Ende steht eine Empfehlung, mit Begründung.\"},{\"knopf\":\"Zuerst die Pro und Contra je Möglichkeit, dann die Empfehlung\",\"satz\":\"Zuerst stehen die Vor- und Nachteile je Möglichkeit, danach kommt eine Empfehlung, welche Möglichkeit zu meiner Lage passt, mit Begründung.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "form 1: satz mehr als knopf (beginnt, nebeneinanderstehen, endet, welche, lage, passt, begründung)",
+                "form 2: satz mehr als knopf (jedem, möglichkeiten, ende, empfehlung, begründung)",
+                "form 3: satz mehr als knopf (nachteile, danach, welche, lage, passt, begründung)"
+            ],
+            "anfrage_sha256": "643585634ecb031e5069c37fa9c64c1fa97325e6dc790abae29dcf63fb08826d"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "form",
+            "bildschirm": "Frage: Wie soll die Abwägung aufgebaut sein?\nWarum? Dann kannst du den Vergleich schnell lesen und vergleichen.\n1. Tabelle mit beiden Möglichkeiten, danach Empfehlung\n2. Je Punkt ein kurzer Absatz mit beiden Seiten\n3. Zuerst die Pro und Contra je Möglichkeit, dann die Empfehlung\n(mehrere wählbar, oder selbst schreiben)",
+            "knoepfe": [
+                "Tabelle mit beiden Möglichkeiten, danach Empfehlung",
+                "Je Punkt ein kurzer Absatz mit beiden Seiten",
+                "Zuerst die Pro und Contra je Möglichkeit, dann die Empfehlung"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1 und 3",
+            "herkunft": "simuliert",
+            "gelesen": "Tabelle mit beiden Möglichkeiten, danach Empfehlung, Zuerst die Pro und Contra je Möglichkeit, dann die Empfehlung"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 11.07,
+            "kosten_eur": 0.00204823545504286,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 432,
+                "cache_read_input_tokens": 42530,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 432,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 470,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42530,
+                "ausgabe": 470,
+                "unbekannt": false
+            },
+            "json": {
+                "passt_wenn": {
+                    "frage": "Woran merkst du, dass dir die Abwägung hilft?",
+                    "betont": "hilft",
+                    "warum": "Die KI prüft ihre Antwort vor dem Abschicken dagegen.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Die Empfehlung am Ende nennt, was ein späteres Eventmanagement-Studium von einem Praktikum erwartet",
+                            "satz": "Die Empfehlung am Ende nennt, was ein späteres Eventmanagement-Studium von einem Praktikum erwartet."
+                        },
+                        {
+                            "knopf": "Die Tabelle zeigt bei jeder Möglichkeit, wie lange die Anfahrt dauert",
+                            "satz": "Die Tabelle zeigt bei jeder Möglichkeit, wie lange die Anfahrt dauert."
+                        },
+                        {
+                            "knopf": "Die Tabelle enthält bei beiden Möglichkeiten eine Angabe dazu, was das Wohnen kostet",
+                            "satz": "Die Tabelle enthält bei beiden Möglichkeiten eine Angabe dazu, was das Wohnen kostet."
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"passt_wenn\":{\"bekannt\":\"FORM: Tabelle mit beiden Möglichkeiten, danach Empfehlung. Die Person hat den Vorschlag mit Pro und Contra je Möglichkeit nicht gewählt.\",\"frage\":\"Woran merkst du, dass dir die Abwägung hilft?\",\"betont\":\"hilft\",\"warum\":\"Die KI prüft ihre Antwort vor dem Abschicken dagegen.\",\"vorschlaege\":[{\"knopf\":\"Die Empfehlung am Ende sagt, mit welchem Platz ich am meisten für meinen späteren Beruf im Eventmanagement lerne\",\"satz\":\"Die Empfehlung am Ende sagt, mit welchem Platz du am meisten für deinen späteren Beruf im Eventmanagement lernst.\"},{\"knopf\":\"Die Tabelle zeigt bei jeder Möglichkeit, wie lange die Anfahrt dauert\",\"satz\":\"Die Tabelle zeigt bei jeder Möglichkeit, wie lange die Anfahrt dauert.\"},{\"knopf\":\"Die Tabelle nennt bei beiden Möglichkeiten die Bezahlung in Euro netto\",\"satz\":\"Die Tabelle nennt bei beiden Möglichkeiten die Bezahlung in Euro netto.\"}],\"empfohlen\":false}}",
+                "{\"passt_wenn\":{\"bekannt\":\"\",\"frage\":\"Woran merkst du, dass dir die Abwägung hilft?\",\"betont\":\"hilft\",\"warum\":\"Die KI prüft ihre Antwort vor dem Abschicken dagegen.\",\"vorschlaege\":[{\"knopf\":\"Die Empfehlung am Ende nennt, was ein späteres Eventmanagement-Studium von einem Praktikum erwartet\",\"satz\":\"Die Empfehlung am Ende nennt, was ein späteres Eventmanagement-Studium von einem Praktikum erwartet.\"},{\"knopf\":\"Die Tabelle zeigt bei jeder Möglichkeit, wie lange die Anfahrt dauert\",\"satz\":\"Die Tabelle zeigt bei jeder Möglichkeit, wie lange die Anfahrt dauert.\"},{\"knopf\":\"Die Tabelle enthält bei beiden Möglichkeiten eine Angabe dazu, was das Wohnen kostet\",\"satz\":\"Die Tabelle enthält bei beiden Möglichkeiten eine Angabe dazu, was das Wohnen kostet.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "passt_wenn 1: satz mehr als knopf (deinen, lernst)",
+                "passt_wenn 1: kein Prompt-Satz: spricht die Person mit „du“ an (im Prompt ist „du“ die KI, die Person steht in der Ich-Form)",
+                "passt_wenn 3: greift nicht auf, was die KI über die Person wissen soll („Ich fahre lieber nicht jeden Tag lange zur Arbeit will später eventmanagement studieren“); mindestens ein Punkt prüft, ob die Antwort genau darauf eingeht"
+            ],
+            "anfrage_sha256": "8ea3ec6e2981d206390ed4de9774736538fe358ade88a5e0ba56d8d2598f40f6",
+            "nachfrage_sha256": "f8ddfed6d6601585d133489324aca4c74366037ae3f50a402d4ef9651056dd65"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "passt_wenn",
+            "bildschirm": "Frage: Woran merkst du, dass dir die Abwägung hilft?\nWarum? Die KI prüft ihre Antwort vor dem Abschicken dagegen.\n1. Die Empfehlung am Ende nennt, was ein späteres Eventmanagement-Studium von einem Praktikum erwartet\n2. Die Tabelle zeigt bei jeder Möglichkeit, wie lange die Anfahrt dauert\n3. Die Tabelle enthält bei beiden Möglichkeiten eine Angabe dazu, was das Wohnen kostet\n(mehrere wählbar, oder selbst schreiben)",
+            "knoepfe": [
+                "Die Empfehlung am Ende nennt, was ein späteres Eventmanagement-Studium von einem Praktikum erwartet",
+                "Die Tabelle zeigt bei jeder Möglichkeit, wie lange die Anfahrt dauert",
+                "Die Tabelle enthält bei beiden Möglichkeiten eine Angabe dazu, was das Wohnen kostet"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1, 2 und 3",
+            "herkunft": "simuliert",
+            "gelesen": "Die Empfehlung am Ende nennt, was ein späteres Eventmanagement-Studium von einem Praktikum erwartet, Die Tabelle zeigt bei jeder Möglichkeit, wie lange die Anfahrt dauert, Die Tabelle enthält bei beiden Möglichkeiten eine Angabe dazu, was das Wohnen kostet"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "ergaenzung",
+            "bildschirm": "Frage: Fehlt noch etwas Wichtiges?\nWarum? Jetzt kannst du dazuschreiben, wonach bisher nicht gefragt wurde. Fällt dir nichts ein? Dann tipp einfach auf „Prompt fertigstellen“.\nSchreibfeld (grau darin, bis du tippst): Zum Beispiel: „Skonto muss dabei sein“, „das Great Barrier Reef soll vorkommen“ oder „bitte mit Quellenangaben“\nKnopf: Prompt fertigstellen\n(freiwillig: selbst schreiben, oder „weiter“ für „Prompt fertigstellen“ ohne Text)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: ob die schule beide anerkennt weiß ich nicht, wohn bei meiner tante in wien",
+            "herkunft": "simuliert",
+            "gelesen": "ob die schule beide anerkennt weiß ich nicht, wohn bei meiner tante in wien"
+        },
+        {
+            "wer": "Seite",
+            "text": "ROHFASSUNG:\nAUFGABE: Hotel in Tirol gegen Eventagentur in Wien abwägen.\n\nWOZU: Ich entscheide mich zwischen Hotel in Tirol und Eventagentur in Wien und will den Platz nehmen, der mir für meinen späteren Beruf am meisten bringt.\n\nHINTERGRUND: Ich gehe in Österreich in die 11. Schulstufe (3. Klasse HLW). Ich fahre lieber nicht jeden Tag lange zur Arbeit. Will später eventmanagement studieren. Halte dich an diese Angaben: Bezahlung; Arbeitszeiten; Anfahrt und Wohnen; Aufgaben im Praktikum; Was man dabei lernt; Chancen auf eine spätere Stelle; ob die schule beide anerkennt weiß ich nicht, wohn bei meiner tante in wien.\n\nFORM: Tabelle mit beiden Möglichkeiten, danach Empfehlung. Zuerst die Pro und Contra je Möglichkeit, dann die Empfehlung. 12 wochen, 1100€ und 900€ netto, 5 stunden weg, ende nächster woche, bis 23 uhr.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Die Empfehlung am Ende nennt, was ein späteres Eventmanagement-Studium von einem Praktikum erwartet. Die Tabelle zeigt bei jeder Möglichkeit, wie lange die Anfahrt dauert. Die Tabelle enthält bei beiden Möglichkeiten eine Angabe dazu, was das Wohnen kostet. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 15.54,
+            "kosten_eur": 0.001966355097574321,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1249,
+                "cache_read_input_tokens": 20928,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1249,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 3581,
+                "output_tokens_details": {
+                    "thinking_tokens": 2785
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 20928,
+                "ausgabe": 3581,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Wäge mir das Pflichtpraktikum in einem Hotel in Tirol gegen das in einer Eventagentur in Wien ab.",
+                "wozu": "Ich entscheide mich damit zwischen dem Hotel in Tirol und der Eventagentur in Wien und nehme den Platz, der mir für meinen späteren Beruf am meisten bringt.",
+                "lage": "Ich will später Eventmanagement studieren. Ich fahre lieber nicht jeden Tag lange zur Arbeit. Ich wohne bei meiner Tante in Wien. Das Praktikum dauert 12 Wochen. Die Bezahlung ist 1100 € und 900 € netto. Eine der Möglichkeiten bedeutet 5 Stunden Fahrt. Ich muss mich bis Ende nächster Woche entscheiden, die Frist endet um 23 Uhr.",
+                "offen": [
+                    "Ich weiß nicht, ob die Schule beide Praktika anerkennt."
+                ],
+                "fehlt": [
+                    "Welche Bezahlung zu welcher Möglichkeit gehört, fehlt in diesem Prompt.",
+                    "Welche Möglichkeit die 5 Stunden Fahrt bedeutet, fehlt in diesem Prompt."
+                ],
+                "stoff": [
+                    "Bezahlung",
+                    "Arbeitszeiten",
+                    "Anfahrt und Wohnen",
+                    "Aufgaben im Praktikum",
+                    "Was man dabei lernt",
+                    "Chancen auf eine spätere Stelle"
+                ],
+                "form": "Erstell eine Tabelle, in der beide Möglichkeiten nebeneinander stehen und jeweils Pro und Contra aufgelistet sind. Gib danach eine Empfehlung, die auf die Tabelle Bezug nimmt.",
+                "passt_wenn": [],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "Praktika in Hotels und in Eventagenturen unterscheiden sich oft stark bei den Arbeitszeiten, weil Hotels mit Schichtdienst und Wochenenden arbeiten und Eventagenturen häufig Abend- und Veranstaltungstermine haben. Für ein späteres Eventmanagement-Studium zählen vor allem Organisation, Budgetplanung und der Kontakt mit Kundinnen und Kunden."
+            },
+            "anfrage_sha256": "1b692ffba011dbdd89638752d3f2e4d638bd72b7c212bd5d21823d33234cf1eb"
+        },
+        {
+            "wer": "Seite",
+            "text": "SCHLUSS: gilt zuordnung1",
+            "schritte": [
+                {
+                    "prompt": "AUFGABE: Wäge mir das Pflichtpraktikum in einem Hotel in Tirol gegen das in einer Eventagentur in Wien ab.\n\nWOZU: Ich entscheide mich damit zwischen dem Hotel in Tirol und der Eventagentur in Wien und nehme den Platz, der mir für meinen späteren Beruf am meisten bringt.\n\nHINTERGRUND: Ich gehe in Österreich in die 11. Schulstufe (3. Klasse HLW). Ich will später Eventmanagement studieren. Ich fahre lieber nicht jeden Tag lange zur Arbeit. Ich wohne bei meiner Tante in Wien. Das Praktikum dauert 12 Wochen. Die Bezahlung ist 1100 € und 900 € netto. Eine der Möglichkeiten bedeutet 5 Stunden Fahrt. Ich muss mich bis Ende nächster Woche entscheiden, die Frist endet um 23 Uhr. Halte dich an diese Angaben: Bezahlung, Arbeitszeiten, Anfahrt und Wohnen, Aufgaben im Praktikum, Was man dabei lernt, Chancen auf eine spätere Stelle. Praktika in Hotels und in Eventagenturen unterscheiden sich oft stark bei den Arbeitszeiten, weil Hotels mit Schichtdienst und Wochenenden arbeiten und Eventagenturen häufig Abend- und Veranstaltungstermine haben. Für ein späteres Eventmanagement-Studium zählen vor allem Organisation, Budgetplanung und der Kontakt mit Kundinnen und Kunden. Ich weiß nicht, ob die Schule beide Praktika anerkennt. Geh auf das, was ich nicht weiß, trotzdem kurz ein und sag dazu, was davon unsicher ist. Welche Bezahlung zu welcher Möglichkeit gehört, fehlt in diesem Prompt. Welche Möglichkeit die 5 Stunden Fahrt bedeutet, fehlt in diesem Prompt. Nimm für das, was hier fehlt, eine übliche Annahme und sag dazu, was du angenommen hast.\n\nFORM: Erstell eine Tabelle, in der beide Möglichkeiten nebeneinander stehen und jeweils Pro und Contra aufgelistet sind. Gib danach eine Empfehlung, die auf die Tabelle Bezug nimmt.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Die Empfehlung am Ende nennt, was ein späteres Eventmanagement-Studium von einem Praktikum erwartet. Die Tabelle zeigt bei jeder Möglichkeit, wie lange die Anfahrt dauert. Die Tabelle enthält bei beiden Möglichkeiten eine Angabe dazu, was das Wohnen kostet. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "aufgabe": "Wäge mir das Pflichtpraktikum in einem Hotel in Tirol gegen das in einer Eventagentur in Wien ab.",
+                        "wozu": "Ich entscheide mich damit zwischen dem Hotel in Tirol und der Eventagentur in Wien und nehme den Platz, der mir für meinen späteren Beruf am meisten bringt.",
+                        "lage": "Ich will später Eventmanagement studieren. Ich fahre lieber nicht jeden Tag lange zur Arbeit. Ich wohne bei meiner Tante in Wien. Das Praktikum dauert 12 Wochen. Die Bezahlung ist 1100 € und 900 € netto. Eine der Möglichkeiten bedeutet 5 Stunden Fahrt. Ich muss mich bis Ende nächster Woche entscheiden, die Frist endet um 23 Uhr.",
+                        "form": "Erstell eine Tabelle, in der beide Möglichkeiten nebeneinander stehen und jeweils Pro und Contra aufgelistet sind. Gib danach eine Empfehlung, die auf die Tabelle Bezug nimmt.",
+                        "offen": [
+                            "Ich weiß nicht, ob die Schule beide Praktika anerkennt."
+                        ],
+                        "fehlt": [
+                            "Welche Bezahlung zu welcher Möglichkeit gehört, fehlt in diesem Prompt.",
+                            "Welche Möglichkeit die 5 Stunden Fahrt bedeutet, fehlt in diesem Prompt."
+                        ],
+                        "stoff": [
+                            "Bezahlung",
+                            "Arbeitszeiten",
+                            "Anfahrt und Wohnen",
+                            "Aufgaben im Praktikum",
+                            "Was man dabei lernt",
+                            "Chancen auf eine spätere Stelle"
+                        ],
+                        "passt_wenn": [],
+                        "erst_fragen": "",
+                        "fachwissen": "Praktika in Hotels und in Eventagenturen unterscheiden sich oft stark bei den Arbeitszeiten, weil Hotels mit Schichtdienst und Wochenenden arbeiten und Eventagenturen häufig Abend- und Veranstaltungstermine haben. Für ein späteres Eventmanagement-Studium zählen vor allem Organisation, Budgetplanung und der Kontakt mit Kundinnen und Kunden.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [],
+                    "befunde": [],
+                    "vermerke": [
+                        "Konzept: HINTERGRUND: Wunsch gehört in AUFGABE (Ich will später Eventmanagement studieren)"
+                    ],
+                    "versuch": 1
+                }
+            ]
+        },
+        {
+            "wer": "Seite",
+            "text": "FERTIGER PROMPT:\nAUFGABE: Wäge mir das Pflichtpraktikum in einem Hotel in Tirol gegen das in einer Eventagentur in Wien ab.\n\nWOZU: Ich entscheide mich damit zwischen dem Hotel in Tirol und der Eventagentur in Wien und nehme den Platz, der mir für meinen späteren Beruf am meisten bringt.\n\nHINTERGRUND: Ich gehe in Österreich in die 11. Schulstufe (3. Klasse HLW). Ich will später Eventmanagement studieren. Ich fahre lieber nicht jeden Tag lange zur Arbeit. Ich wohne bei meiner Tante in Wien. Das Praktikum dauert 12 Wochen. Die Bezahlung ist 1100 € und 900 € netto. Eine der Möglichkeiten bedeutet 5 Stunden Fahrt. Ich muss mich bis Ende nächster Woche entscheiden, die Frist endet um 23 Uhr. Halte dich an diese Angaben: Bezahlung, Arbeitszeiten, Anfahrt und Wohnen, Aufgaben im Praktikum, Was man dabei lernt, Chancen auf eine spätere Stelle. Praktika in Hotels und in Eventagenturen unterscheiden sich oft stark bei den Arbeitszeiten, weil Hotels mit Schichtdienst und Wochenenden arbeiten und Eventagenturen häufig Abend- und Veranstaltungstermine haben. Für ein späteres Eventmanagement-Studium zählen vor allem Organisation, Budgetplanung und der Kontakt mit Kundinnen und Kunden. Ich weiß nicht, ob die Schule beide Praktika anerkennt. Geh auf das, was ich nicht weiß, trotzdem kurz ein und sag dazu, was davon unsicher ist. Welche Bezahlung zu welcher Möglichkeit gehört, fehlt in diesem Prompt. Welche Möglichkeit die 5 Stunden Fahrt bedeutet, fehlt in diesem Prompt. Nimm für das, was hier fehlt, eine übliche Annahme und sag dazu, was du angenommen hast.\n\nFORM: Erstell eine Tabelle, in der beide Möglichkeiten nebeneinander stehen und jeweils Pro und Contra aufgelistet sind. Gib danach eine Empfehlung, die auf die Tabelle Bezug nimmt.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Die Empfehlung am Ende nennt, was ein späteres Eventmanagement-Studium von einem Praktikum erwartet. Die Tabelle zeigt bei jeder Möglichkeit, wie lange die Anfahrt dauert. Die Tabelle enthält bei beiden Möglichkeiten eine Angabe dazu, was das Wohnen kostet. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        }
+    ],
+    "konzepttreu": false,
+    "messabbruch": false,
+    "trocken": false,
+    "anleitungen": {
+        "lehrplan\/lehrplan_ahs.json": "d96a8a01d40871869ca6757a6d616583cdf1c0074f089ffeb4aec9ae93dba2b1",
+        "lehrplan\/lehrplan_bafep.json": "b799ad409b93ce550dbd67dfbd453b50662c6d4ff9d35065e716676b5e088b2e",
+        "lehrplan\/lehrplan_berufsschule.json": "e35abf8a1a13fc3089061d517519d9edb824b19f4c865d9f62e55b0a8af3acf4",
+        "lehrplan\/lehrplan_fachschule.json": "d9c8e7e547631c5d66ee292478daa4b304fbe8aecf3ddcb3bd6309f5bab31968",
+        "lehrplan\/lehrplan_hak.json": "0b8aff5fd5b5f906e546f20af4dce14ca314625726e3e454a36f358a433911ec",
+        "lehrplan\/lehrplan_hlw.json": "31dd7134b1a5e4c3f9b341426fc97dca776d65b97db0e0cc4fc11ccdcfa02c47",
+        "lehrplan\/lehrplan_htl.json": "98a66c2ee406da6d7e1cbe314c38bcad34b2aac077c4661eebc80cf48ffa9fec",
+        "lehrplan\/lehrplan_land_und_forstwirtschaft.json": "354b607030ef715bbfd3f17d0ccb2736e54a53d2cea736ea594a49e35c3c5e0c",
+        "lehrplan\/lehrplan_mittelschule.json": "d5e7e1d646e863f0f441394bdf0ddbeab62641f71ddfd5355b5fc79bfd114330",
+        "lehrplan\/lehrplan_poly.json": "572879da22995a4c13947e2b8493b51306fd15fd6d879f0ee8c4da76d2641de9",
+        "lehrplan\/lehrplan_volksschule.json": "8de0a7364e8e659f1129ad621bb1b9278e32277a78e11431611c761224e36cd1",
+        "prompts\/deuten.txt": "00f5bd5d5ec8fea4d90e93146ad6ed22b761cb4557c3cf2319c4ab4359211e2f",
+        "prompts\/system-prompt.txt": "05e9ba44d513b43ea6c447be000f718aaa37aeb2d68d14f4229ad9c9e91cbc07",
+        "prompts\/zuordnen.txt": "07dcdbe73565877214836c0f183b207166151b05fedb64cf475e1d8a2f0aad8b"
+    },
+    "messabbruch_grund": "",
+    "art": "standard",
+    "schluss": {
+        "fassung": "zuordnung1",
+        "zweiter_versuch": false,
+        "befunde": []
+    },
+    "ohne_server_befund": true,
+    "bau": {
+        "idee": "pflichtpraktikum hotel in tirol oder eventagentur in wien was soll ich nehmen",
+        "aufgabe": "Hotel in Tirol gegen Eventagentur in Wien abwägen",
+        "wozu": "Ich entscheide mich zwischen Hotel in Tirol und Eventagentur in Wien und will den Platz nehmen, der mir für meinen späteren Beruf am meisten bringt.",
+        "form": "Tabelle mit beiden Möglichkeiten, danach Empfehlung. Zuerst die Pro und Contra je Möglichkeit, dann die Empfehlung.",
+        "klasse": "3. Klasse HLW",
+        "hintergrund_satz": "",
+        "inhalte": [
+            "Bezahlung",
+            "Arbeitszeiten",
+            "Anfahrt und Wohnen",
+            "Aufgaben im Praktikum",
+            "Was man dabei lernt",
+            "Chancen auf eine spätere Stelle"
+        ],
+        "haengt": [
+            "Ich fahre lieber nicht jeden Tag lange zur Arbeit",
+            "will später eventmanagement studieren"
+        ],
+        "eigener_text": "",
+        "angabe": "",
+        "kind": "",
+        "passt_wenn": [
+            "Die Empfehlung am Ende nennt, was ein späteres Eventmanagement-Studium von einem Praktikum erwartet.",
+            "Die Tabelle zeigt bei jeder Möglichkeit, wie lange die Anfahrt dauert.",
+            "Die Tabelle enthält bei beiden Möglichkeiten eine Angabe dazu, was das Wohnen kostet."
+        ],
+        "beispiel": "",
+        "ergaenzung": "ob die schule beide anerkennt weiß ich nicht, wohn bei meiner tante in wien",
+        "stichwort_frage": "",
+        "stichwort": "",
+        "eckdaten": [],
+        "eckdaten_eigen": "12 wochen, 1100€ und 900€ netto, 5 stunden weg, ende nächster woche, bis 23 uhr",
+        "eckdaten_fragen": [],
+        "offen": [],
+        "inhalte_frage": ""
+    },
+    "zuordnung_anfragen": 1,
+    "zuordnung_kosten_eur": 0.001966355097574321,
+    "teil": "A",
+    "schwierigkeit": "schwer",
+    "fach": "Schullaufbahn (Pflichtpraktikum)",
+    "aufgabenart": "Entscheidung",
+    "material_art": "nein",
+    "ergebnis": "Abwägung mit Empfehlung",
+    "tippt": "person",
+    "muss": [
+        {
+            "punkt": "Abwägung mit Empfehlung für diese Lage",
+            "baustein": "A"
+        },
+        {
+            "punkt": "Bedingungen und Zahlen beider Stellen",
+            "baustein": "H"
+        },
+        {
+            "punkt": "eigenes Ziel Eventmanagement",
+            "baustein": "H"
+        },
+        {
+            "punkt": "Frist Ende nächster Woche, Anerkennung als offene Frage",
+            "baustein": "H"
+        }
+    ],
+    "steckbrief": "3. Klasse HLW. Du bist 17. Im Sommer musst du 12 Wochen Pflichtpraktikum machen. Zwei Zusagen: Hotel in Tirol (Saison, Service und Rezeption, Unterkunft gratis, etwa 1.100 € netto im Monat, Dienst oft bis 23 Uhr, 5 Stunden von daheim) oder Eventagentur in Wien (Büro und Veranstaltungen, du wohnst bei deiner Tante, etwa 900 € netto, unregelmäßige Zeiten bei Events). Du willst später vielleicht Eventmanagement studieren; Hotellerie interessiert dich weniger, aber in der Schule heißt es, Hotelpraxis zählt viel. Zusage bis Ende nächster Woche. Weißt du nicht: ob die Schule beide Stellen anerkennt (du glaubst ja).",
+    "erste_eingabe": "pflichtpraktikum hotel in tirol oder eventagentur in wien was soll ich nehmen",
+    "wiedergabe": null,
+    "ki_wiedergabe": null
+}

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1519">
+<title>Impressum – malziPROMPT</title>
+<meta name="description" content="Impressum von malziPROMPT: Angaben nach § 5 E-Commerce-Gesetz und Offenlegung nach § 25 Mediengesetz.">
+<link rel="canonical" href="https://malziprompt.at/impressum.html">
+<link rel="icon" href="icons/favicon.ico" sizes="48x48">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<style>
+@font-face{font-family:'Poppins';font-weight:300;src:url(data:font/woff2;base64,{{F300}}) format('woff2')}
+@font-face{font-family:'Poppins';font-weight:400;src:url(data:font/woff2;base64,{{F400}}) format('woff2')}
+@font-face{font-family:'Poppins';font-weight:700;src:url(data:font/woff2;base64,{{F700}}) format('woff2')}
+*{box-sizing:border-box}
+body{margin:0;background:#0b1519;color:#cfdadd;font-family:'Poppins',sans-serif;font-size:15px;line-height:1.6;
+  background-image:radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px);background-size:18px 18px}
+main{max-width:640px;margin:0 auto;padding:20px 20px 48px}
+.kopf{display:flex;justify-content:space-between;align-items:center;font-size:13px}
+.wm{color:#eef3f4;font-weight:300;text-decoration:none}
+.wm b{font-weight:700;background:#f2e14b;color:#0b1519;padding:0 4px;border-radius:4px;margin-left:1px;box-shadow:inset 0 -2px 0 rgba(0,0,0,.18)}
+.kopf a.zurueck{color:#9fd8ea;text-decoration:none}
+h1{font-size:30px;line-height:1.15;color:#eef3f4;margin:26px 0 4px}
+h1 em{font-style:normal;background:#f2e14b;color:#0b1519;padding:0 8px;border-radius:8px;box-shadow:inset 0 -4px 0 rgba(0,0,0,.18)}
+.stand{font-size:13px;color:#8fa3a8;margin:0 0 18px}
+h2{font-size:17px;color:#eef3f4;margin:26px 0 6px}
+p{margin:0 0 10px}
+.karte{background:#15262d;border-radius:18px;padding:16px 18px;box-shadow:inset 0 -6px 0 #0a1317;margin:10px 0}
+dl{margin:0;display:grid;grid-template-columns:max-content 1fr;gap:4px 14px}
+dt{color:#8fa3a8}dd{margin:0;color:#eef3f4;overflow-wrap:anywhere}
+a{color:#9fd8ea}
+.fuss{border-top:1px solid #23363d;margin-top:32px;padding-top:18px}
+.fuss .kacheln{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.fuss .kachel{background:#15262d;border-radius:16px;box-shadow:inset 0 -5px 0 #0a1317;padding:12px 8px 14px;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;color:#eef3f4;min-height:96px;text-decoration:none}
+.fuss .kachel:active{transform:translateY(2px)}
+.fuss .kachel svg{width:22px;height:22px;color:#f2e14b;flex:none}
+.fuss .kachel b{font-size:12.5px;line-height:1.3;font-weight:700;hyphens:manual}
+.fuss .kachel i{font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.06em;color:#8fa3a8}
+/* Rechtliches: jeder Link mindestens 24 px hoch (WCAG 2.2, 2.5.8 Zielgröße), Abstand wie vorher */
+.fuss .recht{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:14px;font-size:13px}
+.fuss .recht a{color:#9fd8ea;text-decoration:none;display:inline-flex;align-items:center;min-height:24px;padding:0 4px}.fuss .recht span{color:#3a525a}
+.fuss .copy{text-align:center;font-size:12px;color:#8fa3a8;margin-top:2px}
+.fuss .copy a{color:#eef3f4;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;min-height:24px;padding:0 2px}
+.fuss a:hover b,.fuss .recht a:hover,.fuss .copy a:hover{text-decoration:underline}
+@media (max-width:420px){dl{grid-template-columns:1fr}dt{margin-top:6px}}
+:focus-visible{outline:3px solid #f2e14b;outline-offset:2px}
+.firma{color:#eef3f4;white-space:nowrap;font-size:clamp(11px,3.3vw,16px)}
+</style>
+</head>
+<body>
+<main>
+  <div class="kopf"><a class="wm" href="./">malzi<b>PROMPT</b></a><a class="zurueck" href="./">← zurück</a></div>
+  <h1><em>Impressum</em></h1>
+  <p class="stand">Angaben nach § 5 E-Commerce-Gesetz und Offenlegung nach § 25 Mediengesetz · Stand: 19. Dezember 2026</p>
+
+  <h2>Wer diese Seite betreibt</h2>
+  <div class="karte">
+    <p><b class="firma">{{BETREIBER_FIRMA}}</b><br>
+    Inhaber: {{BETREIBER_NAME}}<br>
+    {{BETREIBER_STRASSE}}<br>
+    {{BETREIBER_PLZ_ORT}}<br>
+    {{BETREIBER_LAND}}</p>
+    <dl>
+      <dt>E-Mail</dt><dd><a href="mailto:{{BETREIBER_EMAIL}}">{{BETREIBER_EMAIL}}</a></dd>
+      <dt>Telefon</dt><dd><a href="tel:{{BETREIBER_TELEFON_LINK}}">{{BETREIBER_TELEFON}}</a></dd>
+      <dt>Web</dt><dd><a href="{{BETREIBER_WEB}}">{{BETREIBER_WEB}}</a></dd>
+    </dl>
+  </div>
+
+  <h2>Firmendaten</h2>
+  <div class="karte">
+    <dl>
+      <dt>Gewerbe</dt><dd>{{BETREIBER_GEWERBE}}</dd>
+      <dt>GISA-Nummer</dt><dd>{{BETREIBER_GISA}}</dd>
+      <dt>Firmenbuchnummer</dt><dd>{{BETREIBER_FIRMENBUCH}}</dd>
+      <dt>Firmenbuchgericht</dt><dd>{{BETREIBER_FIRMENBUCHGERICHT}}</dd>
+      <dt>UID-Nummer</dt><dd>{{BETREIBER_UID}}</dd>
+      <dt>Kammer</dt><dd>{{BETREIBER_KAMMER}}</dd>
+      <dt>Berufsrecht</dt><dd>Gewerbeordnung (GewO 1994), abrufbar unter <a href="https://www.ris.bka.gv.at">www.ris.bka.gv.at</a></dd>
+      <dt>Aufsichtsbehörde</dt><dd>{{BETREIBER_AUFSICHT}}</dd>
+    </dl>
+  </div>
+
+  <h2>Offenlegung nach § 25 Mediengesetz</h2>
+  <div class="karte">
+    <dl>
+      <dt>Medieninhaber</dt><dd>{{BETREIBER_FIRMA}}, {{BETREIBER_NAME}}</dd>
+      <dt>Unternehmensgegenstand</dt><dd>{{BETREIBER_GEGENSTAND}}</dd>
+      <dt>Grundlegende Richtung</dt><dd>malziPROMPT ist ein kostenloses Werkzeug, mit dem Jugendliche Schritt für Schritt lernen, einer KI einen guten Auftrag (Prompt) zu geben.</dd>
+    </dl>
+  </div>
+
+  <h2>Einsatz von künstlicher Intelligenz</h2>
+  <p>Die Vorschläge auf dieser Seite und die Fassung des fertigen Prompts schreibt eine KI: Claude Haiku von Anthropic. Feste Sätze setzt die Seite selbst. Was die KI schreibt, kann Fehler enthalten. Wie dabei mit deinen Eingaben umgegangen wird, steht im <a href="datenschutz.html">Datenschutz</a>.</p>
+
+  <footer class="fuss"><nav class="kacheln" aria-label="Mehr wissen"><a class="kachel" id="fuss-ueber" href="./#ueber"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><b>Was ist malzi&shy;PROMPT?</b></a><a class="kachel" href="dokumente/prompts-in-bausteinen-kurzanleitung.pdf" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg><b>Kurz&shy;anleitung</b><i>PDF</i></a><a class="kachel" href="dokumente/prompts-in-bausteinen-konzept-und-belege.pdf" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg><b>Hand&shy;buch</b><i>PDF</i></a></nav><div class="recht"><a href="impressum.html">Impressum</a><span aria-hidden="true">·</span><a href="datenschutz.html">Datenschutz</a></div><div class="copy">© 2026 malziPROMPT · powered by <a class="marke" href="https://malziland.at/">malziland</a></div></footer>
+</main>
+</body>
+</html>

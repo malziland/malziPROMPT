@@ -1,0 +1,778 @@
+{
+    "fall": 33,
+    "titel": "Softwareentwicklung: Erklärung mit Übungen",
+    "fertiger_prompt": true,
+    "geschliffen": true,
+    "ki_anfragen": 7,
+    "warten_s": 50.9,
+    "ki_zeit_s": 64,
+    "ki_kosten_eur": 0.010813423308407805,
+    "deutungen": 0,
+    "deutung_kosten_eur": 0,
+    "jugend_sim_kosten_eur": 0.01046837680102134,
+    "befunde": [],
+    "protokoll": [
+        {
+            "wer": "Seite",
+            "schritt": "klasse",
+            "bildschirm": "Frage: In welche Klasse gehst du?\nWarum? Dann passt die KI Wörter und Satzlänge an.\nSchule (antippen): Volksschule, Mittelschule, Poly, Berufsschule, Fachschule, AHS, HLW, HAK, HTL, BAfEP, Land- und Forstwirtschaft\nKlasse (nach der Schule antippen): Volksschule 1. bis 4.; Mittelschule 1. bis 4.; Poly ohne Klasse; Berufsschule 1. bis 4.; Fachschule 1. bis 4.; AHS 1. bis 8.; HLW 1. bis 5.; HAK 1. bis 5.; HTL 1. bis 5.; BAfEP 1. bis 5.; Land- und Forstwirtschaft 1. bis 5.\n(nur antippen: Schule, Klasse wie „AHS, 6.“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "HTL, 1.",
+            "herkunft": "simuliert"
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "for schleife in python versteh ich nicht ganz"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 12.22,
+            "kosten_eur": 0.0021890297282509573,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 109,
+                "cache_read_input_tokens": 42230,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 109,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 704,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42230,
+                "ausgabe": 704,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "aufgabe": {
+                    "frage": "Was soll die KI für dich machen?",
+                    "betont": "for-Schleife",
+                    "warum": "Dann weiß die KI, welche Hilfe du bei der for-Schleife brauchst.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Ablauf einer for-Schleife über eine Liste erklären",
+                            "satz": "Ablauf einer for-Schleife über eine Liste erklären",
+                            "luecke": null,
+                            "eckdaten": {
+                                "titel": "Gibt es Zahlen, die die KI wissen muss?",
+                                "betont": "Zahlen",
+                                "warum": "Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.",
+                                "fragen": [],
+                                "frei": "Gibt es Zahlen, die die KI wissen muss?",
+                                "frei_art": "",
+                                "frei_bezug": "",
+                                "weitere": ""
+                            }
+                        },
+                        {
+                            "knopf": "Vergleich von for-Schleife und while-Schleife in Python",
+                            "satz": "Erstell mir einen Vergleich von for-Schleife und while-Schleife in Python.",
+                            "luecke": null,
+                            "eckdaten": {
+                                "titel": "Gibt es Zahlen, die die KI wissen muss?",
+                                "betont": "Zahlen",
+                                "warum": "Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.",
+                                "fragen": [],
+                                "frei": "Gibt es Zahlen, die die KI wissen muss?",
+                                "frei_art": "",
+                                "frei_bezug": "",
+                                "weitere": ""
+                            }
+                        },
+                        {
+                            "knopf": "Python-Programm mit for-Schleife über Zahlen",
+                            "satz": "Schreib mir ein Python-Programm mit einer for-Schleife über Zahlen.",
+                            "luecke": null,
+                            "eckdaten": {
+                                "titel": "Gibt es Zahlen, die die KI wissen muss?",
+                                "betont": "Zahlen",
+                                "warum": "Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.",
+                                "fragen": [],
+                                "frei": "Gibt es Zahlen, die die KI wissen muss?",
+                                "frei_art": "",
+                                "frei_bezug": "",
+                                "weitere": ""
+                            }
+                        }
+                    ],
+                    "empfohlen": true
+                },
+                "hintergrund_satz": "",
+                "eigener_text": "",
+                "angabe": "",
+                "kind": ""
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"aufgabe\":{\"bekannt\":\"Die Person versteht die for-Schleife in Python nicht ganz.\",\"frage\":\"Was soll die KI für dich machen?\",\"betont\":\"for-Schleife\",\"warum\":\"Dann weiß die KI, welche Hilfe du bei der for-Schleife brauchst.\",\"vorschlaege\":[{\"knopf\":\"Erklärung der for-Schleife in Python mit Beispielen\",\"satz\":\"Erklär mir die for-Schleife in Python Schritt für Schritt mit kurzen Beispielen.\",\"luecke\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}},{\"knopf\":\"Übungsaufgaben zur for-Schleife in Python\",\"satz\":\"Erstell mir Übungsaufgaben zur for-Schleife in Python mit Lösungen.\",\"luecke\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"Dann weiß die KI, wie viele Aufgaben auf das Blatt kommen.\",\"fragen\":[{\"art\":\"anzahl\",\"frage\":\"Wie viele Übungsaufgaben brauchst du?\",\"bezug\":\"antwort\",\"werte\":[{\"zahl\":\"5\",\"einheit\":\"Übungsaufgaben\"},{\"zahl\":\"10\",\"einheit\":\"Übungsaufgaben\"},{\"zahl\":\"15\",\"einheit\":\"Übungsaufgaben\"}]}]}},{\"knopf\":\"Ein Programm mit for-Schleife, das Schritt für Schritt erklärt wird\",\"satz\":\"Schreib mir ein kurzes Python-Programm mit einer for-Schleife und erklär Zeile für Zeile, was passiert.\",\"luecke\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}}],\"empfohlen\":true},\"hintergrund_satz\":\"\",\"eigener_text\":\"\",\"angabe\":\"\",\"kind\":\"\"}",
+                "{\"hinweis\":\"\",\"aufgabe\":{\"bekannt\":\"\",\"frage\":\"Was soll die KI für dich machen?\",\"betont\":\"for-Schleife\",\"warum\":\"Dann weiß die KI, welche Hilfe du bei der for-Schleife brauchst.\",\"vorschlaege\":[{\"knopf\":\"Ablauf einer for-Schleife über eine Liste erklären\",\"satz\":\"Erklär mir, wie eine for-Schleife in Python eine Liste nacheinander durchläuft.\",\"luecke\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}},{\"knopf\":\"Vergleich von for-Schleife und while-Schleife in Python\",\"satz\":\"Erstell mir einen Vergleich von for-Schleife und while-Schleife in Python.\",\"luecke\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}},{\"knopf\":\"Python-Programm mit for-Schleife über Zahlen\",\"satz\":\"Schreib mir ein Python-Programm mit einer for-Schleife über Zahlen.\",\"luecke\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}}],\"empfohlen\":true},\"hintergrund_satz\":\"\",\"eigener_text\":\"\",\"angabe\":\"\",\"kind\":\"\"}"
+            ],
+            "problem": null,
+            "maengel": [
+                "aufgabe 1: satz mehr als knopf (schritt, schritt, kurzen)",
+                "aufgabe 1: Konzept: Stil gehört in FORM (Schritt für Schritt)",
+                "aufgabe 2: satz mehr als knopf (lösungen)",
+                "aufgabe 2: Konzept: Lösungen gehört in FORM (mit Lösungen)",
+                "aufgabe 3: satz mehr als knopf (kurzes, zeile, zeile, passiert)",
+                "aufgabe 3: Konzept: Stil gehört in FORM (Schritt für Schritt)"
+            ],
+            "anfrage_sha256": "51c308892fff0d04a7d993bc26fa1ad35788ec60886ed55ec5cf2cf5ec09b9dd",
+            "nachfrage_sha256": "ae01d648cd85de3279265323a1b335e6a414a0047ea7d465d00122104dcef1ae"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "aufgabe",
+            "bildschirm": "Frage: Was soll die KI für dich machen?\nWarum? Dann weiß die KI, welche Hilfe du bei der for-Schleife brauchst.\n1. Ablauf einer for-Schleife über eine Liste erklären (Empfohlen)\n2. Vergleich von for-Schleife und while-Schleife in Python\n3. Python-Programm mit for-Schleife über Zahlen\n(oder selbst schreiben)",
+            "knoepfe": [
+                "Ablauf einer for-Schleife über eine Liste erklären",
+                "Vergleich von for-Schleife und while-Schleife in Python",
+                "Python-Programm mit for-Schleife über Zahlen"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "2",
+            "herkunft": "simuliert",
+            "gelesen": "Vergleich von for-Schleife und while-Schleife in Python"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "stichwort",
+            "text": "entfällt (keine Lücke)"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "inhalte",
+            "dauer_s": 6.12,
+            "kosten_eur": 0.0011374156483676817,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1836,
+                "cache_read_input_tokens": 42339,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1836,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1188,
+                "output_tokens_details": {
+                    "thinking_tokens": 861
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42339,
+                "ausgabe": 1188,
+                "unbekannt": false
+            },
+            "json": {
+                "inhalte": {
+                    "frage": "Was soll im Vergleich vorkommen?",
+                    "betont": "Vergleich",
+                    "warum": "Dann stehen genau die Punkte drin, bei denen du die beiden Schleifen auseinanderhalten musst.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Aufbau der for-Schleife mit range",
+                            "satz": "Aufbau der for-Schleife mit range"
+                        },
+                        {
+                            "knopf": "Aufbau der while-Schleife mit Bedingung",
+                            "satz": "Aufbau der while-Schleife mit Bedingung"
+                        },
+                        {
+                            "knopf": "Wann man for und wann while nimmt",
+                            "satz": "Wann man for und wann while nimmt"
+                        },
+                        {
+                            "knopf": "Endlosschleife bei while",
+                            "satz": "Endlosschleife bei while"
+                        },
+                        {
+                            "knopf": "Schleife über eine Liste",
+                            "satz": "Schleife über eine Liste"
+                        },
+                        {
+                            "knopf": "Abbruch mit break",
+                            "satz": "Abbruch mit break"
+                        },
+                        {
+                            "knopf": "Typische Fehler bei beiden",
+                            "satz": "Typische Fehler bei beiden"
+                        }
+                    ],
+                    "empfohlen": false,
+                    "herkunft": ""
+                }
+            },
+            "roh": [
+                "{\"inhalte\":{\"bekannt\":\"Die for-Schleife ist unklar. Die while-Schleife ist noch nicht genannt. Der Vergleich ist die gewählte Aufgabe.\",\"frage\":\"Was soll im Vergleich vorkommen?\",\"betont\":\"Vergleich\",\"warum\":\"Dann stehen genau die Punkte drin, bei denen du die beiden Schleifen auseinanderhalten musst.\",\"vorschlaege\":[{\"knopf\":\"Aufbau der for-Schleife mit range\"},{\"knopf\":\"Aufbau der while-Schleife mit Bedingung\"},{\"knopf\":\"Wann man for und wann while nimmt\"},{\"knopf\":\"Endlosschleife bei while\"},{\"knopf\":\"Schleife über eine Liste\"},{\"knopf\":\"Abbruch mit break\"},{\"knopf\":\"Typische Fehler bei beiden\"}],\"empfohlen\":false,\"lehrplan\":\"\"}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "74184c6b80dca12c1fc4b7f0fb8dbdce1236b746406508acbfb4e54d90fb4f02"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "eckdaten",
+            "bildschirm": "Frage: Gibt es Zahlen, die die KI wissen muss?\nWarum? Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.\n(selbst schreiben, etwa „7 Minuten“; keine Angabe geht auch: „weiter“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: test in 1 woche, 3 übungsaufgaben",
+            "herkunft": "simuliert",
+            "gelesen": "test in 1 woche, 3 übungsaufgaben"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "lage",
+            "dauer_s": 8.05,
+            "kosten_eur": 0.0013726883093197154,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1872,
+                "cache_read_input_tokens": 42339,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1872,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1695,
+                "output_tokens_details": {
+                    "thinking_tokens": 1362
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42339,
+                "ausgabe": 1695,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "haengt": {
+                    "art": "lernen",
+                    "frage": "Wobei brauchst du beim Vergleich am meisten Hilfe?",
+                    "betont": "Hilfe",
+                    "warum": "Dann hilft dir die KI genau dort.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Ich weiß nicht, wann ich for und wann while nehme",
+                            "satz": "Ich weiß nicht, wann ich for und wann while nehme"
+                        },
+                        {
+                            "knopf": "Ich verstehe nicht, wann die while-Schleife aufhört",
+                            "satz": "Ich verstehe nicht, wann die while-Schleife aufhört"
+                        },
+                        {
+                            "knopf": "Ich verstehe nicht, wie range() die Zahlen erzeugt",
+                            "satz": "Ich verstehe nicht, wie range() die Zahlen erzeugt"
+                        }
+                    ],
+                    "empfohlen": false
+                },
+                "wozu": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false,
+                    "schon": "Ich lerne für den Test in einer Woche und will den Stoff sicher können."
+                }
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"haengt\":{\"art\":\"lernen\",\"bekannt\":\"Test in 1 Woche, 3 Übungsaufgaben. for-Schleife ist noch nicht ganz klar.\",\"frage\":\"Wobei brauchst du beim Vergleich am meisten Hilfe?\",\"betont\":\"Hilfe\",\"warum\":\"Dann hilft dir die KI genau dort.\",\"vorschlaege\":[{\"knopf\":\"Ich weiß nicht, wann ich for und wann while nehme\"},{\"knopf\":\"Ich verstehe nicht, wann die while-Schleife aufhört\"},{\"knopf\":\"Ich verstehe nicht, wie range() die Zahlen erzeugt\"}],\"empfohlen\":false,\"anfang\":\"\"},\"wozu\":{\"schon\":\"Ich lerne für den Test in einer Woche und will den Stoff sicher können.\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "79e68555a59b6af0c925e8268547429cea87d15e46d8058b717af346103ef90a"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "inhalte",
+            "bildschirm": "Frage: Was soll im Vergleich vorkommen?\nWarum? Dann stehen genau die Punkte drin, bei denen du die beiden Schleifen auseinanderhalten musst.\n1. Aufbau der for-Schleife mit range\n2. Aufbau der while-Schleife mit Bedingung\n3. Wann man for und wann while nimmt\n4. Endlosschleife bei while\n5. Schleife über eine Liste\n6. Abbruch mit break\n7. Typische Fehler bei beiden\n(mehrere wählbar, keiner geht auch, oder selbst schreiben)",
+            "knoepfe": [
+                "Aufbau der for-Schleife mit range",
+                "Aufbau der while-Schleife mit Bedingung",
+                "Wann man for und wann while nimmt",
+                "Endlosschleife bei while",
+                "Schleife über eine Liste",
+                "Abbruch mit break",
+                "Typische Fehler bei beiden"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1, 2 und 3",
+            "herkunft": "simuliert",
+            "gelesen": "Aufbau der for-Schleife mit range, Aufbau der while-Schleife mit Bedingung, Wann man for und wann while nimmt"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "haengt",
+            "bildschirm": "Frage: Wobei brauchst du beim Vergleich am meisten Hilfe?\nWarum? Dann hilft dir die KI genau dort.\n1. Ich weiß nicht, wann ich for und wann while nehme\n2. Ich verstehe nicht, wann die while-Schleife aufhört\n3. Ich verstehe nicht, wie range() die Zahlen erzeugt\n(mehrere wählbar, keiner geht auch, oder selbst schreiben)",
+            "knoepfe": [
+                "Ich weiß nicht, wann ich for und wann while nehme",
+                "Ich verstehe nicht, wann die while-Schleife aufhört",
+                "Ich verstehe nicht, wie range() die Zahlen erzeugt"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1 und 3",
+            "herkunft": "simuliert",
+            "gelesen": "Ich weiß nicht, wann ich for und wann while nehme, Ich verstehe nicht, wie range() die Zahlen erzeugt"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "wozu",
+            "text": "entfällt (keine Frage)"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 2.81,
+            "kosten_eur": 0.0007479026080612803,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1548,
+                "cache_read_input_tokens": 40925,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1548,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 434,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 40925,
+                "ausgabe": 434,
+                "unbekannt": false
+            },
+            "json": {
+                "umfang": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false
+                },
+                "form": {
+                    "frage": "Wie sollen die Übungsaufgaben aussehen?",
+                    "betont": "aussehen",
+                    "warum": "Dann kannst du die Aufgaben gleich lösen und siehst, wo du noch hängst.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Lösungen getrennt am Ende",
+                            "satz": "Die Lösungen stehen getrennt am Ende."
+                        },
+                        {
+                            "knopf": "Zu jeder Aufgabe ein kurzer Code-Ausschnitt, dann die Frage dazu",
+                            "satz": "Zu jeder Aufgabe ein kurzer Code-Ausschnitt, dann die Frage dazu"
+                        },
+                        {
+                            "knopf": "Erst range() mit Beispielen, dann die Aufgaben dazu",
+                            "satz": "Erst range() mit Beispielen, dann die Aufgaben dazu"
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"umfang\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false},\"form\":{\"bekannt\":\"3 Übungsaufgaben, Test in einer Woche, Aufbau von for mit range und while mit Bedingung, Wann for und wann while, Verwechslung bei range()\",\"frage\":\"Wie sollen die Übungsaufgaben aussehen?\",\"betont\":\"aussehen\",\"warum\":\"Dann kannst du die Aufgaben gleich lösen und siehst, wo du noch hängst.\",\"vorschlaege\":[{\"knopf\":\"Lösungen getrennt am Ende\",\"satz\":\"Die Lösungen stehen getrennt am Ende.\"},{\"knopf\":\"Zu jeder Aufgabe ein kurzer Code-Ausschnitt, dann die Frage dazu\",\"satz\":\"Zu jeder Aufgabe steht ein kurzer Code-Ausschnitt, danach die Frage dazu.\"},{\"knopf\":\"Erst range() mit Beispielen, dann die Aufgaben dazu\",\"satz\":\"Zuerst zeigt die KI an Beispielen, wie range() die Zahlen erzeugt, danach kommen die Aufgaben dazu.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "form 2: satz mehr als knopf (danach)",
+                "form 3: satz mehr als knopf (zuerst, zeigt, danach)"
+            ],
+            "anfrage_sha256": "673bec5f05f49e6c228c2c77cd8e1e5e50f36268bd95158e5e148cdabf20536a"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "form",
+            "bildschirm": "Frage: Wie sollen die Übungsaufgaben aussehen?\nWarum? Dann kannst du die Aufgaben gleich lösen und siehst, wo du noch hängst.\n1. Lösungen getrennt am Ende\n2. Zu jeder Aufgabe ein kurzer Code-Ausschnitt, dann die Frage dazu\n3. Erst range() mit Beispielen, dann die Aufgaben dazu\n(mehrere wählbar, oder selbst schreiben)",
+            "knoepfe": [
+                "Lösungen getrennt am Ende",
+                "Zu jeder Aufgabe ein kurzer Code-Ausschnitt, dann die Frage dazu",
+                "Erst range() mit Beispielen, dann die Aufgaben dazu"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1 und 3",
+            "herkunft": "simuliert",
+            "gelesen": "Lösungen getrennt am Ende, Erst range() mit Beispielen, dann die Aufgaben dazu"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 11.46,
+            "kosten_eur": 0.0021029044318803575,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 416,
+                "cache_read_input_tokens": 42473,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 416,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 422,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42473,
+                "ausgabe": 422,
+                "unbekannt": false
+            },
+            "json": {
+                "passt_wenn": {
+                    "frage": "Woran merkst du, dass dir die Übungsaufgaben helfen?",
+                    "betont": "helfen",
+                    "warum": "Die KI prüft ihre Antwort vor dem Abschicken dagegen.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Jede Aufgabe zur while-Schleife hat eine Bedingung, die irgendwann falsch wird",
+                            "satz": "Jede Aufgabe zur while-Schleife hat eine Bedingung, die irgendwann falsch wird."
+                        },
+                        {
+                            "knopf": "Bei jeder Aufgabe steht, wie viele Durchläufe herauskommen",
+                            "satz": "Bei jeder Aufgabe steht, wie viele Durchläufe herauskommen."
+                        },
+                        {
+                            "knopf": "Die Lösung zeigt die Zahlen, die range() erzeugt",
+                            "satz": "Die Lösung jeder range-Aufgabe zeigt die Zahlen, die range() erzeugt."
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"passt_wenn\":{\"bekannt\":\"FORM: Lösungen getrennt am Ende, erst range() mit Beispielen, dann die Aufgaben. Nicht gewählt: Ankreuzaufgaben, Code-Ausschnitte pro Aufgabe.\",\"frage\":\"Woran merkst du, dass dir die Übungsaufgaben helfen?\",\"betont\":\"helfen\",\"warum\":\"Die KI prüft ihre Antwort vor dem Abschicken dagegen.\",\"vorschlaege\":[{\"knopf\":\"Jede Aufgabe zu while hat eine Bedingung, die irgendwann falsch wird\",\"satz\":\"Jede Aufgabe zur while-Schleife hat eine Bedingung, die irgendwann falsch wird.\"},{\"knopf\":\"Bei jeder Aufgabe steht, wie viele Durchläufe herauskommen\",\"satz\":\"Bei jeder Aufgabe steht, wie viele Durchläufe herauskommen.\"},{\"knopf\":\"Mindestens eine Aufgabe zeigt, wann for und wann while besser passt\",\"satz\":\"Mindestens eine Aufgabe zeigt, wann for und wann while besser passt.\"}],\"empfohlen\":false}}",
+                "{\"passt_wenn\":{\"bekannt\":\"\",\"frage\":\"Woran merkst du, dass dir die Übungsaufgaben helfen?\",\"betont\":\"helfen\",\"warum\":\"Die KI prüft ihre Antwort vor dem Abschicken dagegen.\",\"vorschlaege\":[{\"knopf\":\"Jede Aufgabe zur while-Schleife hat eine Bedingung, die irgendwann falsch wird\",\"satz\":\"Jede Aufgabe zur while-Schleife hat eine Bedingung, die irgendwann falsch wird.\"},{\"knopf\":\"Bei jeder Aufgabe steht, wie viele Durchläufe herauskommen\",\"satz\":\"Bei jeder Aufgabe steht, wie viele Durchläufe herauskommen.\"},{\"knopf\":\"Die Lösung zeigt die Zahlen, die range() erzeugt\",\"satz\":\"Die Lösung jeder range-Aufgabe zeigt die Zahlen, die range() erzeugt.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "passt_wenn 3: nicht mit Ja oder Nein prüfbar",
+                "passt_wenn 3: kein Prompt-Satz: Grenzwort „Mindestens“, das die Person nicht genannt hat (die Zahl ohne Grenzwort, so wie die Person sie gewählt hat)",
+                "passt_wenn 3: greift nicht auf, was die KI über die Person wissen soll („Ich weiß nicht, wann ich for und wann while nehme Ich verstehe nicht, wie range() die Zahlen erzeugt“); mindestens ein Punkt prüft, ob die Antwort genau darauf eingeht"
+            ],
+            "anfrage_sha256": "6f7879c4ff93f3b84f90c367d09c362aabcd34d0680b1a43960397284431293e",
+            "nachfrage_sha256": "8c37d98deacf03e78a4f223ec218fe7b21a0902909139f51526d14ef8130cafe"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "passt_wenn",
+            "bildschirm": "Frage: Woran merkst du, dass dir die Übungsaufgaben helfen?\nWarum? Die KI prüft ihre Antwort vor dem Abschicken dagegen.\n1. Jede Aufgabe zur while-Schleife hat eine Bedingung, die irgendwann falsch wird\n2. Bei jeder Aufgabe steht, wie viele Durchläufe herauskommen\n3. Die Lösung zeigt die Zahlen, die range() erzeugt\n(mehrere wählbar, oder selbst schreiben)",
+            "knoepfe": [
+                "Jede Aufgabe zur while-Schleife hat eine Bedingung, die irgendwann falsch wird",
+                "Bei jeder Aufgabe steht, wie viele Durchläufe herauskommen",
+                "Die Lösung zeigt die Zahlen, die range() erzeugt"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1, 2 und 3",
+            "herkunft": "simuliert",
+            "gelesen": "Jede Aufgabe zur while-Schleife hat eine Bedingung, die irgendwann falsch wird, Bei jeder Aufgabe steht, wie viele Durchläufe herauskommen, Die Lösung zeigt die Zahlen, die range() erzeugt"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "ergaenzung",
+            "bildschirm": "Frage: Fehlt noch etwas Wichtiges?\nWarum? Jetzt kannst du dazuschreiben, wonach bisher nicht gefragt wurde. Fällt dir nichts ein? Dann tipp einfach auf „Prompt fertigstellen“.\nSchreibfeld (grau darin, bis du tippst): Zum Beispiel: „Skonto muss dabei sein“, „das Great Barrier Reef soll vorkommen“ oder „bitte mit Quellenangaben“\nKnopf: Prompt fertigstellen\n(freiwillig: selbst schreiben, oder „weiter“ für „Prompt fertigstellen“ ohne Text)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: thonny, range(1,10) nur bis 9, kurze codebeispiele, lösungen erst nach meinem versuch, listen beim test weiß ich nicht",
+            "herkunft": "simuliert",
+            "gelesen": "thonny, range(1,10) nur bis 9, kurze codebeispiele, lösungen erst nach meinem versuch, listen beim test weiß ich nicht"
+        },
+        {
+            "wer": "Seite",
+            "text": "ROHFASSUNG:\nAUFGABE: Erstell mir einen Vergleich von for-Schleife und while-Schleife in Python.\n\nWOZU: Ich lerne für den Test in einer Woche und will den Stoff sicher können.\n\nHINTERGRUND: Ich gehe in Österreich in die 9. Schulstufe (1. Klasse HTL). Ich weiß nicht, wann ich for und wann while nehme. Ich verstehe nicht, wie range() die Zahlen erzeugt. Halte dich an diese Angaben: Aufbau der for-Schleife mit range; Aufbau der while-Schleife mit Bedingung; Wann man for und wann while nimmt; thonny, range(1,10) nur bis 9, kurze codebeispiele, lösungen erst nach meinem versuch, listen beim test.\n\nFORM: Die Lösungen stehen getrennt am Ende. Erst range() mit Beispielen, dann die Aufgaben dazu. Test in 1 woche, 3 übungsaufgaben.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Jede Aufgabe zur while-Schleife hat eine Bedingung, die irgendwann falsch wird. Bei jeder Aufgabe steht, wie viele Durchläufe herauskommen. Die Lösung jeder range-Aufgabe zeigt die Zahlen, die range() erzeugt. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 13.1,
+            "kosten_eur": 0.0017276627758526354,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1075,
+                "cache_read_input_tokens": 20928,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1075,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 3101,
+                "output_tokens_details": {
+                    "thinking_tokens": 2578
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 20928,
+                "ausgabe": 3101,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Erstell mir einen Vergleich von for-Schleife und while-Schleife in Python.",
+                "wozu": "Ich lerne damit für den Test und will den Stoff sicher können.",
+                "lage": "Der Test ist in 1 Woche. Ich weiß nicht, wann ich for und wann while nehme. Ich verstehe nicht, wie range() die Zahlen erzeugt. Ich arbeite mit Thonny.",
+                "offen": [
+                    "Ich weiß nicht, ob Listen beim Test drankommen."
+                ],
+                "fehlt": [],
+                "stoff": [
+                    "Aufbau der for-Schleife mit range",
+                    "Aufbau der while-Schleife mit Bedingung",
+                    "Wann man for und wann while nimmt",
+                    "range(1,10) endet bei 9"
+                ],
+                "form": "Erklär zuerst range() mit kurzen Codebeispielen. Gib danach 3 Übungsaufgaben zu for- und while-Schleifen. Stell die Lösungen getrennt ganz ans Ende, nach allen Aufgaben.",
+                "passt_wenn": [],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "Das ist Stoff aus Programmieren. Eine for-Schleife eignet sich, wenn die Anzahl der Durchläufe feststehend ist, eine while-Schleife, wenn sie von einer Bedingung abhängt. Typische Fehler sind, dass bei range() das Ende nicht mitgezählt wird und dass bei while die Bedingung nie falsch wird."
+            },
+            "anfrage_sha256": "ebdaeac2b278c70320b8402d9d4b70e971489311f790bfe2a24de1d5cb9d2450"
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 10.21,
+            "kosten_eur": 0.0015358198066751777,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 2182,
+                "cache_read_input_tokens": 22003,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 2182,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 2382,
+                "output_tokens_details": {
+                    "thinking_tokens": 1847
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 22003,
+                "ausgabe": 2382,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Erstell mir einen Vergleich von for-Schleife und while-Schleife in Python.",
+                "wozu": "Ich lerne damit für den Test und will den Stoff sicher können.",
+                "lage": "Der Test ist in 1 Woche. Ich weiß nicht, wann ich for und wann while nehme. Ich verstehe nicht, wie range() die Zahlen erzeugt. Ich arbeite mit Thonny.",
+                "offen": [
+                    "Ich weiß nicht, ob Listen beim Test drankommen."
+                ],
+                "fehlt": [],
+                "stoff": [
+                    "Aufbau der for-Schleife mit range",
+                    "Aufbau der while-Schleife mit Bedingung",
+                    "Wann man for und wann while nimmt",
+                    "range(1,10) nur bis 9"
+                ],
+                "form": "Erklär zuerst range() mit kurzen Codebeispielen. Gib danach 3 Übungsaufgaben zu for- und while-Schleifen. Die Lösungen kommen erst nach meinem Versuch, getrennt ganz ans Ende nach allen Aufgaben.",
+                "passt_wenn": [],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "Das ist Stoff aus Programmieren. Eine for-Schleife eignet sich, wenn die Anzahl der Durchläufe feststehend ist, eine while-Schleife, wenn sie von einer Bedingung abhängt. Typische Fehler sind, dass bei range() das Ende nicht mitgezählt wird und dass bei while die Bedingung nie falsch wird."
+            },
+            "anfrage_sha256": "c4d9122c886f61ba86a8dc54fd02ff980a8dea43866999aefe9e07fbd0d325fb"
+        },
+        {
+            "wer": "Seite",
+            "text": "SCHLUSS: gilt zuordnung2",
+            "schritte": [
+                {
+                    "prompt": "AUFGABE: Erstell mir einen Vergleich von for-Schleife und while-Schleife in Python.\n\nWOZU: Ich lerne damit für den Test und will den Stoff sicher können.\n\nHINTERGRUND: Ich gehe in Österreich in die 9. Schulstufe (1. Klasse HTL). Der Test ist in 1 Woche. Ich weiß nicht, wann ich for und wann while nehme. Ich verstehe nicht, wie range() die Zahlen erzeugt. Ich arbeite mit Thonny. Halte dich an diese Angaben: Aufbau der for-Schleife mit range; Aufbau der while-Schleife mit Bedingung; Wann man for und wann while nimmt; range(1,10) endet bei 9. Das ist Stoff aus Programmieren. Eine for-Schleife eignet sich, wenn die Anzahl der Durchläufe feststehend ist, eine while-Schleife, wenn sie von einer Bedingung abhängt. Typische Fehler sind, dass bei range() das Ende nicht mitgezählt wird und dass bei while die Bedingung nie falsch wird. Ich weiß nicht, ob Listen beim Test drankommen. Geh auf das, was ich nicht weiß, trotzdem kurz ein und sag dazu, was davon unsicher ist.\n\nFORM: Erklär zuerst range() mit kurzen Codebeispielen. Gib danach 3 Übungsaufgaben zu for- und while-Schleifen. Stell die Lösungen getrennt ganz ans Ende, nach allen Aufgaben.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Jede Aufgabe zur while-Schleife hat eine Bedingung, die irgendwann falsch wird. Bei jeder Aufgabe steht, wie viele Durchläufe herauskommen. Die Lösung jeder range-Aufgabe zeigt die Zahlen, die range() erzeugt. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "aufgabe": "Erstell mir einen Vergleich von for-Schleife und while-Schleife in Python.",
+                        "wozu": "Ich lerne damit für den Test und will den Stoff sicher können.",
+                        "lage": "Der Test ist in 1 Woche. Ich weiß nicht, wann ich for und wann while nehme. Ich verstehe nicht, wie range() die Zahlen erzeugt. Ich arbeite mit Thonny.",
+                        "form": "Erklär zuerst range() mit kurzen Codebeispielen. Gib danach 3 Übungsaufgaben zu for- und while-Schleifen. Stell die Lösungen getrennt ganz ans Ende, nach allen Aufgaben.",
+                        "offen": [
+                            "Ich weiß nicht, ob Listen beim Test drankommen."
+                        ],
+                        "fehlt": [],
+                        "stoff": [
+                            "Aufbau der for-Schleife mit range",
+                            "Aufbau der while-Schleife mit Bedingung",
+                            "Wann man for und wann while nimmt",
+                            "range(1,10) endet bei 9"
+                        ],
+                        "passt_wenn": [],
+                        "erst_fragen": "",
+                        "fachwissen": "Das ist Stoff aus Programmieren. Eine for-Schleife eignet sich, wenn die Anzahl der Durchläufe feststehend ist, eine while-Schleife, wenn sie von einer Bedingung abhängt. Typische Fehler sind, dass bei range() das Ende nicht mitgezählt wird und dass bei while die Bedingung nie falsch wird.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [
+                        "„nur“ weggefallen"
+                    ],
+                    "befunde": [
+                        "EINGABEN: aus „lösungen erst nach meinem versuch“ ist nicht im Prompt: versuch"
+                    ],
+                    "vermerke": [],
+                    "versuch": 1
+                },
+                {
+                    "prompt": "AUFGABE: Erstell mir einen Vergleich von for-Schleife und while-Schleife in Python.\n\nWOZU: Ich lerne damit für den Test und will den Stoff sicher können.\n\nHINTERGRUND: Ich gehe in Österreich in die 9. Schulstufe (1. Klasse HTL). Der Test ist in 1 Woche. Ich weiß nicht, wann ich for und wann while nehme. Ich verstehe nicht, wie range() die Zahlen erzeugt. Ich arbeite mit Thonny. Halte dich an diese Angaben: Aufbau der for-Schleife mit range; Aufbau der while-Schleife mit Bedingung; Wann man for und wann while nimmt; range(1,10) nur bis 9. Das ist Stoff aus Programmieren. Eine for-Schleife eignet sich, wenn die Anzahl der Durchläufe feststehend ist, eine while-Schleife, wenn sie von einer Bedingung abhängt. Typische Fehler sind, dass bei range() das Ende nicht mitgezählt wird und dass bei while die Bedingung nie falsch wird. Ich weiß nicht, ob Listen beim Test drankommen. Geh auf das, was ich nicht weiß, trotzdem kurz ein und sag dazu, was davon unsicher ist.\n\nFORM: Erklär zuerst range() mit kurzen Codebeispielen. Gib danach 3 Übungsaufgaben zu for- und while-Schleifen. Die Lösungen kommen erst nach meinem Versuch, getrennt ganz ans Ende nach allen Aufgaben.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Jede Aufgabe zur while-Schleife hat eine Bedingung, die irgendwann falsch wird. Bei jeder Aufgabe steht, wie viele Durchläufe herauskommen. Die Lösung jeder range-Aufgabe zeigt die Zahlen, die range() erzeugt. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "aufgabe": "Erstell mir einen Vergleich von for-Schleife und while-Schleife in Python.",
+                        "wozu": "Ich lerne damit für den Test und will den Stoff sicher können.",
+                        "lage": "Der Test ist in 1 Woche. Ich weiß nicht, wann ich for und wann while nehme. Ich verstehe nicht, wie range() die Zahlen erzeugt. Ich arbeite mit Thonny.",
+                        "form": "Erklär zuerst range() mit kurzen Codebeispielen. Gib danach 3 Übungsaufgaben zu for- und while-Schleifen. Die Lösungen kommen erst nach meinem Versuch, getrennt ganz ans Ende nach allen Aufgaben.",
+                        "offen": [
+                            "Ich weiß nicht, ob Listen beim Test drankommen."
+                        ],
+                        "fehlt": [],
+                        "stoff": [
+                            "Aufbau der for-Schleife mit range",
+                            "Aufbau der while-Schleife mit Bedingung",
+                            "Wann man for und wann while nimmt",
+                            "range(1,10) nur bis 9"
+                        ],
+                        "passt_wenn": [],
+                        "erst_fragen": "",
+                        "fachwissen": "Das ist Stoff aus Programmieren. Eine for-Schleife eignet sich, wenn die Anzahl der Durchläufe feststehend ist, eine while-Schleife, wenn sie von einer Bedingung abhängt. Typische Fehler sind, dass bei range() das Ende nicht mitgezählt wird und dass bei while die Bedingung nie falsch wird.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [],
+                    "befunde": [],
+                    "vermerke": [],
+                    "versuch": 2
+                }
+            ]
+        },
+        {
+            "wer": "Seite",
+            "text": "FERTIGER PROMPT:\nAUFGABE: Erstell mir einen Vergleich von for-Schleife und while-Schleife in Python.\n\nWOZU: Ich lerne damit für den Test und will den Stoff sicher können.\n\nHINTERGRUND: Ich gehe in Österreich in die 9. Schulstufe (1. Klasse HTL). Der Test ist in 1 Woche. Ich weiß nicht, wann ich for und wann while nehme. Ich verstehe nicht, wie range() die Zahlen erzeugt. Ich arbeite mit Thonny. Halte dich an diese Angaben: Aufbau der for-Schleife mit range; Aufbau der while-Schleife mit Bedingung; Wann man for und wann while nimmt; range(1,10) nur bis 9. Das ist Stoff aus Programmieren. Eine for-Schleife eignet sich, wenn die Anzahl der Durchläufe feststehend ist, eine while-Schleife, wenn sie von einer Bedingung abhängt. Typische Fehler sind, dass bei range() das Ende nicht mitgezählt wird und dass bei while die Bedingung nie falsch wird. Ich weiß nicht, ob Listen beim Test drankommen. Geh auf das, was ich nicht weiß, trotzdem kurz ein und sag dazu, was davon unsicher ist.\n\nFORM: Erklär zuerst range() mit kurzen Codebeispielen. Gib danach 3 Übungsaufgaben zu for- und while-Schleifen. Die Lösungen kommen erst nach meinem Versuch, getrennt ganz ans Ende nach allen Aufgaben.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Jede Aufgabe zur while-Schleife hat eine Bedingung, die irgendwann falsch wird. Bei jeder Aufgabe steht, wie viele Durchläufe herauskommen. Die Lösung jeder range-Aufgabe zeigt die Zahlen, die range() erzeugt. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        }
+    ],
+    "konzepttreu": true,
+    "messabbruch": false,
+    "trocken": false,
+    "anleitungen": {
+        "lehrplan\/lehrplan_ahs.json": "d96a8a01d40871869ca6757a6d616583cdf1c0074f089ffeb4aec9ae93dba2b1",
+        "lehrplan\/lehrplan_bafep.json": "b799ad409b93ce550dbd67dfbd453b50662c6d4ff9d35065e716676b5e088b2e",
+        "lehrplan\/lehrplan_berufsschule.json": "e35abf8a1a13fc3089061d517519d9edb824b19f4c865d9f62e55b0a8af3acf4",
+        "lehrplan\/lehrplan_fachschule.json": "d9c8e7e547631c5d66ee292478daa4b304fbe8aecf3ddcb3bd6309f5bab31968",
+        "lehrplan\/lehrplan_hak.json": "0b8aff5fd5b5f906e546f20af4dce14ca314625726e3e454a36f358a433911ec",
+        "lehrplan\/lehrplan_hlw.json": "31dd7134b1a5e4c3f9b341426fc97dca776d65b97db0e0cc4fc11ccdcfa02c47",
+        "lehrplan\/lehrplan_htl.json": "98a66c2ee406da6d7e1cbe314c38bcad34b2aac077c4661eebc80cf48ffa9fec",
+        "lehrplan\/lehrplan_land_und_forstwirtschaft.json": "354b607030ef715bbfd3f17d0ccb2736e54a53d2cea736ea594a49e35c3c5e0c",
+        "lehrplan\/lehrplan_mittelschule.json": "d5e7e1d646e863f0f441394bdf0ddbeab62641f71ddfd5355b5fc79bfd114330",
+        "lehrplan\/lehrplan_poly.json": "572879da22995a4c13947e2b8493b51306fd15fd6d879f0ee8c4da76d2641de9",
+        "lehrplan\/lehrplan_volksschule.json": "8de0a7364e8e659f1129ad621bb1b9278e32277a78e11431611c761224e36cd1",
+        "prompts\/deuten.txt": "00f5bd5d5ec8fea4d90e93146ad6ed22b761cb4557c3cf2319c4ab4359211e2f",
+        "prompts\/system-prompt.txt": "05e9ba44d513b43ea6c447be000f718aaa37aeb2d68d14f4229ad9c9e91cbc07",
+        "prompts\/zuordnen.txt": "07dcdbe73565877214836c0f183b207166151b05fedb64cf475e1d8a2f0aad8b"
+    },
+    "messabbruch_grund": "",
+    "art": "standard",
+    "schluss": {
+        "fassung": "zuordnung2",
+        "zweiter_versuch": true,
+        "befunde": []
+    },
+    "ohne_server_befund": true,
+    "bau": {
+        "idee": "for schleife in python versteh ich nicht ganz",
+        "aufgabe": "Erstell mir einen Vergleich von for-Schleife und while-Schleife in Python.",
+        "wozu": "Ich lerne für den Test in einer Woche und will den Stoff sicher können.",
+        "form": "Die Lösungen stehen getrennt am Ende. Erst range() mit Beispielen, dann die Aufgaben dazu.",
+        "klasse": "1. Klasse HTL",
+        "hintergrund_satz": "",
+        "inhalte": [
+            "Aufbau der for-Schleife mit range",
+            "Aufbau der while-Schleife mit Bedingung",
+            "Wann man for und wann while nimmt"
+        ],
+        "haengt": [
+            "Ich weiß nicht, wann ich for und wann while nehme",
+            "Ich verstehe nicht, wie range() die Zahlen erzeugt"
+        ],
+        "eigener_text": "",
+        "angabe": "",
+        "kind": "",
+        "passt_wenn": [
+            "Jede Aufgabe zur while-Schleife hat eine Bedingung, die irgendwann falsch wird.",
+            "Bei jeder Aufgabe steht, wie viele Durchläufe herauskommen.",
+            "Die Lösung jeder range-Aufgabe zeigt die Zahlen, die range() erzeugt."
+        ],
+        "beispiel": "",
+        "ergaenzung": "thonny, range(1,10) nur bis 9, kurze codebeispiele, lösungen erst nach meinem versuch, listen beim test weiß ich nicht",
+        "stichwort_frage": "",
+        "stichwort": "",
+        "eckdaten": [],
+        "eckdaten_eigen": "test in 1 woche, 3 übungsaufgaben",
+        "eckdaten_fragen": [],
+        "offen": [],
+        "inhalte_frage": ""
+    },
+    "zuordnung_anfragen": 2,
+    "zuordnung_kosten_eur": 0.003263482582527813,
+    "teil": "A",
+    "schwierigkeit": "mittel",
+    "fach": "Softwareentwicklung",
+    "aufgabenart": "verstehen",
+    "material_art": "nein",
+    "ergebnis": "Erklärung mit Übungen",
+    "tippt": "person",
+    "muss": [
+        {
+            "punkt": "for mit range und while",
+            "baustein": "A"
+        },
+        {
+            "punkt": "Ende von range ausgeschlossen, Wahl for\/while",
+            "baustein": "H"
+        },
+        {
+            "punkt": "kurze Codebeispiele und 3 Übungen",
+            "baustein": "F"
+        },
+        {
+            "punkt": "Lösungen erst nach eigenem Versuch",
+            "baustein": "F"
+        }
+    ],
+    "steckbrief": "1. Klasse HTL Informationstechnologie, Softwareentwicklung. Du bist 15. Test in einer Woche über Schleifen in Python (for mit range, while). Du verstehst nicht, warum range(1, 10) nur bis 9 geht und wann man while statt for nimmt. Ihr programmiert mit Thonny. Du willst eine Erklärung mit kurzen Beispielen und 3 Übungsaufgaben; Lösungen erst, wenn du es selbst probiert hast. Weißt du nicht: ob Listen beim Test kommen.",
+    "erste_eingabe": "for schleife in python versteh ich nicht ganz",
+    "wiedergabe": null,
+    "ki_wiedergabe": null
+}

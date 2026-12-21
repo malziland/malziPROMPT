@@ -1,0 +1,690 @@
+{
+    "fall": 21,
+    "titel": "Angewandte Mathematik (Fachbereich Elektro): Übungsaufgaben mit Lösungsweg",
+    "fertiger_prompt": true,
+    "geschliffen": true,
+    "ki_anfragen": 6,
+    "warten_s": 20.2,
+    "ki_zeit_s": 30.8,
+    "ki_kosten_eur": 0.005668963158854641,
+    "deutungen": 0,
+    "deutung_kosten_eur": 0,
+    "jugend_sim_kosten_eur": 0.0076898887470362946,
+    "befunde": [
+        "Rohfassung unvollständig: PASST WENN"
+    ],
+    "protokoll": [
+        {
+            "wer": "Seite",
+            "schritt": "klasse",
+            "bildschirm": "Frage: In welche Klasse gehst du?\nWarum? Dann passt die KI Wörter und Satzlänge an.\nSchule (antippen): Volksschule, Mittelschule, Poly, Berufsschule, Fachschule, AHS, HLW, HAK, HTL, BAfEP, Land- und Forstwirtschaft\nKlasse (nach der Schule antippen): Volksschule 1. bis 4.; Mittelschule 1. bis 4.; Poly ohne Klasse; Berufsschule 1. bis 4.; Fachschule 1. bis 4.; AHS 1. bis 8.; HLW 1. bis 5.; HAK 1. bis 5.; HTL 1. bis 5.; BAfEP 1. bis 5.; Land- und Forstwirtschaft 1. bis 5.\n(nur antippen: Schule, Klasse wie „AHS, 6.“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "Poly",
+            "herkunft": "simuliert"
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "übungsbeispiele zum ohmschen gesetz mit lösungen"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 6.61,
+            "kosten_eur": 0.001080909173809958,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 117,
+                "cache_read_input_tokens": 42230,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 117,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1496,
+                "output_tokens_details": {
+                    "thinking_tokens": 1132
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42230,
+                "ausgabe": 1496,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "aufgabe": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Übungsbeispiele zum Ohmschen Gesetz",
+                            "satz": "Erstell mir Übungsbeispiele zum Ohmschen Gesetz.",
+                            "luecke": null,
+                            "eckdaten": {
+                                "titel": "Wie viele Übungsbeispiele brauchst du?",
+                                "betont": "",
+                                "warum": "Dann weiß die KI, wie viele Übungsbeispiele auf das Blatt kommen.",
+                                "fragen": [
+                                    {
+                                        "art": "anzahl",
+                                        "frage": "Wie viele Übungsbeispiele brauchst du?",
+                                        "bezug": "antwort",
+                                        "knoepfe": [
+                                            {
+                                                "gross": "5",
+                                                "klein": "Übungsbeispiele",
+                                                "wert": {
+                                                    "art": "anzahl",
+                                                    "zahl": "5",
+                                                    "einheit": "Übungsbeispiele",
+                                                    "bezug": "antwort"
+                                                },
+                                                "satz": "Die Antwort umfasst 5 Übungsbeispiele.",
+                                                "warten": "5 Übungsbeispiele"
+                                            },
+                                            {
+                                                "gross": "10",
+                                                "klein": "Übungsbeispiele",
+                                                "wert": {
+                                                    "art": "anzahl",
+                                                    "zahl": "10",
+                                                    "einheit": "Übungsbeispiele",
+                                                    "bezug": "antwort"
+                                                },
+                                                "satz": "Die Antwort umfasst 10 Übungsbeispiele.",
+                                                "warten": "10 Übungsbeispiele"
+                                            },
+                                            {
+                                                "gross": "15",
+                                                "klein": "Übungsbeispiele",
+                                                "wert": {
+                                                    "art": "anzahl",
+                                                    "zahl": "15",
+                                                    "einheit": "Übungsbeispiele",
+                                                    "bezug": "antwort"
+                                                },
+                                                "satz": "Die Antwort umfasst 15 Übungsbeispiele.",
+                                                "warten": "15 Übungsbeispiele"
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "frei": "",
+                                "frei_art": "",
+                                "frei_bezug": "",
+                                "weitere": "Gibt es noch andere Zahlen oder Termine, die die KI wissen muss?"
+                            }
+                        }
+                    ],
+                    "empfohlen": true
+                },
+                "hintergrund_satz": "",
+                "eigener_text": "",
+                "angabe": "",
+                "kind": ""
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"aufgabe\":{\"bekannt\":\"\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[{\"knopf\":\"Übungsbeispiele zum Ohmschen Gesetz\",\"satz\":\"Erstell mir Übungsbeispiele zum Ohmschen Gesetz.\",\"luecke\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"Dann weiß die KI, wie viele Übungsbeispiele auf das Blatt kommen.\",\"fragen\":[{\"art\":\"anzahl\",\"frage\":\"Wie viele Übungsbeispiele brauchst du?\",\"bezug\":\"antwort\",\"werte\":[{\"zahl\":\"5\",\"einheit\":\"Übungsbeispiele\"},{\"zahl\":\"10\",\"einheit\":\"Übungsbeispiele\"},{\"zahl\":\"15\",\"einheit\":\"Übungsbeispiele\"}]}]}}],\"empfohlen\":true},\"hintergrund_satz\":\"\",\"eigener_text\":\"\",\"angabe\":\"\",\"kind\":\"\"}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "dea0a728f903555c38fd03f64bdfdd9cda03a29ba29425e3e6a0820ba508d28a"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "aufgabe",
+            "text": "entfällt (Idee eindeutig, AUFGABE ohne Wahl übernommen): Übungsbeispiele zum Ohmschen Gesetz"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "stichwort",
+            "text": "entfällt (keine Lücke)"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "inhalte",
+            "dauer_s": 5.17,
+            "kosten_eur": 0.0009938628488053985,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1376,
+                "cache_read_input_tokens": 42347,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1376,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 988,
+                "output_tokens_details": {
+                    "thinking_tokens": 725
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42347,
+                "ausgabe": 988,
+                "unbekannt": false
+            },
+            "json": {
+                "inhalte": {
+                    "frage": "Was kommt in den Übungsbeispielen dran?",
+                    "betont": "dran",
+                    "warum": "Dann rechnet die KI genau mit den Größen, die du im Test brauchst.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Spannung",
+                            "satz": "Spannung"
+                        },
+                        {
+                            "knopf": "Stromstärke",
+                            "satz": "Stromstärke"
+                        },
+                        {
+                            "knopf": "Widerstand",
+                            "satz": "Widerstand"
+                        },
+                        {
+                            "knopf": "Reihenschaltung",
+                            "satz": "Reihenschaltung"
+                        },
+                        {
+                            "knopf": "Parallelschaltung",
+                            "satz": "Parallelschaltung"
+                        },
+                        {
+                            "knopf": "Elektrische Leistung",
+                            "satz": "Elektrische Leistung"
+                        },
+                        {
+                            "knopf": "Umrechnen von Einheiten",
+                            "satz": "Umrechnen von Einheiten"
+                        }
+                    ],
+                    "empfohlen": false,
+                    "herkunft": ""
+                }
+            },
+            "roh": [
+                "{\"inhalte\":{\"bekannt\":\"Thema ist das Ohmsche Gesetz, Übungsbeispiele sind die Aufgabe.\",\"frage\":\"Was kommt in den Übungsbeispielen dran?\",\"betont\":\"dran\",\"warum\":\"Dann rechnet die KI genau mit den Größen, die du im Test brauchst.\",\"vorschlaege\":[{\"knopf\":\"Spannung\"},{\"knopf\":\"Stromstärke\"},{\"knopf\":\"Widerstand\"},{\"knopf\":\"Reihenschaltung\"},{\"knopf\":\"Parallelschaltung\"},{\"knopf\":\"Elektrische Leistung\"},{\"knopf\":\"Umrechnen von Einheiten\"}],\"empfohlen\":false,\"lehrplan\":\"\"}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "7fa679799c61f73aa8c52c05020e9d207222f478c6626e628ceb4647c06529b7"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "eckdaten",
+            "bildschirm": "Frage: Wie viele Übungsbeispiele brauchst du?\nWarum? Dann weiß die KI, wie viele Übungsbeispiele auf das Blatt kommen.\nWie viele Übungsbeispiele brauchst du?: A. 5 Übungsbeispiele   B. 10 Übungsbeispiele   C. 15 Übungsbeispiele\nGibt es noch andere Zahlen oder Termine, die die KI wissen muss? (selbst schreiben)\n(je Zeile einen Knopf antippen, etwa „B und E“; keiner geht auch: „weiter“; selbst schreiben nach „selbst:“, etwa „selbst: 7 min“; beides geht: „A, selbst: zu dritt“)",
+            "knoepfe": {
+                "A": "Wie viele Übungsbeispiele brauchst du?: 5 Übungsbeispiele",
+                "B": "Wie viele Übungsbeispiele brauchst du?: 10 Übungsbeispiele",
+                "C": "Wie viele Übungsbeispiele brauchst du?: 15 Übungsbeispiele"
+            }
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "B, selbst: test nächste woche",
+            "herkunft": "simuliert",
+            "gelesen": "Wie viele Übungsbeispiele brauchst du?: 10 Übungsbeispiele, test nächste woche"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "lage",
+            "dauer_s": 5.57,
+            "kosten_eur": 0.0010962246945103045,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1422,
+                "cache_read_input_tokens": 42347,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1422,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1201,
+                "output_tokens_details": {
+                    "thinking_tokens": 826
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42347,
+                "ausgabe": 1201,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "haengt": {
+                    "art": "lernen",
+                    "frage": "Wobei brauchst du beim Ohmschen Gesetz am meisten Hilfe?",
+                    "betont": "Hilfe",
+                    "warum": "Dann hilft dir die KI genau dort.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Ich verwechsle Spannung, Stromstärke und Widerstand",
+                            "satz": "Ich verwechsle Spannung, Stromstärke und Widerstand"
+                        },
+                        {
+                            "knopf": "Ich weiß nicht, wie ich Textaufgaben mit dem Umformen angehe",
+                            "satz": "Ich weiß nicht, wie ich Textaufgaben mit dem Umformen angehe"
+                        },
+                        {
+                            "knopf": "Ich rechne Einheiten wie mA oder kΩ falsch um",
+                            "satz": "Ich rechne Einheiten wie mA oder kΩ falsch um"
+                        },
+                        {
+                            "knopf": "Ich fange beim Ohmschen Gesetz bei null an",
+                            "satz": "Ich fange beim Ohmschen Gesetz bei null an"
+                        }
+                    ],
+                    "empfohlen": false
+                },
+                "wozu": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false,
+                    "schon": "Ich lerne für den Test nächste Woche und will das Ohmsche Gesetz sicher anwenden können."
+                }
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"haengt\":{\"art\":\"lernen\",\"bekannt\":\"Test nächste Woche, 10 Übungsbeispiele zum Ohmschen Gesetz\",\"frage\":\"Wobei brauchst du beim Ohmschen Gesetz am meisten Hilfe?\",\"betont\":\"Hilfe\",\"warum\":\"Dann hilft dir die KI genau dort.\",\"vorschlaege\":[{\"knopf\":\"Ich verwechsle Spannung, Stromstärke und Widerstand\"},{\"knopf\":\"Ich weiß nicht, wie ich Textaufgaben mit dem Umformen angehe\"},{\"knopf\":\"Ich rechne Einheiten wie mA oder kΩ falsch um\"}],\"empfohlen\":false,\"anfang\":\"Ich fange beim Ohmschen Gesetz bei null an\"},\"wozu\":{\"schon\":\"Ich lerne für den Test nächste Woche und will das Ohmsche Gesetz sicher anwenden können.\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "f4b738e4ad2f10558f782ec30ba87aa4f26c7ce46cbcd3c42e446de1f7539928"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "inhalte",
+            "bildschirm": "Frage: Was kommt in den Übungsbeispielen dran?\nWarum? Dann rechnet die KI genau mit den Größen, die du im Test brauchst.\n1. Spannung\n2. Stromstärke\n3. Widerstand\n4. Reihenschaltung\n5. Parallelschaltung\n6. Elektrische Leistung\n7. Umrechnen von Einheiten\n(mehrere wählbar, keiner geht auch, oder selbst schreiben)",
+            "knoepfe": [
+                "Spannung",
+                "Stromstärke",
+                "Widerstand",
+                "Reihenschaltung",
+                "Parallelschaltung",
+                "Elektrische Leistung",
+                "Umrechnen von Einheiten"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1, 2, 3 und 7",
+            "herkunft": "simuliert",
+            "gelesen": "Spannung, Stromstärke, Widerstand, Umrechnen von Einheiten"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "haengt",
+            "bildschirm": "Frage: Wobei brauchst du beim Ohmschen Gesetz am meisten Hilfe?\nWarum? Dann hilft dir die KI genau dort.\n1. Ich verwechsle Spannung, Stromstärke und Widerstand\n2. Ich weiß nicht, wie ich Textaufgaben mit dem Umformen angehe\n3. Ich rechne Einheiten wie mA oder kΩ falsch um\n4. Ich fange beim Ohmschen Gesetz bei null an\n(mehrere wählbar, keiner geht auch, oder selbst schreiben)",
+            "knoepfe": [
+                "Ich verwechsle Spannung, Stromstärke und Widerstand",
+                "Ich weiß nicht, wie ich Textaufgaben mit dem Umformen angehe",
+                "Ich rechne Einheiten wie mA oder kΩ falsch um",
+                "Ich fange beim Ohmschen Gesetz bei null an"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "2 und 3",
+            "herkunft": "simuliert",
+            "gelesen": "Ich weiß nicht, wie ich Textaufgaben mit dem Umformen angehe, Ich rechne Einheiten wie mA oder kΩ falsch um"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "wozu",
+            "text": "entfällt (keine Frage)"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 3.08,
+            "kosten_eur": 0.0007450528907532373,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1579,
+                "cache_read_input_tokens": 40925,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1579,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 420,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 40925,
+                "ausgabe": 420,
+                "unbekannt": false
+            },
+            "json": {
+                "umfang": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false
+                },
+                "form": {
+                    "frage": "Wie sollen die Übungsbeispiele aufgebaut sein?",
+                    "betont": "aufgebaut",
+                    "warum": "Dann kannst du die Beispiele gleich zum Üben verwenden.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Lösungen getrennt am Ende",
+                            "satz": "Die Lösungen stehen getrennt am Ende."
+                        },
+                        {
+                            "knopf": "Jede Lösung zeigt den Rechenweg mit Einheiten",
+                            "satz": "Jede Lösung zeigt den Rechenweg mit Einheiten."
+                        },
+                        {
+                            "knopf": "Erst einfache Rechnungen, dann Textaufgaben mit Umformen",
+                            "satz": "Erst einfache Rechnungen, dann Textaufgaben mit Umformen"
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"umfang\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false},\"form\":{\"bekannt\":\"Die Antwort umfasst 10 Übungsbeispiele. Es geht um Spannung, Stromstärke, Widerstand und Einheiten. Textaufgaben mit dem Umformen und Einheiten wie mA oder kΩ sind schwierig.\",\"frage\":\"Wie sollen die Übungsbeispiele aufgebaut sein?\",\"betont\":\"aufgebaut\",\"warum\":\"Dann kannst du die Beispiele gleich zum Üben verwenden.\",\"vorschlaege\":[{\"knopf\":\"Lösungen getrennt am Ende\",\"satz\":\"Die Lösungen stehen getrennt am Ende.\"},{\"knopf\":\"Jede Lösung zeigt den Rechenweg mit Einheiten\",\"satz\":\"Jede Lösung zeigt den Rechenweg mit Einheiten.\"},{\"knopf\":\"Erst einfache Rechnungen, dann Textaufgaben mit Umformen\",\"satz\":\"Zuerst kommen einfache Rechnungen, danach Textaufgaben mit Umformen.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "form 3: satz mehr als knopf (zuerst, danach)"
+            ],
+            "anfrage_sha256": "68a333e39f78046d314dc73785a189282788eaf72d88360185f20d3efe3a8627"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "form",
+            "bildschirm": "Frage: Wie sollen die Übungsbeispiele aufgebaut sein?\nWarum? Dann kannst du die Beispiele gleich zum Üben verwenden.\n1. Lösungen getrennt am Ende\n2. Jede Lösung zeigt den Rechenweg mit Einheiten\n3. Erst einfache Rechnungen, dann Textaufgaben mit Umformen\n(mehrere wählbar, oder selbst schreiben)",
+            "knoepfe": [
+                "Lösungen getrennt am Ende",
+                "Jede Lösung zeigt den Rechenweg mit Einheiten",
+                "Erst einfache Rechnungen, dann Textaufgaben mit Umformen"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1, 2 und 3",
+            "herkunft": "simuliert",
+            "gelesen": "Lösungen getrennt am Ende, Jede Lösung zeigt den Rechenweg mit Einheiten, Erst einfache Rechnungen, dann Textaufgaben mit Umformen"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 1.76,
+            "kosten_eur": 0.000510500638336677,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 423,
+                "cache_read_input_tokens": 42504,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 423,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 163,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42504,
+                "ausgabe": 163,
+                "unbekannt": false
+            },
+            "json": {
+                "passt_wenn": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"passt_wenn\":{\"bekannt\":\"FORM: Lösungen getrennt am Ende, Rechenweg mit Einheiten, erst einfache Rechnungen, dann Textaufgaben mit Umformen. Die Person hat keinen Umfang-Knopf gewählt, aber 10 Übungsbeispiele stehen in ECKDATEN.\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "8c22cda4459bcd88b8200f9db7bb9b2bf73bd3ac7724a793934dc66e30f67638"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "passt_wenn",
+            "text": "entfällt (keine Frage)"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "ergaenzung",
+            "bildschirm": "Frage: Fehlt noch etwas Wichtiges?\nWarum? Jetzt kannst du dazuschreiben, wonach bisher nicht gefragt wurde. Fällt dir nichts ein? Dann tipp einfach auf „Prompt fertigstellen“.\nSchreibfeld (grau darin, bis du tippst): Zum Beispiel: „Skonto muss dabei sein“, „das Great Barrier Reef soll vorkommen“ oder „bitte mit Quellenangaben“\nKnopf: Prompt fertigstellen\n(freiwillig: selbst schreiben, oder „weiter“ für „Prompt fertigstellen“ ohne Text)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: weiß nicht ob leistung (p=u*i) drankommt",
+            "herkunft": "simuliert",
+            "gelesen": "weiß nicht ob leistung (p=u*i) drankommt"
+        },
+        {
+            "wer": "Seite",
+            "text": "ROHFASSUNG:\nAUFGABE: Erstell mir Übungsbeispiele zum Ohmschen Gesetz.\n\nWOZU: Ich lerne für den Test nächste Woche und will das Ohmsche Gesetz sicher anwenden können.\n\nHINTERGRUND: Ich gehe in Österreich in die 9. Schulstufe (Polytechnische Schule). Ich weiß nicht, wie ich Textaufgaben mit dem Umformen angehe. Ich rechne Einheiten wie mA oder kΩ falsch um. Halte dich an diese Angaben: Spannung, Stromstärke, Widerstand, Umrechnen von Einheiten, weiß nicht ob leistung (p=u*i) drankommt.\n\nFORM: Die Antwort umfasst 10 Übungsbeispiele. Die Lösungen stehen getrennt am Ende. Jede Lösung zeigt den Rechenweg mit Einheiten. Erst einfache Rechnungen, dann Textaufgaben mit Umformen. Test nächste woche.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 8.61,
+            "kosten_eur": 0.0012424129126390661,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 994,
+                "cache_read_input_tokens": 20928,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 994,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 2057,
+                "output_tokens_details": {
+                    "thinking_tokens": 1420
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 20928,
+                "ausgabe": 2057,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Erstell mir Übungsbeispiele zum Ohmschen Gesetz.",
+                "wozu": "Ich lerne damit für den Test und will das Ohmsche Gesetz sicher anwenden können.",
+                "lage": "Der Test ist nächste Woche. Ich weiß nicht, wie ich Textaufgaben mit dem Umformen angehe. Ich rechne Einheiten wie mA oder kΩ falsch um.",
+                "offen": [
+                    "Ich weiß nicht, ob die Leistung (P=U*I) drankommt."
+                ],
+                "fehlt": [],
+                "stoff": [
+                    "Spannung",
+                    "Stromstärke",
+                    "Widerstand",
+                    "Umrechnen von Einheiten"
+                ],
+                "form": "Erstell 10 Übungsbeispiele. Beginne mit einfachen Rechnungen und stell danach Textaufgaben mit Umformen. Jede Lösung zeigt den Rechenweg mit Einheiten. Stell die Lösungen getrennt ans Ende.",
+                "passt_wenn": [
+                    "Eine Übungsaufgabe verlangt, eine der Größen Spannung, Stromstärke oder Widerstand aus den anderen beiden zu berechnen.",
+                    "Eine Textaufgabe verlangt das Umformen des Ohmschen Gesetzes.",
+                    "Eine Übungsaufgabe verlangt das Umrechnen von Einheiten wie mA oder kΩ."
+                ],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "Beim Ohmschen Gesetz hängen Spannung, Stromstärke und Widerstand über U = R·I zusammen, und durch Umformen lässt sich jede der drei Größen berechnen. Häufige Fehler entstehen beim Umrechnen der Vorsilben Milli und Kilo, weil die Rechnung Ampere und Ohm verlangt."
+            },
+            "anfrage_sha256": "e3ad32615dae4d5be74f6e7e05c2d0542bbbc3a7d65044f760703e56ed5be079"
+        },
+        {
+            "wer": "Seite",
+            "text": "SCHLUSS: gilt zuordnung1",
+            "schritte": [
+                {
+                    "prompt": "AUFGABE: Erstell mir Übungsbeispiele zum Ohmschen Gesetz.\n\nWOZU: Ich lerne damit für den Test und will das Ohmsche Gesetz sicher anwenden können.\n\nHINTERGRUND: Ich gehe in Österreich in die 9. Schulstufe (Polytechnische Schule). Der Test ist nächste Woche. Ich weiß nicht, wie ich Textaufgaben mit dem Umformen angehe. Ich rechne Einheiten wie mA oder kΩ falsch um. Halte dich an diese Angaben: Spannung, Stromstärke, Widerstand, Umrechnen von Einheiten. Häufige Fehler entstehen beim Umrechnen der Vorsilben Milli und Kilo, weil die Rechnung Ampere und Ohm verlangt. Ich weiß nicht, ob die Leistung (P=U*I) drankommt. Geh auf das, was ich nicht weiß, trotzdem kurz ein und sag dazu, was davon unsicher ist.\n\nFORM: Erstell 10 Übungsbeispiele. Beginne mit einfachen Rechnungen und stell danach Textaufgaben mit Umformen. Jede Lösung zeigt den Rechenweg mit Einheiten. Stell die Lösungen getrennt ans Ende.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Eine Übungsaufgabe verlangt, eine der Größen Spannung, Stromstärke oder Widerstand aus den anderen beiden zu berechnen. Eine Textaufgabe verlangt das Umformen des Ohmschen Gesetzes. Eine Übungsaufgabe verlangt das Umrechnen von Einheiten wie mA oder kΩ. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "aufgabe": "Erstell mir Übungsbeispiele zum Ohmschen Gesetz.",
+                        "wozu": "Ich lerne damit für den Test und will das Ohmsche Gesetz sicher anwenden können.",
+                        "lage": "Der Test ist nächste Woche. Ich weiß nicht, wie ich Textaufgaben mit dem Umformen angehe. Ich rechne Einheiten wie mA oder kΩ falsch um.",
+                        "form": "Erstell 10 Übungsbeispiele. Beginne mit einfachen Rechnungen und stell danach Textaufgaben mit Umformen. Jede Lösung zeigt den Rechenweg mit Einheiten. Stell die Lösungen getrennt ans Ende.",
+                        "offen": [
+                            "Ich weiß nicht, ob die Leistung (P=U*I) drankommt."
+                        ],
+                        "fehlt": [],
+                        "stoff": [
+                            "Spannung",
+                            "Stromstärke",
+                            "Widerstand",
+                            "Umrechnen von Einheiten"
+                        ],
+                        "passt_wenn": [
+                            "Eine Übungsaufgabe verlangt, eine der Größen Spannung, Stromstärke oder Widerstand aus den anderen beiden zu berechnen.",
+                            "Eine Textaufgabe verlangt das Umformen des Ohmschen Gesetzes.",
+                            "Eine Übungsaufgabe verlangt das Umrechnen von Einheiten wie mA oder kΩ."
+                        ],
+                        "erst_fragen": "",
+                        "fachwissen": "Häufige Fehler entstehen beim Umrechnen der Vorsilben Milli und Kilo, weil die Rechnung Ampere und Ohm verlangt.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [],
+                    "befunde": [],
+                    "vermerke": [],
+                    "versuch": 1
+                }
+            ]
+        },
+        {
+            "wer": "Seite",
+            "text": "FERTIGER PROMPT:\nAUFGABE: Erstell mir Übungsbeispiele zum Ohmschen Gesetz.\n\nWOZU: Ich lerne damit für den Test und will das Ohmsche Gesetz sicher anwenden können.\n\nHINTERGRUND: Ich gehe in Österreich in die 9. Schulstufe (Polytechnische Schule). Der Test ist nächste Woche. Ich weiß nicht, wie ich Textaufgaben mit dem Umformen angehe. Ich rechne Einheiten wie mA oder kΩ falsch um. Halte dich an diese Angaben: Spannung, Stromstärke, Widerstand, Umrechnen von Einheiten. Häufige Fehler entstehen beim Umrechnen der Vorsilben Milli und Kilo, weil die Rechnung Ampere und Ohm verlangt. Ich weiß nicht, ob die Leistung (P=U*I) drankommt. Geh auf das, was ich nicht weiß, trotzdem kurz ein und sag dazu, was davon unsicher ist.\n\nFORM: Erstell 10 Übungsbeispiele. Beginne mit einfachen Rechnungen und stell danach Textaufgaben mit Umformen. Jede Lösung zeigt den Rechenweg mit Einheiten. Stell die Lösungen getrennt ans Ende.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Eine Übungsaufgabe verlangt, eine der Größen Spannung, Stromstärke oder Widerstand aus den anderen beiden zu berechnen. Eine Textaufgabe verlangt das Umformen des Ohmschen Gesetzes. Eine Übungsaufgabe verlangt das Umrechnen von Einheiten wie mA oder kΩ. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        }
+    ],
+    "konzepttreu": true,
+    "messabbruch": false,
+    "trocken": false,
+    "anleitungen": {
+        "lehrplan\/lehrplan_ahs.json": "d96a8a01d40871869ca6757a6d616583cdf1c0074f089ffeb4aec9ae93dba2b1",
+        "lehrplan\/lehrplan_bafep.json": "b799ad409b93ce550dbd67dfbd453b50662c6d4ff9d35065e716676b5e088b2e",
+        "lehrplan\/lehrplan_berufsschule.json": "e35abf8a1a13fc3089061d517519d9edb824b19f4c865d9f62e55b0a8af3acf4",
+        "lehrplan\/lehrplan_fachschule.json": "d9c8e7e547631c5d66ee292478daa4b304fbe8aecf3ddcb3bd6309f5bab31968",
+        "lehrplan\/lehrplan_hak.json": "0b8aff5fd5b5f906e546f20af4dce14ca314625726e3e454a36f358a433911ec",
+        "lehrplan\/lehrplan_hlw.json": "31dd7134b1a5e4c3f9b341426fc97dca776d65b97db0e0cc4fc11ccdcfa02c47",
+        "lehrplan\/lehrplan_htl.json": "98a66c2ee406da6d7e1cbe314c38bcad34b2aac077c4661eebc80cf48ffa9fec",
+        "lehrplan\/lehrplan_land_und_forstwirtschaft.json": "354b607030ef715bbfd3f17d0ccb2736e54a53d2cea736ea594a49e35c3c5e0c",
+        "lehrplan\/lehrplan_mittelschule.json": "d5e7e1d646e863f0f441394bdf0ddbeab62641f71ddfd5355b5fc79bfd114330",
+        "lehrplan\/lehrplan_poly.json": "572879da22995a4c13947e2b8493b51306fd15fd6d879f0ee8c4da76d2641de9",
+        "lehrplan\/lehrplan_volksschule.json": "8de0a7364e8e659f1129ad621bb1b9278e32277a78e11431611c761224e36cd1",
+        "prompts\/deuten.txt": "00f5bd5d5ec8fea4d90e93146ad6ed22b761cb4557c3cf2319c4ab4359211e2f",
+        "prompts\/system-prompt.txt": "05e9ba44d513b43ea6c447be000f718aaa37aeb2d68d14f4229ad9c9e91cbc07",
+        "prompts\/zuordnen.txt": "07dcdbe73565877214836c0f183b207166151b05fedb64cf475e1d8a2f0aad8b"
+    },
+    "messabbruch_grund": "",
+    "art": "standard",
+    "schluss": {
+        "fassung": "zuordnung1",
+        "zweiter_versuch": false,
+        "befunde": []
+    },
+    "ohne_server_befund": true,
+    "bau": {
+        "idee": "übungsbeispiele zum ohmschen gesetz mit lösungen",
+        "aufgabe": "Erstell mir Übungsbeispiele zum Ohmschen Gesetz.",
+        "wozu": "Ich lerne für den Test nächste Woche und will das Ohmsche Gesetz sicher anwenden können.",
+        "form": "Die Lösungen stehen getrennt am Ende. Jede Lösung zeigt den Rechenweg mit Einheiten. Erst einfache Rechnungen, dann Textaufgaben mit Umformen.",
+        "klasse": "Polytechnische Schule",
+        "hintergrund_satz": "",
+        "inhalte": [
+            "Spannung",
+            "Stromstärke",
+            "Widerstand",
+            "Umrechnen von Einheiten"
+        ],
+        "haengt": [
+            "Ich weiß nicht, wie ich Textaufgaben mit dem Umformen angehe",
+            "Ich rechne Einheiten wie mA oder kΩ falsch um"
+        ],
+        "eigener_text": "",
+        "angabe": "",
+        "kind": "",
+        "passt_wenn": [],
+        "beispiel": "",
+        "ergaenzung": "weiß nicht ob leistung (p=u*i) drankommt",
+        "stichwort_frage": "",
+        "stichwort": "",
+        "eckdaten": [
+            {
+                "art": "anzahl",
+                "zahl": "10",
+                "einheit": "Übungsbeispiele",
+                "bezug": "antwort"
+            }
+        ],
+        "eckdaten_eigen": "test nächste woche",
+        "eckdaten_fragen": [
+            {
+                "art": "anzahl",
+                "frage": "Wie viele Übungsbeispiele brauchst du?",
+                "bezug": "antwort"
+            }
+        ],
+        "offen": [],
+        "inhalte_frage": ""
+    },
+    "zuordnung_anfragen": 1,
+    "zuordnung_kosten_eur": 0.0012424129126390661,
+    "teil": "A",
+    "schwierigkeit": "leicht",
+    "fach": "Angewandte Mathematik (Fachbereich Elektro)",
+    "aufgabenart": "üben",
+    "material_art": "nein",
+    "ergebnis": "Übungsaufgaben mit Lösungsweg",
+    "tippt": "person",
+    "muss": [
+        {
+            "punkt": "10 Aufgaben zu U = R · I, steigend",
+            "baustein": "A"
+        },
+        {
+            "punkt": "Umstellen nach R und I",
+            "baustein": "H"
+        },
+        {
+            "punkt": "Umrechnen von mA und kΩ",
+            "baustein": "H"
+        },
+        {
+            "punkt": "Lösungen mit Rechenweg getrennt am Ende",
+            "baustein": "F"
+        }
+    ],
+    "steckbrief": "Polytechnische Schule, Fachbereich Elektro. Du bist 15. Test nächste Woche: Ohmsches Gesetz U = R · I. Die Formel kannst du, aber nicht umstellen, wenn R oder I gesucht ist, und du vergisst, mA in A und kΩ in Ω umzurechnen. Du willst 10 Aufgaben, die langsam schwerer werden, Lösungen mit Rechenweg ganz unten. Weißt du nicht: ob Leistung (P = U · I) kommt.",
+    "erste_eingabe": "übungsbeispiele zum ohmschen gesetz mit lösungen",
+    "wiedergabe": null,
+    "ki_wiedergabe": null
+}

@@ -1,0 +1,864 @@
+{
+    "fall": 1,
+    "titel": "Deutsch (Lesen): Übungsideen für Eltern",
+    "fertiger_prompt": true,
+    "geschliffen": true,
+    "ki_anfragen": 7,
+    "warten_s": 54.1,
+    "ki_zeit_s": 65.4,
+    "ki_kosten_eur": 0.015383567390114901,
+    "deutungen": 0,
+    "deutung_kosten_eur": 0,
+    "jugend_sim_kosten_eur": 0.019786879445559003,
+    "befunde": [
+        "Server-Befund: Verneinung ohne Vorlage („es wird nichts gekauft“)",
+        "Server-Befund: AUFGABE: Stil gehört in FORM („einfache“)",
+        "Konzept: AUFGABE: Stil gehört in FORM (einfache)"
+    ],
+    "protokoll": [
+        {
+            "wer": "Seite",
+            "schritt": "klasse",
+            "bildschirm": "Frage: In welche Klasse gehst du?\nWarum? Dann passt die KI Wörter und Satzlänge an.\nSchule (antippen): Volksschule, Mittelschule, Poly, Berufsschule, Fachschule, AHS, HLW, HAK, HTL, BAfEP, Land- und Forstwirtschaft\nKlasse (nach der Schule antippen): Volksschule 1. bis 4.; Mittelschule 1. bis 4.; Poly ohne Klasse; Berufsschule 1. bis 4.; Fachschule 1. bis 4.; AHS 1. bis 8.; HLW 1. bis 5.; HAK 1. bis 5.; HTL 1. bis 5.; BAfEP 1. bis 5.; Land- und Forstwirtschaft 1. bis 5.\n(nur antippen: Schule, Klasse wie „AHS, 6.“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "Volksschule, 1.",
+            "herkunft": "simuliert"
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "Mein Sohn ist in der 1. Klasse und tut sich beim Lesen schwer, wie kann ich zuhause mit ihm üben?"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 17.53,
+            "kosten_eur": 0.0072537160313696876,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 42375,
+                "cache_read_input_tokens": 0,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 42375,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 2364,
+                "output_tokens_details": {
+                    "thinking_tokens": 1545
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 0,
+                "ausgabe": 2364,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "aufgabe": {
+                    "frage": "Was soll die KI für deinen Sohn beim Lesen machen?",
+                    "betont": "Lesen",
+                    "warum": "Dann bekommt ihr genau die Hilfe, die zuhause passt.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Übungsplan für eine Woche zuhause",
+                            "satz": "Erstell mir einen Übungsplan für eine Woche zum Lesen zuhause.",
+                            "luecke": null,
+                            "eckdaten": {
+                                "titel": "An wie vielen Tagen pro Woche könnt ihr üben?",
+                                "betont": "",
+                                "warum": "Dann weiß die KI, an wie vielen Tagen der Plan läuft.",
+                                "fragen": [
+                                    {
+                                        "art": "tage_pro_woche",
+                                        "frage": "An wie vielen Tagen pro Woche könnt ihr üben?",
+                                        "bezug": "lage",
+                                        "knoepfe": [
+                                            {
+                                                "gross": "3",
+                                                "klein": "Tage",
+                                                "wert": {
+                                                    "art": "tage_pro_woche",
+                                                    "zahl": "3",
+                                                    "einheit": "tag",
+                                                    "bezug": "lage"
+                                                },
+                                                "satz": "Ich habe pro Woche an 3 Tagen Zeit dafür.",
+                                                "warten": "3 Tage pro Woche"
+                                            },
+                                            {
+                                                "gross": "5",
+                                                "klein": "Tage",
+                                                "wert": {
+                                                    "art": "tage_pro_woche",
+                                                    "zahl": "5",
+                                                    "einheit": "tag",
+                                                    "bezug": "lage"
+                                                },
+                                                "satz": "Ich habe pro Woche an 5 Tagen Zeit dafür.",
+                                                "warten": "5 Tage pro Woche"
+                                            },
+                                            {
+                                                "gross": "7",
+                                                "klein": "Tage",
+                                                "wert": {
+                                                    "art": "tage_pro_woche",
+                                                    "zahl": "7",
+                                                    "einheit": "tag",
+                                                    "bezug": "lage"
+                                                },
+                                                "satz": "Ich habe pro Woche an 7 Tagen Zeit dafür.",
+                                                "warten": "7 Tage pro Woche"
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "frei": "",
+                                "frei_art": "",
+                                "frei_bezug": "",
+                                "weitere": "Gibt es noch andere Zahlen oder Termine, die die KI wissen muss?"
+                            }
+                        },
+                        {
+                            "knopf": "Leseübungen zum Zusammenlesen von Silben",
+                            "satz": "Erstell mir Leseübungen zum Zusammenlesen von Silben.",
+                            "luecke": null,
+                            "eckdaten": {
+                                "titel": "Gibt es Zahlen, die die KI wissen muss?",
+                                "betont": "Zahlen",
+                                "warum": "Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.",
+                                "fragen": [],
+                                "frei": "Gibt es Zahlen, die die KI wissen muss?",
+                                "frei_art": "",
+                                "frei_bezug": "",
+                                "weitere": ""
+                            }
+                        },
+                        {
+                            "knopf": "Geschichte zum Mitlesen",
+                            "satz": "Schreib mir eine Geschichte zum Mitlesen.",
+                            "luecke": null,
+                            "eckdaten": {
+                                "titel": "Gibt es Zahlen, die die KI wissen muss?",
+                                "betont": "Zahlen",
+                                "warum": "Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.",
+                                "fragen": [],
+                                "frei": "Gibt es Zahlen, die die KI wissen muss?",
+                                "frei_art": "",
+                                "frei_bezug": "",
+                                "weitere": ""
+                            }
+                        }
+                    ],
+                    "empfohlen": false
+                },
+                "hintergrund_satz": "",
+                "eigener_text": "",
+                "angabe": "",
+                "kind": "mein Sohn"
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"aufgabe\":{\"bekannt\":\"Der Sohn tut sich beim Lesen schwer. Es geht ums Üben zuhause.\",\"frage\":\"Was soll die KI für deinen Sohn beim Lesen machen?\",\"betont\":\"Lesen\",\"warum\":\"Dann bekommt ihr genau die Hilfe, die zuhause passt.\",\"vorschlaege\":[{\"knopf\":\"Leseübungen mit kurzen Wörtern und Sätzen\",\"satz\":\"Erstell mir Leseübungen mit kurzen Wörtern und Sätzen zum Üben zuhause.\",\"luecke\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"Dann weiß die KI, wie lang eine Übung dauern darf.\",\"fragen\":[{\"art\":\"zeit_pro_tag\",\"frage\":\"Wie viele Minuten pro Tag könnt ihr zuhause üben?\",\"bezug\":\"lage\",\"werte\":[{\"zahl\":\"5\",\"einheit\":\"minute\"},{\"zahl\":\"10\",\"einheit\":\"minute\"},{\"zahl\":\"15\",\"einheit\":\"minute\"}]}]}},{\"knopf\":\"Kurze Lesegeschichte zum Mitlesen\",\"satz\":\"Schreib mir eine kurze Lesegeschichte zum Mitlesen für zuhause.\",\"luecke\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}},{\"knopf\":\"Übungsplan für eine Woche zuhause\",\"satz\":\"Erstell mir einen Übungsplan für eine Woche zum Lesen zuhause.\",\"luecke\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"Dann weiß die KI, an wie vielen Tagen der Plan läuft.\",\"fragen\":[{\"art\":\"tage_pro_woche\",\"frage\":\"An wie vielen Tagen pro Woche könnt ihr üben?\",\"bezug\":\"lage\",\"werte\":[{\"zahl\":\"3\",\"einheit\":\"tag\"},{\"zahl\":\"5\",\"einheit\":\"tag\"},{\"zahl\":\"7\",\"einheit\":\"tag\"}]}]}}],\"empfohlen\":false},\"hintergrund_satz\":\"\",\"eigener_text\":\"\",\"angabe\":\"\",\"kind\":\"mein Sohn\"}",
+                "{\"hinweis\":\"\",\"aufgabe\":{\"bekannt\":\"\",\"frage\":\"Was soll die KI für deinen Sohn beim Lesen machen?\",\"betont\":\"Lesen\",\"warum\":\"Dann bekommt ihr genau die Hilfe, die zuhause passt.\",\"vorschlaege\":[{\"knopf\":\"Leseübungen zum Zusammenlesen von Silben\",\"satz\":\"Erstell mir Leseübungen zum Zusammenlesen von Silben.\",\"luecke\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}},{\"knopf\":\"Geschichte zum Mitlesen\",\"satz\":\"Schreib mir eine Geschichte zum Mitlesen.\",\"luecke\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}},{\"knopf\":\"Übungsplan für eine Woche zuhause\",\"satz\":\"Erstell mir einen Übungsplan für eine Woche zum Lesen zuhause.\",\"luecke\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"Dann weiß die KI, an wie vielen Tagen der Plan läuft.\",\"fragen\":[{\"art\":\"tage_pro_woche\",\"frage\":\"An wie vielen Tagen pro Woche könnt ihr üben?\",\"bezug\":\"lage\",\"werte\":[{\"zahl\":\"3\",\"einheit\":\"tag\"},{\"zahl\":\"5\",\"einheit\":\"tag\"},{\"zahl\":\"7\",\"einheit\":\"tag\"}]}]}}],\"empfohlen\":false},\"hintergrund_satz\":\"\",\"eigener_text\":\"\",\"angabe\":\"\",\"kind\":\"mein Sohn\"}"
+            ],
+            "problem": null,
+            "maengel": [
+                "aufgabe 1: Konzept: Stil gehört in FORM (kurzen)",
+                "aufgabe 2: Konzept: Stil gehört in FORM (Kurze)"
+            ],
+            "anfrage_sha256": "a42e0c4803262ebb0086491a24da3fe230ff16ccbc3c20ededec03e3322ac07c",
+            "nachfrage_sha256": "362a04d888bde5e3e0457d322d80bc72a4ddaed5c58a298473d1d5e1f8fccd76"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "aufgabe",
+            "bildschirm": "Frage: Was soll die KI für deinen Sohn beim Lesen machen?\nWarum? Dann bekommt ihr genau die Hilfe, die zuhause passt.\n1. Übungsplan für eine Woche zuhause\n2. Leseübungen zum Zusammenlesen von Silben\n3. Geschichte zum Mitlesen\n(oder selbst schreiben)",
+            "knoepfe": [
+                "Übungsplan für eine Woche zuhause",
+                "Leseübungen zum Zusammenlesen von Silben",
+                "Geschichte zum Mitlesen"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "2",
+            "herkunft": "simuliert",
+            "gelesen": "Leseübungen zum Zusammenlesen von Silben"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "stichwort",
+            "text": "entfällt (keine Lücke)"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "inhalte",
+            "dauer_s": 1.9,
+            "kosten_eur": 0.0008332801386102498,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 2561,
+                "cache_read_input_tokens": 42375,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 2561,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 339,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42375,
+                "ausgabe": 339,
+                "unbekannt": false
+            },
+            "json": {
+                "inhalte": {
+                    "frage": "Was kommt in den Leseübungen dran?",
+                    "betont": "Leseübungen",
+                    "warum": "Dann passen die Übungen zu dem, was in der Klasse gerade geübt wird.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Silben aus bekannten Buchstaben zusammenlesen",
+                            "satz": "Silben aus bekannten Buchstaben zusammenlesen"
+                        },
+                        {
+                            "knopf": "Einfache Wörter mit offenen Silben",
+                            "satz": "Einfache Wörter mit offenen Silben"
+                        },
+                        {
+                            "knopf": "Wörter mit zwei Silben",
+                            "satz": "Wörter mit zwei Silben"
+                        },
+                        {
+                            "knopf": "Wörter mit Doppelkonsonanten",
+                            "satz": "Wörter mit Doppelkonsonanten"
+                        },
+                        {
+                            "knopf": "Kurze Sätze mit geübten Wörtern",
+                            "satz": "Kurze Sätze mit geübten Wörtern"
+                        },
+                        {
+                            "knopf": "Wörter mit ei, au, eu",
+                            "satz": "Wörter mit ei, au, eu"
+                        }
+                    ],
+                    "empfohlen": false,
+                    "herkunft": "Aus dem Lehrplan 1. Klasse, Deutsch"
+                }
+            },
+            "roh": [
+                "{\"inhalte\":{\"bekannt\":\"Die Person will Leseübungen zum Zusammenlesen von Silben, für ihren Sohn in der 1. Klasse. Der Stand (welche Silben er schon kann) ist noch offen.\",\"frage\":\"Was kommt in den Leseübungen dran?\",\"betont\":\"Leseübungen\",\"warum\":\"Dann passen die Übungen zu dem, was in der Klasse gerade geübt wird.\",\"vorschlaege\":[{\"knopf\":\"Silben aus bekannten Buchstaben zusammenlesen\"},{\"knopf\":\"Einfache Wörter mit offenen Silben\"},{\"knopf\":\"Wörter mit zwei Silben\"},{\"knopf\":\"Wörter mit Doppelkonsonanten\"},{\"knopf\":\"Kurze Sätze mit geübten Wörtern\"},{\"knopf\":\"Wörter mit ei, au, eu\"}],\"empfohlen\":false,\"lehrplan\":\"Deutsch\"}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "a2afe1948801a21f876fdf7c33f8a5afec34700e301d9701406ac3b8cf1d0fda"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "eckdaten",
+            "bildschirm": "Frage: Gibt es Zahlen, die die KI wissen muss?\nWarum? Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.\n(selbst schreiben, etwa „7 Minuten“; keine Angabe geht auch: „weiter“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: Die Lehrerin empfiehlt 10 Minuten täglich, aber nach etwa 5 Minuten wird er unruhig. Er kennt 14 Buchstaben.",
+            "herkunft": "simuliert",
+            "gelesen": "Die Lehrerin empfiehlt 10 Minuten täglich, aber nach etwa 5 Minuten wird er unruhig. Er kennt 14 Buchstaben."
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "lage",
+            "dauer_s": 9.46,
+            "kosten_eur": 0.0016411180010942915,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 2640,
+                "cache_read_input_tokens": 42375,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 2640,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 2091,
+                "output_tokens_details": {
+                    "thinking_tokens": 1382
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42375,
+                "ausgabe": 2091,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "haengt": {
+                    "art": "lernen",
+                    "frage": "Welche 14 Buchstaben kennt dein Sohn schon, und wobei braucht er am meisten Hilfe?",
+                    "betont": "Buchstaben",
+                    "warum": "Dann übt die KI nur mit Buchstaben, die dein Sohn schon kennt.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Ich weiß, welche Buchstaben er kennt, aber noch nicht, wie er sie zu Silben zusammenzieht",
+                            "satz": "Ich weiß, welche Buchstaben er kennt, aber noch nicht, wie er sie zu Silben zusammenzieht"
+                        },
+                        {
+                            "knopf": "Er liest Silben langsam und verliert nach ein paar Wörtern den Faden",
+                            "satz": "Er liest Silben langsam und verliert nach ein paar Wörtern den Faden"
+                        },
+                        {
+                            "knopf": "Er rät bei Wörtern, statt die Buchstaben zusammenzuziehen",
+                            "satz": "Er rät bei Wörtern, statt die Buchstaben zusammenzuziehen"
+                        }
+                    ],
+                    "empfohlen": false
+                },
+                "wozu": {
+                    "schon": "",
+                    "frage": "Wofür übt ihr das Lesen zuhause?",
+                    "betont": "Lesen",
+                    "warum": "Dann passen die Übungen zu dem, was er in der Schule braucht.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Ich will, dass er im Unterricht bei den Texten mitkommt",
+                            "satz": "Ich will, dass er im Unterricht bei den Texten mitkommt"
+                        },
+                        {
+                            "knopf": "Ich will, dass er Lust aufs Lesen bekommt",
+                            "satz": "Ich will, dass er Lust aufs Lesen bekommt"
+                        },
+                        {
+                            "knopf": "Ich will, dass er Wörter schneller zusammenliest",
+                            "satz": "Ich will, dass er Wörter schneller zusammenliest"
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"haengt\":{\"art\":\"lernen\",\"bekannt\":\"Er kennt 14 Buchstaben. Nach etwa 5 Minuten wird er unruhig. Die Lehrerin empfiehlt 10 Minuten täglich.\",\"frage\":\"Welche 14 Buchstaben kennt dein Sohn schon, und wobei braucht er am meisten Hilfe?\",\"betont\":\"Buchstaben\",\"warum\":\"Dann übt die KI nur mit Buchstaben, die dein Sohn schon kennt.\",\"vorschlaege\":[{\"knopf\":\"Ich weiß, welche Buchstaben er kennt, aber noch nicht, wie er sie zu Silben zusammenzieht\"},{\"knopf\":\"Er liest Silben langsam und verliert nach ein paar Wörtern den Faden\"},{\"knopf\":\"Er rät bei Wörtern, statt die Buchstaben zusammenzuziehen\"}],\"empfohlen\":false,\"anfang\":\"\"},\"wozu\":{\"schon\":\"\",\"frage\":\"Wofür übt ihr das Lesen zuhause?\",\"betont\":\"Lesen\",\"warum\":\"Dann passen die Übungen zu dem, was er in der Schule braucht.\",\"vorschlaege\":[{\"knopf\":\"Ich will, dass er im Unterricht bei den Texten mitkommt\",\"satz\":\"Ich übe mit ihm zuhause Lesen, damit er im Unterricht bei den Texten mitkommt und die Aufgaben ohne Hilfe schafft.\"},{\"knopf\":\"Ich will, dass er Lust aufs Lesen bekommt\",\"satz\":\"Ich übe mit ihm zuhause Lesen, damit er Lust aufs Lesen bekommt und sich nicht mehr vor Texten fürchtet.\"},{\"knopf\":\"Ich will, dass er Wörter schneller zusammenliest\",\"satz\":\"Ich übe mit ihm zuhause Lesen, damit er Wörter schneller zusammenliest und flüssiger vorlesen kann.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "wozu 1: satz mehr als knopf (ohne, hilfe, schafft)",
+                "wozu 2: satz mehr als knopf (nicht, mehr, texten, fürchtet)",
+                "wozu 3: satz mehr als knopf (flüssiger, vorlesen)"
+            ],
+            "anfrage_sha256": "aa6b1983d10e5ad3ae61417306d3abaa07f0dc62923198a93a1f43644a13e727"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "inhalte",
+            "bildschirm": "Frage: Was kommt in den Leseübungen dran?\nWarum? Dann passen die Übungen zu dem, was in der Klasse gerade geübt wird.\n1. Silben aus bekannten Buchstaben zusammenlesen\n2. Einfache Wörter mit offenen Silben\n3. Wörter mit zwei Silben\n4. Wörter mit Doppelkonsonanten\n5. Kurze Sätze mit geübten Wörtern\n6. Wörter mit ei, au, eu\n(mehrere wählbar, keiner geht auch, oder selbst schreiben)",
+            "knoepfe": [
+                "Silben aus bekannten Buchstaben zusammenlesen",
+                "Einfache Wörter mit offenen Silben",
+                "Wörter mit zwei Silben",
+                "Wörter mit Doppelkonsonanten",
+                "Kurze Sätze mit geübten Wörtern",
+                "Wörter mit ei, au, eu"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1 und 3",
+            "herkunft": "simuliert",
+            "gelesen": "Silben aus bekannten Buchstaben zusammenlesen, Wörter mit zwei Silben"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "haengt",
+            "bildschirm": "Frage: Welche 14 Buchstaben kennt dein Sohn schon, und wobei braucht er am meisten Hilfe?\nWarum? Dann übt die KI nur mit Buchstaben, die dein Sohn schon kennt.\n1. Ich weiß, welche Buchstaben er kennt, aber noch nicht, wie er sie zu Silben zusammenzieht\n2. Er liest Silben langsam und verliert nach ein paar Wörtern den Faden\n3. Er rät bei Wörtern, statt die Buchstaben zusammenzuziehen\n(mehrere wählbar, keiner geht auch, oder selbst schreiben)",
+            "knoepfe": [
+                "Ich weiß, welche Buchstaben er kennt, aber noch nicht, wie er sie zu Silben zusammenzieht",
+                "Er liest Silben langsam und verliert nach ein paar Wörtern den Faden",
+                "Er rät bei Wörtern, statt die Buchstaben zusammenzuziehen"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1 und 3",
+            "herkunft": "simuliert",
+            "gelesen": "Ich weiß, welche Buchstaben er kennt, aber noch nicht, wie er sie zu Silben zusammenzieht, Er rät bei Wörtern, statt die Buchstaben zusammenzuziehen"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "wozu",
+            "bildschirm": "Frage: Wofür übt ihr das Lesen zuhause?\nWarum? Dann passen die Übungen zu dem, was er in der Schule braucht.\n1. Ich will, dass er im Unterricht bei den Texten mitkommt\n2. Ich will, dass er Lust aufs Lesen bekommt\n3. Ich will, dass er Wörter schneller zusammenliest\n(oder selbst schreiben)",
+            "knoepfe": [
+                "Ich will, dass er im Unterricht bei den Texten mitkommt",
+                "Ich will, dass er Lust aufs Lesen bekommt",
+                "Ich will, dass er Wörter schneller zusammenliest"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1",
+            "herkunft": "simuliert",
+            "gelesen": "Ich will, dass er im Unterricht bei den Texten mitkommt"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 3.7,
+            "kosten_eur": 0.0008907304395403976,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 2333,
+                "cache_read_input_tokens": 40925,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 2333,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 551,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 40925,
+                "ausgabe": 551,
+                "unbekannt": false
+            },
+            "json": {
+                "umfang": {
+                    "frage": "Wie viele Übungen soll die KI liefern?",
+                    "betont": "Übungen",
+                    "warum": "Dann passt das Blatt zu den 10 Minuten am Tag.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "6 Übungen",
+                            "satz": "Es sind 6 Übungen."
+                        },
+                        {
+                            "knopf": "10 Übungen",
+                            "satz": "Es sind 10 Übungen."
+                        },
+                        {
+                            "knopf": "15 Übungen",
+                            "satz": "Es sind 15 Übungen."
+                        }
+                    ],
+                    "empfohlen": false
+                },
+                "form": {
+                    "frage": "Wie sollen die Übungen aufgebaut sein?",
+                    "betont": "aufgebaut",
+                    "warum": "Dann kann dein Sohn die Übungen allein lösen.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Mit wenigen Silben pro Zeile und einem Bild zu jedem Wort",
+                            "satz": "Mit wenigen Silben pro Zeile und einem Bild zu jedem Wort"
+                        },
+                        {
+                            "knopf": "Erst Silben, dann ganze Wörter, jeweils mit Lösung am Ende",
+                            "satz": "Erst Silben, dann ganze Wörter, jeweils mit Lösung am Ende"
+                        },
+                        {
+                            "knopf": "Kurze Sätze mit den Wörtern zum Mitlesen",
+                            "satz": "Kurze Sätze mit den Wörtern zum Mitlesen"
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"umfang\":{\"frage\":\"Wie viele Übungen soll die KI liefern?\",\"betont\":\"Übungen\",\"warum\":\"Dann passt das Blatt zu den 10 Minuten am Tag.\",\"vorschlaege\":[{\"knopf\":\"6 Übungen\",\"satz\":\"Es sind 6 Übungen.\"},{\"knopf\":\"10 Übungen\",\"satz\":\"Es sind 10 Übungen.\"},{\"knopf\":\"15 Übungen\",\"satz\":\"Es sind 15 Übungen.\"}],\"empfohlen\":false},\"form\":{\"bekannt\":\"Die Übungen sollen Silben aus bekannten Buchstaben zusammenlesen und Wörter mit zwei Silben enthalten.\",\"frage\":\"Wie sollen die Übungen aufgebaut sein?\",\"betont\":\"aufgebaut\",\"warum\":\"Dann kann dein Sohn die Übungen allein lösen.\",\"vorschlaege\":[{\"knopf\":\"Mit wenigen Silben pro Zeile und einem Bild zu jedem Wort\",\"satz\":\"Jede Zeile hat nur wenige Silben und zu jedem Wort steht ein kleines Bild.\"},{\"knopf\":\"Erst Silben, dann ganze Wörter, jeweils mit Lösung am Ende\",\"satz\":\"Zuerst kommen Silben, danach ganze Wörter, die Lösungen stehen am Ende.\"},{\"knopf\":\"Kurze Sätze mit den Wörtern zum Mitlesen\",\"satz\":\"Die Übungen enden mit kurzen Sätzen zum Mitlesen.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "form 1: satz mehr als knopf (kleines)",
+                "form 2: satz mehr als knopf (zuerst, danach)",
+                "form 3: satz mehr als knopf (übungen, enden)"
+            ],
+            "anfrage_sha256": "89a1b6de41cbc6c633633b7a0f8f9e5c42f2d21cbd751c73bf679816970d1c0f"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "umfang",
+            "bildschirm": "Frage: Wie viele Übungen soll die KI liefern?\nWarum? Dann passt das Blatt zu den 10 Minuten am Tag.\n1. 6 Übungen\n2. 10 Übungen\n3. 15 Übungen\n4. Weiß ich noch nicht\n(oder selbst schreiben)",
+            "knoepfe": [
+                "6 Übungen",
+                "10 Übungen",
+                "15 Übungen",
+                "Weiß ich noch nicht"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: 3 bis 4 kurze übungen",
+            "herkunft": "simuliert",
+            "gelesen": "3 bis 4 kurze übungen"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "form",
+            "bildschirm": "Frage: Wie sollen die Übungen aufgebaut sein?\nWarum? Dann kann dein Sohn die Übungen allein lösen.\n1. Mit wenigen Silben pro Zeile und einem Bild zu jedem Wort\n2. Erst Silben, dann ganze Wörter, jeweils mit Lösung am Ende\n3. Kurze Sätze mit den Wörtern zum Mitlesen\n(mehrere wählbar, oder selbst schreiben)",
+            "knoepfe": [
+                "Mit wenigen Silben pro Zeile und einem Bild zu jedem Wort",
+                "Erst Silben, dann ganze Wörter, jeweils mit Lösung am Ende",
+                "Kurze Sätze mit den Wörtern zum Mitlesen"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "2",
+            "herkunft": "simuliert",
+            "gelesen": "Erst Silben, dann ganze Wörter, jeweils mit Lösung am Ende"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 2.72,
+            "kosten_eur": 0.0006409401787342696,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 559,
+                "cache_read_input_tokens": 43258,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 559,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 400,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 43258,
+                "ausgabe": 400,
+                "unbekannt": false
+            },
+            "json": {
+                "passt_wenn": {
+                    "frage": "Woran merkst du, dass dir die Leseübungen helfen?",
+                    "betont": "helfen",
+                    "warum": "Die KI prüft ihre Antwort vor dem Abschicken dagegen.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Jede Übung beginnt mit Silben aus Buchstaben, die er schon kennt",
+                            "satz": "Jede Übung beginnt mit Silben aus Buchstaben, die mein Sohn schon kennt."
+                        },
+                        {
+                            "knopf": "Bei den Wörtern steht zu jeder Silbe, wie man sie zusammenzieht",
+                            "satz": "Bei den Wörtern steht zu jeder Silbe, wie man sie zusammenzieht."
+                        },
+                        {
+                            "knopf": "Die Übungen gehen von kurzen zu längeren Wörtern",
+                            "satz": "Die Übungen gehen von kurzen zu längeren Wörtern."
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"passt_wenn\":{\"bekannt\":\"FORM: 3 bis 4 kurze Übungen, erst Silben, dann ganze Wörter, Lösung am Ende. Die Person hat die anderen Knöpfe nicht gewählt.\",\"frage\":\"Woran merkst du, dass dir die Leseübungen helfen?\",\"betont\":\"helfen\",\"warum\":\"Die KI prüft ihre Antwort vor dem Abschicken dagegen.\",\"vorschlaege\":[{\"knopf\":\"Jede Übung beginnt mit Silben aus Buchstaben, die er schon kennt\",\"satz\":\"Jede Übung beginnt mit Silben aus Buchstaben, die mein Sohn schon kennt.\"},{\"knopf\":\"Bei den Wörtern steht zu jeder Silbe, wie man sie zusammenzieht\",\"satz\":\"Bei den Wörtern steht zu jeder Silbe, wie man sie zusammenzieht.\"},{\"knopf\":\"Die Übungen gehen von kurzen zu längeren Wörtern\",\"satz\":\"Die Übungen gehen von kurzen zu längeren Wörtern.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "d7bac76d5e3824a2fe73edc05e952f165deffe809190bdc800699ab04dbddc6f"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "passt_wenn",
+            "bildschirm": "Frage: Woran merkst du, dass dir die Leseübungen helfen?\nWarum? Die KI prüft ihre Antwort vor dem Abschicken dagegen.\n1. Jede Übung beginnt mit Silben aus Buchstaben, die er schon kennt\n2. Bei den Wörtern steht zu jeder Silbe, wie man sie zusammenzieht\n3. Die Übungen gehen von kurzen zu längeren Wörtern\n(mehrere wählbar, oder selbst schreiben)",
+            "knoepfe": [
+                "Jede Übung beginnt mit Silben aus Buchstaben, die er schon kennt",
+                "Bei den Wörtern steht zu jeder Silbe, wie man sie zusammenzieht",
+                "Die Übungen gehen von kurzen zu längeren Wörtern"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1, 2 und 3",
+            "herkunft": "simuliert",
+            "gelesen": "Jede Übung beginnt mit Silben aus Buchstaben, die er schon kennt, Bei den Wörtern steht zu jeder Silbe, wie man sie zusammenzieht, Die Übungen gehen von kurzen zu längeren Wörtern"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "ergaenzung",
+            "bildschirm": "Frage: Fehlt noch etwas Wichtiges?\nWarum? Jetzt kannst du dazuschreiben, wonach bisher nicht gefragt wurde. Fällt dir nichts ein? Dann tipp einfach auf „Prompt fertigstellen“.\nSchreibfeld (grau darin, bis du tippst): Zum Beispiel: „Skonto muss dabei sein“, „das Great Barrier Reef soll vorkommen“ oder „bitte mit Quellenangaben“\nKnopf: Prompt fertigstellen\n(freiwillig: selbst schreiben, oder „weiter“ für „Prompt fertigstellen“ ohne Text)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: Er kennt diese 14 Buchstaben: A, E, I, O, U, M, L, R, S, N, T, H, F, W. Bitte Beispiele mit Dinosauriern oder Fußball. Nichts kaufen, nur die vorhandene Lesefibel nutzen. Einfache Anleitung für mich als Mutter und kleine Spiele für den Abend.",
+            "herkunft": "simuliert",
+            "gelesen": "Er kennt diese 14 Buchstaben: A, E, I, O, U, M, L, R, S, N, T, H, F, W. Bitte Beispiele mit Dinosauriern oder Fußball. Nichts kaufen, nur die vorhandene Lesefibel nutzen. Einfache Anleitung für mich als Mutter und kleine Spiele für den Abend."
+        },
+        {
+            "wer": "Seite",
+            "text": "ROHFASSUNG:\nAUFGABE: Erstell mir Leseübungen zum Zusammenlesen von Silben.\n\nWOZU: Ich will, dass er im Unterricht bei den Texten mitkommt.\n\nHINTERGRUND: Mein Sohn geht in Österreich in die 1. Schulstufe (1. Klasse Volksschule). Ich weiß, welche Buchstaben er kennt, aber noch nicht, wie er sie zu Silben zusammenzieht. Er rät bei Wörtern, statt die Buchstaben zusammenzuziehen. Halte dich an diese Angaben: Silben aus bekannten Buchstaben zusammenlesen; Wörter mit zwei Silben; Er kennt diese 14 Buchstaben: A, E, I, O, U, M, L, R, S, N, T, H, F, W. Bitte Beispiele mit Dinosauriern oder Fußball. Nichts kaufen, nur die vorhandene Lesefibel nutzen. Einfache Anleitung für mich als Mutter und kleine Spiele für den Abend.\n\nFORM: 3 bis 4 kurze übungen. Erst Silben, dann ganze Wörter, jeweils mit Lösung am Ende. Die Lehrerin empfiehlt 10 Minuten täglich, aber nach etwa 5 Minuten wird er unruhig. Er kennt 14 Buchstaben.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Jede Übung beginnt mit Silben aus Buchstaben, die mein Sohn schon kennt. Bei den Wörtern steht zu jeder Silbe, wie man sie zusammenzieht. Die Übungen gehen von kurzen zu längeren Wörtern. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 19.91,
+            "kosten_eur": 0.0025596662411088824,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1278,
+                "cache_read_input_tokens": 20928,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1278,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 4875,
+                "output_tokens_details": {
+                    "thinking_tokens": 4203
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 20928,
+                "ausgabe": 4875,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Erstell mir Leseübungen zum Zusammenlesen von Silben und dazu eine einfache Anleitung für mich als Mutter sowie kleine Spiele für den Abend.",
+                "wozu": "Ich will, dass mein Sohn im Unterricht bei den Texten mitkommt.",
+                "lage": "Mein Sohn tut sich beim Lesen schwer. Ich weiß, welche Buchstaben er kennt, aber noch nicht, wie er sie zu Silben zusammenzieht. Er rät bei Wörtern, statt die Buchstaben zusammenzuziehen. Die Lehrerin empfiehlt 10 Minuten täglich, aber nach etwa 5 Minuten wird er unruhig. Er kennt diese 14 Buchstaben: A, E, I, O, U, M, L, R, S, N, T, H, F, W.",
+                "offen": [],
+                "fehlt": [],
+                "stoff": [
+                    "Silben aus bekannten Buchstaben",
+                    "Wörter mit zwei Silben"
+                ],
+                "form": "Gib mir 3 bis 4 kurze Übungen: zuerst Übungen mit Silben, dann Übungen mit ganzen Wörtern. Jede Übung hat ihre Lösung am Ende. Nimm für die Wörter Beispiele mit Dinosauriern oder Fußball. Die Übungen nutzen nur die vorhandene Lesefibel; es wird nichts gekauft.",
+                "passt_wenn": [],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "Beim Lesenlernen in der Volksschule werden Buchstaben meist zuerst einzeln gelesen und danach zu Silben zusammengezogen. Typisch ist, dass Kinder bei längeren Wörtern raten, weil sie nur den Anfang erkennen; hilfreich ist, die Silben einzeln langsam zu lesen und dann zusammenzuziehen."
+            },
+            "anfrage_sha256": "4da4e2d5e6b8bd42b7a7ca594bbc7778383536e06ced463e94993eb0409821a4"
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 10.2,
+            "kosten_eur": 0.001564116359657122,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 2330,
+                "cache_read_input_tokens": 22206,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 2330,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 2403,
+                "output_tokens_details": {
+                    "thinking_tokens": 1718
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 22206,
+                "ausgabe": 2403,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Erstell mir Leseübungen zum Zusammenlesen von Silben sowie eine Anleitung für mich als Mutter und Spiele für den Abend.",
+                "wozu": "Ich will, dass mein Sohn im Unterricht bei den Texten mitkommt.",
+                "lage": "Mein Sohn tut sich beim Lesen schwer. Ich weiß, welche Buchstaben er kennt, aber noch nicht, wie er sie zu Silben zusammenzieht. Er rät bei Wörtern, statt die Buchstaben zusammenzuziehen. Die Lehrerin empfiehlt 10 Minuten täglich, aber nach etwa 5 Minuten wird er unruhig. Er kennt diese 14 Buchstaben: A, E, I, O, U, M, L, R, S, N, T, H, F, W.",
+                "offen": [],
+                "fehlt": [],
+                "stoff": [
+                    "Silben aus bekannten Buchstaben",
+                    "Wörter mit zwei Silben"
+                ],
+                "form": "Gib mir 3 bis 4 Übungen: zuerst Übungen mit Silben, dann Übungen mit ganzen Wörtern. Jede Übung hat ihre Lösung am Ende. Nimm für die Wörter Beispiele mit Dinosauriern oder Fußball. Schreib zusätzlich eine einfache Anleitung für mich als Mutter und kleine Spiele für den Abend. Nutz nur die vorhandene Lesefibel.",
+                "passt_wenn": [],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "Beim Lesenlernen in der Volksschule werden Buchstaben meist zuerst einzeln gelesen und danach zu Silben zusammengezogen. Typisch ist, dass Kinder bei längeren Wörtern raten, weil sie nur den Anfang erkennen; hilfreich ist, die Silben einzeln langsam zu lesen und dann zusammenzuziehen."
+            },
+            "anfrage_sha256": "cb948d4e789dda562a93b14e3a1a5429a6f3d485dd2d9741990bd9cc50baaf68"
+        },
+        {
+            "wer": "Seite",
+            "text": "SCHLUSS: gilt zuordnung1",
+            "schritte": [
+                {
+                    "prompt": "AUFGABE: Erstell mir Leseübungen zum Zusammenlesen von Silben und dazu eine einfache Anleitung für mich als Mutter sowie kleine Spiele für den Abend.\n\nWOZU: Ich will, dass mein Sohn im Unterricht bei den Texten mitkommt.\n\nHINTERGRUND: Mein Sohn geht in Österreich in die 1. Schulstufe (1. Klasse Volksschule). Mein Sohn tut sich beim Lesen schwer. Ich weiß, welche Buchstaben er kennt, aber noch nicht, wie er sie zu Silben zusammenzieht. Er rät bei Wörtern, statt die Buchstaben zusammenzuziehen. Die Lehrerin empfiehlt 10 Minuten täglich, aber nach etwa 5 Minuten wird er unruhig. Er kennt diese 14 Buchstaben: A, E, I, O, U, M, L, R, S, N, T, H, F, W. Halte dich an diese Angaben: Silben aus bekannten Buchstaben, Wörter mit zwei Silben. Beim Lesenlernen in der Volksschule werden Buchstaben meist zuerst einzeln gelesen und danach zu Silben zusammengezogen. Typisch ist, dass Kinder bei längeren Wörtern raten, weil sie nur den Anfang erkennen; hilfreich ist, die Silben einzeln langsam zu lesen und dann zusammenzuziehen.\n\nFORM: Gib mir 3 bis 4 kurze Übungen: zuerst Übungen mit Silben, dann Übungen mit ganzen Wörtern. Jede Übung hat ihre Lösung am Ende. Nimm für die Wörter Beispiele mit Dinosauriern oder Fußball. Die Übungen nutzen nur die vorhandene Lesefibel; es wird nichts gekauft.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Jede Übung beginnt mit Silben aus Buchstaben, die mein Sohn schon kennt. Bei den Wörtern steht zu jeder Silbe, wie man sie zusammenzieht. Die Übungen gehen von kurzen zu längeren Wörtern. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "aufgabe": "Erstell mir Leseübungen zum Zusammenlesen von Silben und dazu eine einfache Anleitung für mich als Mutter sowie kleine Spiele für den Abend.",
+                        "wozu": "Ich will, dass mein Sohn im Unterricht bei den Texten mitkommt.",
+                        "lage": "Mein Sohn tut sich beim Lesen schwer. Ich weiß, welche Buchstaben er kennt, aber noch nicht, wie er sie zu Silben zusammenzieht. Er rät bei Wörtern, statt die Buchstaben zusammenzuziehen. Die Lehrerin empfiehlt 10 Minuten täglich, aber nach etwa 5 Minuten wird er unruhig. Er kennt diese 14 Buchstaben: A, E, I, O, U, M, L, R, S, N, T, H, F, W.",
+                        "form": "Gib mir 3 bis 4 kurze Übungen: zuerst Übungen mit Silben, dann Übungen mit ganzen Wörtern. Jede Übung hat ihre Lösung am Ende. Nimm für die Wörter Beispiele mit Dinosauriern oder Fußball. Die Übungen nutzen nur die vorhandene Lesefibel; es wird nichts gekauft.",
+                        "offen": [],
+                        "fehlt": [],
+                        "stoff": [
+                            "Silben aus bekannten Buchstaben",
+                            "Wörter mit zwei Silben"
+                        ],
+                        "passt_wenn": [],
+                        "erst_fragen": "",
+                        "fachwissen": "Beim Lesenlernen in der Volksschule werden Buchstaben meist zuerst einzeln gelesen und danach zu Silben zusammengezogen. Typisch ist, dass Kinder bei längeren Wörtern raten, weil sie nur den Anfang erkennen; hilfreich ist, die Silben einzeln langsam zu lesen und dann zusammenzuziehen.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [
+                        "Verneinung ohne Vorlage („es wird nichts gekauft“)"
+                    ],
+                    "befunde": [
+                        "AUFGABE: Stil gehört in FORM („einfache“)"
+                    ],
+                    "vermerke": [
+                        "Konzept: AUFGABE: Stil gehört in FORM (einfache)"
+                    ],
+                    "versuch": 1
+                },
+                {
+                    "prompt": "AUFGABE: Erstell mir Leseübungen zum Zusammenlesen von Silben sowie eine Anleitung für mich als Mutter und Spiele für den Abend.\n\nWOZU: Ich will, dass mein Sohn im Unterricht bei den Texten mitkommt.\n\nHINTERGRUND: Mein Sohn geht in Österreich in die 1. Schulstufe (1. Klasse Volksschule). Mein Sohn tut sich beim Lesen schwer. Ich weiß, welche Buchstaben er kennt, aber noch nicht, wie er sie zu Silben zusammenzieht. Er rät bei Wörtern, statt die Buchstaben zusammenzuziehen. Die Lehrerin empfiehlt 10 Minuten täglich, aber nach etwa 5 Minuten wird er unruhig. Er kennt diese 14 Buchstaben: A, E, I, O, U, M, L, R, S, N, T, H, F, W. Halte dich an diese Angaben: Silben aus bekannten Buchstaben, Wörter mit zwei Silben. Beim Lesenlernen in der Volksschule werden Buchstaben meist zuerst einzeln gelesen und danach zu Silben zusammengezogen. Typisch ist, dass Kinder bei längeren Wörtern raten, weil sie nur den Anfang erkennen; hilfreich ist, die Silben einzeln langsam zu lesen und dann zusammenzuziehen.\n\nFORM: Gib mir 3 bis 4 Übungen: zuerst Übungen mit Silben, dann Übungen mit ganzen Wörtern. Jede Übung hat ihre Lösung am Ende. Nimm für die Wörter Beispiele mit Dinosauriern oder Fußball. Schreib zusätzlich eine einfache Anleitung für mich als Mutter und kleine Spiele für den Abend. Nutz nur die vorhandene Lesefibel.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Jede Übung beginnt mit Silben aus Buchstaben, die mein Sohn schon kennt. Bei den Wörtern steht zu jeder Silbe, wie man sie zusammenzieht. Die Übungen gehen von kurzen zu längeren Wörtern. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "aufgabe": "Erstell mir Leseübungen zum Zusammenlesen von Silben sowie eine Anleitung für mich als Mutter und Spiele für den Abend.",
+                        "wozu": "Ich will, dass mein Sohn im Unterricht bei den Texten mitkommt.",
+                        "lage": "Mein Sohn tut sich beim Lesen schwer. Ich weiß, welche Buchstaben er kennt, aber noch nicht, wie er sie zu Silben zusammenzieht. Er rät bei Wörtern, statt die Buchstaben zusammenzuziehen. Die Lehrerin empfiehlt 10 Minuten täglich, aber nach etwa 5 Minuten wird er unruhig. Er kennt diese 14 Buchstaben: A, E, I, O, U, M, L, R, S, N, T, H, F, W.",
+                        "form": "Gib mir 3 bis 4 Übungen: zuerst Übungen mit Silben, dann Übungen mit ganzen Wörtern. Jede Übung hat ihre Lösung am Ende. Nimm für die Wörter Beispiele mit Dinosauriern oder Fußball. Schreib zusätzlich eine einfache Anleitung für mich als Mutter und kleine Spiele für den Abend. Nutz nur die vorhandene Lesefibel.",
+                        "offen": [],
+                        "fehlt": [],
+                        "stoff": [
+                            "Silben aus bekannten Buchstaben",
+                            "Wörter mit zwei Silben"
+                        ],
+                        "passt_wenn": [],
+                        "erst_fragen": "",
+                        "fachwissen": "Beim Lesenlernen in der Volksschule werden Buchstaben meist zuerst einzeln gelesen und danach zu Silben zusammengezogen. Typisch ist, dass Kinder bei längeren Wörtern raten, weil sie nur den Anfang erkennen; hilfreich ist, die Silben einzeln langsam zu lesen und dann zusammenzuziehen.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [],
+                    "befunde": [
+                        "EINGABEN: selbst getippt „Nichts kaufen“ nur zum Teil im Prompt (ohne „kaufen“)"
+                    ],
+                    "vermerke": [],
+                    "versuch": 2
+                }
+            ]
+        },
+        {
+            "wer": "Seite",
+            "text": "FERTIGER PROMPT:\nAUFGABE: Erstell mir Leseübungen zum Zusammenlesen von Silben und dazu eine einfache Anleitung für mich als Mutter sowie kleine Spiele für den Abend.\n\nWOZU: Ich will, dass mein Sohn im Unterricht bei den Texten mitkommt.\n\nHINTERGRUND: Mein Sohn geht in Österreich in die 1. Schulstufe (1. Klasse Volksschule). Mein Sohn tut sich beim Lesen schwer. Ich weiß, welche Buchstaben er kennt, aber noch nicht, wie er sie zu Silben zusammenzieht. Er rät bei Wörtern, statt die Buchstaben zusammenzuziehen. Die Lehrerin empfiehlt 10 Minuten täglich, aber nach etwa 5 Minuten wird er unruhig. Er kennt diese 14 Buchstaben: A, E, I, O, U, M, L, R, S, N, T, H, F, W. Halte dich an diese Angaben: Silben aus bekannten Buchstaben, Wörter mit zwei Silben. Beim Lesenlernen in der Volksschule werden Buchstaben meist zuerst einzeln gelesen und danach zu Silben zusammengezogen. Typisch ist, dass Kinder bei längeren Wörtern raten, weil sie nur den Anfang erkennen; hilfreich ist, die Silben einzeln langsam zu lesen und dann zusammenzuziehen.\n\nFORM: Gib mir 3 bis 4 kurze Übungen: zuerst Übungen mit Silben, dann Übungen mit ganzen Wörtern. Jede Übung hat ihre Lösung am Ende. Nimm für die Wörter Beispiele mit Dinosauriern oder Fußball. Die Übungen nutzen nur die vorhandene Lesefibel; es wird nichts gekauft.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Jede Übung beginnt mit Silben aus Buchstaben, die mein Sohn schon kennt. Bei den Wörtern steht zu jeder Silbe, wie man sie zusammenzieht. Die Übungen gehen von kurzen zu längeren Wörtern. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        }
+    ],
+    "konzepttreu": false,
+    "messabbruch": false,
+    "trocken": false,
+    "anleitungen": {
+        "lehrplan\/lehrplan_ahs.json": "d96a8a01d40871869ca6757a6d616583cdf1c0074f089ffeb4aec9ae93dba2b1",
+        "lehrplan\/lehrplan_bafep.json": "b799ad409b93ce550dbd67dfbd453b50662c6d4ff9d35065e716676b5e088b2e",
+        "lehrplan\/lehrplan_berufsschule.json": "e35abf8a1a13fc3089061d517519d9edb824b19f4c865d9f62e55b0a8af3acf4",
+        "lehrplan\/lehrplan_fachschule.json": "d9c8e7e547631c5d66ee292478daa4b304fbe8aecf3ddcb3bd6309f5bab31968",
+        "lehrplan\/lehrplan_hak.json": "0b8aff5fd5b5f906e546f20af4dce14ca314625726e3e454a36f358a433911ec",
+        "lehrplan\/lehrplan_hlw.json": "31dd7134b1a5e4c3f9b341426fc97dca776d65b97db0e0cc4fc11ccdcfa02c47",
+        "lehrplan\/lehrplan_htl.json": "98a66c2ee406da6d7e1cbe314c38bcad34b2aac077c4661eebc80cf48ffa9fec",
+        "lehrplan\/lehrplan_land_und_forstwirtschaft.json": "354b607030ef715bbfd3f17d0ccb2736e54a53d2cea736ea594a49e35c3c5e0c",
+        "lehrplan\/lehrplan_mittelschule.json": "d5e7e1d646e863f0f441394bdf0ddbeab62641f71ddfd5355b5fc79bfd114330",
+        "lehrplan\/lehrplan_poly.json": "572879da22995a4c13947e2b8493b51306fd15fd6d879f0ee8c4da76d2641de9",
+        "lehrplan\/lehrplan_volksschule.json": "8de0a7364e8e659f1129ad621bb1b9278e32277a78e11431611c761224e36cd1",
+        "prompts\/deuten.txt": "00f5bd5d5ec8fea4d90e93146ad6ed22b761cb4557c3cf2319c4ab4359211e2f",
+        "prompts\/system-prompt.txt": "05e9ba44d513b43ea6c447be000f718aaa37aeb2d68d14f4229ad9c9e91cbc07",
+        "prompts\/zuordnen.txt": "07dcdbe73565877214836c0f183b207166151b05fedb64cf475e1d8a2f0aad8b"
+    },
+    "messabbruch_grund": "",
+    "art": "standard",
+    "schluss": {
+        "fassung": "zuordnung1",
+        "zweiter_versuch": true,
+        "befunde": [
+            "Verneinung ohne Vorlage („es wird nichts gekauft“)",
+            "AUFGABE: Stil gehört in FORM („einfache“)"
+        ]
+    },
+    "ohne_server_befund": false,
+    "bau": {
+        "idee": "Mein Sohn ist in der 1. Klasse und tut sich beim Lesen schwer, wie kann ich zuhause mit ihm üben?",
+        "aufgabe": "Erstell mir Leseübungen zum Zusammenlesen von Silben.",
+        "wozu": "Ich will, dass er im Unterricht bei den Texten mitkommt",
+        "form": "3 bis 4 kurze übungen. Erst Silben, dann ganze Wörter, jeweils mit Lösung am Ende.",
+        "klasse": "1. Klasse Volksschule",
+        "hintergrund_satz": "",
+        "inhalte": [
+            "Silben aus bekannten Buchstaben zusammenlesen",
+            "Wörter mit zwei Silben"
+        ],
+        "haengt": [
+            "Ich weiß, welche Buchstaben er kennt, aber noch nicht, wie er sie zu Silben zusammenzieht",
+            "Er rät bei Wörtern, statt die Buchstaben zusammenzuziehen"
+        ],
+        "eigener_text": "",
+        "angabe": "",
+        "kind": "mein Sohn",
+        "passt_wenn": [
+            "Jede Übung beginnt mit Silben aus Buchstaben, die mein Sohn schon kennt.",
+            "Bei den Wörtern steht zu jeder Silbe, wie man sie zusammenzieht.",
+            "Die Übungen gehen von kurzen zu längeren Wörtern."
+        ],
+        "beispiel": "",
+        "ergaenzung": "Er kennt diese 14 Buchstaben: A, E, I, O, U, M, L, R, S, N, T, H, F, W. Bitte Beispiele mit Dinosauriern oder Fußball. Nichts kaufen, nur die vorhandene Lesefibel nutzen. Einfache Anleitung für mich als Mutter und kleine Spiele für den Abend.",
+        "stichwort_frage": "",
+        "stichwort": "",
+        "eckdaten": [],
+        "eckdaten_eigen": "Die Lehrerin empfiehlt 10 Minuten täglich, aber nach etwa 5 Minuten wird er unruhig. Er kennt 14 Buchstaben.",
+        "eckdaten_fragen": [],
+        "offen": [],
+        "inhalte_frage": ""
+    },
+    "zuordnung_anfragen": 2,
+    "zuordnung_kosten_eur": 0.004123782600766004,
+    "teil": "A",
+    "schwierigkeit": "leicht",
+    "fach": "Deutsch (Lesen)",
+    "aufgabenart": "üben",
+    "material_art": "nein",
+    "ergebnis": "Übungsideen für Eltern",
+    "tippt": "elternteil",
+    "muss": [
+        {
+            "punkt": "Schwerpunkt Silben zusammenziehen, nicht Buchstaben neu lernen",
+            "baustein": "A"
+        },
+        {
+            "punkt": "nur die 14 bekannten Buchstaben",
+            "baustein": "H"
+        },
+        {
+            "punkt": "Einheiten bis 10 Minuten in kurzen Teilen",
+            "baustein": "F"
+        },
+        {
+            "punkt": "Beispiele mit Dinosauriern oder Fußball",
+            "baustein": "H"
+        },
+        {
+            "punkt": "nichts zu kaufen, Anleitung in einfachen Worten für die Mutter",
+            "baustein": "F"
+        }
+    ],
+    "steckbrief": "1. Klasse Volksschule, Deutsch. Es tippt die Mutter; du bist die Mutter eines 6-jährigen Sohnes. Er kennt 14 Buchstaben (A, E, I, O, U, M, L, R, S, N, T, H, F, W) einzeln, aber das Zusammenziehen zu Silben (M-A wird MA) klappt nicht, dann rät er das Wort. Die Lehrerin sagt: jeden Tag 10 Minuten lesen. Nach etwa 5 Minuten wird er unruhig. Er mag Dinosaurier und Fußball. Ihr habt die Lesefibel der Schule; kaufen willst du nichts. Du willst Übungen und kleine Spiele für den Abend. Weißt du nicht: wie die Lesemethode der Schule heißt.",
+    "erste_eingabe": "Mein Sohn ist in der 1. Klasse und tut sich beim Lesen schwer, wie kann ich zuhause mit ihm üben?",
+    "wiedergabe": null,
+    "ki_wiedergabe": null
+}

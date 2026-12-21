@@ -1,0 +1,15 @@
+version: 2
+
+# Nur GitHub Actions: Das Projekt hat keine Paketverwaltung (kein Composer, kein npm),
+# Python nutzt nur die Standardbibliothek. Alle Updates einmal im Monat in einem Pull Request.
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    labels:
+      - "ci"
+    groups:
+      actions:
+        patterns:
+          - "*"

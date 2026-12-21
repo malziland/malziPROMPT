@@ -1,0 +1,715 @@
+{
+    "fall": 30,
+    "titel": "Englisch: Rückmeldung nach Kriterien",
+    "fertiger_prompt": true,
+    "geschliffen": true,
+    "ki_anfragen": 7,
+    "warten_s": 59.1,
+    "ki_zeit_s": 69.3,
+    "ki_kosten_eur": 0.01099224420937443,
+    "deutungen": 0,
+    "deutung_kosten_eur": 0,
+    "jugend_sim_kosten_eur": 0.007625850811599489,
+    "befunde": [
+        "Server-Befund: EINGABEN: selbst getippt „wortzahl vom entwurf weiß ich nicht“ nur zum Teil im Prompt (ohne „wortzahl“)"
+    ],
+    "protokoll": [
+        {
+            "wer": "Seite",
+            "schritt": "klasse",
+            "bildschirm": "Frage: In welche Klasse gehst du?\nWarum? Dann passt die KI Wörter und Satzlänge an.\nSchule (antippen): Volksschule, Mittelschule, Poly, Berufsschule, Fachschule, AHS, HLW, HAK, HTL, BAfEP, Land- und Forstwirtschaft\nKlasse (nach der Schule antippen): Volksschule 1. bis 4.; Mittelschule 1. bis 4.; Poly ohne Klasse; Berufsschule 1. bis 4.; Fachschule 1. bis 4.; AHS 1. bis 8.; HLW 1. bis 5.; HAK 1. bis 5.; HTL 1. bis 5.; BAfEP 1. bis 5.; Land- und Forstwirtschaft 1. bis 5.\n(nur antippen: Schule, Klasse wie „AHS, 6.“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "HAK, 4.",
+            "herkunft": "simuliert"
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "kannst du meinen complaint letter checken"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 5.61,
+            "kosten_eur": 0.0009524439175633778,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 106,
+                "cache_read_input_tokens": 42230,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 106,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1217,
+                "output_tokens_details": {
+                    "thinking_tokens": 1004
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42230,
+                "ausgabe": 1217,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "aufgabe": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Rückmeldung zu deinem Complaint Letter",
+                            "satz": "Rückmeldung zu deinem Complaint Letter",
+                            "luecke": null,
+                            "eckdaten": {
+                                "titel": "Gibt es Zahlen, die die KI wissen muss?",
+                                "betont": "Zahlen",
+                                "warum": "Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.",
+                                "fragen": [],
+                                "frei": "Gibt es Zahlen, die die KI wissen muss?",
+                                "frei_art": "",
+                                "frei_bezug": "",
+                                "weitere": ""
+                            }
+                        }
+                    ],
+                    "empfohlen": true
+                },
+                "hintergrund_satz": "",
+                "eigener_text": "meinen Complaint Letter",
+                "angabe": "",
+                "kind": ""
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"aufgabe\":{\"bekannt\":\"\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[{\"knopf\":\"Rückmeldung zu deinem Complaint Letter\",\"satz\":\"Prüf meinen Complaint Letter und sag mir, was ich verbessern kann.\",\"luecke\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}}],\"empfohlen\":true},\"hintergrund_satz\":\"\",\"eigener_text\":\"meinen Complaint Letter\",\"angabe\":\"\",\"kind\":\"\"}"
+            ],
+            "problem": null,
+            "maengel": [
+                "aufgabe 1: satz mehr als knopf (verbessern)"
+            ],
+            "anfrage_sha256": "907749d7336285e27697f44e44549ecf0483c852d90cc37db41a947e51502f84"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "aufgabe",
+            "text": "entfällt (Idee eindeutig, AUFGABE ohne Wahl übernommen): Rückmeldung zu deinem Complaint Letter"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "stichwort",
+            "text": "entfällt (keine Lücke)"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "inhalte",
+            "dauer_s": 5.72,
+            "kosten_eur": 0.0012334807587087362,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 2587,
+                "cache_read_input_tokens": 42336,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 2587,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1211,
+                "output_tokens_details": {
+                    "thinking_tokens": 856
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42336,
+                "ausgabe": 1211,
+                "unbekannt": false
+            },
+            "json": {
+                "inhalte": {
+                    "frage": "Worauf soll die KI beim Checken achten?",
+                    "betont": "achten",
+                    "warum": "Dann prüft die KI genau die Punkte, die dir bei deinem Brief wichtig sind.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Aufbau und Reihenfolge des Briefs",
+                            "satz": "Aufbau und Reihenfolge des Briefs"
+                        },
+                        {
+                            "knopf": "Sachliche Angaben wie Datum, Bestellnummer und Produkt",
+                            "satz": "Sachliche Angaben wie Datum, Bestellnummer und Produkt"
+                        },
+                        {
+                            "knopf": "Begründung und Beweise für den Mangel",
+                            "satz": "Begründung und Beweise für den Mangel"
+                        },
+                        {
+                            "knopf": "Konkrete Forderung und Frist",
+                            "satz": "Konkrete Forderung und Frist"
+                        },
+                        {
+                            "knopf": "Höflicher, aber bestimmter Ton",
+                            "satz": "Höflicher, aber bestimmter Ton"
+                        },
+                        {
+                            "knopf": "Business-Wortschatz und Formulierungen",
+                            "satz": "Business-Wortschatz und Formulierungen"
+                        },
+                        {
+                            "knopf": "Grammatik und Rechtschreibung",
+                            "satz": "Grammatik und Rechtschreibung"
+                        }
+                    ],
+                    "empfohlen": false,
+                    "herkunft": ""
+                }
+            },
+            "roh": [
+                "{\"inhalte\":{\"bekannt\":\"Der Complaint Letter ist mitgegeben. Schulstufe 12, 4. Klasse HAK. Nicht genannt: worauf geprüft werden soll.\",\"frage\":\"Worauf soll die KI beim Checken achten?\",\"betont\":\"achten\",\"warum\":\"Dann prüft die KI genau die Punkte, die dir bei deinem Brief wichtig sind.\",\"vorschlaege\":[{\"knopf\":\"Aufbau und Reihenfolge des Briefs\"},{\"knopf\":\"Sachliche Angaben wie Datum, Bestellnummer und Produkt\"},{\"knopf\":\"Begründung und Beweise für den Mangel\"},{\"knopf\":\"Konkrete Forderung und Frist\"},{\"knopf\":\"Höflicher, aber bestimmter Ton\"},{\"knopf\":\"Business-Wortschatz und Formulierungen\"},{\"knopf\":\"Grammatik und Rechtschreibung\"}],\"empfohlen\":false,\"lehrplan\":\"\"}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "9c10bb9e0d886b1246d212b9bfc6087f168970f38944d760908cd365830035a7"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "eckdaten",
+            "bildschirm": "Frage: Gibt es Zahlen, die die KI wissen muss?\nWarum? Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.\n(selbst schreiben, etwa „7 Minuten“; keine Angabe geht auch: „weiter“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: 10 tage bis schularbeit, ziel 200-250 wörter",
+            "herkunft": "simuliert",
+            "gelesen": "10 tage bis schularbeit, ziel 200-250 wörter"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "lage",
+            "dauer_s": 5.18,
+            "kosten_eur": 0.0011812739376253875,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 2613,
+                "cache_read_input_tokens": 42336,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 2613,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1090,
+                "output_tokens_details": {
+                    "thinking_tokens": 866
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42336,
+                "ausgabe": 1090,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "haengt": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false,
+                    "art": "rueckmeldung"
+                },
+                "wozu": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false,
+                    "schon": "Ich bereite mich mit dieser Rückmeldung auf meine Schularbeit in 10 Tagen vor und will meinen Complaint Letter bis dahin sicher schreiben können."
+                }
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"haengt\":{\"art\":\"rueckmeldung\",\"bekannt\":\"Schularbeit in 10 Tagen, Complaint Letter mit 200 bis 250 Wörtern\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false,\"anfang\":\"\"},\"wozu\":{\"schon\":\"Ich bereite mich mit dieser Rückmeldung auf meine Schularbeit in 10 Tagen vor und will meinen Complaint Letter bis dahin sicher schreiben können.\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "00e22807b2d3204d36a318e1ebb170f68c4ea91ab077339b0bb14211b7bb0ec9"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "inhalte",
+            "bildschirm": "Frage: Worauf soll die KI beim Checken achten?\nWarum? Dann prüft die KI genau die Punkte, die dir bei deinem Brief wichtig sind.\n1. Aufbau und Reihenfolge des Briefs\n2. Sachliche Angaben wie Datum, Bestellnummer und Produkt\n3. Begründung und Beweise für den Mangel\n4. Konkrete Forderung und Frist\n5. Höflicher, aber bestimmter Ton\n6. Business-Wortschatz und Formulierungen\n7. Grammatik und Rechtschreibung\n(mehrere wählbar, keiner geht auch, oder selbst schreiben)",
+            "knoepfe": [
+                "Aufbau und Reihenfolge des Briefs",
+                "Sachliche Angaben wie Datum, Bestellnummer und Produkt",
+                "Begründung und Beweise für den Mangel",
+                "Konkrete Forderung und Frist",
+                "Höflicher, aber bestimmter Ton",
+                "Business-Wortschatz und Formulierungen",
+                "Grammatik und Rechtschreibung"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1, 2, 3, 4, 5, 6, 7",
+            "herkunft": "simuliert",
+            "gelesen": "Aufbau und Reihenfolge des Briefs, Sachliche Angaben wie Datum, Bestellnummer und Produkt, Begründung und Beweise für den Mangel, Konkrete Forderung und Frist, Höflicher, aber bestimmter Ton, Business-Wortschatz und Formulierungen, Grammatik und Rechtschreibung"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "haengt",
+            "text": "entfällt (keine Frage)"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "wozu",
+            "text": "entfällt (keine Frage)"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 2.92,
+            "kosten_eur": 0.0006862347255152288,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 943,
+                "cache_read_input_tokens": 40925,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 943,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 450,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 40925,
+                "ausgabe": 450,
+                "unbekannt": false
+            },
+            "json": {
+                "umfang": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false
+                },
+                "form": {
+                    "frage": "Wie soll die Rückmeldung aufgebaut sein?",
+                    "betont": "aufgebaut",
+                    "warum": "Dann kannst du die Rückmeldung direkt für deine Überarbeitung nutzen.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Punkt für Punkt nach den Inhalten, mit einer kurzen Bewertung und einem Verbesserungsvorschlag",
+                            "satz": "Punkt für Punkt nach den Inhalten, mit einer kurzen Bewertung und einem Verbesserungsvorschlag"
+                        },
+                        {
+                            "knopf": "Zuerst die größten Schwächen, dann die Stärken",
+                            "satz": "Zuerst die größten Schwächen, dann die Stärken"
+                        },
+                        {
+                            "knopf": "Eine verbesserte Musterformulierung zu jedem Problem",
+                            "satz": "Zu jedem Problem gibt es eine verbesserte Musterformulierung."
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"umfang\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false},\"form\":{\"bekannt\":\"Der Brief hat 200 bis 250 Wörter, die Rückmeldung soll Aufbau, Reihenfolge und Ton prüfen.\",\"frage\":\"Wie soll die Rückmeldung aufgebaut sein?\",\"betont\":\"aufgebaut\",\"warum\":\"Dann kannst du die Rückmeldung direkt für deine Überarbeitung nutzen.\",\"vorschlaege\":[{\"knopf\":\"Punkt für Punkt nach den Inhalten, mit einer kurzen Bewertung und einem Verbesserungsvorschlag\",\"satz\":\"Die Rückmeldung geht Punkt für Punkt durch die Inhalte, mit einer kurzen Bewertung und einem Verbesserungsvorschlag.\"},{\"knopf\":\"Zuerst die größten Schwächen, dann die Stärken\",\"satz\":\"Die Rückmeldung nennt zuerst die größten Schwächen und danach die Stärken.\"},{\"knopf\":\"Eine verbesserte Musterformulierung zu jedem Problem\",\"satz\":\"Zu jedem Problem gibt es eine verbesserte Musterformulierung.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "form 1: satz mehr als knopf (geht, durch)",
+                "form 2: satz mehr als knopf (nennt, danach)"
+            ],
+            "anfrage_sha256": "a31fed44403f18c40b546f44cfa7ff36edca6d9a58ec1cb5d74978665820c34b"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "form",
+            "bildschirm": "Frage: Wie soll die Rückmeldung aufgebaut sein?\nWarum? Dann kannst du die Rückmeldung direkt für deine Überarbeitung nutzen.\n1. Punkt für Punkt nach den Inhalten, mit einer kurzen Bewertung und einem Verbesserungsvorschlag\n2. Zuerst die größten Schwächen, dann die Stärken\n3. Eine verbesserte Musterformulierung zu jedem Problem\n(mehrere wählbar, oder selbst schreiben)",
+            "knoepfe": [
+                "Punkt für Punkt nach den Inhalten, mit einer kurzen Bewertung und einem Verbesserungsvorschlag",
+                "Zuerst die größten Schwächen, dann die Stärken",
+                "Eine verbesserte Musterformulierung zu jedem Problem"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1 und 3",
+            "herkunft": "simuliert",
+            "gelesen": "Punkt für Punkt nach den Inhalten, mit einer kurzen Bewertung und einem Verbesserungsvorschlag, Eine verbesserte Musterformulierung zu jedem Problem"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 11.48,
+            "kosten_eur": 0.0019403474375341964,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 475,
+                "cache_read_input_tokens": 41868,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 475,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1153,
+                "output_tokens_details": {
+                    "thinking_tokens": 663
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 41868,
+                "ausgabe": 1153,
+                "unbekannt": false
+            },
+            "json": {
+                "passt_wenn": {
+                    "frage": "Woran merkst du, dass dir die Rückmeldung hilft?",
+                    "betont": "hilft",
+                    "warum": "Die KI prüft ihre Antwort vor dem Abschicken dagegen.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Jede Bewertung nennt die Stelle aus meinem Brief, auf die sie sich bezieht",
+                            "satz": "Jede Bewertung nennt die Stelle aus meinem Brief, auf die sie sich bezieht."
+                        },
+                        {
+                            "knopf": "Jede Musterformulierung ist ein ganzer Satz, den ich in meinem Brief übernehmen kann",
+                            "satz": "Jede Musterformulierung ist ein ganzer Satz, den ich in meinem Brief übernehmen kann."
+                        },
+                        {
+                            "knopf": "Die Rückmeldung nennt bei jedem Punkt, welche Formulierung im Brief am meisten Wirkung hat",
+                            "satz": "Die Rückmeldung nennt bei jedem Punkt, welche Formulierung im Brief am meisten Wirkung hat."
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"passt_wenn\":{\"bekannt\":\"FORM: Punkt für Punkt nach den Inhalten, mit kurzer Bewertung und Verbesserungsvorschlag, und zu jedem Problem eine Musterformulierung. WOZU: Schularbeit in 10 Tagen, Complaint Letter sicher schreiben.\",\"frage\":\"Woran merkst du, dass dir die Rückmeldung hilft?\",\"betont\":\"hilft\",\"warum\":\"Die KI prüft ihre Antwort vor dem Abschicken dagegen.\",\"vorschlaege\":[{\"knopf\":\"Jede Bewertung nennt die Stelle aus meinem Brief, auf die sie sich bezieht\",\"satz\":\"Jede Bewertung nennt die Stelle aus meinem Brief, auf die sie sich bezieht.\"},{\"knopf\":\"Jede Musterformulierung ist ein ganzer Satz, den ich in meinem Brief übernehmen kann\",\"satz\":\"Jede Musterformulierung ist ein ganzer Satz, den ich in meinem Brief übernehmen kann.\"},{\"knopf\":\"Die Rückmeldung nennt bei jedem Punkt, welche Formulierung im Brief am meisten Wirkung hat\",\"satz\":\"Die Rückmeldung nennt bei jedem Punkt, welche Formulierung im Brief am meisten Wirkung hat.\"}],\"empfohlen\":false}}",
+                "{\"passt_wenn\":{\"bekannt\":\"\",\"frage\":\"Woran merkst du, dass dir die Rückmeldung hilft?\",\"betont\":\"hilft\",\"warum\":\"Die KI prüft ihre Antwort vor dem Abschicken dagegen.\",\"vorschlaege\":[{\"knopf\":\"Jede Bewertung nennt die Stelle aus meinem Brief, auf die sie sich bezieht\",\"satz\":\"Jede Bewertung nennt die Stelle aus meinem Brief, auf die sie sich bezieht.\"},{\"knopf\":\"Jede Musterformulierung ist ein ganzer Satz, den ich in meinem Brief übernehmen kann\",\"satz\":\"Jede Musterformulierung ist ein ganzer Satz, den ich in meinem Brief übernehmen kann.\"},{\"knopf\":\"Bei der Frist zeigt die Rückmeldung, wie der Satz mit einem konkreten Datum lautet\",\"satz\":\"Bei der Frist zeigt die Rückmeldung, wie der Satz mit einem konkreten Datum lautet.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "passt_wenn 3: prüft keine gewählte Sache; höchstens ein Prüfpunkt ist formal, mindestens 1 prüft, wie die Antwort bei einem gewählten Inhalt, der Antwort auf die Lücke oder der Lage hilft"
+            ],
+            "anfrage_sha256": "bbd2fbfe177e0cc6afb7aa39912823a858f8c236270905267cb8594c074f218a",
+            "nachfrage_sha256": "36dbcb5864cdb4b885a2f12e7c1639c9f2dbb828ad2d5a46699df4ab282114fd"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "passt_wenn",
+            "bildschirm": "Frage: Woran merkst du, dass dir die Rückmeldung hilft?\nWarum? Die KI prüft ihre Antwort vor dem Abschicken dagegen.\n1. Jede Bewertung nennt die Stelle aus meinem Brief, auf die sie sich bezieht\n2. Jede Musterformulierung ist ein ganzer Satz, den ich in meinem Brief übernehmen kann\n3. Die Rückmeldung nennt bei jedem Punkt, welche Formulierung im Brief am meisten Wirkung hat\n(mehrere wählbar, oder selbst schreiben)",
+            "knoepfe": [
+                "Jede Bewertung nennt die Stelle aus meinem Brief, auf die sie sich bezieht",
+                "Jede Musterformulierung ist ein ganzer Satz, den ich in meinem Brief übernehmen kann",
+                "Die Rückmeldung nennt bei jedem Punkt, welche Formulierung im Brief am meisten Wirkung hat"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1 und 3",
+            "herkunft": "simuliert",
+            "gelesen": "Jede Bewertung nennt die Stelle aus meinem Brief, auf die sie sich bezieht, Die Rückmeldung nennt bei jedem Punkt, welche Formulierung im Brief am meisten Wirkung hat"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "ergaenzung",
+            "bildschirm": "Frage: Fehlt noch etwas Wichtiges?\nWarum? Jetzt kannst du dazuschreiben, wonach bisher nicht gefragt wurde. Fällt dir nichts ein? Dann tipp einfach auf „Prompt fertigstellen“.\nSchreibfeld (grau darin, bis du tippst): Zum Beispiel: „Skonto muss dabei sein“, „das Great Barrier Reef soll vorkommen“ oder „bitte mit Quellenangaben“\nKnopf: Prompt fertigstellen\n(freiwillig: selbst schreiben, oder „weiter“ für „Prompt fertigstellen“ ohne Text)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: bewertung nach task achievement, organization, lexical range, grammatical range; fehler mit stelle+erklärung+verbesserung; nützliche complaint-wendungen; wortzahl vom entwurf weiß ich nicht",
+            "herkunft": "simuliert",
+            "gelesen": "bewertung nach task achievement, organization, lexical range, grammatical range; fehler mit stelle+erklärung+verbesserung; nützliche complaint-wendungen; wortzahl vom entwurf weiß ich nicht"
+        },
+        {
+            "wer": "Seite",
+            "text": "ROHFASSUNG:\nAUFGABE: Rückmeldung zu deinem Complaint Letter.\n\nWOZU: Ich bereite mich mit dieser Rückmeldung auf meine Schularbeit in 10 Tagen vor und will meinen Complaint Letter bis dahin sicher schreiben können.\n\nHINTERGRUND: Ich gehe in Österreich in die 12. Schulstufe (4. Klasse HAK). Halte dich an diese Angaben: Aufbau und Reihenfolge des Briefs; Sachliche Angaben wie Datum, Bestellnummer und Produkt; Begründung und Beweise für den Mangel; Konkrete Forderung und Frist; Höflicher, aber bestimmter Ton; Business-Wortschatz und Formulierungen; Grammatik und Rechtschreibung; bewertung nach task achievement, organization, lexical range, grammatical range; fehler mit stelle+erklärung+verbesserung; nützliche complaint-wendungen; wortzahl vom entwurf. Meinen Complaint Letter füge ich unter diesem Prompt ein.\n\nFORM: Punkt für Punkt nach den Inhalten, mit einer kurzen Bewertung und einem Verbesserungsvorschlag. Zu jedem Problem gibt es eine verbesserte Musterformulierung. 10 tage bis schularbeit, ziel 200-250 wörter.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Jede Bewertung nennt die Stelle aus meinem Brief, auf die sie sich bezieht. Die Rückmeldung nennt bei jedem Punkt, welche Formulierung im Brief am meisten Wirkung hat. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 24.24,
+            "kosten_eur": 0.003013911180010943,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1183,
+                "cache_read_input_tokens": 20928,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1183,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 5895,
+                "output_tokens_details": {
+                    "thinking_tokens": 5211
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 20928,
+                "ausgabe": 5895,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Prüf meinen Complaint Letter und gib mir eine Rückmeldung dazu.",
+                "wozu": "Ich bereite mich damit auf meine Schularbeit vor und will meinen Complaint Letter bis dahin sicher schreiben können.",
+                "lage": "Die Schularbeit ist in 10 Tagen. Das Ziel für meinen Brief ist 200 bis 250 Wörter.",
+                "offen": [
+                    "Ich weiß nicht, wie viele Wörter mein Entwurf hat."
+                ],
+                "fehlt": [],
+                "stoff": [
+                    "Sachliche Angaben wie Datum, Bestellnummer und Produkt",
+                    "Begründung und Beweise für den Mangel",
+                    "Konkrete Forderung und Frist",
+                    "Business-Wortschatz und Formulierungen, besonders nützliche Complaint-Wendungen"
+                ],
+                "form": "Geh Punkt für Punkt nach den Inhalten vor, die ich genannt habe, einschließlich Aufbau, Reihenfolge, Ton, Wortschatz sowie Grammatik und Rechtschreibung. Bewerte den Brief nach den Kriterien task achievement, organization, lexical range und grammatical range und prüf den Ton darauf, ob er höflich, aber bestimmt ist. Nenn jeden Fehler mit Stelle, Erklärung und Verbesserung und gib zu jedem Problem eine verbesserte Musterformulierung.",
+                "passt_wenn": [],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "Das ist Stoff aus Englisch. Ein Complaint Letter nennt meist zuerst die sachlichen Angaben wie Datum, Bestellnummer und Produkt, beschreibt dann den Mangel mit Belegen und endet mit einer konkreten Forderung samt Frist. Typische Fehler sind unklare Forderungen, fehlende Bestellnummern und ein zu emotionaler oder zu fordernder Ton."
+            },
+            "anfrage_sha256": "a96a93c930bb70fd4e7cacf2d8a55232d0fb36501f50b8d7d2b5cc2acc348c3e"
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 14.15,
+            "kosten_eur": 0.0019845522524165604,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 2350,
+                "cache_read_input_tokens": 22111,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 2350,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 3322,
+                "output_tokens_details": {
+                    "thinking_tokens": 2612
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 22111,
+                "ausgabe": 3322,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Prüf meinen Beschwerdebrief und gib mir eine Rückmeldung dazu.",
+                "wozu": "Ich bereite mich damit auf meine Schularbeit vor und will meinen Beschwerdebrief bis dahin sicher schreiben können.",
+                "lage": "Die Schularbeit ist in 10 Tagen. Das Ziel für meinen Brief ist 200 bis 250 Wörter.",
+                "offen": [
+                    "Ich weiß nicht, wie viele Wörter mein Entwurf hat."
+                ],
+                "fehlt": [],
+                "stoff": [
+                    "Sachliche Angaben wie Datum, Bestellnummer und Produkt",
+                    "Begründung und Beweise für den Mangel",
+                    "Konkrete Forderung und Frist",
+                    "Business-Wortschatz und Formulierungen, besonders nützliche Beschwerde-Wendungen"
+                ],
+                "form": "Geh Punkt für Punkt nach den genannten Inhalten vor, einschließlich Aufbau, Reihenfolge, Ton, Wortschatz sowie Grammatik und Rechtschreibung. Bewerte den Brief nach den Kriterien Aufgabenerfüllung, Aufbau, Wortschatz-Vielfalt und grammatische Vielfalt und prüf dabei den Ton, ob er höflich, aber bestimmt ist. Nenn jeden Fehler mit Stelle, Erklärung und Verbesserung und gib zu jedem Problem eine verbesserte Musterformulierung.",
+                "passt_wenn": [],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "Das ist Stoff aus Englisch. Ein Beschwerdebrief nennt meist zuerst die sachlichen Angaben wie Datum, Bestellnummer und Produkt, beschreibt dann den Mangel mit Belegen und endet mit einer konkreten Forderung samt Frist. Typische Fehler sind unklare Forderungen, fehlende Bestellnummern und ein zu emotionaler oder zu fordernder Ton."
+            },
+            "anfrage_sha256": "1f1ec7cf6de250417e9e0d57588b94df0cf64fcec3e14aaa9da4c8e0a30a5f14"
+        },
+        {
+            "wer": "Seite",
+            "text": "SCHLUSS: gilt zuordnung1",
+            "schritte": [
+                {
+                    "prompt": "AUFGABE: Prüf meinen Complaint Letter und gib mir eine Rückmeldung dazu.\n\nWOZU: Ich bereite mich damit auf meine Schularbeit vor und will meinen Complaint Letter bis dahin sicher schreiben können.\n\nHINTERGRUND: Ich gehe in Österreich in die 12. Schulstufe (4. Klasse HAK). Die Schularbeit ist in 10 Tagen. Das Ziel für meinen Brief ist 200 bis 250 Wörter. Halte dich an diese Angaben: Sachliche Angaben wie Datum, Bestellnummer und Produkt; Begründung und Beweise für den Mangel; Konkrete Forderung und Frist; Business-Wortschatz und Formulierungen, besonders nützliche Complaint-Wendungen. Das ist Stoff aus Englisch. Ein Complaint Letter nennt meist zuerst die sachlichen Angaben wie Datum, Bestellnummer und Produkt, beschreibt dann den Mangel mit Belegen und endet mit einer konkreten Forderung samt Frist. Typische Fehler sind unklare Forderungen, fehlende Bestellnummern und ein zu emotionaler oder zu fordernder Ton. Ich weiß nicht, wie viele Wörter mein Entwurf hat. Geh auf das, was ich nicht weiß, trotzdem kurz ein und sag dazu, was davon unsicher ist. Meinen Complaint Letter füge ich unter diesem Prompt ein.\n\nFORM: Geh Punkt für Punkt nach den Inhalten vor, die ich genannt habe, einschließlich Aufbau, Reihenfolge, Ton, Wortschatz sowie Grammatik und Rechtschreibung. Bewerte den Brief nach den Kriterien task achievement, organization, lexical range und grammatical range und prüf den Ton darauf, ob er höflich, aber bestimmt ist. Nenn jeden Fehler mit Stelle, Erklärung und Verbesserung und gib zu jedem Problem eine verbesserte Musterformulierung.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Jede Bewertung nennt die Stelle aus meinem Brief, auf die sie sich bezieht. Die Rückmeldung nennt bei jedem Punkt, welche Formulierung im Brief am meisten Wirkung hat. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "aufgabe": "Prüf meinen Complaint Letter und gib mir eine Rückmeldung dazu.",
+                        "wozu": "Ich bereite mich damit auf meine Schularbeit vor und will meinen Complaint Letter bis dahin sicher schreiben können.",
+                        "lage": "Die Schularbeit ist in 10 Tagen. Das Ziel für meinen Brief ist 200 bis 250 Wörter.",
+                        "form": "Geh Punkt für Punkt nach den Inhalten vor, die ich genannt habe, einschließlich Aufbau, Reihenfolge, Ton, Wortschatz sowie Grammatik und Rechtschreibung. Bewerte den Brief nach den Kriterien task achievement, organization, lexical range und grammatical range und prüf den Ton darauf, ob er höflich, aber bestimmt ist. Nenn jeden Fehler mit Stelle, Erklärung und Verbesserung und gib zu jedem Problem eine verbesserte Musterformulierung.",
+                        "offen": [
+                            "Ich weiß nicht, wie viele Wörter mein Entwurf hat."
+                        ],
+                        "fehlt": [],
+                        "stoff": [
+                            "Sachliche Angaben wie Datum, Bestellnummer und Produkt",
+                            "Begründung und Beweise für den Mangel",
+                            "Konkrete Forderung und Frist",
+                            "Business-Wortschatz und Formulierungen, besonders nützliche Complaint-Wendungen"
+                        ],
+                        "passt_wenn": [],
+                        "erst_fragen": "",
+                        "fachwissen": "Das ist Stoff aus Englisch. Ein Complaint Letter nennt meist zuerst die sachlichen Angaben wie Datum, Bestellnummer und Produkt, beschreibt dann den Mangel mit Belegen und endet mit einer konkreten Forderung samt Frist. Typische Fehler sind unklare Forderungen, fehlende Bestellnummern und ein zu emotionaler oder zu fordernder Ton.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [],
+                    "befunde": [
+                        "EINGABEN: selbst getippt „wortzahl vom entwurf weiß ich nicht“ nur zum Teil im Prompt (ohne „wortzahl“)"
+                    ],
+                    "vermerke": [],
+                    "versuch": 1
+                },
+                {
+                    "prompt": "AUFGABE: Prüf meinen Beschwerdebrief und gib mir eine Rückmeldung dazu.\n\nWOZU: Ich bereite mich damit auf meine Schularbeit vor und will meinen Beschwerdebrief bis dahin sicher schreiben können.\n\nHINTERGRUND: Ich gehe in Österreich in die 12. Schulstufe (4. Klasse HAK). Die Schularbeit ist in 10 Tagen. Das Ziel für meinen Brief ist 200 bis 250 Wörter. Halte dich an diese Angaben: Sachliche Angaben wie Datum, Bestellnummer und Produkt; Begründung und Beweise für den Mangel; Konkrete Forderung und Frist; Business-Wortschatz und Formulierungen, besonders nützliche Beschwerde-Wendungen. Das ist Stoff aus Englisch. Ein Beschwerdebrief nennt meist zuerst die sachlichen Angaben wie Datum, Bestellnummer und Produkt, beschreibt dann den Mangel mit Belegen und endet mit einer konkreten Forderung samt Frist. Typische Fehler sind unklare Forderungen, fehlende Bestellnummern und ein zu emotionaler oder zu fordernder Ton. Ich weiß nicht, wie viele Wörter mein Entwurf hat. Geh auf das, was ich nicht weiß, trotzdem kurz ein und sag dazu, was davon unsicher ist. Meinen Complaint Letter füge ich unter diesem Prompt ein.\n\nFORM: Geh Punkt für Punkt nach den genannten Inhalten vor, einschließlich Aufbau, Reihenfolge, Ton, Wortschatz sowie Grammatik und Rechtschreibung. Bewerte den Brief nach den Kriterien Aufgabenerfüllung, Aufbau, Wortschatz-Vielfalt und grammatische Vielfalt und prüf dabei den Ton, ob er höflich, aber bestimmt ist. Nenn jeden Fehler mit Stelle, Erklärung und Verbesserung und gib zu jedem Problem eine verbesserte Musterformulierung.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Jede Bewertung nennt die Stelle aus meinem Brief, auf die sie sich bezieht. Die Rückmeldung nennt bei jedem Punkt, welche Formulierung im Brief am meisten Wirkung hat. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "aufgabe": "Prüf meinen Beschwerdebrief und gib mir eine Rückmeldung dazu.",
+                        "wozu": "Ich bereite mich damit auf meine Schularbeit vor und will meinen Beschwerdebrief bis dahin sicher schreiben können.",
+                        "lage": "Die Schularbeit ist in 10 Tagen. Das Ziel für meinen Brief ist 200 bis 250 Wörter.",
+                        "form": "Geh Punkt für Punkt nach den genannten Inhalten vor, einschließlich Aufbau, Reihenfolge, Ton, Wortschatz sowie Grammatik und Rechtschreibung. Bewerte den Brief nach den Kriterien Aufgabenerfüllung, Aufbau, Wortschatz-Vielfalt und grammatische Vielfalt und prüf dabei den Ton, ob er höflich, aber bestimmt ist. Nenn jeden Fehler mit Stelle, Erklärung und Verbesserung und gib zu jedem Problem eine verbesserte Musterformulierung.",
+                        "offen": [
+                            "Ich weiß nicht, wie viele Wörter mein Entwurf hat."
+                        ],
+                        "fehlt": [],
+                        "stoff": [
+                            "Sachliche Angaben wie Datum, Bestellnummer und Produkt",
+                            "Begründung und Beweise für den Mangel",
+                            "Konkrete Forderung und Frist",
+                            "Business-Wortschatz und Formulierungen, besonders nützliche Beschwerde-Wendungen"
+                        ],
+                        "passt_wenn": [],
+                        "erst_fragen": "",
+                        "fachwissen": "Das ist Stoff aus Englisch. Ein Beschwerdebrief nennt meist zuerst die sachlichen Angaben wie Datum, Bestellnummer und Produkt, beschreibt dann den Mangel mit Belegen und endet mit einer konkreten Forderung samt Frist. Typische Fehler sind unklare Forderungen, fehlende Bestellnummern und ein zu emotionaler oder zu fordernder Ton.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [
+                        "EINGABEN: selbst getippt „bewertung nach task achievement, organization, lexical range, grammatical range“ fehlt"
+                    ],
+                    "befunde": [
+                        "EINGABEN: „achievement“ fehlt (steht nirgends im Prompt)",
+                        "EINGABEN: selbst getippt „wortzahl vom entwurf weiß ich nicht“ nur zum Teil im Prompt (ohne „wortzahl“)"
+                    ],
+                    "vermerke": [],
+                    "versuch": 2
+                }
+            ]
+        },
+        {
+            "wer": "Seite",
+            "text": "FERTIGER PROMPT:\nAUFGABE: Prüf meinen Complaint Letter und gib mir eine Rückmeldung dazu.\n\nWOZU: Ich bereite mich damit auf meine Schularbeit vor und will meinen Complaint Letter bis dahin sicher schreiben können.\n\nHINTERGRUND: Ich gehe in Österreich in die 12. Schulstufe (4. Klasse HAK). Die Schularbeit ist in 10 Tagen. Das Ziel für meinen Brief ist 200 bis 250 Wörter. Halte dich an diese Angaben: Sachliche Angaben wie Datum, Bestellnummer und Produkt; Begründung und Beweise für den Mangel; Konkrete Forderung und Frist; Business-Wortschatz und Formulierungen, besonders nützliche Complaint-Wendungen. Das ist Stoff aus Englisch. Ein Complaint Letter nennt meist zuerst die sachlichen Angaben wie Datum, Bestellnummer und Produkt, beschreibt dann den Mangel mit Belegen und endet mit einer konkreten Forderung samt Frist. Typische Fehler sind unklare Forderungen, fehlende Bestellnummern und ein zu emotionaler oder zu fordernder Ton. Ich weiß nicht, wie viele Wörter mein Entwurf hat. Geh auf das, was ich nicht weiß, trotzdem kurz ein und sag dazu, was davon unsicher ist. Meinen Complaint Letter füge ich unter diesem Prompt ein.\n\nFORM: Geh Punkt für Punkt nach den Inhalten vor, die ich genannt habe, einschließlich Aufbau, Reihenfolge, Ton, Wortschatz sowie Grammatik und Rechtschreibung. Bewerte den Brief nach den Kriterien task achievement, organization, lexical range und grammatical range und prüf den Ton darauf, ob er höflich, aber bestimmt ist. Nenn jeden Fehler mit Stelle, Erklärung und Verbesserung und gib zu jedem Problem eine verbesserte Musterformulierung.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Jede Bewertung nennt die Stelle aus meinem Brief, auf die sie sich bezieht. Die Rückmeldung nennt bei jedem Punkt, welche Formulierung im Brief am meisten Wirkung hat. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        }
+    ],
+    "konzepttreu": true,
+    "messabbruch": false,
+    "trocken": false,
+    "anleitungen": {
+        "lehrplan\/lehrplan_ahs.json": "d96a8a01d40871869ca6757a6d616583cdf1c0074f089ffeb4aec9ae93dba2b1",
+        "lehrplan\/lehrplan_bafep.json": "b799ad409b93ce550dbd67dfbd453b50662c6d4ff9d35065e716676b5e088b2e",
+        "lehrplan\/lehrplan_berufsschule.json": "e35abf8a1a13fc3089061d517519d9edb824b19f4c865d9f62e55b0a8af3acf4",
+        "lehrplan\/lehrplan_fachschule.json": "d9c8e7e547631c5d66ee292478daa4b304fbe8aecf3ddcb3bd6309f5bab31968",
+        "lehrplan\/lehrplan_hak.json": "0b8aff5fd5b5f906e546f20af4dce14ca314625726e3e454a36f358a433911ec",
+        "lehrplan\/lehrplan_hlw.json": "31dd7134b1a5e4c3f9b341426fc97dca776d65b97db0e0cc4fc11ccdcfa02c47",
+        "lehrplan\/lehrplan_htl.json": "98a66c2ee406da6d7e1cbe314c38bcad34b2aac077c4661eebc80cf48ffa9fec",
+        "lehrplan\/lehrplan_land_und_forstwirtschaft.json": "354b607030ef715bbfd3f17d0ccb2736e54a53d2cea736ea594a49e35c3c5e0c",
+        "lehrplan\/lehrplan_mittelschule.json": "d5e7e1d646e863f0f441394bdf0ddbeab62641f71ddfd5355b5fc79bfd114330",
+        "lehrplan\/lehrplan_poly.json": "572879da22995a4c13947e2b8493b51306fd15fd6d879f0ee8c4da76d2641de9",
+        "lehrplan\/lehrplan_volksschule.json": "8de0a7364e8e659f1129ad621bb1b9278e32277a78e11431611c761224e36cd1",
+        "prompts\/deuten.txt": "00f5bd5d5ec8fea4d90e93146ad6ed22b761cb4557c3cf2319c4ab4359211e2f",
+        "prompts\/system-prompt.txt": "05e9ba44d513b43ea6c447be000f718aaa37aeb2d68d14f4229ad9c9e91cbc07",
+        "prompts\/zuordnen.txt": "07dcdbe73565877214836c0f183b207166151b05fedb64cf475e1d8a2f0aad8b"
+    },
+    "messabbruch_grund": "",
+    "art": "standard",
+    "schluss": {
+        "fassung": "zuordnung1",
+        "zweiter_versuch": true,
+        "befunde": [
+            "EINGABEN: selbst getippt „wortzahl vom entwurf weiß ich nicht“ nur zum Teil im Prompt (ohne „wortzahl“)"
+        ]
+    },
+    "ohne_server_befund": false,
+    "bau": {
+        "idee": "kannst du meinen complaint letter checken",
+        "aufgabe": "Rückmeldung zu deinem Complaint Letter",
+        "wozu": "Ich bereite mich mit dieser Rückmeldung auf meine Schularbeit in 10 Tagen vor und will meinen Complaint Letter bis dahin sicher schreiben können.",
+        "form": "Punkt für Punkt nach den Inhalten, mit einer kurzen Bewertung und einem Verbesserungsvorschlag. Zu jedem Problem gibt es eine verbesserte Musterformulierung.",
+        "klasse": "4. Klasse HAK",
+        "hintergrund_satz": "",
+        "inhalte": [
+            "Aufbau und Reihenfolge des Briefs",
+            "Sachliche Angaben wie Datum, Bestellnummer und Produkt",
+            "Begründung und Beweise für den Mangel",
+            "Konkrete Forderung und Frist",
+            "Höflicher, aber bestimmter Ton",
+            "Business-Wortschatz und Formulierungen",
+            "Grammatik und Rechtschreibung"
+        ],
+        "haengt": [],
+        "eigener_text": "meinen Complaint Letter",
+        "angabe": "",
+        "kind": "",
+        "passt_wenn": [
+            "Jede Bewertung nennt die Stelle aus meinem Brief, auf die sie sich bezieht.",
+            "Die Rückmeldung nennt bei jedem Punkt, welche Formulierung im Brief am meisten Wirkung hat."
+        ],
+        "beispiel": "",
+        "ergaenzung": "bewertung nach task achievement, organization, lexical range, grammatical range; fehler mit stelle+erklärung+verbesserung; nützliche complaint-wendungen; wortzahl vom entwurf weiß ich nicht",
+        "stichwort_frage": "",
+        "stichwort": "",
+        "eckdaten": [],
+        "eckdaten_eigen": "10 tage bis schularbeit, ziel 200-250 wörter",
+        "eckdaten_fragen": [],
+        "offen": [],
+        "inhalte_frage": ""
+    },
+    "zuordnung_anfragen": 2,
+    "zuordnung_kosten_eur": 0.004998463432427503,
+    "teil": "A",
+    "schwierigkeit": "mittel",
+    "fach": "Englisch",
+    "aufgabenart": "Text verbessern",
+    "material_art": "eigener Text (M30)",
+    "ergebnis": "Rückmeldung nach Kriterien",
+    "tippt": "person",
+    "muss": [
+        {
+            "punkt": "Feedback nach den vier Kriterien, nicht umschreiben",
+            "baustein": "A"
+        },
+        {
+            "punkt": "Wortzahl 200–250",
+            "baustein": "H"
+        },
+        {
+            "punkt": "Fehler mit Stelle, Erklärung und Verbesserung",
+            "baustein": "F"
+        },
+        {
+            "punkt": "nützliche Wendungen für complaint letters",
+            "baustein": "F"
+        },
+        {
+            "punkt": "Ziel Schularbeit in 10 Tagen",
+            "baustein": "W"
+        }
+    ],
+    "steckbrief": "4. Klasse HAK, Englisch. Du bist 18. Schularbeit in 10 Tagen, Textsorte letter of complaint, 200 bis 250 Wörter. Du hast zu einer Übungsangabe (Hoodies für das Ballkomitee zu spät, 12 in falscher Farbe, Druck löst sich) einen Entwurf geschrieben. Bewertet wird nach Task Achievement, Organisation and Layout, Lexical Range and Accuracy, Grammatical Range and Accuracy. Du willst Feedback nach diesen vier Kriterien und bessere Wendungen zum Lernen; umschreiben willst du selbst. Weißt du nicht: wie viele Wörter dein Entwurf hat.\n\nMATERIAL:\nDear Sir or Madam, I am writing to complain about our order of 60 hoodies for our school ball committee. We ordered them on 3 March and you told us they will arrive in two weeks. They arrived after four weeks, which is to late, because we wanted to sell them at the school fair. Also 12 hoodies have the wrong colour, they are grey and not dark blue like we ordered. The print on the back is also not good, on some hoodies the letters are already coming off after one wash. We are very disappointed because we paid 1,500 euros. I want that you send us new hoodies in the right colour and give us money back. Please answer me fast. Yours sincerely, Lisa M.",
+    "erste_eingabe": "kannst du meinen complaint letter checken",
+    "wiedergabe": null,
+    "ki_wiedergabe": null
+}

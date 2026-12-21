@@ -1,0 +1,68 @@
+Anlage A (Lehrplan der Volksschule): Lebende Fremdsprache (1, 2, 3, 4) ohne Themen
+Anlage A (Lehrplan der Volksschule): Sachunterricht (1, 2, 3, 4) ohne Themen
+Anlage A (Lehrplan der Volksschule): Bildnerisches Gestalten nur Verweis „Die Inhalte entsprechen dem Pflichtgegenstand, mit Schwerpunktsetzungen gemäß den Interessen und Bedürfnissen der …“
+Anlage A (Lehrplan der Volksschule): Interessens- und Begabungsförderung (1, 2, 3, 4) ohne Themen
+Anlage A (Lehrplan der Volksschule): Weitere verbindliche Übungen ohne Kompetenzbeschreibungen (Zeilen 5800-5805)
+Anlage 1 (Lehrplan der Mittelschule): Deutsch (1, 2, 3, 4) ohne Themen
+Anlage 1 (Lehrplan der Mittelschule): Vertiefung bzw. Ergänzung Eines Pflichtgegenstandes nur Verweis „Siehe die Lehrpläne der einzelnen Pflichtgegenstände im Abschnitt A“
+Anlage A (Lehrplan der allgemeinbildenden höheren Schule): Deutsch (1, 2, 3, 4) ohne Themen
+Anlage A (Lehrplan der allgemeinbildenden höheren Schule): Biologie und Umweltbildung ohne Kompetenzbeschreibungen (Zeilen 8240-8403)
+Anlage A (Lehrplan der allgemeinbildenden höheren Schule): Zweite lebende Fremdsprache vierjährig ohne Kompetenzbeschreibungen (Zeilen 10777-10959)
+Anlage A (Lehrplan der allgemeinbildenden höheren Schule): Geographie und Wirtschaftliche Bildung ohne Kompetenzbeschreibungen (Zeilen 12314-12556)
+Anlage A (Lehrplan der allgemeinbildenden höheren Schule): Physik ohne Kompetenzbeschreibungen (Zeilen 13247-13306)
+Anlage A (Lehrplan der allgemeinbildenden höheren Schule): an Schulen mit mehr als sieben Wochenstunden Physikunterricht in der Oberstufe ohne Kompetenzbeschreibungen (Zeilen 13306-13338)
+Anlage A (Lehrplan der allgemeinbildenden höheren Schule): Psychologie und Philosophie ohne Kompetenzbeschreibungen (Zeilen 13864-13865)
+Anlage A (Lehrplan der allgemeinbildenden höheren Schule): Psychologie und Philosophie ohne Kompetenzbeschreibungen (Zeilen 14009-14010)
+Anlage A (Lehrplan der allgemeinbildenden höheren Schule): Musik (5, 6, 7, 8) ohne Themen
+Anlage A (Lehrplan der allgemeinbildenden höheren Schule): Kunst und Gestaltung (5, 6, 7, 8) ohne Themen
+Anlage A (Lehrplan der allgemeinbildenden höheren Schule): Ethik (5, 6, 7, 8) ohne Themen
+Anlage A (Lehrplan der allgemeinbildenden höheren Schule): Geschichte und Politische Bildung (5, 6, 7, 8) ohne Themen
+Anlage A (Lehrplan der allgemeinbildenden höheren Schule): Mathematik (5, 6, 7, 8) ohne Themen
+Anlage A (Lehrplan der allgemeinbildenden höheren Schule): Biologie und Umweltbildung (5, 6, 7, 8) ohne Themen
+Anlage A (Lehrplan der allgemeinbildenden höheren Schule): Physik (5, 6, 7, 8) ohne Themen
+Anlage A (Lehrplan der allgemeinbildenden höheren Schule): Psychologie und Philosophie (5, 6, 7, 8) ohne Themen
+Anlage A (Lehrplan der allgemeinbildenden höheren Schule): Vertiefung bzw. Ergänzung Eines Pflichtgegenstandes nur Verweis „Siehe die Lehrpläne der einzelnen Pflichtgegenstände im Abschnitt A“
+Anlage A (Lehrplan der allgemeinbildenden höheren Schule): Österreichische Gebärdensprache (5, 6, 7, 8) ohne Themen
+Anlage A (Lehrplan der allgemeinbildenden höheren Schule): Latein (5, 6, 7, 8) ohne Themen
+Anlage A (Lehrplan der allgemeinbildenden höheren Schule): Griechisch (5, 6, 7, 8) ohne Themen
+Anlage A (Lehrplan der allgemeinbildenden höheren Schule): Darstellende Geometrie (5, 6, 7, 8) ohne Themen
+Anlage A (Lehrplan der allgemeinbildenden höheren Schule): Deutsch in der Deutschförderklasse ohne Kompetenzbeschreibungen (Zeilen 17444-17452)
+PTS: doppelter Abschnitt im RIS-Text entfernt: Erstsprachenunterricht, Stufe 1
+HAK {'fachrichtung': 'Handelsakademie (Basislehrplan)'}: Kompetenzorientiertes, eigenverantwortliches Lernen (Unverbindliche Übung) ohne Stufengliederung, Zeilen 8431-8452
+HAK {'fachrichtung': 'Handelsakademie – Digital Business'}: Kompetenzorientiertes, eigenverantwortliches Lernen (Unverbindliche Übung) ohne Stufengliederung, Zeilen 14271-14292
+HAK {'fachrichtung': 'Zweisprachige Handelsakademie'}: Unterstützendes Sprachtraining Deutsch (Unverbindliche Übung) ohne Stufengliederung, Zeilen 27596-27598
+HAK {'fachrichtung': 'Zweisprachige Handelsakademie'}: Kompetenzorientiertes, eigenverantwortliches Lernen (Unverbindliche Übung) ohne Stufengliederung, Zeilen 27598-27600
+Fachschule {'fachschule': 'Handelsschule'}: Kompetenzorientiertes, eigenverantwortliches Lernen (Unverbindliche Übung) ohne Stufengliederung, Zeilen 55119-55140
+HLW {'fachrichtung': 'HLW – Fachrichtung Wasser- und Kommunalwirtschaft'}: F. Deutschförderklasse (Förderunterricht) ohne Stufengliederung, Zeilen 3396-3401
+Höhere Lehranstalt (humanberuflich) {'lehranstalt': 'Höhere Lehranstalt für Hairstyling, Visagistik und Maskenbildnerei'}: F. Deutschförderklasse (Förderunterricht) ohne Stufengliederung, Zeilen 3372-3377
+Höhere Lehranstalt (humanberuflich) {'lehranstalt': 'Höhere Lehranstalt für Produktmanagement und Präsentation'}: Artikel 7 (Unverbindliche Übung) ohne Stufengliederung, Zeilen 121469-121476
+Fachschule {'fachschule': 'Fachschule für Bautechnik'}: Sprachtraining Deutsch (Unverbindliche Übung) ohne Stufengliederung, Zeilen 4766-4768
+Fachschule {'fachschule': 'Fachschule für Gebäudetechnik'}: Sprachtraining Deutsch (Unverbindliche Übung) ohne Stufengliederung, Zeilen 7804-7806
+Fachschule {'fachschule': 'Fachschule für Glastechnik und Gestaltung'}: Sprachtraining Deutsch (Unverbindliche Übung) ohne Stufengliederung, Zeilen 11405-11407
+Fachschule {'fachschule': 'Fachschule für Informationstechnik'}: Sprachtraining Deutsch (Unverbindliche Übung) ohne Stufengliederung, Zeilen 17530-17532
+Fachschule {'fachschule': 'Fachschule für Informationstechnik für Blinde und Sehbehinderte Menschen'}: Mitarbeiterführung und –ausbildung (Freigegenstand) ohne Stufengliederung, Zeilen 20453-20455
+Fachschule {'fachschule': 'Fachschule für Informationstechnik für Blinde und Sehbehinderte Menschen'}: Sprachtraining Deutsch (Unverbindliche Übung) ohne Stufengliederung, Zeilen 20457-20459
+Fachschule {'fachschule': 'Fachschule für Keramik und Ofenbau'}: Sprachtraining Deutsch (Unverbindliche Übung) ohne Stufengliederung, Zeilen 24408-24410
+Fachschule {'fachschule': 'Fachschule für Korb- und Möbelflechterei für Blinde und Sehbehinderte Menschen'}: Mitarbeiterführung und –ausbildung (Freigegenstand) ohne Stufengliederung, Zeilen 26661-26663
+Fachschule {'fachschule': 'Fachschule für Korb- und Möbelflechterei für Blinde und Sehbehinderte Menschen'}: Sprachtraining Deutsch (Unverbindliche Übung) ohne Stufengliederung, Zeilen 26665-26667
+Fachschule {'fachschule': 'Fachschule für Lederdesign'}: Sprachtraining Deutsch (Unverbindliche Übung) ohne Stufengliederung, Zeilen 28328-28330
+Fachschule {'fachschule': 'Fachschule für Malerei und Gestaltung'}: Sprachtraining Deutsch (Unverbindliche Übung) ohne Stufengliederung, Zeilen 31483-31485
+Fachschule {'fachschule': 'Fachschule für Maschinenbau'}: Sprachtraining Deutsch (Unverbindliche Übung) ohne Stufengliederung, Zeilen 36198-36200
+Fachschule {'fachschule': 'Fachschule für Bildhauerei'}: Sprachtraining Deutsch (Unverbindliche Übung) ohne Stufengliederung, Zeilen 38639-38641
+Fachschule {'fachschule': 'Fachschule für Maschinenbau für Blinde und Sehbehinderte Menschen'}: Mitarbeiterführung und –ausbildung (Freigegenstand) ohne Stufengliederung, Zeilen 41211-41213
+Fachschule {'fachschule': 'Fachschule für Maschinenbau für Blinde und Sehbehinderte Menschen'}: Sprachtraining Deutsch (Unverbindliche Übung) ohne Stufengliederung, Zeilen 41215-41217
+Fachschule {'fachschule': 'Fachschule für Mechatronik'}: Sprachtraining Deutsch (Unverbindliche Übung) ohne Stufengliederung, Zeilen 45404-45406
+Fachschule {'fachschule': 'Fachschule für Mediengestaltung und Digitale'}: Sprachtraining Deutsch (Unverbindliche Übung) ohne Stufengliederung, Zeilen 49161-49163
+Fachschule {'fachschule': 'Fachschule für Präzisions- und Uhrentechnik'}: Sprachtraining Deutsch (Unverbindliche Übung) ohne Stufengliederung, Zeilen 52750-52752
+Fachschule {'fachschule': 'Fachschule für Steintechnik und Steingestaltung'}: Sprachtraining Deutsch (Unverbindliche Übung) ohne Stufengliederung, Zeilen 55237-55239
+Fachschule {'fachschule': 'Fachschule für Streich- und Saiteninstrumentenerzeugung'}: Sprachtraining Deutsch (Unverbindliche Übung) ohne Stufengliederung, Zeilen 57833-57835
+Fachschule {'fachschule': 'Fachschule für Tischlerei'}: Sprachtraining Deutsch (Unverbindliche Übung) ohne Stufengliederung, Zeilen 60473-60475
+Fachschule {'fachschule': 'Fachschule für Vergolden und Schriftdesign'}: Sprachtraining Deutsch (Unverbindliche Übung) ohne Stufengliederung, Zeilen 62830-62832
+Fachschule {'fachschule': 'Fachschule für Weberei für Blinde und Sehbehinderte Menschen'}: Mitarbeiterführung und –ausbildung (Freigegenstand) ohne Stufengliederung, Zeilen 65113-65115
+Fachschule {'fachschule': 'Fachschule für Weberei für Blinde und Sehbehinderte Menschen'}: Sprachtraining Deutsch (Unverbindliche Übung) ohne Stufengliederung, Zeilen 65117-65119
+Fachschule {'fachschule': 'Fachschule für Büchsenmacher'}: Sprachtraining Deutsch (Unverbindliche Übung) ohne Stufengliederung, Zeilen 67746-67748
+Fachschule {'fachschule': 'Fachschule für Chemie'}: Sprachtraining Deutsch (Unverbindliche Übung) ohne Stufengliederung, Zeilen 70854-70856
+Fachschule {'fachschule': 'Fachschule für Chemische Technologie'}: Sprachtraining Deutsch (Unverbindliche Übung) ohne Stufengliederung, Zeilen 73917-73919
+Fachschule {'fachschule': 'Fachschule für Drechsler'}: Sprachtraining Deutsch (Unverbindliche Übung) ohne Stufengliederung, Zeilen 76564-76566
+Fachschule {'fachschule': 'Fachschule für Elektronik und Technische Informatik'}: Sprachtraining Deutsch (Unverbindliche Übung) ohne Stufengliederung, Zeilen 79919-79921
+Fachschule {'fachschule': 'Fachschule für Elektrotechnik'}: Sprachtraining Deutsch (Unverbindliche Übung) ohne Stufengliederung, Zeilen 82729-82731

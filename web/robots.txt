@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /intern/
+Disallow: /api.php
+
+Sitemap: https://malziprompt.at/sitemap.xml

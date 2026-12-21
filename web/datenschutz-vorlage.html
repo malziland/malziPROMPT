@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1519">
+<title>Datenschutz – malziPROMPT</title>
+<meta name="description" content="Datenschutz bei malziPROMPT: kein Konto, keine Cookies, kein Tracking. Was mit deinen Eingaben passiert, einfach erklärt.">
+<link rel="canonical" href="https://malziprompt.at/datenschutz.html">
+<link rel="icon" href="icons/favicon.ico" sizes="48x48">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<style>
+@font-face{font-family:'Poppins';font-weight:300;src:url(data:font/woff2;base64,{{F300}}) format('woff2')}
+@font-face{font-family:'Poppins';font-weight:400;src:url(data:font/woff2;base64,{{F400}}) format('woff2')}
+@font-face{font-family:'Poppins';font-weight:700;src:url(data:font/woff2;base64,{{F700}}) format('woff2')}
+*{box-sizing:border-box}
+body{margin:0;background:#0b1519;color:#cfdadd;font-family:'Poppins',sans-serif;font-size:15px;line-height:1.6;
+  background-image:radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px);background-size:18px 18px}
+main{max-width:640px;margin:0 auto;padding:20px 20px 48px}
+.kopf{display:flex;justify-content:space-between;align-items:center;font-size:13px}
+.wm{color:#eef3f4;font-weight:300;text-decoration:none}
+.wm b{font-weight:700;background:#f2e14b;color:#0b1519;padding:0 4px;border-radius:4px;margin-left:1px;box-shadow:inset 0 -2px 0 rgba(0,0,0,.18)}
+.kopf a.zurueck{color:#9fd8ea;text-decoration:none}
+h1{font-size:30px;line-height:1.15;color:#eef3f4;margin:26px 0 4px}
+h1 em{font-style:normal;background:#f2e14b;color:#0b1519;padding:0 8px;border-radius:8px;box-shadow:inset 0 -4px 0 rgba(0,0,0,.18)}
+.stand{font-size:13px;color:#8fa3a8;margin:0 0 18px}
+h2{font-size:17px;color:#eef3f4;margin:26px 0 6px}
+p{margin:0 0 10px}
+.karte{background:#15262d;border-radius:18px;padding:16px 18px;box-shadow:inset 0 -6px 0 #0a1317;margin:10px 0}
+dl{margin:0;display:grid;grid-template-columns:max-content 1fr;gap:4px 14px}
+dt{color:#8fa3a8}dd{margin:0;color:#eef3f4;overflow-wrap:anywhere}
+a{color:#9fd8ea}
+ul{margin:4px 0 12px;padding-left:20px}li{margin:4px 0}
+h3{font-size:15px;color:#eef3f4;margin:18px 0 4px}
+.trenner{border-top:1px solid #23363d;margin:36px 0 0;padding-top:4px}
+.fuss{border-top:1px solid #23363d;margin-top:32px;padding-top:18px}
+.fuss .kacheln{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.fuss .kachel{background:#15262d;border-radius:16px;box-shadow:inset 0 -5px 0 #0a1317;padding:12px 8px 14px;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;color:#eef3f4;min-height:96px;text-decoration:none}
+.fuss .kachel:active{transform:translateY(2px)}
+.fuss .kachel svg{width:22px;height:22px;color:#f2e14b;flex:none}
+.fuss .kachel b{font-size:12.5px;line-height:1.3;font-weight:700;hyphens:manual}
+.fuss .kachel i{font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.06em;color:#8fa3a8}
+/* Rechtliches: jeder Link mindestens 24 px hoch (WCAG 2.2, 2.5.8 Zielgröße), Abstand wie vorher */
+.fuss .recht{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:14px;font-size:13px}
+.fuss .recht a{color:#9fd8ea;text-decoration:none;display:inline-flex;align-items:center;min-height:24px;padding:0 4px}.fuss .recht span{color:#3a525a}
+.fuss .copy{text-align:center;font-size:12px;color:#8fa3a8;margin-top:2px}
+.fuss .copy a{color:#eef3f4;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;min-height:24px;padding:0 2px}
+.fuss a:hover b,.fuss .recht a:hover,.fuss .copy a:hover{text-decoration:underline}
+@media (max-width:420px){dl{grid-template-columns:1fr}dt{margin-top:6px}}
+:focus-visible{outline:3px solid #f2e14b;outline-offset:2px}
+.firma{color:#eef3f4;white-space:nowrap;font-size:clamp(11px,3.3vw,16px)}
+</style>
+</head>
+<body>
+<main>
+  <div class="kopf"><a class="wm" href="./">malzi<b>PROMPT</b></a><a class="zurueck" href="./">← zurück</a></div>
+  <h1><em>Datenschutz</em></h1>
+  <p class="stand">Stand: 19. Dezember 2026</p>
+
+  <h2>Das Wichtigste in Kürze</h2>
+  <div class="karte">
+  <ul>
+    <li>Du meldest dich nicht an. Es gibt kein Konto, keine Cookies, keine Werbung und kein Mitzählen, wer du bist.</li>
+    <li>Was du eintippst, geht an eine KI: Claude von der Firma Anthropic. Verarbeitet wird es in den USA oder in anderen Ländern. Eine Verarbeitung nur in der EU bietet Anthropic nicht an. Nur so kann die KI dir die nächste Frage stellen und deinen Prompt bauen.</li>
+    <li>Schreib keinen Namen und nichts Privates hinein. Für einen guten Prompt braucht es das nicht.</li>
+    <li>Auf dem Server dieser Seite wird dein Gespräch nicht gespeichert. Es liegt in deinem Browser-Tab und ist dort weg, sobald du ihn schließt. Anthropic hebt es bis zu 30 Tage auf und löscht es dann.</li>
+  </ul>
+  </div>
+
+  <h2>Wer ist verantwortlich?</h2>
+  <div class="karte">
+    <p><b class="firma">{{BETREIBER_FIRMA}}</b><br>
+    Inhaber: {{BETREIBER_NAME}}<br>
+    {{BETREIBER_STRASSE}}<br>
+    {{BETREIBER_PLZ_ORT}}<br>
+    {{BETREIBER_LAND}}</p>
+    <dl>
+      <dt>E-Mail</dt><dd><a href="mailto:{{BETREIBER_EMAIL}}">{{BETREIBER_EMAIL}}</a></dd>
+      <dt>Mehr</dt><dd><a href="impressum.html">Impressum</a></dd>
+    </dl>
+  </div>
+  <p>Fragen zum Datenschutz bitte an dieselbe E-Mail-Adresse.</p>
+
+  <h2>Wer malziPROMPT nutzen darf</h2>
+  <p>Du kannst malziPROMPT nutzen, wenn du mindestens 14 Jahre alt bist. Die Klassen der Volksschule und der Unterstufe stehen zur Auswahl, weil auch Eltern malziPROMPT für ihre Kinder verwenden. Außerdem gilt: keine Daten über andere Personen eintippen und malziPROMPT nicht für etwas Verbotenes verwenden.</p>
+
+  <h2>Musst du etwas angeben?</h2>
+  <p>Nein. Kein Gesetz und kein Vertrag verlangt, dass du malziPROMPT benutzt oder etwas eintippst. Ohne Schule, Klasse und Antworten kann die KI aber keinen Prompt bauen.</p>
+
+  <h2>So läuft es ab</h2>
+  <ol>
+    <li>Zuerst tippst du deine Schule und Klasse an. Danach tippst du eine Antwort oder tippst einen Vorschlag an.</li>
+    <li>Dein Browser schickt das bisherige Gespräch an den Server dieser Seite. Der reicht es an Anthropic weiter und schreibt es nirgends hin, weder in eine Datei noch in ein Protokoll.</li>
+    <li>Anthropic bekommt nur das Gespräch, deine Schule und Klasse, passende Themen aus dem Lehrplan und die Anleitung, wie die KI fragen soll. Nicht die Nummer deines Internetanschlusses (IP-Adresse).</li>
+    <li>Die Antwort der KI kommt zurück in deinen Browser. Der Server versieht sie mit einem Prüfzeichen, damit niemand gefälschte Antworten unterschieben kann. Das Prüfzeichen sagt nichts über dich.</li>
+    <li>Am Schluss bekommt Anthropic noch einmal alles, was du getippt und angetippt hast, und ordnet es den Bausteinen zu. Feste Sätze, etwa zur Ehrlichkeit, setzt die Seite selbst, ohne KI.</li>
+  </ol>
+
+  <h2>Was aufgehoben wird und wie lange</h2>
+  <div class="karte">
+  <h3>In deinem Browser-Tab</h3>
+  <p>Das laufende Gespräch und deine Klasse, damit es nach dem Neuladen weitergeht. Weg, sobald du den Tab schließt.</p>
+  <h3>Workshop-Code (nur wenn einer verlangt wird)</h3>
+  <p>Dein Browser merkt sich den Code, damit du ihn nicht jedes Mal eingeben musst. Er sagt nichts über dich. Du kannst ihn löschen, indem du die Websitedaten im Browser löschst.</p>
+  <h3>Auf dem Server dieser Seite</h3>
+  <p>Nur Zähler, damit die Kosten im Rahmen bleiben: wie oft am Tag die KI gefragt wurde und was das gekostet hat, bei einem Workshop-Code auch für diesen Code. Außerdem zählt er, wie viele Prompts insgesamt fertig wurden; ab einer bestimmten Zahl steht sie auf der Startseite. Damit ein Prompt nicht doppelt zählt, merkt er sich für den Tag eine kurze Marke ohne Text, die wie der Kurzwert unten mit der ersten Anfrage an die KI an einem der folgenden Tage gelöscht wird. Kein Bezug zu einer Person. Damit nicht ein einzelner Anschluss das Tagesbudget aller aufbraucht, zählt der Server außerdem je Herkunft mit. Dafür speichert er nicht die IP-Adresse, sondern einen Kurzwert, den er aus ihr, dem Datum und einem geheimen Schlüssel bildet. Wer den Schlüssel nicht hat, kann daraus die IP-Adresse nicht ermitteln. {{BETREIBER_KURZNAME}} hat den Schlüssel und könnte damit prüfen, ob ein Kurzwert zu einer bestimmten IP-Adresse gehört. Der Kurzwert gilt nur für diesen Tag. Gelöscht wird er mit der ersten Anfrage an die KI an einem der folgenden Tage. Kommt länger keine solche Anfrage, etwa in den Ferien, bleibt er bis dahin gespeichert. Geht etwas schief, schreibt der Server eine technische Fehlermeldung in sein Fehlerprotokoll, ohne dein Gespräch.</p>
+  <h3>Beim Hoster</h3>
+  <p>Wie bei jeder Website hält der Hoster {{HOSTER_NAME}} technische Zugriffsdaten in Protokolldateien fest (zum Beispiel IP-Adresse, Datum und Uhrzeit, aufgerufene Datei, Browser). {{BETREIBER_KURZNAME}} wertet sie nicht aus und führt sie nicht mit anderen Daten zusammen. Wie lange {{HOSTER_NAME}} sie aufhebt, legt {{HOSTER_NAME}} fest.</p>
+  <h3>Bei Anthropic</h3>
+  <p>Eingaben und Antworten löscht Anthropic spätestens nach 30 Tagen. Verstößt etwas gegen die Nutzungsregeln von Anthropic, kann Anthropic es bis zu 2 Jahre aufheben. Zum Trainieren der KI verwendet Anthropic die Daten nicht.</p>
+  </div>
+
+  <h2>Wer beteiligt ist</h2>
+  <div class="karte">
+    <p><b style="color:#eef3f4">{{HOSTER_FIRMA}}</b><br>
+    {{HOSTER_STRASSE}}<br>
+    {{HOSTER_PLZ_ORT}}, {{HOSTER_LAND}}<br>
+    betreibt den Server dieser Seite</p>
+  </div>
+  <div class="karte">
+    <p><b style="color:#eef3f4">Anthropic Ireland, Limited</b><br>
+    6th Floor, South Bank House, Barrow Street<br>
+    Dublin 4, D04 TR29, Irland<br>
+    stellt die KI (Claude Haiku), Muttergesellschaft Anthropic, PBC in den USA</p>
+  </div>
+
+  <h2>Deine Rechte</h2>
+  <p>Du kannst:</p>
+  <ul>
+    <li>fragen, was über dich gespeichert ist (Auskunft),</li>
+    <li>verlangen, dass etwas berichtigt, gelöscht oder nur eingeschränkt verwendet wird,</li>
+    <li>Daten in einem gängigen Format bekommen (Datenübertragbarkeit),</li>
+    <li>jederzeit widersprechen, dass Daten über dich aus berechtigtem Interesse verarbeitet werden (Widerspruch, Art. 21 DSGVO).</li>
+  </ul>
+  <p>Schreib dafür an <a href="mailto:{{BETREIBER_EMAIL}}">{{BETREIBER_EMAIL}}</a>. Weil malziPROMPT nichts über dich speichert, wird die Antwort meistens kurz sein.</p>
+  <p>Du kannst dich auch bei der Datenschutzbehörde beschweren:</p>
+  <div class="karte">
+    <p><b style="color:#eef3f4">Österreichische Datenschutzbehörde</b><br>
+    Barichgasse 40–42<br>
+    1030 Wien<br>
+    <a href="https://www.dsb.gv.at">www.dsb.gv.at</a></p>
+  </div>
+
+  <div class="trenner"></div>
+  <h2>Für Eltern, Lehrkräfte und Workshop-Leitungen</h2>
+
+  <h3>Rechtsgrundlagen</h3>
+  <ul>
+    <li>Übermittlung der Eingaben an Anthropic, um Fragen und Prompt zu erzeugen: Erbringung des Dienstes, den die Person selbst aufruft (Art. 6 Abs. 1 lit. b DSGVO). Ohne diese Übermittlung kann malziPROMPT nicht arbeiten. Jede Eingabe schickt die Person selbst ab.</li>
+    <li>Nutzungsvoraussetzungen: ab 14 Jahren. In Österreich willigen Jugendliche ab 14 Jahren selbst ein (§ 4 Abs. 4 DSG). Die Klassen der Volksschule und der Unterstufe stehen zur Auswahl, weil auch Eltern malziPROMPT für ihre Kinder verwenden. Für jüngere Kinder bedient also ein Elternteil die Seite.</li>
+    <li>Zähler fertiger Prompts (nur die Gesamtzahl) und Tagesmarken gegen Doppelzählung (ohne Inhalt, gelöscht mit der ersten Anfrage an die KI an einem der folgenden Tage): berechtigtes Interesse an einer überprüfbaren Angabe zur Nutzung (Art. 6 Abs. 1 lit. f DSGVO).</li>
+    <li>Tageszähler samt Kurzwert je Herkunft (pseudonym: HMAC der IP-Adresse mit geheimem Schlüssel und Datum, gelöscht mit der ersten Anfrage an die KI an einem der folgenden Tage), Prüfzeichen und Fehlerprotokoll: berechtigtes Interesse an einem sicheren Betrieb mit begrenzten Kosten (Art. 6 Abs. 1 lit. f DSGVO).</li>
+    <li>Server-Protokolldateien beim Hoster: berechtigtes Interesse am sicheren und stabilen Betrieb der Website (Art. 6 Abs. 1 lit. f DSGVO). Mit {{HOSTER_NAME}} gilt eine Auftragsverarbeitungsvereinbarung nach Art. 28 DSGVO.</li>
+  </ul>
+
+  <h3>Anthropic als Auftragsverarbeiter</h3>
+  <ul>
+    <li>Vertragspartner für Kunden im EWR ist Anthropic Ireland, Limited. Anthropic verarbeitet die Eingaben als Auftragsverarbeiter nach Art. 28 DSGVO, auf Grundlage seines Data Processing Addendum. Es ist Teil der Commercial Terms of Service.</li>
+    <li>Speicherdauer: Anthropic löscht Eingaben und Antworten spätestens nach 30 Tagen. Bei einem Verstoß gegen die Nutzungsregeln kann Anthropic sie bis zu 2 Jahre aufheben, außerdem, wenn ein Gesetz es verlangt.</li>
+    <li>Kein Training: Nach den Commercial Terms of Service trainiert Anthropic keine Modelle mit Inhalten aus der Schnittstelle.</li>
+    <li>Kinder- und Datenschutz: Anthropic verlangt von Angeboten, die Minderjährige nutzen, dass sie die Vorschriften zum Kinder- und Datenschutz einhalten und offen sagen, dass eine KI antwortet. malziPROMPT hält diese Vorschriften ein und nennt die KI im Infoteil, im Impressum und hier.</li>
+    <li>Für diese Verarbeitung gilt das Data Processing Addendum von Anthropic: <a href="https://www.anthropic.com/legal/data-processing-addendum">anthropic.com/legal/data-processing-addendum</a>. Die allgemeine Datenschutzerklärung von Anthropic gilt für diese Daten nicht.</li>
+  </ul>
+
+  <h3>Übermittlung in Länder außerhalb der EU</h3>
+  <ul>
+    <li>Anthropic bietet keine Verarbeitung in der EU an. Die KI rechnet in den USA oder in anderen Ländern, gespeichert wird in den USA.</li>
+    <li>Die Übermittlung ist über das Data Processing Addendum mit Standardvertragsklauseln der EU-Kommission abgesichert (Modul 2 und 3).</li>
+    <li>Anthropic setzt Unterauftragsverarbeiter ein; die Liste nennt das Trust Center von Anthropic: <a href="https://trust.anthropic.com">trust.anthropic.com</a></li>
+  </ul>
+
+  <h3>Automatisierte Entscheidungen</h3>
+  <p>Es gibt keine automatisierte Entscheidung im Sinn von Art. 22 DSGVO. Die KI stellt Fragen und schlägt einen Prompt vor. Was die Person damit macht, entscheidet sie selbst.</p>
+
+  <h3>Aufhören</h3>
+  <p>Wer den Tab schließt, schickt nichts mehr. Was schon geschickt wurde, liegt nicht auf dem Server dieser Seite. Anthropic löscht es spätestens nach 30 Tagen; die Ausnahmen stehen oben bei „Anthropic als Auftragsverarbeiter“.</p>
+
+  <footer class="fuss"><nav class="kacheln" aria-label="Mehr wissen"><a class="kachel" id="fuss-ueber" href="./#ueber"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><b>Was ist malzi&shy;PROMPT?</b></a><a class="kachel" href="dokumente/prompts-in-bausteinen-kurzanleitung.pdf" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg><b>Kurz&shy;anleitung</b><i>PDF</i></a><a class="kachel" href="dokumente/prompts-in-bausteinen-konzept-und-belege.pdf" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg><b>Hand&shy;buch</b><i>PDF</i></a></nav><div class="recht"><a href="impressum.html">Impressum</a><span aria-hidden="true">·</span><a href="datenschutz.html">Datenschutz</a></div><div class="copy">© 2026 malziPROMPT · powered by <a class="marke" href="https://malziland.at/">malziland</a></div></footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,845 @@
+{
+    "fall": 15,
+    "titel": "Mathematik: Erklärung an Parallelbeispiel",
+    "fertiger_prompt": true,
+    "geschliffen": true,
+    "ki_anfragen": 7,
+    "warten_s": 77.6,
+    "ki_zeit_s": 82.6,
+    "ki_kosten_eur": 0.01356800565383914,
+    "deutungen": 1,
+    "deutung_kosten_eur": 0.00024347528725150467,
+    "jugend_sim_kosten_eur": 0.013662690133138792,
+    "befunde": [
+        "Server-Befund: EINGABEN: aus „ich check nicht wie man auf die formel kommt“ ist nicht im Prompt: check"
+    ],
+    "protokoll": [
+        {
+            "wer": "Seite",
+            "schritt": "klasse",
+            "bildschirm": "Frage: In welche Klasse gehst du?\nWarum? Dann passt die KI Wörter und Satzlänge an.\nSchule (antippen): Volksschule, Mittelschule, Poly, Berufsschule, Fachschule, AHS, HLW, HAK, HTL, BAfEP, Land- und Forstwirtschaft\nKlasse (nach der Schule antippen): Volksschule 1. bis 4.; Mittelschule 1. bis 4.; Poly ohne Klasse; Berufsschule 1. bis 4.; Fachschule 1. bis 4.; AHS 1. bis 8.; HLW 1. bis 5.; HAK 1. bis 5.; HTL 1. bis 5.; BAfEP 1. bis 5.; Land- und Forstwirtschaft 1. bis 5.\n(nur antippen: Schule, Klasse wie „AHS, 6.“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "AHS, 6.",
+            "herkunft": "simuliert"
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "wie rechnet man das? ich check nicht wie man auf die formel kommt"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 13.85,
+            "kosten_eur": 0.002429741929600584,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 118,
+                "cache_read_input_tokens": 42230,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 118,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1586,
+                "output_tokens_details": {
+                    "thinking_tokens": 927
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42230,
+                "ausgabe": 1586,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "aufgabe": {
+                    "frage": "Was soll die KI für dich machen, wenn du auf die Formel nicht kommst?",
+                    "betont": "machen",
+                    "warum": "Dann weiß die KI, welche Hilfe du brauchst.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Herleitung der Formel",
+                            "satz": "Erklär mir, wie man auf die Formel kommt.",
+                            "luecke": {
+                                "frage": "Welche Formel meinst du?",
+                                "betont": "Formel",
+                                "warum": "Nur du weißt, welche Formel dich gerade beschäftigt.",
+                                "beispiele": []
+                            },
+                            "eckdaten": {
+                                "titel": "Gibt es Zahlen, die die KI wissen muss?",
+                                "betont": "Zahlen",
+                                "warum": "Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.",
+                                "fragen": [],
+                                "frei": "Gibt es Zahlen, die die KI wissen muss?",
+                                "frei_art": "",
+                                "frei_bezug": "",
+                                "weitere": ""
+                            }
+                        },
+                        {
+                            "knopf": "Übungsaufgaben zur Formel",
+                            "satz": "Erstell mir Übungsaufgaben zur Formel.",
+                            "luecke": {
+                                "frage": "Welche Formel meinst du?",
+                                "betont": "Formel",
+                                "warum": "Nur du weißt, welche Formel dich gerade beschäftigt.",
+                                "beispiele": []
+                            },
+                            "eckdaten": {
+                                "titel": "Gibt es Zahlen, die die KI wissen muss?",
+                                "betont": "Zahlen",
+                                "warum": "Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.",
+                                "fragen": [],
+                                "frei": "Gibt es Zahlen, die die KI wissen muss?",
+                                "frei_art": "",
+                                "frei_bezug": "",
+                                "weitere": ""
+                            }
+                        },
+                        {
+                            "knopf": "Anwendung der Formel in einer Rechnung",
+                            "satz": "Zeig mir, wie man die Formel in einer Rechnung anwendet.",
+                            "luecke": {
+                                "frage": "Welche Formel meinst du?",
+                                "betont": "Formel",
+                                "warum": "Nur du weißt, welche Formel dich gerade beschäftigt.",
+                                "beispiele": []
+                            },
+                            "eckdaten": {
+                                "titel": "Gibt es Zahlen, die die KI wissen muss?",
+                                "betont": "Zahlen",
+                                "warum": "Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.",
+                                "fragen": [],
+                                "frei": "Gibt es Zahlen, die die KI wissen muss?",
+                                "frei_art": "",
+                                "frei_bezug": "",
+                                "weitere": ""
+                            }
+                        }
+                    ],
+                    "empfohlen": false
+                },
+                "hintergrund_satz": "",
+                "eigener_text": "",
+                "angabe": "",
+                "kind": ""
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"aufgabe\":{\"bekannt\":\"\",\"frage\":\"Was soll die KI für dich machen, wenn du auf die Formel nicht kommst?\",\"betont\":\"machen\",\"warum\":\"Dann weiß die KI, welche Hilfe du brauchst.\",\"vorschlaege\":[{\"knopf\":\"Erklärung der Formel an einem Beispiel\",\"satz\":\"Erklär mir Schritt für Schritt, wie man auf die Formel kommt, an einem ähnlichen Beispiel mit anderen Zahlen.\",\"luecke\":{\"frage\":\"Welche Formel meinst du?\",\"betont\":\"Formel\",\"warum\":\"Nur du weißt, welche Formel dich gerade beschäftigt.\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}},{\"knopf\":\"Übungsaufgaben zur Formel\",\"satz\":\"Erstell mir Übungsaufgaben zur Formel, mit den Lösungen getrennt am Ende.\",\"luecke\":{\"frage\":\"Welche Formel meinst du?\",\"betont\":\"Formel\",\"warum\":\"Nur du weißt, welche Formel dich gerade beschäftigt.\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}},{\"knopf\":\"Rechenweg einer ähnlichen Aufgabe\",\"satz\":\"Zeig mir den Rechenweg einer ähnlichen Aufgabe mit der Formel, Schritt für Schritt, damit ich meine Aufgabe selbst löse.\",\"luecke\":{\"frage\":\"Welche Formel meinst du?\",\"betont\":\"Formel\",\"warum\":\"Nur du weißt, welche Formel dich gerade beschäftigt.\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}}],\"empfohlen\":false},\"hintergrund_satz\":\"\",\"eigener_text\":\"\",\"angabe\":\"\",\"kind\":\"\"}",
+                "{\"hinweis\":\"\",\"aufgabe\":{\"bekannt\":\"\",\"frage\":\"Was soll die KI für dich machen, wenn du auf die Formel nicht kommst?\",\"betont\":\"machen\",\"warum\":\"Dann weiß die KI, welche Hilfe du brauchst.\",\"vorschlaege\":[{\"knopf\":\"Herleitung der Formel\",\"satz\":\"Erklär mir, wie man auf die Formel kommt.\",\"luecke\":{\"frage\":\"Welche Formel meinst du?\",\"betont\":\"Formel\",\"warum\":\"Nur du weißt, welche Formel dich gerade beschäftigt.\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}},{\"knopf\":\"Übungsaufgaben zur Formel\",\"satz\":\"Erstell mir Übungsaufgaben zur Formel.\",\"luecke\":{\"frage\":\"Welche Formel meinst du?\",\"betont\":\"Formel\",\"warum\":\"Nur du weißt, welche Formel dich gerade beschäftigt.\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}},{\"knopf\":\"Anwendung der Formel in einer Rechnung\",\"satz\":\"Zeig mir, wie man die Formel in einer Rechnung anwendet.\",\"luecke\":{\"frage\":\"Welche Formel meinst du?\",\"betont\":\"Formel\",\"warum\":\"Nur du weißt, welche Formel dich gerade beschäftigt.\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}}],\"empfohlen\":false},\"hintergrund_satz\":\"\",\"eigener_text\":\"\",\"angabe\":\"\",\"kind\":\"\"}"
+            ],
+            "problem": null,
+            "maengel": [
+                "aufgabe 1: satz mehr als knopf (schritt, schritt, ähnlichen, anderen, zahlen)",
+                "aufgabe 1: Konzept: Stil gehört in FORM (Schritt für Schritt)",
+                "aufgabe 2: satz mehr als knopf (lösungen, getrennt, ende)",
+                "aufgabe 2: Konzept: Lösungen gehört in FORM (mit den Lösungen getrennt)",
+                "aufgabe 3: satz mehr als knopf (schritt, schritt, selbst, löse)",
+                "aufgabe 3: Konzept: Stil gehört in FORM (Schritt für Schritt)"
+            ],
+            "anfrage_sha256": "b28b55df7eba587f56e303864d79aa99b66f062b8587d576259ff07fee9d97da",
+            "nachfrage_sha256": "0f878b8ed62243a3d3fa67655f56e64e5f67ec7966e5a9d2a3b35600630877c0"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "aufgabe",
+            "bildschirm": "Frage: Was soll die KI für dich machen, wenn du auf die Formel nicht kommst?\nWarum? Dann weiß die KI, welche Hilfe du brauchst.\n1. Herleitung der Formel\n2. Übungsaufgaben zur Formel\n3. Anwendung der Formel in einer Rechnung\n(oder selbst schreiben)",
+            "knoepfe": [
+                "Herleitung der Formel",
+                "Übungsaufgaben zur Formel",
+                "Anwendung der Formel in einer Rechnung"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: erklärung an nem ähnlichen beispiel mit anderen zahlen, nicht direkt nr 7",
+            "herkunft": "simuliert"
+        },
+        {
+            "wer": "Deutung",
+            "schritt": "aufgabe",
+            "dauer_s": 2.67,
+            "kosten_eur": 0.00024347528725150467,
+            "json": null,
+            "geprueft": "Felder",
+            "ersatz": {
+                "wahl": [],
+                "zusatz": "erklärung an nem ähnlichen beispiel mit anderen zahlen, nicht direkt nr 7",
+                "zurueck": [],
+                "frage": false,
+                "ziel": ""
+            },
+            "anfrage_sha256": "88eecf5f11f75f240117c3e11b71447a16117b8de48b24106ea8cc8289149b92",
+            "gelesen": "erklärung an nem ähnlichen beispiel mit anderen zahlen, nicht direkt nr 7"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "inhalte",
+            "dauer_s": 9.51,
+            "kosten_eur": 0.001772888929418202,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 4268,
+                "cache_read_input_tokens": 40925,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 4268,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 2002,
+                "output_tokens_details": {
+                    "thinking_tokens": 1794
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 40925,
+                "ausgabe": 2002,
+                "unbekannt": false
+            },
+            "json": {
+                "inhalte": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false,
+                    "herkunft": ""
+                },
+                "luecke": {
+                    "frage": "Welche Formel steht in Nr. 7?",
+                    "betont": "Formel",
+                    "warum": "Nur du weißt, welche Formel in deinem Blatt oder Buch steht.",
+                    "beispiele": []
+                },
+                "eckdaten": {
+                    "titel": "Gibt es Zahlen, die die KI wissen muss?",
+                    "betont": "Zahlen",
+                    "warum": "Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.",
+                    "fragen": [],
+                    "frei": "Gibt es Zahlen, die die KI wissen muss?",
+                    "frei_art": "",
+                    "frei_bezug": "",
+                    "weitere": ""
+                }
+            },
+            "roh": [
+                "{\"inhalte\":{\"bekannt\":\"Nr. 7 soll nicht direkt gelöst werden, sondern ein ähnliches Beispiel mit anderen Zahlen.\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false,\"lehrplan\":\"\"},\"luecke\":{\"frage\":\"Welche Formel steht in Nr. 7?\",\"betont\":\"Formel\",\"warum\":\"Nur du weißt, welche Formel in deinem Blatt oder Buch steht.\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "48bb2b03e4180df4f9b906d6b05240e1f2fad861c483863cd4a05acb34e1a90a"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "stichwort",
+            "bildschirm": "Frage: Welche Formel steht in Nr. 7?\nWarum? Nur du weißt, welche Formel in deinem Blatt oder Buch steht.\n1. Weiß ich noch nicht\n(oder selbst schreiben)",
+            "knoepfe": [
+                "Weiß ich noch nicht"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: f(t)=400*0,8^t",
+            "herkunft": "simuliert",
+            "gelesen": "f(t)=400*0,8^t"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "eckdaten",
+            "bildschirm": "Frage: Gibt es Zahlen, die die KI wissen muss?\nWarum? Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.\n(selbst schreiben, etwa „7 Minuten“; keine Angabe geht auch: „weiter“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: 400 mg, 20%, 3 h, 100 mg",
+            "herkunft": "simuliert",
+            "gelesen": "400 mg, 20%, 3 h, 100 mg"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "lage",
+            "dauer_s": 12.59,
+            "kosten_eur": 0.0021987324457413823,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 4222,
+                "cache_read_input_tokens": 42348,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 4222,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 2919,
+                "output_tokens_details": {
+                    "thinking_tokens": 2309
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42348,
+                "ausgabe": 2919,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "haengt": {
+                    "art": "lernen",
+                    "frage": "Wobei brauchst du bei der Formel am meisten Hilfe?",
+                    "betont": "Hilfe",
+                    "warum": "Dann erklärt die KI genau den Schritt, an dem du hängst.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Ich verstehe nicht, woher die 0,8 kommt",
+                            "satz": "Ich verstehe nicht, woher die 0,8 kommt"
+                        },
+                        {
+                            "knopf": "Ich weiß nicht, wie ich die Stunden in t einsetze",
+                            "satz": "Ich weiß nicht, wie ich die Stunden in t einsetze"
+                        },
+                        {
+                            "knopf": "Ich weiß nicht, wie ich ausrechne, wann nur noch 100 mg da sind",
+                            "satz": "Ich weiß nicht, wie ich ausrechne, wann nur noch 100 mg da sind"
+                        }
+                    ],
+                    "empfohlen": false
+                },
+                "wozu": {
+                    "schon": "",
+                    "frage": "Wofür brauchst du die Erklärung?",
+                    "betont": "Erklärung",
+                    "warum": "Dann passt die Erklärung zu dem, was als Nächstes kommt.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Ich mache damit meine Hausübung Nr. 7 und will sie selbst lösen können.",
+                            "satz": "Ich mache damit meine Hausübung Nr. 7 und will sie selbst lösen können."
+                        },
+                        {
+                            "knopf": "Ich lerne damit für den Test und will die Formel selbst anwenden können.",
+                            "satz": "Ich lerne damit für den Test und will die Formel selbst anwenden können."
+                        },
+                        {
+                            "knopf": "Ich bereite mich auf die nächste Mathestunde vor und will die Rechnung verstehen.",
+                            "satz": "Ich bereite mich auf die nächste Mathestunde vor und will die Rechnung verstehen."
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"haengt\":{\"art\":\"lernen\",\"bekannt\":\"Formel f(t)=400*0,8^t, Start 400 mg, Abnahme 20 %, Dauer 3 h, Ziel 100 mg\",\"frage\":\"Wobei brauchst du bei der Formel am meisten Hilfe?\",\"betont\":\"Hilfe\",\"warum\":\"Dann erklärt die KI genau den Schritt, an dem du hängst.\",\"vorschlaege\":[{\"knopf\":\"Ich verstehe nicht, woher die 0,8 kommt\"},{\"knopf\":\"Ich weiß nicht, wie ich die Stunden in t einsetze\"},{\"knopf\":\"Ich weiß nicht, wie ich ausrechne, wann nur noch 100 mg da sind\"}],\"empfohlen\":false,\"anfang\":\"\"},\"wozu\":{\"schon\":\"\",\"frage\":\"Wofür brauchst du die Erklärung?\",\"betont\":\"Erklärung\",\"warum\":\"Dann passt die Erklärung zu dem, was als Nächstes kommt.\",\"vorschlaege\":[{\"knopf\":\"Ich mache damit meine Hausübung Nr. 7 und will sie selbst lösen können.\",\"satz\":\"Ich mache damit meine Hausübung Nr. 7 und will sie selbst lösen können.\"},{\"knopf\":\"Ich lerne damit für den Test und will die Formel selbst anwenden können.\",\"satz\":\"Ich lerne damit für den Test und will die Formel selbst anwenden können.\"},{\"knopf\":\"Ich bereite mich auf die nächste Mathestunde vor und will die Rechnung verstehen.\",\"satz\":\"Ich bereite mich auf die nächste Mathestunde vor und will die Rechnung verstehen.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "6f869830f12c8c5d47f63e13cfc2eec6b3ee7eeef64a4b02c8dd1fa4e199dd8e"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "inhalte",
+            "text": "entfällt (keine Frage)"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "haengt",
+            "bildschirm": "Frage: Wobei brauchst du bei der Formel am meisten Hilfe?\nWarum? Dann erklärt die KI genau den Schritt, an dem du hängst.\n1. Ich verstehe nicht, woher die 0,8 kommt\n2. Ich weiß nicht, wie ich die Stunden in t einsetze\n3. Ich weiß nicht, wie ich ausrechne, wann nur noch 100 mg da sind\n(mehrere wählbar, keiner geht auch, oder selbst schreiben)",
+            "knoepfe": [
+                "Ich verstehe nicht, woher die 0,8 kommt",
+                "Ich weiß nicht, wie ich die Stunden in t einsetze",
+                "Ich weiß nicht, wie ich ausrechne, wann nur noch 100 mg da sind"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1 und 3",
+            "herkunft": "simuliert",
+            "gelesen": "Ich verstehe nicht, woher die 0,8 kommt, Ich weiß nicht, wie ich ausrechne, wann nur noch 100 mg da sind"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "wozu",
+            "bildschirm": "Frage: Wofür brauchst du die Erklärung?\nWarum? Dann passt die Erklärung zu dem, was als Nächstes kommt.\n1. Ich mache damit meine Hausübung Nr. 7 und will sie selbst lösen können.\n2. Ich lerne damit für den Test und will die Formel selbst anwenden können.\n3. Ich bereite mich auf die nächste Mathestunde vor und will die Rechnung verstehen.\n(oder selbst schreiben)",
+            "knoepfe": [
+                "Ich mache damit meine Hausübung Nr. 7 und will sie selbst lösen können.",
+                "Ich lerne damit für den Test und will die Formel selbst anwenden können.",
+                "Ich bereite mich auf die nächste Mathestunde vor und will die Rechnung verstehen."
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1",
+            "herkunft": "simuliert",
+            "gelesen": "Ich mache damit meine Hausübung Nr. 7 und will sie selbst lösen können."
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 3.51,
+            "kosten_eur": 0.0008616633229983585,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 2050,
+                "cache_read_input_tokens": 40925,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 2050,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 558,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 40925,
+                "ausgabe": 558,
+                "unbekannt": false
+            },
+            "json": {
+                "umfang": {
+                    "frage": "Wie viele Beispiele soll die Erklärung haben?",
+                    "betont": "Beispiele",
+                    "warum": "Dann weiß die KI, wie viel Platz die Erklärung braucht.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "1 Beispiel",
+                            "satz": "Es ist 1 Beispiel."
+                        },
+                        {
+                            "knopf": "2 Beispiele",
+                            "satz": "Es sind 2 Beispiele."
+                        },
+                        {
+                            "knopf": "3 Beispiele",
+                            "satz": "Es sind 3 Beispiele."
+                        }
+                    ],
+                    "empfohlen": false
+                },
+                "form": {
+                    "frage": "Wie soll die Erklärung aufgebaut sein?",
+                    "betont": "aufgebaut",
+                    "warum": "Dann kannst du die Schritte auf deine Hausübung übertragen.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Schritte mit Zwischenrechnungen",
+                            "satz": "Schritte mit Zwischenrechnungen"
+                        },
+                        {
+                            "knopf": "Erklärung der 0,8 vorab",
+                            "satz": "Erklärung der 0,8 vorab"
+                        },
+                        {
+                            "knopf": "Lösungsweg mit Satzanfängen",
+                            "satz": "Lösungsweg mit Satzanfängen"
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"umfang\":{\"frage\":\"Wie viele Beispiele soll die Erklärung haben?\",\"betont\":\"Beispiele\",\"warum\":\"Dann weiß die KI, wie viel Platz die Erklärung braucht.\",\"vorschlaege\":[{\"knopf\":\"1 Beispiel\",\"satz\":\"Es ist 1 Beispiel.\"},{\"knopf\":\"2 Beispiele\",\"satz\":\"Es sind 2 Beispiele.\"},{\"knopf\":\"3 Beispiele\",\"satz\":\"Es sind 3 Beispiele.\"}],\"empfohlen\":false},\"form\":{\"bekannt\":\"Ein Beispiel mit anderen Zahlen als in Nr. 7, Formel f(t)=400*0,8^t, Werte 400 mg, 20%, 3 h und 100 mg, Ziel ist die eigene Hausübung.\",\"frage\":\"Wie soll die Erklärung aufgebaut sein?\",\"betont\":\"aufgebaut\",\"warum\":\"Dann kannst du die Schritte auf deine Hausübung übertragen.\",\"vorschlaege\":[{\"knopf\":\"Schritte mit Zwischenrechnungen\",\"satz\":\"Jeder Schritt steht mit seiner Zwischenrechnung untereinander.\"},{\"knopf\":\"Erklärung der 0,8 vorab\",\"satz\":\"Zuerst steht, woher die 0,8 bei 20 Prozent Abnahme kommt.\"},{\"knopf\":\"Lösungsweg mit Satzanfängen\",\"satz\":\"Am Ende stehen Satzanfänge, mit denen ich die Hausübung selbst löse.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "form 1: satz mehr als knopf (seiner)",
+                "form 2: satz mehr als knopf (zuerst, prozent, abnahme)",
+                "form 3: satz mehr als knopf (ende, denen, löse)"
+            ],
+            "anfrage_sha256": "202b7662c296dd33c0efbeeb1603593700eda13e89024e28ed158fe618256e85"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "umfang",
+            "bildschirm": "Frage: Wie viele Beispiele soll die Erklärung haben?\nWarum? Dann weiß die KI, wie viel Platz die Erklärung braucht.\n1. 1 Beispiel\n2. 2 Beispiele\n3. 3 Beispiele\n4. Weiß ich noch nicht\n(oder selbst schreiben)",
+            "knoepfe": [
+                "1 Beispiel",
+                "2 Beispiele",
+                "3 Beispiele",
+                "Weiß ich noch nicht"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1",
+            "herkunft": "simuliert",
+            "gelesen": "1 Beispiel"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "form",
+            "bildschirm": "Frage: Wie soll die Erklärung aufgebaut sein?\nWarum? Dann kannst du die Schritte auf deine Hausübung übertragen.\n1. Schritte mit Zwischenrechnungen\n2. Erklärung der 0,8 vorab\n3. Lösungsweg mit Satzanfängen\n(mehrere wählbar, oder selbst schreiben)",
+            "knoepfe": [
+                "Schritte mit Zwischenrechnungen",
+                "Erklärung der 0,8 vorab",
+                "Lösungsweg mit Satzanfängen"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1, 2 und 3",
+            "herkunft": "simuliert",
+            "gelesen": "Schritte mit Zwischenrechnungen, Erklärung der 0,8 vorab, Lösungsweg mit Satzanfängen"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 7.68,
+            "kosten_eur": 0.001659593288345796,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 511,
+                "cache_read_input_tokens": 42975,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 511,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 400,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42975,
+                "ausgabe": 400,
+                "unbekannt": false
+            },
+            "json": {
+                "passt_wenn": {
+                    "frage": "Woran merkst du, dass dir die Erklärung hilft?",
+                    "betont": "hilft",
+                    "warum": "Die KI prüft ihre Antwort vor dem Abschicken dagegen.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Die Erklärung zeigt, wie aus der Abnahme in Prozent der Faktor entsteht",
+                            "satz": "Die Erklärung zeigt, wie aus der Abnahme in Prozent der Faktor entsteht."
+                        },
+                        {
+                            "knopf": "Die Erklärung zeigt, wie man die Zeit ausrechnet, bis nur noch der Rest übrig ist",
+                            "satz": "Die Erklärung zeigt, wie man die Zeit ausrechnet, bis nur noch der Rest übrig ist."
+                        },
+                        {
+                            "knopf": "Am Ende steht ein Satz, wie man die Rechnung auf eine andere Aufgabe überträgt",
+                            "satz": "Am Ende steht ein Satz, wie man die Rechnung auf eine andere Aufgabe überträgt."
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"passt_wenn\":{\"bekannt\":\"FORM: 1 Beispiel, Schritte mit Zwischenrechnungen, Erklärung der 0,8 vorab, Lösungsweg mit Satzanfängen. Die Person hat keinen Punkt der Prüfliste gewählt.\",\"frage\":\"Woran merkst du, dass dir die Erklärung hilft?\",\"betont\":\"hilft\",\"warum\":\"Die KI prüft ihre Antwort vor dem Abschicken dagegen.\",\"vorschlaege\":[{\"knopf\":\"Zu jedem Schritt steht, warum er gemacht wird\",\"satz\":\"Zu jedem Schritt steht, warum er gemacht wird.\"},{\"knopf\":\"Die 0,8 wird aus den 20 Prozent Abnahme hergeleitet\",\"satz\":\"Die 0,8 wird aus den 20 Prozent Abnahme hergeleitet.\"},{\"knopf\":\"Die Rechnung für die 100 mg endet mit einem Satz zur Zeit t\",\"satz\":\"Die Rechnung für die 100 mg endet mit einem Satz zur Zeit t.\"}],\"empfohlen\":false}}",
+                "{\"passt_wenn\":{\"bekannt\":\"\",\"frage\":\"Woran merkst du, dass dir die Erklärung hilft?\",\"betont\":\"hilft\",\"warum\":\"Die KI prüft ihre Antwort vor dem Abschicken dagegen.\",\"vorschlaege\":[{\"knopf\":\"Die Erklärung zeigt, wie aus der Abnahme in Prozent der Faktor entsteht\",\"satz\":\"Die Erklärung zeigt, wie aus der Abnahme in Prozent der Faktor entsteht.\"},{\"knopf\":\"Die Erklärung zeigt, wie man die Zeit ausrechnet, bis nur noch der Rest übrig ist\",\"satz\":\"Die Erklärung zeigt, wie man die Zeit ausrechnet, bis nur noch der Rest übrig ist.\"},{\"knopf\":\"Am Ende steht ein Satz, wie man die Rechnung auf eine andere Aufgabe überträgt\",\"satz\":\"Am Ende steht ein Satz, wie man die Rechnung auf eine andere Aufgabe überträgt.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "passt_wenn 2: wiederholt nur eine Zahl aus FORM oder den Eckdaten (0,8, 20); prüf stattdessen, ob die Antwort hilft",
+                "passt_wenn 3: wiederholt nur eine Zahl aus FORM oder den Eckdaten (100); prüf stattdessen, ob die Antwort hilft",
+                "passt_wenn 3: greift nicht auf, was die KI über die Person wissen soll („Ich verstehe nicht, woher die 0,8 kommt Ich weiß nicht, wie ich ausrechne, wann nur noch 100 mg da sind“); mindestens ein Punkt prüft, ob die Antwort genau darauf eingeht",
+                "passt_wenn 3: prüft keine gewählte Sache; höchstens ein Prüfpunkt ist formal, mindestens 1 prüft, wie die Antwort bei einem gewählten Inhalt, der Antwort auf die Lücke oder der Lage hilft"
+            ],
+            "anfrage_sha256": "6abd9e7222fb5c0d71debc481a1f337faf1e789660bca8587175ab81822fb717",
+            "nachfrage_sha256": "fb35e3af288ef49934f56a81c10458ff89975c6376a002a8203603c9dc70a97c"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "passt_wenn",
+            "bildschirm": "Frage: Woran merkst du, dass dir die Erklärung hilft?\nWarum? Die KI prüft ihre Antwort vor dem Abschicken dagegen.\n1. Die Erklärung zeigt, wie aus der Abnahme in Prozent der Faktor entsteht\n2. Die Erklärung zeigt, wie man die Zeit ausrechnet, bis nur noch der Rest übrig ist\n3. Am Ende steht ein Satz, wie man die Rechnung auf eine andere Aufgabe überträgt\n(mehrere wählbar, oder selbst schreiben)",
+            "knoepfe": [
+                "Die Erklärung zeigt, wie aus der Abnahme in Prozent der Faktor entsteht",
+                "Die Erklärung zeigt, wie man die Zeit ausrechnet, bis nur noch der Rest übrig ist",
+                "Am Ende steht ein Satz, wie man die Rechnung auf eine andere Aufgabe überträgt"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1, 2 und 3",
+            "herkunft": "simuliert",
+            "gelesen": "Die Erklärung zeigt, wie aus der Abnahme in Prozent der Faktor entsteht, Die Erklärung zeigt, wie man die Zeit ausrechnet, bis nur noch der Rest übrig ist, Am Ende steht ein Satz, wie man die Rechnung auf eine andere Aufgabe überträgt"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "ergaenzung",
+            "bildschirm": "Frage: Fehlt noch etwas Wichtiges?\nWarum? Jetzt kannst du dazuschreiben, wonach bisher nicht gefragt wurde. Fällt dir nichts ein? Dann tipp einfach auf „Prompt fertigstellen“.\nSchreibfeld (grau darin, bis du tippst): Zum Beispiel: „Skonto muss dabei sein“, „das Great Barrier Reef soll vorkommen“ oder „bitte mit Quellenangaben“\nKnopf: Prompt fertigstellen\n(freiwillig: selbst schreiben, oder „weiter“ für „Prompt fertigstellen“ ohne Text)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: auflösen nach t mit log, kontrolle mit geogebra; nicht lösung von nr 7",
+            "herkunft": "simuliert",
+            "gelesen": "auflösen nach t mit log, kontrolle mit geogebra; nicht lösung von nr 7"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "beispiel",
+            "text": "Hast du ein Blatt dazu? -> Ja, die Angabe oder ein Arbeitsblatt von der Schule"
+        },
+        {
+            "wer": "Seite",
+            "text": "ROHFASSUNG:\nAUFGABE: Erklärung an nem ähnlichen beispiel mit anderen zahlen, nicht direkt nr 7. Gemeint ist: f(t)=400*0,8^t.\n\nWOZU: Ich mache damit meine Hausübung Nr. 7 und will sie selbst lösen können.\n\nHINTERGRUND: Ich gehe in Österreich in die 10. Schulstufe (6. Klasse AHS). Ich verstehe nicht, woher die 0,8 kommt. Ich weiß nicht, wie ich ausrechne, wann nur noch 100 mg da sind. Halte dich an diese Angaben: auflösen nach t mit log, kontrolle mit geogebra; nicht lösung von nr 7. Die Angabe der Schule füge ich unter diesem Prompt ein. Halte dich an jeden Punkt darin, außer AUFGABE oder FORM sagen etwas anderes.\n\nFORM: Es ist 1 Beispiel. Schritte mit Zwischenrechnungen. Erklärung der 0,8 vorab. Lösungsweg mit Satzanfängen. 400 mg, 20%, 3 h, 100 mg.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Die Erklärung zeigt, wie aus der Abnahme in Prozent der Faktor entsteht. Die Erklärung zeigt, wie man die Zeit ausrechnet, bis nur noch der Rest übrig ist. Am Ende steht ein Satz, wie man die Rechnung auf eine andere Aufgabe überträgt. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 18.58,
+            "kosten_eur": 0.00239597847893489,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1290,
+                "cache_read_input_tokens": 20928,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1290,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 4513,
+                "output_tokens_details": {
+                    "thinking_tokens": 3798
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 20928,
+                "ausgabe": 4513,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Erklär mir die Formel f(t)=400*0,8^t an einem ähnlichen Beispiel mit anderen Zahlen.",
+                "wozu": "Ich mache damit meine Hausübung Nr. 7 und will sie selbst lösen können.",
+                "lage": "Ich verstehe nicht, woher die 0,8 kommt. Ich weiß nicht, wie ich ausrechne, wann nur noch 100 mg da sind. Meine Aufgabe nennt die Zahlen 400 mg, 20 %, 3 h und 100 mg.",
+                "offen": [],
+                "fehlt": [],
+                "stoff": [
+                    "Faktor aus der Abnahme in Prozent",
+                    "Zeit, bis nur noch der Rest übrig ist",
+                    "Auflösen nach t mit log"
+                ],
+                "form": "Rechne meine Hausübung Nr. 7 nicht vor, sondern zeig die Schritte an einem ähnlichen Beispiel mit anderen Zahlen. Erklär zuerst, woher die 0,8 kommt, und zeig dann Schritt für Schritt mit Zwischenrechnungen, wie man ausrechnet, wann nur noch der Rest übrig ist. Schreib den Lösungsweg mit Satzanfängen wie „Zuerst …“, „Dann …“ und „Also …“. Löse nach t mit dem Logarithmus auf und kontrolliere das Ergebnis mit GeoGebra. Am Ende steht ein Satz, wie man die Rechnung auf eine andere Aufgabe überträgt.",
+                "passt_wenn": [],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "Das ist Stoff aus Mathematik. Bei einer Abnahme um einen festen Prozentsatz ist der Faktor eins minus Prozentsatz, also als Dezimalzahl geschrieben. Typische Fehler sind, den Prozentsatz direkt als Faktor zu nehmen, oder beim Auflösen nach der Hochzahl den Logarithmus falsch anzuwenden."
+            },
+            "anfrage_sha256": "a8ffab5803b7476e7c84a0a4f52345593da3df99ca0d70599621810f584c63f9"
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 14.24,
+            "kosten_eur": 0.0020059319715484223,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 2421,
+                "cache_read_input_tokens": 22218,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 2421,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 3349,
+                "output_tokens_details": {
+                    "thinking_tokens": 2581
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 22218,
+                "ausgabe": 3349,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Erklär mir die Formel f(t)=400*0,8^t an einem ähnlichen Beispiel mit anderen Zahlen.",
+                "wozu": "Ich mache damit meine Hausübung Nr. 7 und will sie selbst lösen können.",
+                "lage": "Ich verstehe nicht, wie man auf die Formel kommt. Ich verstehe nicht, woher die 0,8 kommt. Ich weiß nicht, wie ich ausrechne, wann nur noch 100 mg da sind. Meine Aufgabe nennt die Zahlen 400 mg, 20 %, 3 h und 100 mg.",
+                "offen": [],
+                "fehlt": [],
+                "stoff": [
+                    "Faktor aus der Abnahme in Prozent",
+                    "Zeit, bis nur noch der Rest übrig ist",
+                    "Logarithmus zum Auflösen nach t"
+                ],
+                "form": "Rechne meine Hausübung Nr. 7 nicht direkt vor, sondern zeig die Schritte an einem ähnlichen Beispiel mit anderen Zahlen. Gib die Lösung von Nr. 7 nicht an. Erklär zuerst, woher die 0,8 kommt, und zeig dann Schritt für Schritt mit Zwischenrechnungen, wie man ausrechnet, wann nur noch der Rest übrig ist. Schreib den Lösungsweg mit Satzanfängen wie „Zuerst …“, „Dann …“ und „Also …“. Löse nach t mit dem Logarithmus auf und kontrolliere das Ergebnis mit GeoGebra. Am Ende steht ein Satz, wie man die Rechnung auf eine andere Aufgabe überträgt.",
+                "passt_wenn": [],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "Das ist Stoff aus Mathematik. Bei einer Abnahme um einen festen Prozentsatz ist der Faktor eins minus Prozentsatz, also als Dezimalzahl geschrieben. Typische Fehler sind, den Prozentsatz direkt als Faktor zu nehmen, oder beim Auflösen nach der Hochzahl den Logarithmus falsch anzuwenden."
+            },
+            "anfrage_sha256": "88587c3ebbc5f51645205fe96fbc10b799c18d9b820fe1bb3356a2620272a230"
+        },
+        {
+            "wer": "Seite",
+            "text": "SCHLUSS: gilt zuordnung2",
+            "schritte": [
+                {
+                    "prompt": "AUFGABE: Erklär mir die Formel f(t)=400*0,8^t an einem ähnlichen Beispiel mit anderen Zahlen.\n\nWOZU: Ich mache damit meine Hausübung Nr. 7 und will sie selbst lösen können.\n\nHINTERGRUND: Ich gehe in Österreich in die 10. Schulstufe (6. Klasse AHS). Ich verstehe nicht, woher die 0,8 kommt. Ich weiß nicht, wie ich ausrechne, wann nur noch 100 mg da sind. Meine Aufgabe nennt die Zahlen 400 mg, 20 %, 3 h und 100 mg. Halte dich an diese Angaben: Faktor aus der Abnahme in Prozent; Zeit, bis nur noch der Rest übrig ist; Auflösen nach t mit log. Das ist Stoff aus Mathematik. Bei einer Abnahme um einen festen Prozentsatz ist der Faktor eins minus Prozentsatz, also als Dezimalzahl geschrieben. Typische Fehler sind, den Prozentsatz direkt als Faktor zu nehmen, oder beim Auflösen nach der Hochzahl den Logarithmus falsch anzuwenden. Die Angabe der Schule füge ich unter diesem Prompt ein. Halte dich an jeden Punkt darin, außer AUFGABE oder FORM sagen etwas anderes.\n\nFORM: Rechne meine Hausübung Nr. 7 nicht vor, sondern zeig die Schritte an einem ähnlichen Beispiel mit anderen Zahlen. Erklär zuerst, woher die 0,8 kommt, und zeig dann Schritt für Schritt mit Zwischenrechnungen, wie man ausrechnet, wann nur noch der Rest übrig ist. Schreib den Lösungsweg mit Satzanfängen wie „Zuerst …“, „Dann …“ und „Also …“. Löse nach t mit dem Logarithmus auf und kontrolliere das Ergebnis mit GeoGebra. Am Ende steht ein Satz, wie man die Rechnung auf eine andere Aufgabe überträgt.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Die Erklärung zeigt, wie aus der Abnahme in Prozent der Faktor entsteht. Die Erklärung zeigt, wie man die Zeit ausrechnet, bis nur noch der Rest übrig ist. Am Ende steht ein Satz, wie man die Rechnung auf eine andere Aufgabe überträgt. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "aufgabe": "Erklär mir die Formel f(t)=400*0,8^t an einem ähnlichen Beispiel mit anderen Zahlen.",
+                        "wozu": "Ich mache damit meine Hausübung Nr. 7 und will sie selbst lösen können.",
+                        "lage": "Ich verstehe nicht, woher die 0,8 kommt. Ich weiß nicht, wie ich ausrechne, wann nur noch 100 mg da sind. Meine Aufgabe nennt die Zahlen 400 mg, 20 %, 3 h und 100 mg.",
+                        "form": "Rechne meine Hausübung Nr. 7 nicht vor, sondern zeig die Schritte an einem ähnlichen Beispiel mit anderen Zahlen. Erklär zuerst, woher die 0,8 kommt, und zeig dann Schritt für Schritt mit Zwischenrechnungen, wie man ausrechnet, wann nur noch der Rest übrig ist. Schreib den Lösungsweg mit Satzanfängen wie „Zuerst …“, „Dann …“ und „Also …“. Löse nach t mit dem Logarithmus auf und kontrolliere das Ergebnis mit GeoGebra. Am Ende steht ein Satz, wie man die Rechnung auf eine andere Aufgabe überträgt.",
+                        "offen": [],
+                        "fehlt": [],
+                        "stoff": [
+                            "Faktor aus der Abnahme in Prozent",
+                            "Zeit, bis nur noch der Rest übrig ist",
+                            "Auflösen nach t mit log"
+                        ],
+                        "passt_wenn": [],
+                        "erst_fragen": "",
+                        "fachwissen": "Das ist Stoff aus Mathematik. Bei einer Abnahme um einen festen Prozentsatz ist der Faktor eins minus Prozentsatz, also als Dezimalzahl geschrieben. Typische Fehler sind, den Prozentsatz direkt als Faktor zu nehmen, oder beim Auflösen nach der Hochzahl den Logarithmus falsch anzuwenden.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [
+                        "„nicht\/kein\/ohne“ weggefallen"
+                    ],
+                    "befunde": [
+                        "EINGABEN: aus „ich check nicht wie man auf die formel kommt“ ist nicht im Prompt: check",
+                        "EINGABEN: aus „nicht direkt nr 7“ ist nicht im Prompt: direkt"
+                    ],
+                    "vermerke": [],
+                    "versuch": 1
+                },
+                {
+                    "prompt": "AUFGABE: Erklär mir die Formel f(t)=400*0,8^t an einem ähnlichen Beispiel mit anderen Zahlen.\n\nWOZU: Ich mache damit meine Hausübung Nr. 7 und will sie selbst lösen können.\n\nHINTERGRUND: Ich gehe in Österreich in die 10. Schulstufe (6. Klasse AHS). Ich verstehe nicht, wie man auf die Formel kommt. Ich verstehe nicht, woher die 0,8 kommt. Ich weiß nicht, wie ich ausrechne, wann nur noch 100 mg da sind. Meine Aufgabe nennt die Zahlen 400 mg, 20 %, 3 h und 100 mg. Halte dich an diese Angaben: Faktor aus der Abnahme in Prozent; Zeit, bis nur noch der Rest übrig ist; Logarithmus zum Auflösen nach t. Das ist Stoff aus Mathematik. Bei einer Abnahme um einen festen Prozentsatz ist der Faktor eins minus Prozentsatz, also als Dezimalzahl geschrieben. Typische Fehler sind, den Prozentsatz direkt als Faktor zu nehmen, oder beim Auflösen nach der Hochzahl den Logarithmus falsch anzuwenden. Die Angabe der Schule füge ich unter diesem Prompt ein. Halte dich an jeden Punkt darin, außer AUFGABE oder FORM sagen etwas anderes.\n\nFORM: Rechne meine Hausübung Nr. 7 nicht direkt vor, sondern zeig die Schritte an einem ähnlichen Beispiel mit anderen Zahlen. Erklär zuerst, woher die 0,8 kommt, und zeig dann Schritt für Schritt mit Zwischenrechnungen, wie man ausrechnet, wann nur noch der Rest übrig ist. Schreib den Lösungsweg mit Satzanfängen wie „Zuerst …“, „Dann …“ und „Also …“. Löse nach t mit dem Logarithmus auf und kontrolliere das Ergebnis mit GeoGebra. Am Ende steht ein Satz, wie man die Rechnung auf eine andere Aufgabe überträgt.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Die Erklärung zeigt, wie aus der Abnahme in Prozent der Faktor entsteht. Die Erklärung zeigt, wie man die Zeit ausrechnet, bis nur noch der Rest übrig ist. Am Ende steht ein Satz, wie man die Rechnung auf eine andere Aufgabe überträgt. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "form": "Rechne meine Hausübung Nr. 7 nicht direkt vor, sondern zeig die Schritte an einem ähnlichen Beispiel mit anderen Zahlen. Erklär zuerst, woher die 0,8 kommt, und zeig dann Schritt für Schritt mit Zwischenrechnungen, wie man ausrechnet, wann nur noch der Rest übrig ist. Schreib den Lösungsweg mit Satzanfängen wie „Zuerst …“, „Dann …“ und „Also …“. Löse nach t mit dem Logarithmus auf und kontrolliere das Ergebnis mit GeoGebra. Am Ende steht ein Satz, wie man die Rechnung auf eine andere Aufgabe überträgt.",
+                        "aufgabe": "Erklär mir die Formel f(t)=400*0,8^t an einem ähnlichen Beispiel mit anderen Zahlen.",
+                        "wozu": "Ich mache damit meine Hausübung Nr. 7 und will sie selbst lösen können.",
+                        "lage": "Ich verstehe nicht, wie man auf die Formel kommt. Ich verstehe nicht, woher die 0,8 kommt. Ich weiß nicht, wie ich ausrechne, wann nur noch 100 mg da sind. Meine Aufgabe nennt die Zahlen 400 mg, 20 %, 3 h und 100 mg.",
+                        "offen": [],
+                        "fehlt": [],
+                        "stoff": [
+                            "Faktor aus der Abnahme in Prozent",
+                            "Zeit, bis nur noch der Rest übrig ist",
+                            "Logarithmus zum Auflösen nach t"
+                        ],
+                        "passt_wenn": [],
+                        "erst_fragen": "",
+                        "fachwissen": "Das ist Stoff aus Mathematik. Bei einer Abnahme um einen festen Prozentsatz ist der Faktor eins minus Prozentsatz, also als Dezimalzahl geschrieben. Typische Fehler sind, den Prozentsatz direkt als Faktor zu nehmen, oder beim Auflösen nach der Hochzahl den Logarithmus falsch anzuwenden.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [],
+                    "befunde": [
+                        "EINGABEN: aus „ich check nicht wie man auf die formel kommt“ ist nicht im Prompt: check"
+                    ],
+                    "vermerke": [],
+                    "versuch": 2,
+                    "repariert": [
+                        "form: Satz gestrichen („Gib die Lösung von Nr. 7 nicht an.“)"
+                    ]
+                }
+            ]
+        },
+        {
+            "wer": "Seite",
+            "text": "FERTIGER PROMPT:\nAUFGABE: Erklär mir die Formel f(t)=400*0,8^t an einem ähnlichen Beispiel mit anderen Zahlen.\n\nWOZU: Ich mache damit meine Hausübung Nr. 7 und will sie selbst lösen können.\n\nHINTERGRUND: Ich gehe in Österreich in die 10. Schulstufe (6. Klasse AHS). Ich verstehe nicht, wie man auf die Formel kommt. Ich verstehe nicht, woher die 0,8 kommt. Ich weiß nicht, wie ich ausrechne, wann nur noch 100 mg da sind. Meine Aufgabe nennt die Zahlen 400 mg, 20 %, 3 h und 100 mg. Halte dich an diese Angaben: Faktor aus der Abnahme in Prozent; Zeit, bis nur noch der Rest übrig ist; Logarithmus zum Auflösen nach t. Das ist Stoff aus Mathematik. Bei einer Abnahme um einen festen Prozentsatz ist der Faktor eins minus Prozentsatz, also als Dezimalzahl geschrieben. Typische Fehler sind, den Prozentsatz direkt als Faktor zu nehmen, oder beim Auflösen nach der Hochzahl den Logarithmus falsch anzuwenden. Die Angabe der Schule füge ich unter diesem Prompt ein. Halte dich an jeden Punkt darin, außer AUFGABE oder FORM sagen etwas anderes.\n\nFORM: Rechne meine Hausübung Nr. 7 nicht direkt vor, sondern zeig die Schritte an einem ähnlichen Beispiel mit anderen Zahlen. Erklär zuerst, woher die 0,8 kommt, und zeig dann Schritt für Schritt mit Zwischenrechnungen, wie man ausrechnet, wann nur noch der Rest übrig ist. Schreib den Lösungsweg mit Satzanfängen wie „Zuerst …“, „Dann …“ und „Also …“. Löse nach t mit dem Logarithmus auf und kontrolliere das Ergebnis mit GeoGebra. Am Ende steht ein Satz, wie man die Rechnung auf eine andere Aufgabe überträgt.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Die Erklärung zeigt, wie aus der Abnahme in Prozent der Faktor entsteht. Die Erklärung zeigt, wie man die Zeit ausrechnet, bis nur noch der Rest übrig ist. Am Ende steht ein Satz, wie man die Rechnung auf eine andere Aufgabe überträgt. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        }
+    ],
+    "konzepttreu": true,
+    "messabbruch": false,
+    "trocken": false,
+    "anleitungen": {
+        "lehrplan\/lehrplan_ahs.json": "d96a8a01d40871869ca6757a6d616583cdf1c0074f089ffeb4aec9ae93dba2b1",
+        "lehrplan\/lehrplan_bafep.json": "b799ad409b93ce550dbd67dfbd453b50662c6d4ff9d35065e716676b5e088b2e",
+        "lehrplan\/lehrplan_berufsschule.json": "e35abf8a1a13fc3089061d517519d9edb824b19f4c865d9f62e55b0a8af3acf4",
+        "lehrplan\/lehrplan_fachschule.json": "d9c8e7e547631c5d66ee292478daa4b304fbe8aecf3ddcb3bd6309f5bab31968",
+        "lehrplan\/lehrplan_hak.json": "0b8aff5fd5b5f906e546f20af4dce14ca314625726e3e454a36f358a433911ec",
+        "lehrplan\/lehrplan_hlw.json": "31dd7134b1a5e4c3f9b341426fc97dca776d65b97db0e0cc4fc11ccdcfa02c47",
+        "lehrplan\/lehrplan_htl.json": "98a66c2ee406da6d7e1cbe314c38bcad34b2aac077c4661eebc80cf48ffa9fec",
+        "lehrplan\/lehrplan_land_und_forstwirtschaft.json": "354b607030ef715bbfd3f17d0ccb2736e54a53d2cea736ea594a49e35c3c5e0c",
+        "lehrplan\/lehrplan_mittelschule.json": "d5e7e1d646e863f0f441394bdf0ddbeab62641f71ddfd5355b5fc79bfd114330",
+        "lehrplan\/lehrplan_poly.json": "572879da22995a4c13947e2b8493b51306fd15fd6d879f0ee8c4da76d2641de9",
+        "lehrplan\/lehrplan_volksschule.json": "8de0a7364e8e659f1129ad621bb1b9278e32277a78e11431611c761224e36cd1",
+        "prompts\/deuten.txt": "00f5bd5d5ec8fea4d90e93146ad6ed22b761cb4557c3cf2319c4ab4359211e2f",
+        "prompts\/system-prompt.txt": "05e9ba44d513b43ea6c447be000f718aaa37aeb2d68d14f4229ad9c9e91cbc07",
+        "prompts\/zuordnen.txt": "07dcdbe73565877214836c0f183b207166151b05fedb64cf475e1d8a2f0aad8b"
+    },
+    "messabbruch_grund": "",
+    "art": "standard",
+    "schluss": {
+        "fassung": "zuordnung2",
+        "zweiter_versuch": true,
+        "befunde": [
+            "EINGABEN: aus „ich check nicht wie man auf die formel kommt“ ist nicht im Prompt: check"
+        ]
+    },
+    "ohne_server_befund": false,
+    "bau": {
+        "idee": "wie rechnet man das? ich check nicht wie man auf die formel kommt",
+        "aufgabe": "erklärung an nem ähnlichen beispiel mit anderen zahlen, nicht direkt nr 7",
+        "wozu": "Ich mache damit meine Hausübung Nr. 7 und will sie selbst lösen können.",
+        "form": "Es ist 1 Beispiel. Schritte mit Zwischenrechnungen. Erklärung der 0,8 vorab. Lösungsweg mit Satzanfängen.",
+        "klasse": "6. Klasse AHS",
+        "hintergrund_satz": "",
+        "inhalte": [],
+        "haengt": [
+            "Ich verstehe nicht, woher die 0,8 kommt",
+            "Ich weiß nicht, wie ich ausrechne, wann nur noch 100 mg da sind"
+        ],
+        "eigener_text": "",
+        "angabe": "",
+        "kind": "",
+        "passt_wenn": [
+            "Die Erklärung zeigt, wie aus der Abnahme in Prozent der Faktor entsteht.",
+            "Die Erklärung zeigt, wie man die Zeit ausrechnet, bis nur noch der Rest übrig ist.",
+            "Am Ende steht ein Satz, wie man die Rechnung auf eine andere Aufgabe überträgt."
+        ],
+        "beispiel": "angabe",
+        "ergaenzung": "auflösen nach t mit log, kontrolle mit geogebra; nicht lösung von nr 7",
+        "stichwort_frage": "Welche Formel steht in Nr. 7?",
+        "stichwort": "f(t)=400*0,8^t",
+        "eckdaten": [],
+        "eckdaten_eigen": "400 mg, 20%, 3 h, 100 mg",
+        "eckdaten_fragen": [],
+        "offen": [],
+        "inhalte_frage": ""
+    },
+    "zuordnung_anfragen": 2,
+    "zuordnung_kosten_eur": 0.004401910450483312,
+    "teil": "A",
+    "schwierigkeit": "mittel",
+    "fach": "Mathematik",
+    "aufgabenart": "verstehen",
+    "material_art": "Angabe (M15)",
+    "ergebnis": "Erklärung an Parallelbeispiel",
+    "tippt": "person",
+    "muss": [
+        {
+            "punkt": "Erklärung an ähnlichem Beispiel mit anderen Zahlen, nicht die Lösung von Nr. 7",
+            "baustein": "A"
+        },
+        {
+            "punkt": "Schwerpunkt Abnahmefaktor und Auflösen nach t",
+            "baustein": "H"
+        },
+        {
+            "punkt": "Lösen mit Logarithmus, Kontrolle mit GeoGebra",
+            "baustein": "H"
+        },
+        {
+            "punkt": "Niveau 6. Klasse AHS",
+            "baustein": "H"
+        }
+    ],
+    "steckbrief": "6. Klasse AHS, Mathematik. Du bist 16. Hausübung bis Montag, Aufgabe 7. Du verstehst nicht, warum der Faktor 0,8 ist und nicht 0,2, und wie man bei c) und d) auf t kommt. GeoGebra ist erlaubt, beim Test muss man es aber auch mit dem Logarithmus können. Du willst die Schritte an einem ähnlichen Beispiel mit anderen Zahlen erklärt; die Hausübung rechnest du selbst. Weißt du nicht: wann der nächste Test ist.\n\nMATERIAL:\nHÜ Nr. 7: Ein Medikament wird im Körper abgebaut. Pro Stunde nimmt die Menge im Blut um 20 % ab. Am Anfang sind 400 mg im Blut. a) Stelle eine Funktion auf, die die Menge nach t Stunden beschreibt. b) Wie viel mg sind nach 3 Stunden noch im Blut? c) Nach wie vielen Stunden sind nur noch 100 mg im Blut? d) Berechne die Halbwertszeit.",
+    "erste_eingabe": "wie rechnet man das? ich check nicht wie man auf die formel kommt",
+    "wiedergabe": null,
+    "ki_wiedergabe": null
+}

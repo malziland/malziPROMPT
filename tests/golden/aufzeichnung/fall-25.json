@@ -1,0 +1,743 @@
+{
+    "fall": 25,
+    "titel": "Elektrotechnisches Labor (Projektpraktikum): Folienplan mit Sprechtext",
+    "fertiger_prompt": true,
+    "geschliffen": true,
+    "ki_anfragen": 7,
+    "warten_s": 46.7,
+    "ki_zeit_s": 60,
+    "ki_kosten_eur": 0.010776121648732446,
+    "deutungen": 0,
+    "deutung_kosten_eur": 0,
+    "jugend_sim_kosten_eur": 0.010867911727156667,
+    "befunde": [
+        "Rohfassung unvollständig: PASST WENN",
+        "Server-Befund: „je\/pro\/jede“ weggefallen"
+    ],
+    "protokoll": [
+        {
+            "wer": "Seite",
+            "schritt": "klasse",
+            "bildschirm": "Frage: In welche Klasse gehst du?\nWarum? Dann passt die KI Wörter und Satzlänge an.\nSchule (antippen): Volksschule, Mittelschule, Poly, Berufsschule, Fachschule, AHS, HLW, HAK, HTL, BAfEP, Land- und Forstwirtschaft\nKlasse (nach der Schule antippen): Volksschule 1. bis 4.; Mittelschule 1. bis 4.; Poly ohne Klasse; Berufsschule 1. bis 4.; Fachschule 1. bis 4.; AHS 1. bis 8.; HLW 1. bis 5.; HAK 1. bis 5.; HTL 1. bis 5.; BAfEP 1. bis 5.; Land- und Forstwirtschaft 1. bis 5.\n(nur antippen: Schule, Klasse wie „AHS, 6.“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "Berufsschule, 4.",
+            "herkunft": "simuliert"
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "wir müssen unser abschlussprojekt präsentieren 10 min, pv anlage, wie bau ich das auf"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 8.43,
+            "kosten_eur": 0.0012311462702899872,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 135,
+                "cache_read_input_tokens": 42230,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 135,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1821,
+                "output_tokens_details": {
+                    "thinking_tokens": 1581
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42230,
+                "ausgabe": 1821,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "aufgabe": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Aufbau der Präsentation zur PV-Anlage",
+                            "satz": "Erstell mir einen Aufbau für unsere Präsentation über die PV-Anlage.",
+                            "luecke": null,
+                            "eckdaten": {
+                                "titel": "Gibt es Zahlen, die die KI wissen muss?",
+                                "betont": "Zahlen",
+                                "warum": "Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.",
+                                "fragen": [],
+                                "frei": "Gibt es Zahlen, die die KI wissen muss?",
+                                "frei_art": "",
+                                "frei_bezug": "",
+                                "weitere": ""
+                            }
+                        }
+                    ],
+                    "empfohlen": true
+                },
+                "hintergrund_satz": "",
+                "eigener_text": "",
+                "angabe": "die Angabe zum Abschlussprojekt",
+                "kind": ""
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"aufgabe\":{\"bekannt\":\"\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[{\"knopf\":\"Aufbau der Präsentation zur PV-Anlage\",\"satz\":\"Erstell mir einen Aufbau für unsere Präsentation über die PV-Anlage.\",\"luecke\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}}],\"empfohlen\":true},\"hintergrund_satz\":\"Die Präsentation dauert 10 Minuten.\",\"eigener_text\":\"\",\"angabe\":\"die Angabe zum Abschlussprojekt\",\"kind\":\"\"}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "44ff3a54d7062f07aa9a8619256d832dd8c626d2806d87f6ba1ce8ace2b32137"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "aufgabe",
+            "text": "entfällt (Idee eindeutig, AUFGABE ohne Wahl übernommen): Aufbau der Präsentation zur PV-Anlage"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "stichwort",
+            "text": "entfällt (keine Lücke)"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "inhalte",
+            "dauer_s": 11.620000000000001,
+            "kosten_eur": 0.002729267736640525,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 5594,
+                "cache_read_input_tokens": 42365,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 5594,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1619,
+                "output_tokens_details": {
+                    "thinking_tokens": 1296
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42365,
+                "ausgabe": 1619,
+                "unbekannt": false
+            },
+            "json": {
+                "inhalte": {
+                    "frage": "Was soll in eurer Präsentation vorkommen?",
+                    "betont": "Präsentation",
+                    "warum": "Dann stehen im Aufbau genau die Punkte, die ihr im Projekt gemacht habt.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Projektkonzeption",
+                            "satz": "Projektkonzeption"
+                        },
+                        {
+                            "knopf": "Projektplanung",
+                            "satz": "Projektplanung"
+                        },
+                        {
+                            "knopf": "Produktionsmaschinen und -anlagen",
+                            "satz": "Produktionsmaschinen und -anlagen"
+                        },
+                        {
+                            "knopf": "Werkzeuge, Maschinen und Geräte",
+                            "satz": "Werkzeuge, Maschinen und Geräte"
+                        },
+                        {
+                            "knopf": "Berufsspezifische Berechnungen",
+                            "satz": "Berufsspezifische Berechnungen"
+                        },
+                        {
+                            "knopf": "Sicherheitsvorschriften",
+                            "satz": "Sicherheitsvorschriften"
+                        },
+                        {
+                            "knopf": "Umweltstandards",
+                            "satz": "Umweltstandards"
+                        },
+                        {
+                            "knopf": "Qualitätssicherung",
+                            "satz": "Qualitätssicherung"
+                        }
+                    ],
+                    "empfohlen": false,
+                    "herkunft": "Aus dem Lehrplan 4. Klasse, Fachkunde"
+                }
+            },
+            "roh": [
+                "{\"inhalte\":{\"bekannt\":\"Präsentation 10 Minuten, Thema PV-Anlage, Abschlussprojekt, Aufbau ist gewählt\",\"frage\":\"Was soll in eurer Präsentation vorkommen?\",\"betont\":\"Präsentation\",\"warum\":\"Dann stehen im Aufbau genau die Punkte, die ihr im Projekt gemacht habt.\",\"vorschlaege\":[{\"knopf\":\"Projektkonzeption\"},{\"knopf\":\"Projektplanung\"},{\"knopf\":\"Materialien\"},{\"knopf\":\"Werkzeuge, Maschinen und Geräte\"},{\"knopf\":\"Berufsspezifische Berechnungen\"},{\"knopf\":\"Sicherheitsvorschriften\"},{\"knopf\":\"Umweltstandards\"},{\"knopf\":\"Qualitätssicherung\"}],\"empfohlen\":false,\"lehrplan\":\"Fachkunde\"}}",
+                "{\"inhalte\":{\"bekannt\":\"\",\"frage\":\"Was soll in eurer Präsentation vorkommen?\",\"betont\":\"Präsentation\",\"warum\":\"Dann stehen im Aufbau genau die Punkte, die ihr im Projekt gemacht habt.\",\"vorschlaege\":[{\"knopf\":\"Projektkonzeption\"},{\"knopf\":\"Projektplanung\"},{\"knopf\":\"Produktionsmaschinen und -anlagen\"},{\"knopf\":\"Werkzeuge, Maschinen und Geräte\"},{\"knopf\":\"Berufsspezifische Berechnungen\"},{\"knopf\":\"Sicherheitsvorschriften\"},{\"knopf\":\"Umweltstandards\"},{\"knopf\":\"Qualitätssicherung\"}],\"empfohlen\":false,\"lehrplan\":\"Fachkunde\"}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "inhalte 3: Platzhalter ohne Angabe"
+            ],
+            "anfrage_sha256": "75d6425febc80a37c0609302e2fb34d069c02eef277fb83fda206510683327cf",
+            "nachfrage_sha256": "f2aac4a0a6017f6ab43ee7dffb88be70691e3ec2e25901883317dfabcbec7100"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "eckdaten",
+            "bildschirm": "Frage: Gibt es Zahlen, die die KI wissen muss?\nWarum? Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.\n(selbst schreiben, etwa „7 Minuten“; keine Angabe geht auch: „weiter“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: 10 kWp, 10 min, termin in 10 tagen",
+            "herkunft": "simuliert",
+            "gelesen": "10 kWp, 10 min, termin in 10 tagen"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "lage",
+            "dauer_s": 8.25,
+            "kosten_eur": 0.0018370873609337953,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 5632,
+                "cache_read_input_tokens": 42365,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 5632,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1773,
+                "output_tokens_details": {
+                    "thinking_tokens": 1446
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42365,
+                "ausgabe": 1773,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "haengt": {
+                    "art": "vortrag",
+                    "frage": "Wie hältst du den Vortrag?",
+                    "betont": "Vortrag",
+                    "warum": "Dann passt der Aufbau zu deinem Vortrag.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Ich halte nur einen Teil davon",
+                            "satz": "Ich halte nur einen Teil davon"
+                        },
+                        {
+                            "knopf": "Ich spreche frei mit Stichwortkarten",
+                            "satz": "Ich spreche frei mit Stichwortkarten"
+                        },
+                        {
+                            "knopf": "Ich lese einen fertigen Text vor",
+                            "satz": "Ich lese einen fertigen Text vor"
+                        }
+                    ],
+                    "empfohlen": false
+                },
+                "wozu": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false,
+                    "schon": "Ich präsentiere mein Abschlussprojekt in 10 Tagen und will, dass alle dem Vortrag folgen können."
+                }
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"haengt\":{\"art\":\"vortrag\",\"bekannt\":\"Ihr präsentiert zu mehreren, die Präsentation dauert 10 Minuten, der Termin ist in 10 Tagen.\",\"frage\":\"Wie hältst du den Vortrag?\",\"betont\":\"Vortrag\",\"warum\":\"Dann passt der Aufbau zu deinem Vortrag.\",\"vorschlaege\":[{\"knopf\":\"Ich halte nur einen Teil davon\"},{\"knopf\":\"Ich spreche frei mit Stichwortkarten\"},{\"knopf\":\"Ich lese einen fertigen Text vor\"}],\"empfohlen\":false,\"anfang\":\"\"},\"wozu\":{\"schon\":\"Ich präsentiere mein Abschlussprojekt in 10 Tagen und will, dass alle dem Vortrag folgen können.\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "524a285f641d4e63bc13864f81c1ed493e06c5e9d717b543c69d3fd0f8bd542f"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "inhalte",
+            "bildschirm": "Frage: Was soll in eurer Präsentation vorkommen?\nWarum? Dann stehen im Aufbau genau die Punkte, die ihr im Projekt gemacht habt.\n1. Projektkonzeption\n2. Projektplanung\n3. Produktionsmaschinen und -anlagen\n4. Werkzeuge, Maschinen und Geräte\n5. Berufsspezifische Berechnungen\n6. Sicherheitsvorschriften\n7. Umweltstandards\n8. Qualitätssicherung\n(mehrere wählbar, keiner geht auch, oder selbst schreiben)",
+            "knoepfe": [
+                "Projektkonzeption",
+                "Projektplanung",
+                "Produktionsmaschinen und -anlagen",
+                "Werkzeuge, Maschinen und Geräte",
+                "Berufsspezifische Berechnungen",
+                "Sicherheitsvorschriften",
+                "Umweltstandards",
+                "Qualitätssicherung"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "2 und 6",
+            "herkunft": "simuliert",
+            "gelesen": "Projektplanung, Sicherheitsvorschriften"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "haengt",
+            "bildschirm": "Frage: Wie hältst du den Vortrag?\nWarum? Dann passt der Aufbau zu deinem Vortrag.\n1. Ich halte nur einen Teil davon\n2. Ich spreche frei mit Stichwortkarten\n3. Ich lese einen fertigen Text vor\n(mehrere wählbar, keiner geht auch, oder selbst schreiben)",
+            "knoepfe": [
+                "Ich halte nur einen Teil davon",
+                "Ich spreche frei mit Stichwortkarten",
+                "Ich lese einen fertigen Text vor"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1",
+            "herkunft": "simuliert",
+            "gelesen": "Ich halte nur einen Teil davon"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "wozu",
+            "text": "entfällt (keine Frage)"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 3.38,
+            "kosten_eur": 0.0007256748130585446,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1033,
+                "cache_read_input_tokens": 40925,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1033,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 514,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 40925,
+                "ausgabe": 514,
+                "unbekannt": false
+            },
+            "json": {
+                "umfang": {
+                    "frage": "Wie viele Folien soll der Aufbau haben?",
+                    "betont": "Folien",
+                    "warum": "Dann passt der Aufbau in deine 10 Minuten.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "6 Folien",
+                            "satz": "Es sind 6 Folien."
+                        },
+                        {
+                            "knopf": "8 Folien",
+                            "satz": "Es sind 8 Folien."
+                        },
+                        {
+                            "knopf": "10 Folien",
+                            "satz": "Es sind 10 Folien."
+                        }
+                    ],
+                    "empfohlen": false
+                },
+                "form": {
+                    "frage": "Wie soll jede Folie aufgebaut sein?",
+                    "betont": "Folie",
+                    "warum": "Dann kannst du den Aufbau direkt für deinen Teil nutzen.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Titel und Stichpunkte je Folie",
+                            "satz": "Jede Folie hat einen Titel und Stichpunkte."
+                        },
+                        {
+                            "knopf": "Titel, Stichpunkte und Sprechtext je Folie",
+                            "satz": "Titel, Stichpunkte und Sprechtext je Folie"
+                        },
+                        {
+                            "knopf": "Nur die Reihenfolge der Folien mit Stichwortkarten",
+                            "satz": "Die Folien zeigen nur die Reihenfolge, je Folie eine Stichwortkarte."
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"umfang\":{\"frage\":\"Wie viele Folien soll der Aufbau haben?\",\"betont\":\"Folien\",\"warum\":\"Dann passt der Aufbau in deine 10 Minuten.\",\"vorschlaege\":[{\"knopf\":\"6 Folien\",\"satz\":\"Es sind 6 Folien.\"},{\"knopf\":\"8 Folien\",\"satz\":\"Es sind 8 Folien.\"},{\"knopf\":\"10 Folien\",\"satz\":\"Es sind 10 Folien.\"}],\"empfohlen\":false},\"form\":{\"bekannt\":\"Präsentation 10 Minuten, 10 kWp, Projektplanung und Sicherheitsvorschriften, nur ein Teil wird gehalten\",\"frage\":\"Wie soll jede Folie aufgebaut sein?\",\"betont\":\"Folie\",\"warum\":\"Dann kannst du den Aufbau direkt für deinen Teil nutzen.\",\"vorschlaege\":[{\"knopf\":\"Titel und Stichpunkte je Folie\",\"satz\":\"Jede Folie hat einen Titel und Stichpunkte.\"},{\"knopf\":\"Titel, Stichpunkte und Sprechtext je Folie\",\"satz\":\"Jede Folie hat einen Titel, Stichpunkte und darunter den Sprechtext.\"},{\"knopf\":\"Nur die Reihenfolge der Folien mit Stichwortkarten\",\"satz\":\"Die Folien zeigen nur die Reihenfolge, je Folie eine Stichwortkarte.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "form 2: satz mehr als knopf (darunter)"
+            ],
+            "anfrage_sha256": "b0cf7d1bf11b8de3cc4921751e90397d1ef32fbb7d3396d4299c751053b74f01"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "umfang",
+            "bildschirm": "Frage: Wie viele Folien soll der Aufbau haben?\nWarum? Dann passt der Aufbau in deine 10 Minuten.\n1. 6 Folien\n2. 8 Folien\n3. 10 Folien\n4. Weiß ich noch nicht\n(oder selbst schreiben)",
+            "knoepfe": [
+                "6 Folien",
+                "8 Folien",
+                "10 Folien",
+                "Weiß ich noch nicht"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "4",
+            "herkunft": "simuliert",
+            "gelesen": ""
+        },
+        {
+            "wer": "Seite",
+            "schritt": "form",
+            "bildschirm": "Frage: Wie soll jede Folie aufgebaut sein?\nWarum? Dann kannst du den Aufbau direkt für deinen Teil nutzen.\n1. Titel und Stichpunkte je Folie\n2. Titel, Stichpunkte und Sprechtext je Folie\n3. Nur die Reihenfolge der Folien mit Stichwortkarten\n(mehrere wählbar, oder selbst schreiben)",
+            "knoepfe": [
+                "Titel und Stichpunkte je Folie",
+                "Titel, Stichpunkte und Sprechtext je Folie",
+                "Nur die Reihenfolge der Folien mit Stichwortkarten"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "2",
+            "herkunft": "simuliert",
+            "gelesen": "Titel, Stichpunkte und Sprechtext je Folie"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 1.78,
+            "kosten_eur": 0.0004972004377165785,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 498,
+                "cache_read_input_tokens": 41958,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 498,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 126,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 41958,
+                "ausgabe": 126,
+                "unbekannt": false
+            },
+            "json": {
+                "passt_wenn": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"passt_wenn\":{\"bekannt\":\"Form: Titel, Stichpunkte und Sprechtext je Folie. Inhalte: Projektplanung, Sicherheitsvorschriften. Die Person hält nur einen Teil des Vortrags.\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "04ecae971aa4d07b4ea65cdeffbd01bc6bdb78c504d783ce700a10fc8de4829a"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "passt_wenn",
+            "text": "entfällt (keine Frage)"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "ergaenzung",
+            "bildschirm": "Frage: Fehlt noch etwas Wichtiges?\nWarum? Jetzt kannst du dazuschreiben, wonach bisher nicht gefragt wurde. Fällt dir nichts ein? Dann tipp einfach auf „Prompt fertigstellen“.\nSchreibfeld (grau darin, bis du tippst): Zum Beispiel: „Skonto muss dabei sein“, „das Great Barrier Reef soll vorkommen“ oder „bitte mit Quellenangaben“\nKnopf: Prompt fertigstellen\n(freiwillig: selbst schreiben, oder „weiter“ für „Prompt fertigstellen“ ohne Text)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: verlangte gliederung (aufgabe, planung, umsetzung, probleme, ergebnis), mein teil planung+schutz, folienplan mit sprechtext für mich und fragen der lehrer vorbereiten. passt eh",
+            "herkunft": "simuliert",
+            "gelesen": "verlangte gliederung (aufgabe, planung, umsetzung, probleme, ergebnis), mein teil planung+schutz, folienplan mit sprechtext für mich und fragen der lehrer vorbereiten. passt eh"
+        },
+        {
+            "wer": "Seite",
+            "text": "ROHFASSUNG:\nAUFGABE: Erstell mir einen Aufbau für unsere Präsentation über die PV-Anlage.\n\nWOZU: Ich präsentiere mein Abschlussprojekt in 10 Tagen und will, dass alle dem Vortrag folgen können.\n\nHINTERGRUND: Ich gehe in Österreich in die 13. Schulstufe (4. Klasse Berufsschule). Ich halte nur einen Teil davon. Halte dich an diese Angaben: Projektplanung; Sicherheitsvorschriften; verlangte gliederung (aufgabe, planung, umsetzung, probleme, ergebnis), mein teil planung+schutz, folienplan mit sprechtext für mich und fragen der lehrer vorbereiten.\n\nFORM: Titel, Stichpunkte und Sprechtext je Folie. 10 kWp, 10 min, termin in 10 tagen.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 15.25,
+            "kosten_eur": 0.002001805580886376,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 844,
+                "cache_read_input_tokens": 20928,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 844,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 3760,
+                "output_tokens_details": {
+                    "thinking_tokens": 3092
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 20928,
+                "ausgabe": 3760,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Erstell mir einen Aufbau für unsere Präsentation über die PV-Anlage und bereite mögliche Fragen der Lehrkräfte dazu vor.",
+                "wozu": "Ich präsentiere mein Abschlussprojekt und will, dass alle dem Vortrag folgen können.",
+                "lage": "Die Präsentation ist in 10 Tagen. Ich halte nur einen Teil davon, und zwar Planung und Schutz.",
+                "offen": [],
+                "fehlt": [],
+                "stoff": [
+                    "Projektplanung",
+                    "Sicherheitsvorschriften",
+                    "PV-Anlage mit 10 kWp"
+                ],
+                "form": "Die Präsentation dauert 10 Minuten. Gliedere sie in dieser Reihenfolge: Aufgabe, Planung, Umsetzung, Probleme und Ergebnis. Gib jeder Folie einen Titel, Stichpunkte und darunter den Sprechtext. Mein Teil umfasst Planung und Schutz; erstell dafür einen Folienplan mit Sprechtext für mich. Die Fragen der Lehrkräfte stehen getrennt am Ende.",
+                "passt_wenn": [
+                    "Die Antwort erklärt die Planung der PV-Anlage.",
+                    "Die Antwort nennt die Sicherheitsvorschriften für die PV-Anlage.",
+                    "Die Antwort bezieht sich auf die Anlage mit 10 kWp."
+                ],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "Bei der Planung einer PV-Anlage spielen Ausrichtung und Neigung der Module, die Dimensionierung des Wechselrichters und die Anmeldung beim Netzbetreiber eine Rolle. Zum Schutz gehören Erdung, Überspannungsschutz und die Absicherung der Gleichstromseite, und Verwechslungen treten oft zwischen Gleich- und Wechselstrom auf."
+            },
+            "anfrage_sha256": "31ddeebbbf2ceda7245cbac70198af773cb9fbe68c54876af152c95ea860fcf7"
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 11.27,
+            "kosten_eur": 0.0017539394492066388,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 2406,
+                "cache_read_input_tokens": 21772,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 2406,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 2809,
+                "output_tokens_details": {
+                    "thinking_tokens": 2130
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 21772,
+                "ausgabe": 2809,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Erstell mir einen Aufbau für unsere Präsentation über die PV-Anlage und bereite mögliche Fragen der Lehrkräfte dazu vor.",
+                "wozu": "Ich präsentiere mein Abschlussprojekt und will, dass alle dem Vortrag folgen können.",
+                "lage": "Der Termin für die Präsentation ist in 10 Tagen. Ich halte nur einen Teil davon, und zwar Planung und Schutz.",
+                "offen": [],
+                "fehlt": [],
+                "stoff": [
+                    "Projektplanung",
+                    "Sicherheitsvorschriften",
+                    "PV-Anlage mit 10 kWp"
+                ],
+                "form": "Die Präsentation dauert 10 Minuten. Gliedere sie nach der verlangten Gliederung in dieser Reihenfolge: Aufgabe, Planung, Umsetzung, Probleme und Ergebnis. Gib je Folie einen Titel, Stichpunkte und darunter den Sprechtext. Mein Teil umfasst Planung und Schutz; erstell dafür einen Folienplan mit Sprechtext für mich. Die Fragen der Lehrkräfte stehen am Ende.",
+                "passt_wenn": [
+                    "Die Antwort erklärt die Planung der PV-Anlage.",
+                    "Die Antwort nennt die Sicherheitsvorschriften für die PV-Anlage.",
+                    "Die Antwort bezieht sich auf die Anlage mit 10 kWp."
+                ],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "Bei der Planung einer PV-Anlage spielen Ausrichtung und Neigung der Module, die Dimensionierung des Wechselrichters und die Anmeldung beim Netzbetreiber eine Rolle. Zum Schutz gehören Erdung, Überspannungsschutz und die Absicherung der Gleichstromseite, und Verwechslungen treten oft zwischen Gleich- und Wechselstrom auf."
+            },
+            "anfrage_sha256": "38f1f50e243acd213def51297a190a386edd865ee024e99a4d015970ad05ea1c"
+        },
+        {
+            "wer": "Seite",
+            "text": "SCHLUSS: gilt zuordnung2",
+            "schritte": [
+                {
+                    "prompt": "AUFGABE: Erstell mir einen Aufbau für unsere Präsentation über die PV-Anlage und bereite mögliche Fragen der Lehrkräfte dazu vor.\n\nWOZU: Ich präsentiere mein Abschlussprojekt und will, dass alle dem Vortrag folgen können.\n\nHINTERGRUND: Ich gehe in Österreich in die 13. Schulstufe (4. Klasse Berufsschule). Die Präsentation ist in 10 Tagen. Ich halte nur einen Teil davon, und zwar Planung und Schutz. Halte dich an diese Angaben: Projektplanung, Sicherheitsvorschriften, PV-Anlage mit 10 kWp. Bei der Planung einer PV-Anlage spielen Ausrichtung und Neigung der Module, die Dimensionierung des Wechselrichters und die Anmeldung beim Netzbetreiber eine Rolle. Zum Schutz gehören Erdung, Überspannungsschutz und die Absicherung der Gleichstromseite, und Verwechslungen treten oft zwischen Gleich- und Wechselstrom auf.\n\nFORM: Die Präsentation dauert 10 Minuten. Gliedere sie in dieser Reihenfolge: Aufgabe, Planung, Umsetzung, Probleme und Ergebnis. Gib jeder Folie einen Titel, Stichpunkte und darunter den Sprechtext. Mein Teil umfasst Planung und Schutz; erstell dafür einen Folienplan mit Sprechtext für mich. Die Fragen der Lehrkräfte stehen getrennt am Ende.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Die Antwort erklärt die Planung der PV-Anlage. Die Antwort nennt die Sicherheitsvorschriften für die PV-Anlage. Die Antwort bezieht sich auf die Anlage mit 10 kWp. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "aufgabe": "Erstell mir einen Aufbau für unsere Präsentation über die PV-Anlage und bereite mögliche Fragen der Lehrkräfte dazu vor.",
+                        "wozu": "Ich präsentiere mein Abschlussprojekt und will, dass alle dem Vortrag folgen können.",
+                        "lage": "Die Präsentation ist in 10 Tagen. Ich halte nur einen Teil davon, und zwar Planung und Schutz.",
+                        "form": "Die Präsentation dauert 10 Minuten. Gliedere sie in dieser Reihenfolge: Aufgabe, Planung, Umsetzung, Probleme und Ergebnis. Gib jeder Folie einen Titel, Stichpunkte und darunter den Sprechtext. Mein Teil umfasst Planung und Schutz; erstell dafür einen Folienplan mit Sprechtext für mich. Die Fragen der Lehrkräfte stehen getrennt am Ende.",
+                        "offen": [],
+                        "fehlt": [],
+                        "stoff": [
+                            "Projektplanung",
+                            "Sicherheitsvorschriften",
+                            "PV-Anlage mit 10 kWp"
+                        ],
+                        "passt_wenn": [
+                            "Die Antwort erklärt die Planung der PV-Anlage.",
+                            "Die Antwort nennt die Sicherheitsvorschriften für die PV-Anlage.",
+                            "Die Antwort bezieht sich auf die Anlage mit 10 kWp."
+                        ],
+                        "erst_fragen": "",
+                        "fachwissen": "Bei der Planung einer PV-Anlage spielen Ausrichtung und Neigung der Module, die Dimensionierung des Wechselrichters und die Anmeldung beim Netzbetreiber eine Rolle. Zum Schutz gehören Erdung, Überspannungsschutz und die Absicherung der Gleichstromseite, und Verwechslungen treten oft zwischen Gleich- und Wechselstrom auf.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [
+                        "„je\/pro\/jede“ weggefallen"
+                    ],
+                    "befunde": [
+                        "EINGABEN: aus „termin in 10 tagen“ ist nicht im Prompt: termin",
+                        "EINGABEN: aus „verlangte gliederung (aufgabe“ ist nicht im Prompt: verlangte",
+                        "FORM: Bedingung „getrennt“ dazugekommen (steht in keiner Eingabe)"
+                    ],
+                    "vermerke": [],
+                    "versuch": 1
+                },
+                {
+                    "prompt": "AUFGABE: Erstell mir einen Aufbau für unsere Präsentation über die PV-Anlage und bereite mögliche Fragen der Lehrkräfte dazu vor.\n\nWOZU: Ich präsentiere mein Abschlussprojekt und will, dass alle dem Vortrag folgen können.\n\nHINTERGRUND: Ich gehe in Österreich in die 13. Schulstufe (4. Klasse Berufsschule). Der Termin für die Präsentation ist in 10 Tagen. Ich halte nur einen Teil davon, und zwar Planung und Schutz. Halte dich an diese Angaben: Projektplanung, Sicherheitsvorschriften, PV-Anlage mit 10 kWp. Bei der Planung einer PV-Anlage spielen Ausrichtung und Neigung der Module, die Dimensionierung des Wechselrichters und die Anmeldung beim Netzbetreiber eine Rolle. Zum Schutz gehören Erdung, Überspannungsschutz und die Absicherung der Gleichstromseite, und Verwechslungen treten oft zwischen Gleich- und Wechselstrom auf.\n\nFORM: Die Präsentation dauert 10 Minuten. Gliedere sie nach der verlangten Gliederung in dieser Reihenfolge: Aufgabe, Planung, Umsetzung, Probleme und Ergebnis. Gib je Folie einen Titel, Stichpunkte und darunter den Sprechtext. Mein Teil umfasst Planung und Schutz; erstell dafür einen Folienplan mit Sprechtext für mich. Die Fragen der Lehrkräfte stehen am Ende.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Die Antwort erklärt die Planung der PV-Anlage. Die Antwort nennt die Sicherheitsvorschriften für die PV-Anlage. Die Antwort bezieht sich auf die Anlage mit 10 kWp. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "aufgabe": "Erstell mir einen Aufbau für unsere Präsentation über die PV-Anlage und bereite mögliche Fragen der Lehrkräfte dazu vor.",
+                        "wozu": "Ich präsentiere mein Abschlussprojekt und will, dass alle dem Vortrag folgen können.",
+                        "lage": "Der Termin für die Präsentation ist in 10 Tagen. Ich halte nur einen Teil davon, und zwar Planung und Schutz.",
+                        "form": "Die Präsentation dauert 10 Minuten. Gliedere sie nach der verlangten Gliederung in dieser Reihenfolge: Aufgabe, Planung, Umsetzung, Probleme und Ergebnis. Gib je Folie einen Titel, Stichpunkte und darunter den Sprechtext. Mein Teil umfasst Planung und Schutz; erstell dafür einen Folienplan mit Sprechtext für mich. Die Fragen der Lehrkräfte stehen am Ende.",
+                        "offen": [],
+                        "fehlt": [],
+                        "stoff": [
+                            "Projektplanung",
+                            "Sicherheitsvorschriften",
+                            "PV-Anlage mit 10 kWp"
+                        ],
+                        "passt_wenn": [
+                            "Die Antwort erklärt die Planung der PV-Anlage.",
+                            "Die Antwort nennt die Sicherheitsvorschriften für die PV-Anlage.",
+                            "Die Antwort bezieht sich auf die Anlage mit 10 kWp."
+                        ],
+                        "erst_fragen": "",
+                        "fachwissen": "Bei der Planung einer PV-Anlage spielen Ausrichtung und Neigung der Module, die Dimensionierung des Wechselrichters und die Anmeldung beim Netzbetreiber eine Rolle. Zum Schutz gehören Erdung, Überspannungsschutz und die Absicherung der Gleichstromseite, und Verwechslungen treten oft zwischen Gleich- und Wechselstrom auf.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [
+                        "„je\/pro\/jede“ weggefallen"
+                    ],
+                    "befunde": [],
+                    "vermerke": [],
+                    "versuch": 2
+                }
+            ]
+        },
+        {
+            "wer": "Seite",
+            "text": "FERTIGER PROMPT:\nAUFGABE: Erstell mir einen Aufbau für unsere Präsentation über die PV-Anlage und bereite mögliche Fragen der Lehrkräfte dazu vor.\n\nWOZU: Ich präsentiere mein Abschlussprojekt und will, dass alle dem Vortrag folgen können.\n\nHINTERGRUND: Ich gehe in Österreich in die 13. Schulstufe (4. Klasse Berufsschule). Der Termin für die Präsentation ist in 10 Tagen. Ich halte nur einen Teil davon, und zwar Planung und Schutz. Halte dich an diese Angaben: Projektplanung, Sicherheitsvorschriften, PV-Anlage mit 10 kWp. Bei der Planung einer PV-Anlage spielen Ausrichtung und Neigung der Module, die Dimensionierung des Wechselrichters und die Anmeldung beim Netzbetreiber eine Rolle. Zum Schutz gehören Erdung, Überspannungsschutz und die Absicherung der Gleichstromseite, und Verwechslungen treten oft zwischen Gleich- und Wechselstrom auf.\n\nFORM: Die Präsentation dauert 10 Minuten. Gliedere sie nach der verlangten Gliederung in dieser Reihenfolge: Aufgabe, Planung, Umsetzung, Probleme und Ergebnis. Gib je Folie einen Titel, Stichpunkte und darunter den Sprechtext. Mein Teil umfasst Planung und Schutz; erstell dafür einen Folienplan mit Sprechtext für mich. Die Fragen der Lehrkräfte stehen am Ende.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Die Antwort erklärt die Planung der PV-Anlage. Die Antwort nennt die Sicherheitsvorschriften für die PV-Anlage. Die Antwort bezieht sich auf die Anlage mit 10 kWp. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        }
+    ],
+    "konzepttreu": true,
+    "messabbruch": false,
+    "trocken": false,
+    "anleitungen": {
+        "lehrplan\/lehrplan_ahs.json": "d96a8a01d40871869ca6757a6d616583cdf1c0074f089ffeb4aec9ae93dba2b1",
+        "lehrplan\/lehrplan_bafep.json": "b799ad409b93ce550dbd67dfbd453b50662c6d4ff9d35065e716676b5e088b2e",
+        "lehrplan\/lehrplan_berufsschule.json": "e35abf8a1a13fc3089061d517519d9edb824b19f4c865d9f62e55b0a8af3acf4",
+        "lehrplan\/lehrplan_fachschule.json": "d9c8e7e547631c5d66ee292478daa4b304fbe8aecf3ddcb3bd6309f5bab31968",
+        "lehrplan\/lehrplan_hak.json": "0b8aff5fd5b5f906e546f20af4dce14ca314625726e3e454a36f358a433911ec",
+        "lehrplan\/lehrplan_hlw.json": "31dd7134b1a5e4c3f9b341426fc97dca776d65b97db0e0cc4fc11ccdcfa02c47",
+        "lehrplan\/lehrplan_htl.json": "98a66c2ee406da6d7e1cbe314c38bcad34b2aac077c4661eebc80cf48ffa9fec",
+        "lehrplan\/lehrplan_land_und_forstwirtschaft.json": "354b607030ef715bbfd3f17d0ccb2736e54a53d2cea736ea594a49e35c3c5e0c",
+        "lehrplan\/lehrplan_mittelschule.json": "d5e7e1d646e863f0f441394bdf0ddbeab62641f71ddfd5355b5fc79bfd114330",
+        "lehrplan\/lehrplan_poly.json": "572879da22995a4c13947e2b8493b51306fd15fd6d879f0ee8c4da76d2641de9",
+        "lehrplan\/lehrplan_volksschule.json": "8de0a7364e8e659f1129ad621bb1b9278e32277a78e11431611c761224e36cd1",
+        "prompts\/deuten.txt": "00f5bd5d5ec8fea4d90e93146ad6ed22b761cb4557c3cf2319c4ab4359211e2f",
+        "prompts\/system-prompt.txt": "05e9ba44d513b43ea6c447be000f718aaa37aeb2d68d14f4229ad9c9e91cbc07",
+        "prompts\/zuordnen.txt": "07dcdbe73565877214836c0f183b207166151b05fedb64cf475e1d8a2f0aad8b"
+    },
+    "messabbruch_grund": "",
+    "art": "standard",
+    "schluss": {
+        "fassung": "zuordnung2",
+        "zweiter_versuch": true,
+        "befunde": [
+            "„je\/pro\/jede“ weggefallen"
+        ]
+    },
+    "ohne_server_befund": false,
+    "bau": {
+        "idee": "wir müssen unser abschlussprojekt präsentieren 10 min, pv anlage, wie bau ich das auf",
+        "aufgabe": "Erstell mir einen Aufbau für unsere Präsentation über die PV-Anlage.",
+        "wozu": "Ich präsentiere mein Abschlussprojekt in 10 Tagen und will, dass alle dem Vortrag folgen können.",
+        "form": "Titel, Stichpunkte und Sprechtext je Folie.",
+        "klasse": "4. Klasse Berufsschule",
+        "hintergrund_satz": "",
+        "inhalte": [
+            "Projektplanung",
+            "Sicherheitsvorschriften"
+        ],
+        "haengt": [
+            "Ich halte nur einen Teil davon"
+        ],
+        "eigener_text": "",
+        "angabe": "",
+        "kind": "",
+        "passt_wenn": [],
+        "beispiel": "",
+        "ergaenzung": "verlangte gliederung (aufgabe, planung, umsetzung, probleme, ergebnis), mein teil planung+schutz, folienplan mit sprechtext für mich und fragen der lehrer vorbereiten. passt eh",
+        "stichwort_frage": "",
+        "stichwort": "",
+        "eckdaten": [],
+        "eckdaten_eigen": "10 kWp, 10 min, termin in 10 tagen",
+        "eckdaten_fragen": [],
+        "offen": [],
+        "inhalte_frage": ""
+    },
+    "zuordnung_anfragen": 2,
+    "zuordnung_kosten_eur": 0.003755745030093015,
+    "teil": "A",
+    "schwierigkeit": "mittel",
+    "fach": "Elektrotechnisches Labor (Projektpraktikum)",
+    "aufgabenart": "Referat",
+    "material_art": "nein",
+    "ergebnis": "Folienplan mit Sprechtext",
+    "tippt": "person",
+    "muss": [
+        {
+            "punkt": "Gliederung Aufgabe, Planung, Umsetzung, Probleme, Ergebnis",
+            "baustein": "F"
+        },
+        {
+            "punkt": "10 Minuten zu zweit, eigener Teil Planung und Schutzmaßnahmen",
+            "baustein": "H"
+        },
+        {
+            "punkt": "Folienplan in Stichworten und Sprechtext für den eigenen Teil",
+            "baustein": "F"
+        },
+        {
+            "punkt": "Vorbereitung auf Fragen der Lehrer",
+            "baustein": "W"
+        }
+    ],
+    "steckbrief": "4. Klasse Berufsschule, Lehrberuf Elektrotechnik. Du bist 18. Ihr präsentiert zu zweit euer Abschlussprojekt: Planung einer Photovoltaik-Anlage (10 kWp) für ein erfundenes Einfamilienhaus. 10 Minuten mit Folien, danach Fragen der Lehrer. Dein Teil: Planung und Schutzmaßnahmen; dein Kollege macht die Wirtschaftlichkeit. Verlangte Gliederung: Aufgabe, Planung, Umsetzung, Probleme, Ergebnis. Termin in 10 Tagen. Weißt du nicht: wie viele Folien erlaubt sind.",
+    "erste_eingabe": "wir müssen unser abschlussprojekt präsentieren 10 min, pv anlage, wie bau ich das auf",
+    "wiedergabe": null,
+    "ki_wiedergabe": null
+}

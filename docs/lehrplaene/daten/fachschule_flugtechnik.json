@@ -1,0 +1,1915 @@
+[
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 11,
+  "klasse": 3,
+  "fach": "Englisch und Luftfahrtenglisch",
+  "themen": [
+   "Technik und Hilfswissenschaften",
+   "Bauelemente, Geräte, Maschinen, Anlagen und Produkte der Fachrichtung (Bauarten, Funktion, Bedienung, Schutz, Wartung und Pflege komplexer Objekte …",
+   "Flugbetrieb",
+   "Vorflugkontrolle, Flugplatzanlagen, Phraseologie, Durchführung des Flugfunksprechverkehrs nach Sichtflug-Bedingungen in englischer Sprache",
+   "Technischer Betrieb",
+   "Zahlen, Fachrechnen, Flugphysik",
+   "Aufbau und Wirkungsweise von Flugzeugen, Hubschraubern, Triebwerken, Instrumenten",
+   "Elektrotechnik, Elektronik, Schaltpläne, Konstruktionszeichnungen, Diagramme, Werkzeuge, Maschinenelemente und Werkstoffe",
+   "Instandhaltung",
+   "Wartung (planmäßige und außerplanmäßige Wartungsereignisse), Instandsetzung, Fehlersuche"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 12,
+  "klasse": 4,
+  "fach": "Wirtschaft und Recht",
+  "themen": [
+   "Luftfahrtrecht",
+   "Rechtsvorschriften über die Prüfung, den Betrieb und die Instandhaltung von Luftfahrzeugen und Luftfahrtgeräten, Part- 66 „Freigabeberechtigtes …"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 9,
+  "klasse": 1,
+  "fach": "Angewandte Mathematik",
+  "themen": [
+   "Siehe 1. und 2. Klasse der Anlage 1"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 10,
+  "klasse": 2,
+  "fach": "Angewandte Mathematik",
+  "themen": [
+   "Siehe 3. Klasse der Anlage 1 mit folgender Ergänzung",
+   "Zahlensysteme",
+   "Binäres Zahlensystem und andere Zahlensysteme, Grundrechnungsarten in diesen Zahlensystemen"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 9,
+  "klasse": 1,
+  "fach": "Physik des Fachgebietes",
+  "themen": [
+   "Physik der Atmosphäre",
+   "Internationale Standard-Atmosphäre",
+   "Hydrostatik und Strömungslehre",
+   "Grundbegriffe, Grundgesetze",
+   "Aerodynamik",
+   "Grundlegende Definitionen, Kennzahlen, Strömungsformen",
+   "Geometrische Beschreibung von Profilen und Tragflügeln, Definitionen der Kräfte, Momente und der Beiwerte, Kräfte am Flugzeug (resultierende …",
+   "Erzeugung von Auftrieb und Widerstand, Darstellung der Beiwerte, Strömungsabriss und Überziehen, Auftriebshilfen, Wirkung von Eis, Schnee und …"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 10,
+  "klasse": 2,
+  "fach": "Physik des Fachgebietes",
+  "themen": [
+   "Flugtheorie",
+   "Gleitflug, Horizontalflug, Steigflug, Sinkflug, Flugleistung, Kurvenflug, Flugleistungshüllkurve, Flugzeugfestigkeitsgrenzen",
+   "Dynamik",
+   "Begriffe und Gesetze für den Massenpunkt für Translation und Rotation (Geschwindigkeit, Beschleunigung, dynamisches Grundgesetz), Arbeit, Leistung …",
+   "Flugmechanik",
+   "Längs-, Quer- und Richtungsstabilität (aktiv und passiv)",
+   "Festigkeitslehre",
+   "Spannungen in Luftfahrzeugkomponenten (Rumpf, Flügel, Leitwerk ua.), Vergleichsspannung, Dauer- und Gestaltfestigkeit"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 9,
+  "klasse": 1,
+  "fach": "Mechanik",
+  "themen": [
+   "Statik",
+   "Gleichgewicht von Kräften, Resultierende, zentrales ebenes Kräftesystem",
+   "allgemeines Kräftesystem, Freimachen von Bauteilen",
+   "Schwerpunktslehre",
+   "Schwerpunkt von Flächen und Körpern, Luftfahrzeugschwerpunkt",
+   "Standsicherheit",
+   "Statisch bestimmt gelagerter Träger (Auflagerreaktionen, Biegemoment und Querkraft), zusammengesetzte Beanspruchung",
+   "Festigkeitslehre",
+   "Mechanische Spannungsbegriffe (Normal- und Schubspannung), Beanspruchungsarten des geraden Stabes (Zug, Druck, Biegung, Schub, Torsion), zulässige …",
+   "Reibung",
+   "Haft- und Gleitreibung, Seilreibung, Rollwiderstand"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 11,
+  "klasse": 3,
+  "fach": "Mechanik",
+  "themen": [
+   "Festkörpermechanik",
+   "Wärmedehnung und Wärmespannung",
+   "Thermodynamik",
+   "Zustandsgrößen, Hauptsätze, ideale Gase, Kreisprozesse, Nutzarbeit, thermischer Wirkungsgrad, Wasserdampf, feuchte Luft, Arten der Wärmeübertragung …"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 9,
+  "klasse": 1,
+  "fach": "Elektrotechnik",
+  "themen": [
+   "Grundlagen",
+   "Elektronentheorie, statische Elektrizität und Leitung, elektrische Terminologie",
+   "Gleichstromtechnik",
+   "Grundgrößen und Grundgesetze, Schaltungen von Widerständen, Arbeit, Leistung, Wirkungsgrad, Spannungsteiler, reale Spannungsquellen, Berechnungen",
+   "Kondensatoren",
+   "Ladung, Kapazität, Bauteilverhalten bei veränderlichen Spannungen und Strömen, Berechnungen",
+   "Magnetisches Feld",
+   "Felderzeugung, Kraftwirkung, Materialverhalten, Berechnungen",
+   "Grundlagen der Messtechnik",
+   "Grundbegriffe der Messtechnik, Messung elektrischer Größen",
+   "Installationen",
+   "Schaltzeichen, Grundschaltungen, Leiterbezeichnungen, Dimensionierung von Anschlussleitungen, Leitungsschutz, Schutzmaßnahmen und Schutzklassen von …"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 10,
+  "klasse": 2,
+  "fach": "Elektrotechnik",
+  "themen": [
+   "Spulen",
+   "Induktion, Induktivität, Bauteilverhalten von Induktivitäten bei veränderlichen Spannungen und Strömen, Berechnungen",
+   "Wechselstrom",
+   "Frequenz, Periodendauer, Phasenverschiebung, Effektivwert, Wechselstromwiderstand, Berechnung von Stromkreisen, Wirkleistung, Scheinleistung …",
+   "Drehstrom",
+   "Drehstromnetz, Sternschaltung, Dreieckschaltung, Leistung von Drehstromverbrauchern, Berechnungen",
+   "Elektrische Antriebe",
+   "Gleichstrommotoren, Asynchronmotoren, Drehzahlsteuerung, Synchronmotor, Schrittmotor, Motorauswahl, Motorschutz, Lampen am und im Luftfahrzeug"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 10,
+  "klasse": 2,
+  "fach": "Elektronik",
+  "themen": [
+   "Grundlagen",
+   "Halbleiterwerkstoffe, Dotierung, Eigenschaften und Betriebsgrenzen",
+   "Bauelemente der Elektronik",
+   "Bauarten, Kennzeichnung, Grundschaltungen und Anwendungen von Dioden, Transistoren, Thyristoren, Triacs, Operationsverstärker, integrierte …",
+   "Schaltungstechnik",
+   "Gleichrichter, Wechselrichter, Frequenzumrichter",
+   "Servomechanische Bauelemente",
+   "Synchro, Control-Transformer, Stellmotor",
+   "Regelungstechnik",
+   "Struktur des Regelkreises, Charakterisierung von Regelstrecken, Regler, Parametrierung von Reglern, Stabilität von Regelkreisen",
+   "Kommunikationsanlagen",
+   "Grundlagen der Funktechnik, Geräte (COM), Notsender (ELT), Elektromagnetische Verträglichkeit (EMV)"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 9,
+  "klasse": 1,
+  "fach": "Werkstoffe und Komponenten",
+  "themen": [
+   "Fertigungsverfahren",
+   "Grundlagen der manuellen und maschinellen Standardbearbeitungsverfahren",
+   "Maschinen und Geräte",
+   "Grundlagen der Messtechnik",
+   "Werkstoffe",
+   "Eigenschaften, Auswahl, Verwendung im Fachgebiet, Reparatur von Strukturen, normgerechte Bezeichnung von Eisenwerkstoffen, Nichteisenmetallen …",
+   "Korrosionsformen",
+   "Grundlagen der CNC-Technik"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 10,
+  "klasse": 2,
+  "fach": "Werkstoffe und Komponenten",
+  "themen": [
+   "Passungen und Toleranzen",
+   "Maschinenelemente im Flugzeugbau",
+   "Verbindungselemente, Rohr- und Schlauchleitungen, Kupplungen, Federn, Gleit- und Wälzlager",
+   "Zahnräder und Rädergetriebe, hydraulische Getriebe, Kurbeltriebe",
+   "Steuerseile, Ketten",
+   "Elektrokabel und Elektrostecker, Glasfaserkabel",
+   "Fertigungsverfahren",
+   "Schweißen, Löten, Kleben",
+   "Werkstoffe",
+   "Gewebe für Bespannung, Keramik, Dicht- und Haftmittel",
+   "Oberf1ächen",
+   "Korrosionsschutz, Galvanotechnik, Oberflächenschutz durch nichtmetallische Überzüge",
+   "CNC-Technik",
+   "Bearbeitungszentren, Konzepte, Einsatzgebiete, Wirtschaftlichkeit"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 11,
+  "klasse": 3,
+  "fach": "Werkstoffe und Komponenten",
+  "themen": [
+   "Sonderbearbeitungsverfahren im Luftfahrzeugbau",
+   "Feinste Metallbearbeitung",
+   "Honen, Läppen, Polieren, Superfinish",
+   "Qualitätssicherung",
+   "Aufgaben, Maßnahmen",
+   "Qualitätsregelkarten, Stichproben und Auswerteverfahren",
+   "Werkstoffprüfung",
+   "Zerstörende und nicht zerstörende Werkstoffprüfung, Verfahren in der Luftfahrt, Umweltproblematik der Werk- und Hilfsstoffe"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 9,
+  "klasse": 1,
+  "fach": "Konstruktionsübungen",
+  "themen": [
+   "Zeichengeräte, Zeichenregeln, Zeichnung in Ansichten, Bemaßung",
+   "prismatische Teile mit Maßtoleranzen, Drehteile mit Maßtoleranzen",
+   "Schnittdarstellungen",
+   "einfache Teile aus der Konstruktionspraxis, Modellaufnahme, normgerechte Werkzeichnung, Zeichnungen für den fachpraktischen Unterricht"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 10,
+  "klasse": 2,
+  "fach": "Konstruktionsübungen",
+  "themen": [
+   "Schraubverbindungen, inklusive Stückliste",
+   "Baugruppe für drehende Bewegung mit Stückliste und Werkzeichnung (fertigungsgerecht)",
+   "Baugruppe mit Anwendung von formschlüssigen, kraftschlüssigen und stoffschlüssigen Verbindungselementen",
+   "fachspezifische Baugruppe"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 9,
+  "klasse": 1,
+  "fach": "Werkstätte und Produktionstechnik",
+  "themen": [
+   "Grundausbildung",
+   "Werkstättenbetrieb, Werkstättenordnung, Unfallverhütung, spanende Bearbeitung von Hand und mit konventionellen Maschinen (Bohren, Sägen, Drehen …",
+   "Mechanische Werkstätte",
+   "Zerspanende Bearbeitung verschiedener Werkstoffe nach Anriss und Maß unter Einhalten vorgegebener Toleranzen",
+   "Längs-, Plan- und Innendrehen",
+   "Einstechen, Abstechen, maschinelles Gewindeschneiden",
+   "Blechbearbeitung",
+   "Konventionelle Bearbeitungsverfahren, Verbindungstechniken, Oberflächenschutz",
+   "Holz- und Kunststoffwerkstätte",
+   "Holzbearbeitungsverfahren, Holzverbindungen, konventionelle Kunststoffbearbeitungsverfahren, Kunststoffverbindungen, Herstellung einfacher Werkstücke",
+   "Computerwerkstätte",
+   "Assemblierung, Installation, Test, Fehleranalyse von standardmäßigen Hard- und Softwarekomponenten"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 10,
+  "klasse": 2,
+  "fach": "Werkstätte und Produktionstechnik",
+  "themen": [
+   "Mechanische Werkstätte",
+   "Drehen an konventionellen Drehmaschinen, Dreharbeiten mit verschiedenen Werkzeugen und mit steigender Genauigkeit",
+   "Fräsen an konventionellen Fräsmaschinen, Fräsarbeiten mit verschiedenen Werkzeugen und mit steigender Genauigkeit",
+   "Arbeiten an programmgesteuerten Maschinen",
+   "Schweißerei",
+   "Sicherheitsvorschriften",
+   "Gasschmelz-, Elektro- und Schutzgasschweißen",
+   "Hartlöten",
+   "Trennen",
+   "Blechbearbeitung",
+   "Arbeiten an Blechbearbeitungsmaschinen",
+   "Punktschweißen",
+   "Nieten mit besonderer Berücksichtigung der Nietverfahren des Luftfahrzeugbaues, Trennen lösbarer und nichtlösbarer Verbindungen",
+   "Oberflächenschutz gegen Korrosion",
+   "Klebearbeiten",
+   "Holz- und Kunststoff-Werkstätte",
+   "Be- und Verarbeiten von Kunststoffen, Gießtechnik, Herstellen von einfachen Sandwichbauteilen aus faserverstärkten Kunststoffen",
+   "Elektrotechnik- und Elektronikwerkstätte",
+   "Handwerkzeuge und Messgeräte, einfache Schaltübungen der Elektroinstallation, Schaltungen elektrischer Maschinen, Aufbau und Messen von einfachen …",
+   "Pneumatik- und Hydraulikwerkstätte",
+   "Herstellen und Montieren von Schlauch- und Rohrleitungen nach Luftfahrt-Normen",
+   "Feststellen und Beheben von Fehlern an Leitungssystemen und Anlagen",
+   "Besondere Sicherheitsvorschriften",
+   "Luftfahrzeugtechnik",
+   "Herstellen und Sichern von lösbaren Verbindungen, Basisarbeiten an Luftfahrzeugelementen, -bauteilen und -systemen nach Vorschriften des Herstellers",
+   "Computerwerkstätte",
+   "Auf- und Umrüstung, Wartung und Reparatur, Treiberinstallation, Datensicherheit und Virenschutz, Fehlerdiagnose"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 11,
+  "klasse": 3,
+  "fach": "Digitaltechnik und Elektronische Instrumentensysteme",
+  "themen": [
+   "Grundlagen",
+   "Zahlensysteme, Datenumwandlung, Datenbusse, Logikschaltungen, Computergrundstruktur, Mikroprozessoren, integrierte Schaltungen, Multiplexing …",
+   "Elemente elektronischer Instrumentensysteme",
+   "Elektronische Anzeigen, elektrostatisch empfindliche Komponenten, Software-Management-Kontrolle"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 12,
+  "klasse": 4,
+  "fach": "Digitaltechnik und Elektronische Instrumentensysteme",
+  "themen": [
+   "Typische elektronische/digitale Luftfahrzeugsysteme",
+   "Flugregelung, Navigationssysteme (NAV), Radarsysteme, Flight Management System, elektronische Triebwerksüberwachung (FADEC), elektronische …"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 11,
+  "klasse": 3,
+  "fach": "Instrumentensysteme",
+  "themen": [
+   "Bordinstrumente",
+   "Einteilung und Anforderungen",
+   "Dosengeräte",
+   "Höhenmesser, Variometer, Fahrtmesser, dichtekompensierter Fahrtmesser, Machmeter",
+   "Kreiselgeräte",
+   "Eigenschaften des Kreisels, Wendezeiger, künstlicher Horizont, Kurskreisel, Kombinationsgeräte",
+   "Fernübertragungssysteme",
+   "Aufbau und Wirkungsweise der Geräte",
+   "Kompassanlagen",
+   "Aufbau und Wirkungsweise, Ausführungen",
+   "Überwachung",
+   "Aufbau und Wirkungsweisen der Instrumente für Druck, Temperatur, Drehzahl, Drehmoment, Leistung, Volumen, Durchfluss, Vibration, Schub"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 10,
+  "klasse": 2,
+  "fach": "Kolbentriebwerke",
+  "themen": [
+   "Grundlagen",
+   "Aufbau und Betriebsprinzipien, Bauformen, Kennwerte, Triebwerksleistung, Triebwerkskonstruktion",
+   "Triebwerks-Anlagen",
+   "Kraftstoffanlage und Kraftstoffe, Anlass- und Zündsysteme, Ansaug-, Abgas-, Kühlsysteme und Kühlmittel"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 11,
+  "klasse": 3,
+  "fach": "Kolbentriebwerke",
+  "themen": [
+   "Triebwerks-Anlagen",
+   "Aufladung, Schmiersysteme und Schmiermittel",
+   "Triebwerkseinbau",
+   "Lagerung und Konservierung"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 11,
+  "klasse": 3,
+  "fach": "Turbinentriebwerke",
+  "themen": [
+   "Grundlagen",
+   "Wirkungsweise und Aufbau der Triebwerkskonfigurationen im Überblick",
+   "Komponenten und Anlagen",
+   "Verdichter, Brennkammer, Turbine, Abgasanlage, Lagerung und Dichtung"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 12,
+  "klasse": 4,
+  "fach": "Turbinentriebwerke",
+  "themen": [
+   "Grundlagen",
+   "Charakteristische Parameter und Definitionen, Kreisprozesse, Triebwerksleistung in Abhängigkeit von den Umweltbedingungen",
+   "Triebwerkskonfigurationen im Detail",
+   "Turboprop-Triebwerke, Wellenleistungstriebwerke, Hilfstriebwerke",
+   "Triebwerks-Anlagen",
+   "Schmiersysteme, Kraftstoffanlage, Luftsysteme, Anlass- und Zündsysteme, Leistungserhöhungssysteme, Triebwerksüberwachung, Lufteinlass, Brandschutz …",
+   "Betriebsmittel",
+   "Schmiermittel und Kraftstoffe",
+   "Wartung und Konservierung",
+   "Bodenbetrieb, Lagerung und Konservierung des Triebwerks"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 10,
+  "klasse": 2,
+  "fach": "Flugzeug – Aerodynamik, Strukturen und Systeme",
+  "themen": [
+   "Flugtheorie",
+   "Flugzeugaerodynamik und Flugsteuerung, Hochgeschwindigkeitsflug",
+   "Luftfahrzeugzellenstrukturen – allgemein",
+   "Bauvorschriften, Strukturklassifizierung, Schadenstoleranzkonzepte, Zonen- und Stations-Identifikationssysteme",
+   "Luftfahrzeugzellenstrukturen – Flugzeuge",
+   "Rumpf, Flügel, Leitwerk, Flugsteuerung, Gondeln und Ausleger"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 11,
+  "klasse": 3,
+  "fach": "Flugzeug – Aerodynamik, Strukturen und Systeme",
+  "themen": [
+   "Konstruktions- und Ausrüstungsdetails",
+   "Kraftstoffanlage, Klimaanlagen und Druckkabinenanlagen, Geräte und Ausrüstung, Brandschutz"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 12,
+  "klasse": 4,
+  "fach": "Flugzeug – Aerodynamik, Strukturen und Systeme",
+  "themen": [
+   "Konstruktions- und Ausrüstungsdetails",
+   "Hydraulik, Eis- und Regenschutz, Fahrwerk, Sauerstoffversorgung, Pneumatik- und Vakuumsystem, Wasser- und Abfallsystem"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 11,
+  "klasse": 3,
+  "fach": "Hubschrauber – Aerodynamik, Strukturen und Systeme",
+  "themen": [
+   "Drehflügelaerodynamik",
+   "Konstruktions- und Ausrüstungsdetails",
+   "Flugsteueranlage, Getriebe, Geräte und Ausrüstung",
+   "Blattspurprüfung und Vibrationsanalyse"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 11,
+  "klasse": 3,
+  "fach": "Konstruktionsübungen",
+  "themen": [
+   "Konstruktion von Komponenten und Baugruppen des Flugzeugbaues unter Berücksichtigung der Lehrstoffbereiche der fachtheoretischen Pflichtgegenstände …"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 12,
+  "klasse": 4,
+  "fach": "Konstruktionsübungen",
+  "themen": [
+   "Konstruktion von Komponenten und Baugruppen des Flugzeugbaues unter Berücksichtigung der Lehrstoffbereiche der fachtheoretischen Pflichtgegenstände …"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 11,
+  "klasse": 3,
+  "fach": "Werkstätte und Produktionstechnik",
+  "themen": [
+   "Mechanische Werkstätte",
+   "Konventionelle Bearbeitungsverfahren mit steigendem Schwierigkeitsgrad, Bearbeitungsverfahren mit programmgesteuerten Maschinen, manuelles …",
+   "Blechbearbeitung",
+   "Durchführung von Reparaturen laut Reparaturhandbuch und General Aircraft Maintenance Manual, Wärmebehandlung von Stahl- und Leichtmetalllegierungen",
+   "Holz- und Kunststoff-Werkstätte",
+   "Instandsetzung von Bauteilen aus Faserkunststoff, Herstellung und Bearbeitung von Luftfahrzeugbauteilen in Sandwichbauweise",
+   "Elektrotechnik- und Elektronik-Werkstätte",
+   "Instandhaltung von Akkumulatoren, Schaltungen der Halbleitertechnik, Instandhaltung elektrischer Baugruppen im Luftfahrzeug",
+   "Luftfahrzeugtechnik",
+   "Luftfahrtechnische Publikationen und Dokumentationen in deutscher und englischer Sprache, Durchführung von Instandhaltungsarbeiten an Luftfahrzeugen",
+   "Triebwerkstechnik",
+   "Handhabung der Hersteller-Dokumentation, Erstellung von Wartungsberichten",
+   "Kolbentriebwerk",
+   "Demontieren und Montieren eines Luftfahrzeug-Kolbentriebwerks, Feststellen des Zustandes eines Triebwerkes durch Maß- und Sichtkontrollen, Prüfen der …",
+   "Turbinentriebwerk",
+   "Ab- und Aufbau eines Luftfahrzeug-Turbinentriebwerks, Durchführung von Sichtkontrollen, Ölwechsel, Wechsel von Öl- und Kraftstofffiltern",
+   "Pneumatik- und Hydraulik-Werkstätte",
+   "Prüfen, Instandsetzen und Montieren von pneumatischen, hydraulischen und elektrohydraulischen Bauteilen, Aggregaten und Anlagen in Luftfahrzeugen"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 12,
+  "klasse": 4,
+  "fach": "Werkstätte und Produktionstechnik",
+  "themen": [
+   "Mechanische Werkstätte",
+   "CNC-Bearbeitung, Erstellung von Programmen aus CAD-Daten (CIM-Elemente)",
+   "Vermessung von Verschleißteilen mit verschiedenen Längenmeßgeräten, Messung mit der 3D-Messmaschine, Anlegen von Messprotokollen, Härteprüfung …",
+   "Instrumententechnik",
+   "Prüfen und einfache Justierungen von Bordinstrumenten an Prüfständen",
+   "Prüfung des Statik- und des Pitot-Systems sowie der Höhen-, der Fahrtmesser und der Variometer in eingebautem Zustand, Kompensieren einer …",
+   "Elektrotechnik- und Elektronik Werkstätte",
+   "Hochfrequenzschaltungstechnik, digitale Schaltungstechnik",
+   "Instandhaltung von elektrischen Systemen im Luftfahrzeug, Bedienen und Überprüfen von Sprechfunksystemen, Navigationssystemen, Impulsgeräten …",
+   "Pneumatik- und Hydraulik-Werkstätte",
+   "Komponenten elektrohydraulischer Systeme, Erstellen von Weg-Schritt-Diagrammen, Entwerfen und Aufbau von Schaltungen, Inbetriebnahme und …",
+   "Luftfahrzeugtechnik",
+   "Auftanken, Enttanken, Verdichterwaschen und Bodenlauf",
+   "Flugzeug",
+   "Arbeiten an Propellern, Schwerpunktbestimmung, Vermessen nach g-Überlast, Ruderauswiegen (“Balancing“), Differenzdruckprüfung, Zündkerzenwartung …",
+   "Hubschrauber",
+   "Sichtprüftechniken und Fehlerlokalisierungstechniken, Handhabung und Verwendung von Spezialwerkzeugen, Instandhaltung von Bauelementen, Baugruppen …",
+   "Triebwerkstechnik",
+   "Arbeitsplatzgestaltung, Demontage- und Montagetechniken, Fehlersuche und Fehlerbehebung laut Trouble-Shooting-Verfahren",
+   "Kolbentriebwerk",
+   "Instandhaltung von Bauelementen, Baugruppen und Systemen",
+   "Grundüberholung",
+   "Kolbentriebwerks-Prüfstand",
+   "Inbetriebnahme des Prüfstandes, Ermittlung verschiedener Betriebsparameter, Überprüfungen und Einstellungen im Zuge der Leistungsprüfung",
+   "Turbinentriebwerk",
+   "Arbeitsvorbereitung",
+   "Arbeitsaufträge, Werkstattzeichnungen, Arbeitsplanung, Vor- und Nachkalkulation von Arbeitsaufträgen, Arbeitssteuerung, Bestellwesen, Führung …"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 10,
+  "klasse": 2,
+  "fach": "Elektronik",
+  "themen": [
+   "Grundlagen",
+   "Halbleiterwerkstoffe, Dotierung, Eigenschaften und Betriebsgrenzen",
+   "Bauelemente der Elektronik",
+   "Bauarten, Kennzeichnung, Grundschaltungen und Anwendungen von Dioden, Transistoren, Thyristoren, Triacs, Operationsverstärker, integrierte …",
+   "Schaltungstechnik",
+   "Gleichrichter, Wechselrichter, Frequenzumrichter",
+   "Servomechanische Bauelemente",
+   "Synchro, Control-Transformer, Stellmotor",
+   "Regelungstechnik",
+   "Struktur des Regelkreises, Charakterisierung von Regelstrecken, Regler, Parametrierung von Reglern, Stabilität von Regelkreisen",
+   "Kommunikationsanlagen",
+   "Grundlagen der Funktechnik, Geräte (COM), Notsender (ELT), Radio, TV, Antennentechnik, Modulationsarten, Audio, Video",
+   "Elektromagnetische Verträglichkeit (EMV)"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 11,
+  "klasse": 3,
+  "fach": "Elektronik",
+  "themen": [
+   "Optoelektronik",
+   "Komponenten, Eigenschaften und Anwendungen, Infrared/Forward looking infrared (IR/FLIR), Nachtsichtgeräte",
+   "Schaltungstechnik",
+   "Anwendungen aus dem Fachgebiet",
+   "Elektrische Messung nichtelektrischer Größen",
+   "Sensoren für Druck, Temperatur, Drehzahl, Drehmoment, Durchflussmenge, Flüssigkeitsvorrat, Vibration, Anstellwinkel",
+   "Messtechnik",
+   "Messgeräte, Wandler, Grundschaltungen, Messgenauigkeit, Messfehler, Messungen an elektrischen und elektronischen Bauteilen und Baugruppen …"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 11,
+  "klasse": 3,
+  "fach": "Digitaltechnik und Elektronische Instrumentensysteme",
+  "themen": [
+   "Grundlagen",
+   "Zahlensysteme, Datenumwandlung, Datenbusse, Logikschaltungen, Computergrundstruktur, Mikroprozessoren, integrierte Schaltungen, Multiplexing …",
+   "Elemente elektronischer Instrumentensysteme",
+   "Elektronische Anzeigen, elektrostatisch empfindliche Komponenten, Software-Management-Kontrolle, Digitale Regelungstechnik"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 12,
+  "klasse": 4,
+  "fach": "Digitaltechnik und Elektronische Instrumentensysteme",
+  "themen": [
+   "Computerwerkstätte",
+   "Schnittstellen, Netzwerke (Grundlagen, LAN, WLAN), Schutzeinrichtungen, Internet, Datenübertragungstechnik (IR, Bluetooth usw.)",
+   "Typische elektronische/digitale Luftfahrzeugsysteme",
+   "Flugregelung, Navigationssysteme (NAV), Flight Management System, elektronische Triebwerksüberwachung (FADEC), elektronische Notausrüstung …"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 11,
+  "klasse": 3,
+  "fach": "Instrumentensysteme",
+  "themen": [
+   "Bordinstrumente",
+   "Einteilung und Anforderungen",
+   "Dosengeräte",
+   "Höhenmesser, Variometer, Fahrtmesser, dichtekompensierter Fahrtmesser, Machmeter",
+   "Kreiselgeräte",
+   "Eigenschaften des Kreisels, Wendezeiger, künstlicher Horizont, Kurskreisel, Kombinationsgeräte",
+   "Fernübertragungssysteme",
+   "Aufbau, Wirkungsweise und Ausführungen",
+   "Kompassanlagen",
+   "Aufbau und Wirkungsweise, Ausführungen",
+   "Überwachung",
+   "Aufbau und Wirkungsweisen der Messsysteme für Druck, Temperatur, Drehzahl, Drehmoment, Leistung, Volumen, Durchfluss, Vibration, Schub"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 12,
+  "klasse": 4,
+  "fach": "Instrumentensysteme",
+  "themen": [
+   "Anzeigegeräte",
+   "Einteilung, Wirkungsweisen und Ausführungen",
+   "Elektronische Bordinstrumente",
+   "Einteilung, Wirkungsweisen und Ausführungen elektronischer Bordinstrumente, Warnsysteme, Mess- und Prüfeinrichtungen für elektronische …"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 11,
+  "klasse": 3,
+  "fach": "Luftfahrzeugantriebe",
+  "themen": [
+   "Grundlagen",
+   "Arbeitsprinzipien von Turbinentriebwerken, Triebwerksleistung in Abhängigkeit von den Umweltbed",
+   "Konfigurationen und Komponenten",
+   "Konfigurationen und Komponenten von Strahltriebwerke, Zweikreistriebwerke, Propellerturbinentriebwerke, Wellenturbinentriebwerke, Hilfstriebwerke"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 10,
+  "klasse": 2,
+  "fach": "Luftfahrzeug – Aerodynamik, Strukturen und Systeme",
+  "themen": [
+   "Flugtheorie",
+   "Flugzeugaerodynamik und Flugsteuerung, Hochgeschwindigkeitsflug",
+   "Hubschrauberaerodynamik und Hubschraubersteuerung",
+   "Luftfahrzeugzellenstrukturen – allgemein",
+   "Bauvorschriften, Strukturklassifizierung, Schadenstoleranzkonzepte, Zonen- und Stationsidentifikationssysteme",
+   "Flugsteuerung"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 11,
+  "klasse": 3,
+  "fach": "Werkstätte und Produktionstechnik",
+  "themen": [
+   "Pneumatik- und Hydraulik-Werkstätte",
+   "Prüfen, Instandsetzen und Montieren von pneumatischen und hydraulischen Bauteilen, Aggregaten und Anlagen in Luftfahrzeugen",
+   "Elektrotechnik- und Elektronik-Werkstätte",
+   "Instandhaltung von Akkumulatoren, Schaltungen der Halbleitertechnik, Instandhaltung elektrischer Baugruppen im Luftfahrzeug, Handhabung der gängigen …",
+   "Luftfahrzeugtechnik",
+   "Luftfahrtechnische Publikationen und Dokumentationen in deutscher und englischer Sprache, Durchführung von Instandhaltungsarbeiten an Luftfahrzeugen",
+   "Triebwerkstechnik",
+   "Handhabung der Herstellerdokumentation, Erstellung von Wartungsberichten",
+   "Instrumententechnik",
+   "Prüfen und einfache Justierungen von Bordinstrumenten an Prüfständen, Prüfung des Statik- und des Pitot-Systems sowie der Höhen- und der Fahrtmesser …"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 12,
+  "klasse": 4,
+  "fach": "Werkstätte und Produktionstechnik",
+  "themen": [
+   "Elektrotechnik- und Elektronik-Werkstätte",
+   "Aufbau und Untersuchung logischer Schaltungen, Erstellen einfacher Programme für Mikrocontroller",
+   "Instandsetzungsarbeiten und Fehlersuche, Instandhaltung elektronischer Baugruppen im Luftfahrzeug, Bedienen und Überprüfen von Kommunikations- …",
+   "Messung und Justierung elektronischer Systeme in Luftfahrzeugen, Untersuchung der elektromagnetischen Verträglichkeit und Störsicherheit …",
+   "Computerwerkstätte",
+   "Fehlersuche und Instandsetzung an Rechnern, Peripheriegeräten, bei Schnittstellen und Netzwerken",
+   "Pneumatik und Hydraulik-Werkstätte",
+   "Komponenten elektrohydraulischer Systeme, Erstellen von Weg-Schritt-Diagrammen, Entwerfen und Aufbau von Schaltungen, Inbetriebnahme und …",
+   "Arbeitsvorbereitung",
+   "Arbeitsaufträge, Werkstattzeichnungen, Arbeitsplanung, Vor- und Nachkalkulation von Arbeitsaufträgen, Arbeitssteuerung, Bestellwesen, Führung …"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 12,
+  "klasse": 4,
+  "fach": "Leistungsfähigkeit des Menschen",
+  "themen": [
+   "Allgemeines, menschliche Leistung und Einschränkungen, Sozialpsychologie, leistungsbeeinflussende Faktoren, physikalische Umgebung, Aufgaben …"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Freigegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 11,
+  "klasse": 3,
+  "fach": "Propeller",
+  "themen": [
+   "Grundlagen, Konstruktion, Verstellung, Synchronisation, Vereisungsschutz, Instandhaltung, Lagerung und Konservierung"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Freigegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 11,
+  "klasse": 3,
+  "fach": "Segelflug",
+  "themen": [
+   "Theoretische Grundlagen, Flugzeugleistung im Geradeaus- und im Kurvenflug, Totalenergiekompensation, Sollfahrt-Theorie, Instrumente und Geräte für …"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1.1.8",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40090648/NOR40090648.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Unverbindliche Übung",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40090648 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 9,
+  "klasse": 1,
+  "fach": "Deutsch und Kommunikation",
+  "themen": [
+   "Sprachrichtigkeit",
+   "Praxisorientiertes Anwenden von Grammatik, Rechtschreibung und Zeichensetzung",
+   "Schreibung und Bedeutung fachsprachlicher Ausdrücke und häufig verwendeter Fremdwörter",
+   "Mündliche und schriftliche Kommunikation",
+   "Darstellen von erlebten, gehörten, gesehenen und gelesenen Sachverhalten (Beschreiben, Berichten, Anleiten und Referieren – auch berufsspezifische …",
+   "praxisnahe Textformen (Exzerpt, Kurzfassung, Lebenslauf, Stellenbewerbung ua.)",
+   "kreative Textformen",
+   "Lern- und Arbeitstechniken",
+   "Zielgerichtetes Beschaffen und Bearbeiten von Informationen",
+   "Benützung von Bibliotheken und elektronischen Medien",
+   "Lesetechniken",
+   "Kultur – Gesellschaft – Medien",
+   "Vergleichen von Themenkreisen in verschiedenen Darstellungsformen",
+   "Arten von Medien"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1, Abschnitt V",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40165909/NOR40165909.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40165909 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 10,
+  "klasse": 2,
+  "fach": "Deutsch und Kommunikation",
+  "themen": [
+   "Sprachrichtigkeit",
+   "Praxisorientiertes Anwenden von Grammatik, Rechtschreibung und Zeichensetzung",
+   "Schreibung und Bedeutung fachsprachlicher Ausdrücke und häufig verwendeter Fremdwörter",
+   "Festigen und Vertiefen",
+   "Mündliche und schriftliche Kommunikation",
+   "Formulieren und Präsentieren verschiedener Themenbereiche, auch berufsspezifischer Art",
+   "Strukturieren und Visualisieren von Sachverhalten",
+   "Zielgerichtetes Informieren und Argumentieren (Bericht, Protokoll, Stellungnahme ua.)",
+   "Kreative und emotionale Darstellungsformen",
+   "Lern- und Arbeitstechniken",
+   "Auswählen und Auswerten von Informationen",
+   "kreative Arbeitstechniken (Mind Mapping, Clustering ua.)",
+   "Kultur – Gesellschaft – Medien",
+   "Zugang zu unterschiedlichen Bereichen der Kultur",
+   "Auseinandersetzung mit Texten (Sachtexte und literarische Texte zu verschiedenen Themenkreisen)",
+   "Sprachformen und -schichten in unterschiedlichen Kommunikationssituationen",
+   "Wirkungsweise von Medien"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1, Abschnitt V",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40165909/NOR40165909.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40165909 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 11,
+  "klasse": 3,
+  "fach": "Deutsch und Kommunikation",
+  "themen": [
+   "Sprachrichtigkeit",
+   "Praxisorientiertes Anwenden von Grammatik, Rechtschreibung und Zeichensetzung",
+   "Festigen, Vertiefen und Erweitern",
+   "Schulung der Sprachaufmerksamkeit",
+   "Mündliche und schriftliche Kommunikation",
+   "Analysieren von Alltags- und Berufsproblemen",
+   "Strukturieren und Argumentieren",
+   "Stellungnahme und Diskussion",
+   "Berufsbezogenes Informieren (Facharbeit, Fachreferat, Arbeitsanleitung ua.)",
+   "Kreative und emotionale Darstellungsformen",
+   "Lern- und Arbeitstechniken",
+   "Strukturieren und Aufbereiten von Informationen unter Einbeziehung von Fachliteratur",
+   "Zitieren",
+   "Kultur – Gesellschaft – Medien",
+   "Auseinandersetzung mit kulturellen Strömungen",
+   "interkulturelles Lernen",
+   "literarische Beispiele ausgehend von Lebensbereichen und jeweiligen Interessensgebieten",
+   "Erweiterung des sozialen Handlungsspielraums",
+   "Möglichkeiten des Umgangs mit sich selbst und anderen",
+   "Gestaltungs- und Manipulationsmöglichkeiten von Medien",
+   "Werbung"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1, Abschnitt V",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40165909/NOR40165909.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40165909 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 12,
+  "klasse": 4,
+  "fach": "Deutsch und Kommunikation",
+  "themen": [
+   "Sprachrichtigkeit",
+   "Ausgewählte Kapitel der Grammatik, Rechtschreibung und Zeichensetzung",
+   "spezifische Schulung des Ausdrucks in Hinblick auf die Berufspraxis",
+   "Mündliche und schriftliche Kommunikation",
+   "Wiederholen und Erweitern berufsspezifischer Textformen",
+   "problemorientiertes Erörtern",
+   "Theoretische Grundlagen der Kommunikation und Rhetorik",
+   "Trainieren berufsbezogener Kommunikationssituationen – verbale und non-verbale Signale, Gesprächsführung, Diskussion, Telefonat",
+   "Präsentationstechniken, Projektpräsentation und schriftliche Dokumentation",
+   "Stellenbewerbung",
+   "Lern- und Arbeitstechniken",
+   "Kritisches Bewerten von Informationen und Medieninhalten",
+   "Teamarbeit im projektorientierten Unterricht",
+   "Einsatz elektronischer Medien für Dokumentation und Präsentation",
+   "Videoanalyse und Feedbacktechniken",
+   "Kultur – Gesellschaft – Medien",
+   "Ausgewählte Kapitel der Literatur",
+   "Analysen von Texten und Filmen",
+   "Querverbindungen zu anderen kulturellen Bereichen",
+   "Sensibilisieren für verschiedene Sprachebenen und ihre kommunikative Wirkung",
+   "Die Verwendung von Wörterbüchern ist zu ermöglichen",
+   "In jeder Schulstufe zwei bis vier Schularbeiten, bei Bedarf auch mehrstündig"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1, Abschnitt V",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40165909/NOR40165909.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40165909 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 9,
+  "klasse": 1,
+  "fach": "Englisch",
+  "themen": [
+   "Allgemeine und technische Kommunikationsthemen",
+   "Einfache Situationen und Themenkreise aus dem Umfeld der Schüler und Schülerinnen sowie aus dem fachpraktischen und fachtheoretischen Unterricht",
+   "Wortschatz und sprachliche Strukturen",
+   "Wiederholung der erforderlichen Grundgrammatik",
+   "Aufbau eines relevanten Wortschatzes"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1, Abschnitt V",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40165909/NOR40165909.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40165909 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 10,
+  "klasse": 2,
+  "fach": "Englisch",
+  "themen": [
+   "Allgemeine und technische Kommunikationsthemen",
+   "Erweiterte allgemeine Sachverhalte",
+   "einfache technische Anwendungen aus den fachtheoretischen und fachpraktischen Unterrichtsgegenständen",
+   "Produkte und Prozesse des Fachgebietes",
+   "Wortschatz und sprachliche Strukturen",
+   "Wiederholung und Erweiterung der inhaltlich erforderlichen Sprachstrukturen",
+   "Wiederholung und Erweiterung des bislang erarbeiteten Wortschatzes"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1, Abschnitt V",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40165909/NOR40165909.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40165909 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 11,
+  "klasse": 3,
+  "fach": "Englisch",
+  "themen": [
+   "Allgemeine und technische Kommunikationsthemen",
+   "Schwerpunktmäßige Vertiefung",
+   "Erarbeitung und Präsentation ausgewählter allgemeiner und technischer Themenbereiche",
+   "Wortschatz und sprachliche Strukturen",
+   "Schwerpunktmäßige Wiederholung und Erweiterung der bislang erarbeiteten Sprachstrukturen",
+   "schwerpunktmäßige Wiederholung und Erweiterung des dazu erforderlichen Wortschatzes"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1, Abschnitt V",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40165909/NOR40165909.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40165909 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 12,
+  "klasse": 4,
+  "fach": "Englisch",
+  "themen": [
+   "Allgemeine und technische Kommunikationsthemen",
+   "Intensive Erarbeitung und Präsentation ausgewählter allgemeiner, technischer und wirtschaftlicher Themenbereiche, auch unter Einsatz von weiteren …",
+   "Wortschatz und sprachliche Strukturen",
+   "Festigung der Sprachstrukturen",
+   "Festigung und Erweiterung des Wortschatzes",
+   "In jeder Schulstufe zwei bis vier Schularbeiten, bei Bedarf auch mehrstündig"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1, Abschnitt V",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40165909/NOR40165909.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40165909 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 9,
+  "klasse": 1,
+  "fach": "Geschichte und Politische Bildung",
+  "themen": [
+   "Von der Aufklärung bis zum Ersten Weltkrieg",
+   "Aufklärung, bürgerliche und industrielle Revolution (Vormärz, Parlamentarismus, Parteien, Frauenbewegung)",
+   "Imperialismus, Nationalismus",
+   "Erster Weltkrieg, Zwischenkriegszeit, Zweiter Weltkrieg",
+   "Ursachen und Folgen des Ersten Weltkrieges",
+   "autoritäre Regierungssysteme",
+   "Entwicklung der jungen Republik Österreich (politische und soziale Kräfteverhältnisse, Wirtschaftskrise, politische Konfrontationen)",
+   "Nationalsozialismus (Regimepolitik, Holocaust; österreichischer Mittäterschaftsvorwurf, Widerstand und Verfolgung)",
+   "Folgen des Zweiten Weltkrieges",
+   "Die Zweite Republik",
+   "Besatzungszeit, Staatsvertrag",
+   "Grundzüge der Verfassung",
+   "politisches und rechtliches System Österreichs",
+   "Wege der Gesetzgebung, Parteienlandschaft, Interessenvertretungen (Kammern, Sozialpartnerschaft)",
+   "Föderalismus",
+   "Verteidigungs- und Sicherheitspolitik (Neutralitätsgesetz)",
+   "Mitwirkung in internationalen Organisationen (Sitz von UNO, OSZE, OPEC ua.)",
+   "Österreichs Weg in die EU und dessen Beitrag in der Staatengemeinschaft",
+   "Europa und internationale Politik",
+   "Zentrale Konfliktfelder (Kalter Krieg; Entwicklungspolitik)",
+   "Naher Osten",
+   "Aktuelle europäische und weltpolitische Entwicklungen (Ökologiebewegung und Nachhaltigkeit, Migration, Sicherheitspolitik …"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1, Abschnitt V",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40165909/NOR40165909.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40165909 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 9,
+  "klasse": 1,
+  "fach": "Geografie und Wirtschaftskunde",
+  "themen": [
+   "Wirtschaftsökologie",
+   "Landschaftsgürtel der Erde (mit Einbeziehung der Geofaktoren)",
+   "Humanökologie",
+   "Demographische Strukturen und Prozesse mit besonderem Bezug zu österreichischen Verhältnissen und Problemen",
+   "Wirtschaftsordnungen",
+   "Wirtschaftsbündnisse (im Überblick)",
+   "Schwerpunkt EU und Rolle Österreichs in diesem Wirtschaftsverband",
+   "Globalisierung an ausgewählten Beispielen",
+   "Industrie- und Entwicklungsländer",
+   "Merkmale",
+   "Probleme",
+   "Strukturen der Arbeitswelt"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1, Abschnitt V",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40165909/NOR40165909.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40165909 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 9,
+  "klasse": 1,
+  "fach": "Angewandte Mathematik",
+  "themen": [
+   "Rechnen mit Zahlen und Termen",
+   "Grundrechenoperationen",
+   "Umformung von Termen, Verhältnisse und Proportionen",
+   "direkte und indirekte Proportionalität",
+   "Prozentrechnung",
+   "Potenzen und Wurzeln, Überschlagsrechnung",
+   "Lineare Gleichungen",
+   "Textaufgaben aus dem Fachgebiet",
+   "Geometrie",
+   "Winkelmessung",
+   "Flächeninhalt und Umfang ebener Figuren",
+   "Satz des Pythagoras",
+   "Ähnlichkeit",
+   "Trigonometrie des rechtwinkeligen Dreiecks"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1, Abschnitt V",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40165909/NOR40165909.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40165909 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 10,
+  "klasse": 2,
+  "fach": "Angewandte Mathematik",
+  "themen": [
+   "Funktionen und Gleichungen",
+   "Begriff und Darstellung, rechtwinkeliges Koordinatensystem",
+   "Lineare Funktionen",
+   "Interpolation",
+   "Quadratische Funktionen und Gleichungen",
+   "komplexe Zahlen",
+   "Kreisfunktionen",
+   "Lineare Gleichungssysteme mit zwei Variablen",
+   "Geometrie",
+   "Elemente der Trigonometrie",
+   "Volumen- und Oberflächenberechnung",
+   "Räumliche Darstellungen"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1, Abschnitt V",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40165909/NOR40165909.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40165909 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 11,
+  "klasse": 3,
+  "fach": "Angewandte Mathematik",
+  "themen": [
+   "Analysis",
+   "Exponential- und Logarithmusfunktion",
+   "Elemente der Differenzial- und Integralrechnung",
+   "Statistik",
+   "Eindimensionale Datenbeschreibung (statistische Kenngrößen; Häufigkeitsverteilungen)",
+   "Auswertung von Messungen",
+   "In allen Klassen",
+   "Anwendungen aus dem Fachgebiet",
+   "Gebrauch der in der Praxis üblichen Rechenhilfsmittel",
+   "In jeder Schulstufe zwei bis vier Schularbeiten, bei Bedarf auch mehrstündig"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1, Abschnitt V",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40165909/NOR40165909.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40165909 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 9,
+  "klasse": 1,
+  "fach": "Naturwissenschaftliche Grundlagen",
+  "themen": [
+   "Größen, Einheiten und Naturgesetze",
+   "Grundlegende Größen und Einheiten in den Naturwissenschaften, internationales Einheitensystem",
+   "Grundbegriffe der Kinematik und der Dynamik",
+   "Atombau und chemische Grundlagen",
+   "Atomaufbau und Periodensystem, chemische Bindung und Aggregatszustände",
+   "chemische Reaktionen (Nomenklatur, Kenngrößen, Energieverhältnisse)",
+   "Elektrochemie (Redoxreihe, galvanische Zellen, Korrosion)",
+   "Umwelttechnik",
+   "Ökosysteme (Luft, Wasser, Boden; Kreisläufe und Gleichgewichte)",
+   "Luft-, Wasser- und Bodenverunreinigungen (Entstehung, Vorbeugung, Behebung)",
+   "Sondermüll",
+   "Ökologiepolitik"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1, Abschnitt V",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40165909/NOR40165909.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40165909 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 10,
+  "klasse": 2,
+  "fach": "Naturwissenschaftliche Grundlagen",
+  "themen": [
+   "Ausgewählte Kapitel der Physik",
+   "Mechanik (Erhaltungssätze, Drehbewegung), Wärmelehre (Temperatur, Wärme, Dehnung, Wärmeübergänge, Elektrowärme), Akustik (Schwingungen, Wellen) …",
+   "Eigenschaften und Anwendungen von Materialien",
+   "Metalle, Halbmetalle, Nichtmetalle",
+   "Kunststoffe",
+   "Halbleiter",
+   "Gase"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1, Abschnitt V",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40165909/NOR40165909.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40165909 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 9,
+  "klasse": 1,
+  "fach": "Angewandte Informatik",
+  "themen": [
+   "Grundlagen der Informationsverarbeitung",
+   "Aufbau, Organisation und Betriebssysteme von Einzelarbeitsplatzanlagen",
+   "Grundzüge des Programmierens",
+   "Arbeiten mit Softwarewerkzeugen",
+   "Textverarbeitung, Tabellenkalkulation, Präsentationssysteme, Projektplanungssoftware, Internet, Mailsystem",
+   "Anwendungen und Fallbeispiele aus dem Fachbereich"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1, Abschnitt V",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40165909/NOR40165909.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40165909 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 11,
+  "klasse": 3,
+  "fach": "Wirtschaft und Recht",
+  "themen": [
+   "Volkswirtschaft",
+   "Marktmechanismen, magisches Vieleck",
+   "Rechnungswesen",
+   "Finanzbuchhaltung (rechtliche Grundlagen, formale Voraussetzungen, Buchhaltungskreislauf)",
+   "Grundzüge der Finanzierung und der Veranlagung, Kredite inklusive Besicherung",
+   "Überblick über die wichtigsten Steuern eines Unternehmens",
+   "Grundzüge der Personalverrechnung",
+   "Marketing",
+   "Ziele und Instrumente, Marktforschung, Produktmanagement und -innovation"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1, Abschnitt V",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40165909/NOR40165909.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40165909 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 12,
+  "klasse": 4,
+  "fach": "Wirtschaft und Recht",
+  "themen": [
+   "Recht",
+   "Stufenbau der Rechtsordnung",
+   "Bürgerliches Recht – Grundzüge des Personen-, Sachen- und Schuldrechts unter Berücksichtigung der relevanten Aspekte des E-Commerce-Gesetzes",
+   "Unternehmerrecht – Unternehmer, Firma, Firmenbuch, Prokura, Handlungsbevollmächtigter",
+   "Gesellschaftsrecht – Grundzüge des Rechts der Personen- und Kapitalgesellschaften",
+   "Arbeits- und Sozialrecht – Kollektivvertrag, Arbeitsvertrag, Rechte und Pflichten des Arbeitgebers und des Arbeitnehmers, rechtliche Grundlagen der …",
+   "Rechtliche Grundlagen für die Ausübung eines Gewerbes"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1, Abschnitt V",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40165909/NOR40165909.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40165909 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 12,
+  "klasse": 4,
+  "fach": "Betriebstechnik",
+  "themen": [
+   "Grundbegriffe der Betriebswirtschaft",
+   "Wirtschaftlichkeitskennzahlen",
+   "Wirtschaftlichkeits- und Investitionsrechnung",
+   "Unternehmensorganisation",
+   "Aufbauorganisation und Ablauforganisation, Unternehmensfunktionen",
+   "Grundlagen der Materialwirtschaft, Personalwirtschaft und Zeitwirtschaft, Lagerbestandsführung, Produktionsplanung und -steuerung",
+   "Grundlagen der Kostenrechnung",
+   "Voll- und Teilkostenrechnung, Deckungsbeitragsrechnung, unternehmerische Entscheidungen auf Grundlage der Kostenrechnung",
+   "EDV-gestützte Kalkulation",
+   "Operatives Management",
+   "Grundlagen des Projektmanagements",
+   "Mitarbeiterführung bzw. Mitarbeiterinnenführung",
+   "Personalmanagement",
+   "Kommunikation",
+   "Einschlägige Module von Produktionsplanungs- und Steuerungssystemen (PPS-Systemen) – auch mit Software-Unterstützung"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1, Abschnitt V",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40165909/NOR40165909.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Pflichtgegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40165909 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 9,
+  "klasse": 1,
+  "fach": "Zweitsprache Deutsch",
+  "themen": [
+   "Mündliche Kommunikation und Hörverständnis",
+   "Alltagssituationen innerhalb und außerhalb der Schule, Freizeit- und Sozialverhalten, Berufsbilder, Lebensvorstellungen, landeskundliche Aspekte im …",
+   "Textproduktion und -rezeption",
+   "Einfache sprachliche Produktion mit unmittelbarem Verwendungszweck im Unterrichtsgeschehen, phantasiefördernde Arbeitsformen (Projekte) …",
+   "Sprachnormen",
+   "Festigung und Ausbau der erforderlichen Rechtschreibung und Grammatik"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1, Abschnitt V",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40165909/NOR40165909.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Freigegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40165909 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 10,
+  "klasse": 2,
+  "fach": "Zweitsprache Deutsch",
+  "themen": [
+   "Mündliche Kommunikation und Hörverständnis",
+   "Komplexere Themen, die Einblicke in das Leben und Erkenntnisse daraus vermitteln (Familie, Freundeskreis, Berufswahl), landeskundliche Aspekte im …",
+   "Textproduktion und -rezeption",
+   "Komplexere sprachliche Produktion (Berücksichtigung verschiedener Sprachebenen) mit unmittelbarem Verwendungszweck im Unterrichtsgeschehen und …",
+   "Sprachnormen",
+   "Weiterführende Festigung und Ausbau der erforderlichen Rechtschreibung und Grammatik"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1, Abschnitt V",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40165909/NOR40165909.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Freigegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40165909 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 11,
+  "klasse": 3,
+  "fach": "Englisch",
+  "themen": [
+   "Allgemeine und technische Kommunikationsthemen",
+   "Schwerpunktmäßige Vertiefung und Erweiterung der im Regelunterricht erarbeiteten Themenkreise und Sachverhalte",
+   "Erarbeitung und Präsentation zusätzlicher allgemeiner und technischer Themenbereiche",
+   "Stärkung der schriftlichen und mündlichen Kommunikationskompetenz",
+   "Wortschatz und sprachliche Strukturen",
+   "Vertiefende Wiederholung und Erweiterung der bislang erarbeiteten Sprachstrukturen",
+   "vertiefende Wiederholung und Erweiterung des dazu erforderlichen Wortschatzes unter Einbeziehung verschiedener Hilfsmittel des Spracherwerbs …"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1, Abschnitt V",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40165909/NOR40165909.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Freigegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40165909 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 12,
+  "klasse": 4,
+  "fach": "Englisch",
+  "themen": [
+   "Allgemeine und technische Kommunikationsthemen",
+   "Den Regelunterricht unterstützende, vertiefende und erweiternde Erarbeitung und Präsentation ausgewählter allgemeiner, technischer und …",
+   "Stärkung der schriftlichen und mündlichen Kommunikationskompetenz unter Einbeziehung internationaler Aspekte",
+   "Wortschatz und sprachliche Strukturen",
+   "Vertiefende Festigung der Sprachstrukturen",
+   "vertiefende Festigung und Erweiterung des Wortschatzes"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1, Abschnitt V",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40165909/NOR40165909.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Freigegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40165909 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 9,
+  "klasse": 1,
+  "fach": "Darstellende Geometrie",
+  "themen": [
+   "Räumliches Koordinatensystem",
+   "Abbildungsmethoden (Projektionsarten)",
+   "Hauptrisse einfacher geometrischer und technischer Körper sowie Axonometrie zur Erfassung der Gestalt eines Objektes aus gegebenen Rissen",
+   "Konstruieren in zugeordneten Normalrissen",
+   "Strecke und Gerade, ebene Figur und Ebene in Hauptlage, projizierender und allgemeiner Lage",
+   "Länge einer Strecke, Größe und Gestalt einer ebenen Figur",
+   "Projizierendmachen einer Geraden und einer Ebene",
+   "orthogonale Lage von Geraden und Ebenen",
+   "Schnitte ebenflächig begrenzter Objekte",
+   "Kreis in Hauptlage, projizierender und allgemeiner Lage"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1, Abschnitt V",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40165909/NOR40165909.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Freigegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40165909 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 12,
+  "klasse": 4,
+  "fach": "Projektmanagement",
+  "themen": [
+   "Methoden des Projektmanagements",
+   "Methoden zur Findung, Festlegung und Bewertung von Zielen",
+   "Projektorganisation (Teambildung, Funktionen, Verantwortungen)",
+   "Steuerung und Kontrolle",
+   "Kommunikation und Dokumentation (Projektberichte, Präsentationen)",
+   "Projektmanagement – Instrumente",
+   "Projektstrukturplan",
+   "Projektablaufplan, Termin- und Kostenplan",
+   "Teamarbeit",
+   "Kommunikation im Team, Gesprächs- und Verhandlungsführung",
+   "Gruppendynamik",
+   "Strategien zur Konfliktlösung"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1, Abschnitt V",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40165909/NOR40165909.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Freigegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40165909 dieser Fassung."
+ },
+ {
+  "schulart": "Fachschule",
+  "schulstufe": 12,
+  "klasse": 4,
+  "fach": "Qualitätsmanagement",
+  "themen": [
+   "Anwendung der Statistik",
+   "Verteilungen, Auswerteverfahren in der Qualitätssicherung und im Qualitätsmanagement",
+   "Qualitätssicherung und -management",
+   "Einschlägige Gesetze, Verordnungen, Normen und Vorschriften",
+   "Qualitätssicherungssysteme, Qualitätsmanagementmaßnahmen",
+   "Auswirkungen auf innerbetriebliche und zwischenbetriebliche Strukturen",
+   "QM-Handbuch, Audit, Zertifizierung",
+   "Abläufe und Kosten",
+   "Total Qualitätsmanagementstrategien (TQM-Strategien)",
+   "aktuelle Qualitätsmanagemententwicklungen",
+   "C.2 UNVERBINDLICHE ÜBUNGEN"
+  ],
+  "quelle": {
+   "bgbl": "BGBl. II Nr. 240/2016 zuletzt geändert durch BGBl. II Nr. 250/2021",
+   "anlage": "Anlage 1.9 (Lehrplan der Fachschule für Flugtechnik): verweist auf BGBl. II Nr. 205/2007 Anlage 1, Abschnitt V",
+   "fassung": "Anl. 1/9 in der Fassung BGBl. II Nr. 250/2021, in Kraft seit 01.09.2021; die Anlage verweist statisch: „Siehe die Anlagen 1 und 1.1.8 der Verordnung über die Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen, BGBl. II Nr. 205/2007, in der Fassung der Verordnung BGBl. II Nr. 170/2011 und der Bekanntmachung BGBl. II Nr. 284/2014“; Lehrstoff aus den RIS-Dokumenten dieser Fassung (NOR40090648 Anl. 1/1.8, in Kraft 01.09.2007 bis 31.08.2019, NOR40165909 Anl. 1, in Kraft 12.11.2014 bis 31.08.2019); Änderungen geprüft – BGBl. II Nr. 250/2021: Art. 2 Z 44–46: Ethik und Religion/Ethik in der Stundentafel; der Verweis auf 205/2007 Anlagen 1 und 1.1.8 bleibt; BGBl. II Nr. 170/2011: Art. 1 Z 3: in Anlage 1 nur das Zitat BGBl. Nr. 37/1989 bei Bewegung und Sport; Anlage 1.1.8 unverändert (einzige Fassung im RIS 01.09.2007–31.08.2019); BGBl. II Nr. 284/2014: nur Lehrpläne für den katholischen Religionsunterricht",
+   "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40165909/NOR40165909.html",
+   "abgerufen": "2026-12-08"
+  },
+  "fachschule": "Fachschule für Flugtechnik",
+  "kategorie": "Freigegenstand",
+  "hinweis": "Lehrstoff laut Anlage 1.9 der Verordnung BGBl. II Nr. 240/2016 aus der Verordnung BGBl. II Nr. 205/2007 (Fassung BGBl. II Nr. 170/2011 und Bekanntmachung BGBl. II Nr. 284/2014); Text aus dem RIS-Dokument NOR40165909 dieser Fassung."
+ }
+]

@@ -1,0 +1,726 @@
+{
+    "fall": 3,
+    "titel": "Sachunterricht: Abfragefragen mit Antworten",
+    "fertiger_prompt": true,
+    "geschliffen": true,
+    "ki_anfragen": 6,
+    "warten_s": 29.6,
+    "ki_zeit_s": 40.8,
+    "ki_kosten_eur": 0.011243808134233084,
+    "deutungen": 1,
+    "deutung_kosten_eur": 0.00024370326463614807,
+    "jugend_sim_kosten_eur": 0.013507650921028633,
+    "befunde": [
+        "Konzept: FORM: Zweck gehört in WOZU (damit ich den Unterschied sehe)"
+    ],
+    "protokoll": [
+        {
+            "wer": "Seite",
+            "schritt": "klasse",
+            "bildschirm": "Frage: In welche Klasse gehst du?\nWarum? Dann passt die KI Wörter und Satzlänge an.\nSchule (antippen): Volksschule, Mittelschule, Poly, Berufsschule, Fachschule, AHS, HLW, HAK, HTL, BAfEP, Land- und Forstwirtschaft\nKlasse (nach der Schule antippen): Volksschule 1. bis 4.; Mittelschule 1. bis 4.; Poly ohne Klasse; Berufsschule 1. bis 4.; Fachschule 1. bis 4.; AHS 1. bis 8.; HLW 1. bis 5.; HAK 1. bis 5.; HTL 1. bis 5.; BAfEP 1. bis 5.; Land- und Forstwirtschaft 1. bis 5.\n(nur antippen: Schule, Klasse wie „AHS, 6.“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "Volksschule, 3.",
+            "herkunft": "simuliert"
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "kanst du mir fragen zum wasserkreislauf machen wir haben am donerstag eine lzk"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 7.62,
+            "kosten_eur": 0.0011757477658216305,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 129,
+                "cache_read_input_tokens": 42230,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 129,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1701,
+                "output_tokens_details": {
+                    "thinking_tokens": 1431
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42230,
+                "ausgabe": 1701,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "aufgabe": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Fragen zum Wasserkreislauf",
+                            "satz": "Erstell mir Fragen zum Wasserkreislauf.",
+                            "luecke": null,
+                            "eckdaten": {
+                                "titel": "Gibt es Zahlen, die die KI wissen muss?",
+                                "betont": "Zahlen",
+                                "warum": "Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.",
+                                "fragen": [],
+                                "frei": "Gibt es Zahlen, die die KI wissen muss?",
+                                "frei_art": "",
+                                "frei_bezug": "",
+                                "weitere": ""
+                            }
+                        }
+                    ],
+                    "empfohlen": true
+                },
+                "hintergrund_satz": "",
+                "eigener_text": "",
+                "angabe": "die Buch- oder Heftseiten zum Wasserkreislauf",
+                "kind": ""
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"aufgabe\":{\"bekannt\":\"Fragen zum Wasserkreislauf, Lernzielkontrolle am Donnerstag\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[{\"knopf\":\"Fragen zum Wasserkreislauf\",\"satz\":\"Erstell mir Fragen zum Wasserkreislauf.\",\"luecke\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}}],\"empfohlen\":true},\"hintergrund_satz\":\"Die Lernzielkontrolle ist am Donnerstag.\",\"eigener_text\":\"\",\"angabe\":\"die Buch- oder Heftseiten zum Wasserkreislauf\",\"kind\":\"\"}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "7febeae146ed02e1486605a37b7be3bcaef5fdefe0864dc350e552af456f8be3"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "aufgabe",
+            "text": "entfällt (Idee eindeutig, AUFGABE ohne Wahl übernommen): Fragen zum Wasserkreislauf"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "stichwort",
+            "text": "entfällt (keine Lücke)"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "inhalte",
+            "dauer_s": 4.9,
+            "kosten_eur": 0.0012441774575962063,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 3163,
+                "cache_read_input_tokens": 42359,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 3163,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1090,
+                "output_tokens_details": {
+                    "thinking_tokens": 816
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42359,
+                "ausgabe": 1090,
+                "unbekannt": false
+            },
+            "json": {
+                "inhalte": {
+                    "frage": "Was kommt bei der Lernzielkontrolle dran?",
+                    "betont": "Lernzielkontrolle",
+                    "warum": "Dann machen die Fragen genau den Stoff von Donnerstag.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Verdunstung",
+                            "satz": "Verdunstung"
+                        },
+                        {
+                            "knopf": "Kondensation",
+                            "satz": "Kondensation"
+                        },
+                        {
+                            "knopf": "Niederschlag",
+                            "satz": "Niederschlag"
+                        },
+                        {
+                            "knopf": "Versickerung",
+                            "satz": "Versickerung"
+                        },
+                        {
+                            "knopf": "Grundwasser",
+                            "satz": "Grundwasser"
+                        },
+                        {
+                            "knopf": "Oberflächenabfluss",
+                            "satz": "Oberflächenabfluss"
+                        },
+                        {
+                            "knopf": "Wolken",
+                            "satz": "Wolken"
+                        },
+                        {
+                            "knopf": "Sonne als Antrieb",
+                            "satz": "Sonne als Antrieb"
+                        }
+                    ],
+                    "empfohlen": false,
+                    "herkunft": ""
+                }
+            },
+            "roh": [
+                "{\"inhalte\":{\"bekannt\":\"Thema ist der Wasserkreislauf, Lernzielkontrolle am Donnerstag\",\"frage\":\"Was kommt bei der Lernzielkontrolle dran?\",\"betont\":\"Lernzielkontrolle\",\"warum\":\"Dann machen die Fragen genau den Stoff von Donnerstag.\",\"vorschlaege\":[{\"knopf\":\"Verdunstung\"},{\"knopf\":\"Kondensation\"},{\"knopf\":\"Niederschlag\"},{\"knopf\":\"Versickerung\"},{\"knopf\":\"Grundwasser\"},{\"knopf\":\"Oberflächenabfluss\"},{\"knopf\":\"Wolken\"},{\"knopf\":\"Sonne als Antrieb\"}],\"empfohlen\":false,\"lehrplan\":\"\"}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "66ce42e12eeb55d20229f6709e129cc984fbcc324d8484aa576e13c05077a852"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "eckdaten",
+            "bildschirm": "Frage: Gibt es Zahlen, die die KI wissen muss?\nWarum? Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.\n(selbst schreiben, etwa „7 Minuten“; keine Angabe geht auch: „weiter“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "weiter",
+            "herkunft": "simuliert",
+            "gelesen": ""
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "lage",
+            "dauer_s": 6.23,
+            "kosten_eur": 0.0013503009301477293,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 3186,
+                "cache_read_input_tokens": 42359,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 3186,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1317,
+                "output_tokens_details": {
+                    "thinking_tokens": 973
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42359,
+                "ausgabe": 1317,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "haengt": {
+                    "art": "lernen",
+                    "frage": "Wobei brauchst du beim Wasserkreislauf am meisten Hilfe?",
+                    "betont": "Hilfe",
+                    "warum": "Dann hilft dir die KI genau dort.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Ich weiß nicht mehr, was Verdunstung ist",
+                            "satz": "Ich weiß nicht mehr, was Verdunstung ist"
+                        },
+                        {
+                            "knopf": "Ich verwechsle Verdunstung und Kondensation",
+                            "satz": "Ich verwechsle Verdunstung und Kondensation"
+                        },
+                        {
+                            "knopf": "Ich weiß nicht, wie der Regen entsteht",
+                            "satz": "Ich weiß nicht, wie der Regen entsteht"
+                        },
+                        {
+                            "knopf": "Ich fange beim Wasserkreislauf bei null an.",
+                            "satz": "Ich fange beim Wasserkreislauf bei null an."
+                        }
+                    ],
+                    "empfohlen": false
+                },
+                "wozu": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false,
+                    "schon": "Ich lerne für die LZK am Donnerstag und will den Wasserkreislauf sicher können."
+                }
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"haengt\":{\"art\":\"lernen\",\"bekannt\":\"Die LZK ist am Donnerstag. Es geht um den Wasserkreislauf.\",\"frage\":\"Wobei brauchst du beim Wasserkreislauf am meisten Hilfe?\",\"betont\":\"Hilfe\",\"warum\":\"Dann hilft dir die KI genau dort.\",\"vorschlaege\":[{\"knopf\":\"Ich weiß nicht mehr, was Verdunstung ist\"},{\"knopf\":\"Ich verwechsle Verdunstung und Kondensation\"},{\"knopf\":\"Ich weiß nicht, wie der Regen entsteht\"}],\"empfohlen\":false,\"anfang\":\"Ich fange beim Wasserkreislauf bei null an.\"},\"wozu\":{\"schon\":\"Ich lerne für die LZK am Donnerstag und will den Wasserkreislauf sicher können.\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "f7898b9a927c121ce7f94f1618f9c3bb455be50d6564e9f3c6422f4594dc6132"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "inhalte",
+            "bildschirm": "Frage: Was kommt bei der Lernzielkontrolle dran?\nWarum? Dann machen die Fragen genau den Stoff von Donnerstag.\n1. Verdunstung\n2. Kondensation\n3. Niederschlag\n4. Versickerung\n5. Grundwasser\n6. Oberflächenabfluss\n7. Wolken\n8. Sonne als Antrieb\n(mehrere wählbar, keiner geht auch, oder selbst schreiben)",
+            "knoepfe": [
+                "Verdunstung",
+                "Kondensation",
+                "Niederschlag",
+                "Versickerung",
+                "Grundwasser",
+                "Oberflächenabfluss",
+                "Wolken",
+                "Sonne als Antrieb"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1, 2, 3, 4, 5, 6, 7, 8",
+            "herkunft": "simuliert",
+            "gelesen": "Verdunstung, Kondensation, Niederschlag, Versickerung, Grundwasser, Oberflächenabfluss, Wolken, Sonne als Antrieb"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "haengt",
+            "bildschirm": "Frage: Wobei brauchst du beim Wasserkreislauf am meisten Hilfe?\nWarum? Dann hilft dir die KI genau dort.\n1. Ich weiß nicht mehr, was Verdunstung ist\n2. Ich verwechsle Verdunstung und Kondensation\n3. Ich weiß nicht, wie der Regen entsteht\n4. Ich fange beim Wasserkreislauf bei null an.\n(mehrere wählbar, keiner geht auch, oder selbst schreiben)",
+            "knoepfe": [
+                "Ich weiß nicht mehr, was Verdunstung ist",
+                "Ich verwechsle Verdunstung und Kondensation",
+                "Ich weiß nicht, wie der Regen entsteht",
+                "Ich fange beim Wasserkreislauf bei null an."
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: verdunsten und versickern verwechsel i",
+            "herkunft": "simuliert"
+        },
+        {
+            "wer": "Deutung",
+            "schritt": "haengt",
+            "dauer_s": 2.48,
+            "kosten_eur": 0.00024370326463614807,
+            "json": {
+                "wahl": [],
+                "zusatz": "verdunsten und versickern verwechsel i",
+                "zurueck": [],
+                "frage": false,
+                "baustein": "hintergrund"
+            },
+            "geprueft": {
+                "wahl": [],
+                "zusatz": "verdunsten und versickern verwechsel i",
+                "zurueck": [],
+                "frage": false,
+                "ziel": ""
+            },
+            "ersatz": null,
+            "anfrage_sha256": "476bcc4c1a50b0a10a00dc99307accd57200fce8c08610ac55cadb84d15d6c87",
+            "gelesen": "verdunsten und versickern verwechsel i"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "wozu",
+            "text": "entfällt (keine Frage)"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 5.31,
+            "kosten_eur": 0.005236321356921393,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 42018,
+                "cache_read_input_tokens": 0,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 42018,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 979,
+                "output_tokens_details": {
+                    "thinking_tokens": 511
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 0,
+                "ausgabe": 979,
+                "unbekannt": false
+            },
+            "json": {
+                "umfang": {
+                    "frage": "Wie viele Fragen soll die KI machen?",
+                    "betont": "Fragen",
+                    "warum": "Dann weiß die KI, wie lang dein Blatt für die LZK wird.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "5 Fragen",
+                            "satz": "Es sind 5 Fragen."
+                        },
+                        {
+                            "knopf": "10 Fragen",
+                            "satz": "Es sind 10 Fragen."
+                        },
+                        {
+                            "knopf": "15 Fragen",
+                            "satz": "Es sind 15 Fragen."
+                        }
+                    ],
+                    "empfohlen": false
+                },
+                "form": {
+                    "frage": "Wie sollen die Fragen aussehen?",
+                    "betont": "Fragen",
+                    "warum": "Dann übst du genau die Sachen, die dir schwerfallen.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Verdunsten und versickern nebeneinander erklärt",
+                            "satz": "Verdunsten und versickern nebeneinander erklärt"
+                        },
+                        {
+                            "knopf": "Lösungen getrennt am Ende",
+                            "satz": "Die Lösungen stehen getrennt am Ende."
+                        },
+                        {
+                            "knopf": "Leichte Fragen zuerst, dann schwerere",
+                            "satz": "Leichte Fragen zuerst, dann schwerere"
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"umfang\":{\"frage\":\"Wie viele Fragen soll die KI machen?\",\"betont\":\"Fragen\",\"warum\":\"Dann weiß die KI, wie lang dein Blatt für die LZK wird.\",\"vorschlaege\":[{\"knopf\":\"5 Fragen\",\"satz\":\"Es sind 5 Fragen.\"},{\"knopf\":\"10 Fragen\",\"satz\":\"Es sind 10 Fragen.\"},{\"knopf\":\"15 Fragen\",\"satz\":\"Es sind 15 Fragen.\"}],\"empfohlen\":false},\"form\":{\"bekannt\":\"Du verwechselst verdunsten und versickern.\",\"frage\":\"Wie sollen die Fragen aussehen?\",\"betont\":\"Fragen\",\"warum\":\"Dann übst du genau die Sachen, die dir schwerfallen.\",\"vorschlaege\":[{\"knopf\":\"Verdunsten und versickern nebeneinander erklärt\",\"satz\":\"Verdunsten und versickern werden nebeneinander gegenübergestellt, und die Fragen üben beide gemischt.\"},{\"knopf\":\"Lösungen getrennt am Ende\",\"satz\":\"Die Lösungen stehen getrennt am Ende.\"},{\"knopf\":\"Leichte Fragen zuerst, dann schwerere\",\"satz\":\"Die ersten Fragen sind leicht, die letzten schwerer.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "form 1: satz mehr als knopf (gegenübergestellt, beide, gemischt)",
+                "form 3: satz mehr als knopf (letzten)"
+            ],
+            "anfrage_sha256": "9b32084a3fc387a7a6686ae68cdae41f18a7a553d0368449e0daac6fbe3d025b"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "umfang",
+            "bildschirm": "Frage: Wie viele Fragen soll die KI machen?\nWarum? Dann weiß die KI, wie lang dein Blatt für die LZK wird.\n1. 5 Fragen\n2. 10 Fragen\n3. 15 Fragen\n4. Weiß ich noch nicht\n(oder selbst schreiben)",
+            "knoepfe": [
+                "5 Fragen",
+                "10 Fragen",
+                "15 Fragen",
+                "Weiß ich noch nicht"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "4",
+            "herkunft": "simuliert",
+            "gelesen": ""
+        },
+        {
+            "wer": "Seite",
+            "schritt": "form",
+            "bildschirm": "Frage: Wie sollen die Fragen aussehen?\nWarum? Dann übst du genau die Sachen, die dir schwerfallen.\n1. Verdunsten und versickern nebeneinander erklärt\n2. Lösungen getrennt am Ende\n3. Leichte Fragen zuerst, dann schwerere\n(mehrere wählbar, oder selbst schreiben)",
+            "knoepfe": [
+                "Verdunsten und versickern nebeneinander erklärt",
+                "Lösungen getrennt am Ende",
+                "Leichte Fragen zuerst, dann schwerere"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1 und 2",
+            "herkunft": "simuliert",
+            "gelesen": "Verdunsten und versickern nebeneinander erklärt, Lösungen getrennt am Ende"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 3.97,
+            "kosten_eur": 0.0006509483859201168,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 490,
+                "cache_read_input_tokens": 42018,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 490,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 464,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42018,
+                "ausgabe": 464,
+                "unbekannt": false
+            },
+            "json": {
+                "passt_wenn": {
+                    "frage": "Woran merkst du, dass dir die Fragen helfen?",
+                    "betont": "helfen",
+                    "warum": "Die KI prüft ihre Antwort vor dem Abschicken dagegen.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Jede Erklärung sagt, woran man Verdunsten und Versickern unterscheidet",
+                            "satz": "Jede Erklärung sagt, woran man Verdunsten und Versickern unterscheidet"
+                        },
+                        {
+                            "knopf": "Bei jeder Frage steht ein Tipp, wie ich anfange",
+                            "satz": "Bei jeder Frage steht ein Tipp, wie ich anfange."
+                        },
+                        {
+                            "knopf": "Jeder Begriff vom Wasserkreislauf ist beim ersten Vorkommen in einem Satz erklärt",
+                            "satz": "Jeder Begriff vom Wasserkreislauf ist beim ersten Vorkommen in einem Satz erklärt."
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"passt_wenn\":{\"bekannt\":\"FORM: Verdunsten und versickern werden nebeneinander erklärt, Lösungen getrennt am Ende. Die Person hat 5, 10 und 15 Fragen nicht gewählt, auch nicht die Knöpfe Leichte Fragen zuerst und Lösungen als Ende-Teil doppelt.\",\"frage\":\"Woran merkst du, dass dir die Fragen helfen?\",\"betont\":\"helfen\",\"warum\":\"Die KI prüft ihre Antwort vor dem Abschicken dagegen.\",\"vorschlaege\":[{\"knopf\":\"Jede Erklärung sagt, woran man Verdunsten und Versickern unterscheidet\",\"satz\":\"Jede Erklärung zu Verdunsten und Versickern sagt, woran man die beiden unterscheidet.\"},{\"knopf\":\"Bei jeder Frage steht ein Tipp, wie ich anfange\",\"satz\":\"Bei jeder Frage steht ein Tipp, wie ich anfange.\"},{\"knopf\":\"Jeder Begriff vom Wasserkreislauf ist beim ersten Vorkommen in einem Satz erklärt\",\"satz\":\"Jeder Begriff vom Wasserkreislauf ist beim ersten Vorkommen in einem Satz erklärt.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "passt_wenn 1: satz mehr als knopf (beiden)"
+            ],
+            "anfrage_sha256": "5e2c5ae6abd437af6d46d54b5e738cb026d95494790a256210c4ff37be68fb13"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "passt_wenn",
+            "bildschirm": "Frage: Woran merkst du, dass dir die Fragen helfen?\nWarum? Die KI prüft ihre Antwort vor dem Abschicken dagegen.\n1. Jede Erklärung sagt, woran man Verdunsten und Versickern unterscheidet\n2. Bei jeder Frage steht ein Tipp, wie ich anfange\n3. Jeder Begriff vom Wasserkreislauf ist beim ersten Vorkommen in einem Satz erklärt\n(mehrere wählbar, oder selbst schreiben)",
+            "knoepfe": [
+                "Jede Erklärung sagt, woran man Verdunsten und Versickern unterscheidet",
+                "Bei jeder Frage steht ein Tipp, wie ich anfange",
+                "Jeder Begriff vom Wasserkreislauf ist beim ersten Vorkommen in einem Satz erklärt"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1 und 3",
+            "herkunft": "simuliert",
+            "gelesen": "Jede Erklärung sagt, woran man Verdunsten und Versickern unterscheidet, Jeder Begriff vom Wasserkreislauf ist beim ersten Vorkommen in einem Satz erklärt"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "ergaenzung",
+            "bildschirm": "Frage: Fehlt noch etwas Wichtiges?\nWarum? Jetzt kannst du dazuschreiben, wonach bisher nicht gefragt wurde. Fällt dir nichts ein? Dann tipp einfach auf „Prompt fertigstellen“.\nSchreibfeld (grau darin, bis du tippst): Zum Beispiel: „Skonto muss dabei sein“, „das Great Barrier Reef soll vorkommen“ oder „bitte mit Quellenangaben“\nKnopf: Prompt fertigstellen\n(freiwillig: selbst schreiben, oder „weiter“ für „Prompt fertigstellen“ ohne Text)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "zeichnung zum beschriften und antworten für die mama zum prüfen",
+            "herkunft": "simuliert",
+            "gelesen": "zeichnung zum beschriften und antworten für die mama zum prüfen"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "beispiel",
+            "text": "Hast du ein Blatt dazu? -> Ja, die Buch- oder Heftseiten zum Wasserkreislauf"
+        },
+        {
+            "wer": "Seite",
+            "text": "ROHFASSUNG:\nAUFGABE: Erstell mir Fragen zum Wasserkreislauf.\n\nWOZU: Ich lerne für die LZK am Donnerstag und will den Wasserkreislauf sicher können.\n\nHINTERGRUND: Ich gehe in Österreich in die 3. Schulstufe (3. Klasse Volksschule). Verdunsten und versickern verwechsel i. Halte dich an diese Angaben: Verdunstung, Kondensation, Niederschlag, Versickerung, Grundwasser, Oberflächenabfluss, Wolken, Sonne als Antrieb, zeichnung zum beschriften und antworten für die mama zum prüfen. Die Buch- oder Heftseiten zum Wasserkreislauf füge ich unter diesem Prompt ein. Halte dich an jeden Punkt darin, außer AUFGABE oder FORM sagen etwas anderes.\n\nFORM: Verdunsten und versickern nebeneinander erklärt. Die Lösungen stehen getrennt am Ende.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Jede Erklärung sagt, woran man Verdunsten und Versickern unterscheidet. Jeder Begriff vom Wasserkreislauf ist beim ersten Vorkommen in einem Satz erklärt. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 10.26,
+            "kosten_eur": 0.0013426089731898598,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1061,
+                "cache_read_input_tokens": 20928,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1061,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 2260,
+                "output_tokens_details": {
+                    "thinking_tokens": 1750
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 20928,
+                "ausgabe": 2260,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Erstell mir Fragen zum Wasserkreislauf.",
+                "wozu": "Ich lerne für die LZK am Donnerstag und will den Wasserkreislauf sicher können.",
+                "lage": "Ich verwechsle Verdunsten und Versickern. Meine Mama prüft meine Antworten.",
+                "offen": [],
+                "fehlt": [],
+                "stoff": [
+                    "Verdunstung",
+                    "Kondensation",
+                    "Niederschlag",
+                    "Versickerung",
+                    "Grundwasser",
+                    "Oberflächenabfluss",
+                    "Wolken",
+                    "Sonne als Antrieb"
+                ],
+                "form": "Erklär Verdunsten und Versickern nebeneinander, damit ich den Unterschied sehe. Stell die Fragen zu den Begriffen des Stoffs und die Lösungen getrennt am Ende. Wenn du Bilder erstellen kannst, mach die Zeichnung zum Beschriften; sonst gib mir eine genaue Beschreibung der Zeichnung als Text.",
+                "passt_wenn": [],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "Beim Wasserkreislauf werden Verdunstung und Versickerung leicht verwechselt: Bei der Verdunstung wird Wasser durch die Sonne zu Wasserdampf, bei der Versickerung sickert Wasser durch den Boden nach unten. In Prüfungen wird oft verlangt, die Vorgänge in der richtigen Reihenfolge zu benennen."
+            },
+            "anfrage_sha256": "e96ee11407a480b3a81f7d823c65082993f5ebc2f97751b06b35bb9b32b7782f"
+        },
+        {
+            "wer": "Seite",
+            "text": "SCHLUSS: gilt zuordnung1",
+            "schritte": [
+                {
+                    "prompt": "AUFGABE: Erstell mir Fragen zum Wasserkreislauf.\n\nWOZU: Ich lerne für die LZK am Donnerstag und will den Wasserkreislauf sicher können.\n\nHINTERGRUND: Ich gehe in Österreich in die 3. Schulstufe (3. Klasse Volksschule). Ich verwechsle Verdunsten und Versickern. Meine Mama prüft meine Antworten. Halte dich an diese Angaben: Verdunstung, Kondensation, Niederschlag, Versickerung, Grundwasser, Oberflächenabfluss, Wolken, Sonne als Antrieb. Beim Wasserkreislauf werden Verdunstung und Versickerung leicht verwechselt: Bei der Verdunstung wird Wasser durch die Sonne zu Wasserdampf, bei der Versickerung sickert Wasser durch den Boden nach unten. In Prüfungen wird oft verlangt, die Vorgänge in der richtigen Reihenfolge zu benennen. Die Buch- oder Heftseiten zum Wasserkreislauf füge ich unter diesem Prompt ein. Halte dich an jeden Punkt darin, außer AUFGABE oder FORM sagen etwas anderes.\n\nFORM: Erklär Verdunsten und Versickern nebeneinander, damit ich den Unterschied sehe. Stell die Fragen zu den Begriffen des Stoffs und die Lösungen getrennt am Ende. Wenn du Bilder erstellen kannst, mach die Zeichnung zum Beschriften; sonst gib mir eine genaue Beschreibung der Zeichnung als Text.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Jede Erklärung sagt, woran man Verdunsten und Versickern unterscheidet. Jeder Begriff vom Wasserkreislauf ist beim ersten Vorkommen in einem Satz erklärt. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "aufgabe": "Erstell mir Fragen zum Wasserkreislauf.",
+                        "wozu": "Ich lerne für die LZK am Donnerstag und will den Wasserkreislauf sicher können.",
+                        "lage": "Ich verwechsle Verdunsten und Versickern. Meine Mama prüft meine Antworten.",
+                        "form": "Erklär Verdunsten und Versickern nebeneinander, damit ich den Unterschied sehe. Stell die Fragen zu den Begriffen des Stoffs und die Lösungen getrennt am Ende. Wenn du Bilder erstellen kannst, mach die Zeichnung zum Beschriften; sonst gib mir eine genaue Beschreibung der Zeichnung als Text.",
+                        "offen": [],
+                        "fehlt": [],
+                        "stoff": [
+                            "Verdunstung",
+                            "Kondensation",
+                            "Niederschlag",
+                            "Versickerung",
+                            "Grundwasser",
+                            "Oberflächenabfluss",
+                            "Wolken",
+                            "Sonne als Antrieb"
+                        ],
+                        "passt_wenn": [],
+                        "erst_fragen": "",
+                        "fachwissen": "Beim Wasserkreislauf werden Verdunstung und Versickerung leicht verwechselt: Bei der Verdunstung wird Wasser durch die Sonne zu Wasserdampf, bei der Versickerung sickert Wasser durch den Boden nach unten. In Prüfungen wird oft verlangt, die Vorgänge in der richtigen Reihenfolge zu benennen.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [],
+                    "befunde": [],
+                    "vermerke": [
+                        "Konzept: FORM: Zweck gehört in WOZU (damit ich den Unterschied sehe)"
+                    ],
+                    "versuch": 1
+                }
+            ]
+        },
+        {
+            "wer": "Seite",
+            "text": "FERTIGER PROMPT:\nAUFGABE: Erstell mir Fragen zum Wasserkreislauf.\n\nWOZU: Ich lerne für die LZK am Donnerstag und will den Wasserkreislauf sicher können.\n\nHINTERGRUND: Ich gehe in Österreich in die 3. Schulstufe (3. Klasse Volksschule). Ich verwechsle Verdunsten und Versickern. Meine Mama prüft meine Antworten. Halte dich an diese Angaben: Verdunstung, Kondensation, Niederschlag, Versickerung, Grundwasser, Oberflächenabfluss, Wolken, Sonne als Antrieb. Beim Wasserkreislauf werden Verdunstung und Versickerung leicht verwechselt: Bei der Verdunstung wird Wasser durch die Sonne zu Wasserdampf, bei der Versickerung sickert Wasser durch den Boden nach unten. In Prüfungen wird oft verlangt, die Vorgänge in der richtigen Reihenfolge zu benennen. Die Buch- oder Heftseiten zum Wasserkreislauf füge ich unter diesem Prompt ein. Halte dich an jeden Punkt darin, außer AUFGABE oder FORM sagen etwas anderes.\n\nFORM: Erklär Verdunsten und Versickern nebeneinander, damit ich den Unterschied sehe. Stell die Fragen zu den Begriffen des Stoffs und die Lösungen getrennt am Ende. Wenn du Bilder erstellen kannst, mach die Zeichnung zum Beschriften; sonst gib mir eine genaue Beschreibung der Zeichnung als Text.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Jede Erklärung sagt, woran man Verdunsten und Versickern unterscheidet. Jeder Begriff vom Wasserkreislauf ist beim ersten Vorkommen in einem Satz erklärt. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        }
+    ],
+    "konzepttreu": false,
+    "messabbruch": false,
+    "trocken": false,
+    "anleitungen": {
+        "lehrplan\/lehrplan_ahs.json": "d96a8a01d40871869ca6757a6d616583cdf1c0074f089ffeb4aec9ae93dba2b1",
+        "lehrplan\/lehrplan_bafep.json": "b799ad409b93ce550dbd67dfbd453b50662c6d4ff9d35065e716676b5e088b2e",
+        "lehrplan\/lehrplan_berufsschule.json": "e35abf8a1a13fc3089061d517519d9edb824b19f4c865d9f62e55b0a8af3acf4",
+        "lehrplan\/lehrplan_fachschule.json": "d9c8e7e547631c5d66ee292478daa4b304fbe8aecf3ddcb3bd6309f5bab31968",
+        "lehrplan\/lehrplan_hak.json": "0b8aff5fd5b5f906e546f20af4dce14ca314625726e3e454a36f358a433911ec",
+        "lehrplan\/lehrplan_hlw.json": "31dd7134b1a5e4c3f9b341426fc97dca776d65b97db0e0cc4fc11ccdcfa02c47",
+        "lehrplan\/lehrplan_htl.json": "98a66c2ee406da6d7e1cbe314c38bcad34b2aac077c4661eebc80cf48ffa9fec",
+        "lehrplan\/lehrplan_land_und_forstwirtschaft.json": "354b607030ef715bbfd3f17d0ccb2736e54a53d2cea736ea594a49e35c3c5e0c",
+        "lehrplan\/lehrplan_mittelschule.json": "d5e7e1d646e863f0f441394bdf0ddbeab62641f71ddfd5355b5fc79bfd114330",
+        "lehrplan\/lehrplan_poly.json": "572879da22995a4c13947e2b8493b51306fd15fd6d879f0ee8c4da76d2641de9",
+        "lehrplan\/lehrplan_volksschule.json": "8de0a7364e8e659f1129ad621bb1b9278e32277a78e11431611c761224e36cd1",
+        "prompts\/deuten.txt": "00f5bd5d5ec8fea4d90e93146ad6ed22b761cb4557c3cf2319c4ab4359211e2f",
+        "prompts\/system-prompt.txt": "05e9ba44d513b43ea6c447be000f718aaa37aeb2d68d14f4229ad9c9e91cbc07",
+        "prompts\/zuordnen.txt": "07dcdbe73565877214836c0f183b207166151b05fedb64cf475e1d8a2f0aad8b"
+    },
+    "messabbruch_grund": "",
+    "art": "standard",
+    "schluss": {
+        "fassung": "zuordnung1",
+        "zweiter_versuch": false,
+        "befunde": []
+    },
+    "ohne_server_befund": true,
+    "bau": {
+        "idee": "kanst du mir fragen zum wasserkreislauf machen wir haben am donerstag eine lzk",
+        "aufgabe": "Erstell mir Fragen zum Wasserkreislauf.",
+        "wozu": "Ich lerne für die LZK am Donnerstag und will den Wasserkreislauf sicher können.",
+        "form": "Verdunsten und versickern nebeneinander erklärt. Die Lösungen stehen getrennt am Ende.",
+        "klasse": "3. Klasse Volksschule",
+        "hintergrund_satz": "",
+        "inhalte": [
+            "Verdunstung",
+            "Kondensation",
+            "Niederschlag",
+            "Versickerung",
+            "Grundwasser",
+            "Oberflächenabfluss",
+            "Wolken",
+            "Sonne als Antrieb"
+        ],
+        "haengt": [
+            "verdunsten und versickern verwechsel i"
+        ],
+        "eigener_text": "",
+        "angabe": "die Buch- oder Heftseiten zum Wasserkreislauf",
+        "kind": "",
+        "passt_wenn": [
+            "Jede Erklärung sagt, woran man Verdunsten und Versickern unterscheidet",
+            "Jeder Begriff vom Wasserkreislauf ist beim ersten Vorkommen in einem Satz erklärt."
+        ],
+        "beispiel": "angabe",
+        "ergaenzung": "zeichnung zum beschriften und antworten für die mama zum prüfen",
+        "stichwort_frage": "",
+        "stichwort": "",
+        "eckdaten": [],
+        "eckdaten_eigen": "",
+        "eckdaten_fragen": [],
+        "offen": [],
+        "inhalte_frage": ""
+    },
+    "zuordnung_anfragen": 1,
+    "zuordnung_kosten_eur": 0.0013426089731898598,
+    "teil": "A",
+    "schwierigkeit": "mittel",
+    "fach": "Sachunterricht",
+    "aufgabenart": "Test vorbereiten",
+    "material_art": "Foto Buchseite (M3)",
+    "ergebnis": "Abfragefragen mit Antworten",
+    "tippt": "kind_mit_hilfe",
+    "muss": [
+        {
+            "punkt": "Fragen nur zum Inhalt der Buchseite",
+            "baustein": "A"
+        },
+        {
+            "punkt": "Schwerpunkt verdunsten gegen versickern",
+            "baustein": "H"
+        },
+        {
+            "punkt": "Antworten dabei, damit die Mutter prüfen kann",
+            "baustein": "F"
+        },
+        {
+            "punkt": "Übung zum Beschriften der Zeichnung",
+            "baustein": "F"
+        },
+        {
+            "punkt": "Wörter und Sätze für die 3. Klasse",
+            "baustein": "H"
+        }
+    ],
+    "steckbrief": "3. Klasse Volksschule, Sachunterricht. Es tippt das Kind (9) selbst, die Mutter sitzt daneben und hilft beim Lesen. Am Donnerstag ist eine Lernzielkontrolle über den Wasserkreislauf. Die Mutter fragt dich am Abend ab. Du verwechselst „verdunsten“ und „versickern“. Laut Lehrerin kommt eine Zeichnung zum Beschriften. Du willst Fragen mit den richtigen Antworten, damit die Mama weiß, ob es stimmt. Weißt du nicht: wie viele Fragen bei der LZK kommen.\n\nMATERIAL:\nDer Kreislauf des Wassers. Die Sonne erwärmt das Wasser im Meer, in Seen und Flüssen. Das Wasser verdunstet. Es steigt als Wasserdampf in die Luft. Oben ist es kalt. Der Wasserdampf kühlt ab und bildet Wolken. Die Wolken werden schwer. Es regnet oder schneit. Das nennt man Niederschlag. Das Regenwasser versickert im Boden. Es wird zu Grundwasser. Das Grundwasser kommt bei einer Quelle wieder heraus. Bäche und Flüsse bringen das Wasser zurück ins Meer. Dann beginnt alles von vorne. Aufgabe: Beschrifte die Zeichnung: verdunsten – Wolke – Niederschlag – versickern – Grundwasser – Quelle.",
+    "erste_eingabe": "kanst du mir fragen zum wasserkreislauf machen wir haben am donerstag eine lzk",
+    "wiedergabe": null,
+    "ki_wiedergabe": null
+}

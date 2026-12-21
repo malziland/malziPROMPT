@@ -1,0 +1,690 @@
+{
+    "fall": 7,
+    "titel": "Chemie: Erklärung mit Kontrollfragen",
+    "fertiger_prompt": true,
+    "geschliffen": true,
+    "ki_anfragen": 6,
+    "warten_s": 26.3,
+    "ki_zeit_s": 36.2,
+    "ki_kosten_eur": 0.0061321584898778045,
+    "deutungen": 1,
+    "deutung_kosten_eur": 9.187032646361481e-5,
+    "jugend_sim_kosten_eur": 0.01251478205362028,
+    "befunde": [],
+    "protokoll": [
+        {
+            "wer": "Seite",
+            "schritt": "klasse",
+            "bildschirm": "Frage: In welche Klasse gehst du?\nWarum? Dann passt die KI Wörter und Satzlänge an.\nSchule (antippen): Volksschule, Mittelschule, Poly, Berufsschule, Fachschule, AHS, HLW, HAK, HTL, BAfEP, Land- und Forstwirtschaft\nKlasse (nach der Schule antippen): Volksschule 1. bis 4.; Mittelschule 1. bis 4.; Poly ohne Klasse; Berufsschule 1. bis 4.; Fachschule 1. bis 4.; AHS 1. bis 8.; HLW 1. bis 5.; HAK 1. bis 5.; HTL 1. bis 5.; BAfEP 1. bis 5.; Land- und Forstwirtschaft 1. bis 5.\n(nur antippen: Schule, Klasse wie „AHS, 6.“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "Mittelschule, 4.",
+            "herkunft": "simuliert"
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "chemie neutralisation versteh ich nicht kannst du das einfach erklären"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 4.78,
+            "kosten_eur": 0.0008626208280138611,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 122,
+                "cache_read_input_tokens": 42230,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 122,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1016,
+                "output_tokens_details": {
+                    "thinking_tokens": 794
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42230,
+                "ausgabe": 1016,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "aufgabe": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Erklärung der Neutralisation in Chemie",
+                            "satz": "Erklär mir die Neutralisation in Chemie.",
+                            "luecke": null,
+                            "eckdaten": {
+                                "titel": "Gibt es Zahlen, die die KI wissen muss?",
+                                "betont": "Zahlen",
+                                "warum": "Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.",
+                                "fragen": [],
+                                "frei": "Gibt es Zahlen, die die KI wissen muss?",
+                                "frei_art": "",
+                                "frei_bezug": "",
+                                "weitere": ""
+                            }
+                        }
+                    ],
+                    "empfohlen": true
+                },
+                "hintergrund_satz": "",
+                "eigener_text": "",
+                "angabe": "",
+                "kind": ""
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"aufgabe\":{\"bekannt\":\"Die Idee nennt Chemie und Neutralisation und will eine einfache Erklärung.\",\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[{\"knopf\":\"Erklärung der Neutralisation in Chemie\",\"satz\":\"Erklär mir die Neutralisation in Chemie.\",\"luecke\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"beispiele\":[]},\"eckdaten\":{\"warum\":\"\",\"fragen\":[]}}],\"empfohlen\":true},\"hintergrund_satz\":\"\",\"eigener_text\":\"\",\"angabe\":\"\",\"kind\":\"\"}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "c9f8ad59ea0b12dc753e204e8f51dcb61814ea9f7afad346e6855a06556862fe"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "aufgabe",
+            "text": "entfällt (Idee eindeutig, AUFGABE ohne Wahl übernommen): Erklärung der Neutralisation in Chemie"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "stichwort",
+            "text": "entfällt (keine Lücke)"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "inhalte",
+            "dauer_s": 3.67,
+            "kosten_eur": 0.0008550702170344701,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1038,
+                "cache_read_input_tokens": 42352,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1038,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 768,
+                "output_tokens_details": {
+                    "thinking_tokens": 460
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42352,
+                "ausgabe": 768,
+                "unbekannt": false
+            },
+            "json": {
+                "inhalte": {
+                    "frage": "Was soll in der Erklärung drinstehen?",
+                    "betont": "Erklärung",
+                    "warum": "Dann erklärt die KI genau die Teile, die du für die Neutralisation brauchst.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Säure",
+                            "satz": "Säure"
+                        },
+                        {
+                            "knopf": "Base",
+                            "satz": "Base"
+                        },
+                        {
+                            "knopf": "Oxonium-Ion und Hydroxid-Ion",
+                            "satz": "Oxonium-Ion und Hydroxid-Ion"
+                        },
+                        {
+                            "knopf": "pH-Wert",
+                            "satz": "pH-Wert"
+                        },
+                        {
+                            "knopf": "Indikator",
+                            "satz": "Indikator"
+                        },
+                        {
+                            "knopf": "Salz und Wasser als Produkte",
+                            "satz": "Salz und Wasser als Produkte"
+                        },
+                        {
+                            "knopf": "Wort- und Formelgleichung der Neutralisation",
+                            "satz": "Wort- und Formelgleichung der Neutralisation"
+                        }
+                    ],
+                    "empfohlen": false,
+                    "herkunft": "Aus dem Lehrplan 4. Klasse, Chemie"
+                }
+            },
+            "roh": [
+                "{\"inhalte\":{\"bekannt\":\"Die Aufgabe ist eine Erklärung der Neutralisation in Chemie. Noch nicht genannt sind die Teile, die darin vorkommen sollen.\",\"frage\":\"Was soll in der Erklärung drinstehen?\",\"betont\":\"Erklärung\",\"warum\":\"Dann erklärt die KI genau die Teile, die du für die Neutralisation brauchst.\",\"vorschlaege\":[{\"knopf\":\"Säure\"},{\"knopf\":\"Base\"},{\"knopf\":\"Oxonium-Ion und Hydroxid-Ion\"},{\"knopf\":\"pH-Wert\"},{\"knopf\":\"Indikator\"},{\"knopf\":\"Salz und Wasser als Produkte\"},{\"knopf\":\"Wort- und Formelgleichung der Neutralisation\"}],\"empfohlen\":false,\"lehrplan\":\"Chemie\"}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "0b17edbad29bad123b4c661b1b20d0ae4da42eb94d5bbcb2cdd2f45f75b8be73"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "eckdaten",
+            "bildschirm": "Frage: Gibt es Zahlen, die die KI wissen muss?\nWarum? Etwa wie lang, wie viele, bis wann oder wie teuer. Wenn nicht, einfach weiter.\n(selbst schreiben, etwa „7 Minuten“; keine Angabe geht auch: „weiter“)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: 3 kontrollfragen",
+            "herkunft": "simuliert",
+            "gelesen": "3 kontrollfragen"
+        },
+        {
+            "wer": "KI",
+            "anfrage2": "lage",
+            "dauer_s": 6.18,
+            "kosten_eur": 0.0011175861754513952,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1065,
+                "cache_read_input_tokens": 42352,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1065,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1337,
+                "output_tokens_details": {
+                    "thinking_tokens": 670
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42352,
+                "ausgabe": 1337,
+                "unbekannt": false
+            },
+            "json": {
+                "hinweis": "",
+                "haengt": {
+                    "art": "lernen",
+                    "frage": "Wobei brauchst du bei der Neutralisation am meisten Hilfe?",
+                    "betont": "Hilfe",
+                    "warum": "Dann hilft dir die KI genau dort.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Ich verwechsle Säuren und Basen",
+                            "satz": "Ich verwechsle Säuren und Basen"
+                        },
+                        {
+                            "knopf": "Ich verstehe nicht, was beim Mischen mit dem pH-Wert passiert",
+                            "satz": "Ich verstehe nicht, was beim Mischen mit dem pH-Wert passiert"
+                        },
+                        {
+                            "knopf": "Ich verstehe die Reaktionsgleichung nicht",
+                            "satz": "Ich verstehe die Reaktionsgleichung nicht"
+                        },
+                        {
+                            "knopf": "Ich fange bei Säuren und Basen bei null an",
+                            "satz": "Ich fange bei Säuren und Basen bei null an"
+                        }
+                    ],
+                    "empfohlen": false
+                },
+                "wozu": {
+                    "schon": "",
+                    "frage": "Wofür brauchst du die Neutralisation?",
+                    "betont": "brauchst",
+                    "warum": "Dann passt die Erklärung zu deinem Ziel.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Ich lerne dafür für den nächsten Test in Chemie und will die Neutralisation sicher erklären können.",
+                            "satz": "Ich lerne dafür für den nächsten Test in Chemie und will die Neutralisation sicher erklären können."
+                        },
+                        {
+                            "knopf": "Ich bereite mich auf die Wiederholung in der nächsten Stunde vor und will die Begriffe verstehen.",
+                            "satz": "Ich bereite mich auf die Wiederholung in der nächsten Stunde vor und will die Begriffe verstehen."
+                        },
+                        {
+                            "knopf": "Ich muss ein Arbeitsblatt zur Neutralisation ausfüllen und will wissen, was dort gefragt wird.",
+                            "satz": "Ich muss ein Arbeitsblatt zur Neutralisation ausfüllen und will wissen, was dort gefragt wird."
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"hinweis\":\"\",\"haengt\":{\"art\":\"lernen\",\"bekannt\":\"Die Person versteht die Neutralisation nicht und will eine einfache Erklärung. Sie hat 3 Kontrollfragen gewählt.\",\"frage\":\"Wobei brauchst du bei der Neutralisation am meisten Hilfe?\",\"betont\":\"Hilfe\",\"warum\":\"Dann hilft dir die KI genau dort.\",\"vorschlaege\":[{\"knopf\":\"Ich verwechsle Säuren und Basen\"},{\"knopf\":\"Ich verstehe nicht, was beim Mischen mit dem pH-Wert passiert\"},{\"knopf\":\"Ich verstehe die Reaktionsgleichung nicht\"}],\"empfohlen\":false,\"anfang\":\"Ich fange bei Säuren und Basen bei null an\"},\"wozu\":{\"schon\":\"\",\"frage\":\"Wofür brauchst du die Neutralisation?\",\"betont\":\"brauchst\",\"warum\":\"Dann passt die Erklärung zu deinem Ziel.\",\"vorschlaege\":[{\"knopf\":\"Ich lerne dafür für den nächsten Test in Chemie und will die Neutralisation sicher erklären können.\",\"satz\":\"Ich lerne dafür für den nächsten Test in Chemie und will die Neutralisation sicher erklären können.\"},{\"knopf\":\"Ich bereite mich auf die Wiederholung in der nächsten Stunde vor und will die Begriffe verstehen.\",\"satz\":\"Ich bereite mich auf die Wiederholung in der nächsten Stunde vor und will die Begriffe verstehen.\"},{\"knopf\":\"Ich muss ein Arbeitsblatt zur Neutralisation ausfüllen und will wissen, was dort gefragt wird.\",\"satz\":\"Ich muss ein Arbeitsblatt zur Neutralisation ausfüllen und will wissen, was dort gefragt wird.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "36941709fa5ec33a85f6a4a7eddfacbc0bcae5f31be32bf8227fdb053d32ed63"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "inhalte",
+            "bildschirm": "Frage: Was soll in der Erklärung drinstehen?\nWarum? Dann erklärt die KI genau die Teile, die du für die Neutralisation brauchst.\n1. Säure\n2. Base\n3. Oxonium-Ion und Hydroxid-Ion\n4. pH-Wert\n5. Indikator\n6. Salz und Wasser als Produkte\n7. Wort- und Formelgleichung der Neutralisation\n(mehrere wählbar, keiner geht auch, oder selbst schreiben)",
+            "knoepfe": [
+                "Säure",
+                "Base",
+                "Oxonium-Ion und Hydroxid-Ion",
+                "pH-Wert",
+                "Indikator",
+                "Salz und Wasser als Produkte",
+                "Wort- und Formelgleichung der Neutralisation"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "3 und 6",
+            "herkunft": "simuliert",
+            "gelesen": "Oxonium-Ion und Hydroxid-Ion, Salz und Wasser als Produkte"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "haengt",
+            "bildschirm": "Frage: Wobei brauchst du bei der Neutralisation am meisten Hilfe?\nWarum? Dann hilft dir die KI genau dort.\n3. Ich verstehe die Reaktionsgleichung nicht\n(mehrere wählbar, keiner geht auch, oder selbst schreiben)",
+            "knoepfe": [
+                "Ich verwechsle Säuren und Basen",
+                "Ich verstehe nicht, was beim Mischen mit dem pH-Wert passiert",
+                "Ich verstehe die Reaktionsgleichung nicht",
+                "Ich fange bei Säuren und Basen bei null an"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: warum salz und wasser entstehen",
+            "herkunft": "simuliert"
+        },
+        {
+            "wer": "Deutung",
+            "schritt": "haengt",
+            "dauer_s": 1.16,
+            "kosten_eur": 9.187032646361481e-5,
+            "json": {
+                "wahl": [],
+                "zusatz": "warum salz und wasser entstehen",
+                "zurueck": [],
+                "frage": false,
+                "baustein": "hintergrund"
+            },
+            "geprueft": {
+                "wahl": [],
+                "zusatz": "warum salz und wasser entstehen",
+                "zurueck": [],
+                "frage": false,
+                "ziel": ""
+            },
+            "ersatz": null,
+            "anfrage_sha256": "3d3555b81cb1c96431484ba724c811402ac4ebeeae680cbc3fbc2565f3f55690",
+            "gelesen": "warum salz und wasser entstehen"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "wozu",
+            "bildschirm": "Frage: Wofür brauchst du die Neutralisation?\nWarum? Dann passt die Erklärung zu deinem Ziel.\n1. Ich lerne dafür für den nächsten Test in Chemie und will die Neutralisation sicher erklären können.\n2. Ich bereite mich auf die Wiederholung in der nächsten Stunde vor und will die Begriffe verstehen.\n3. Ich muss ein Arbeitsblatt zur Neutralisation ausfüllen und will wissen, was dort gefragt wird.\n(oder selbst schreiben)",
+            "knoepfe": [
+                "Ich lerne dafür für den nächsten Test in Chemie und will die Neutralisation sicher erklären können.",
+                "Ich bereite mich auf die Wiederholung in der nächsten Stunde vor und will die Begriffe verstehen.",
+                "Ich muss ein Arbeitsblatt zur Neutralisation ausfüllen und will wissen, was dort gefragt wird."
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "2",
+            "herkunft": "simuliert",
+            "gelesen": "Ich bereite mich auf die Wiederholung in der nächsten Stunde vor und will die Begriffe verstehen."
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 5.69,
+            "kosten_eur": 0.0010054030640160496,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1351,
+                "cache_read_input_tokens": 40925,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1351,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 1048,
+                "output_tokens_details": {
+                    "thinking_tokens": 600
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 40925,
+                "ausgabe": 1048,
+                "unbekannt": false
+            },
+            "json": {
+                "umfang": {
+                    "frage": "",
+                    "betont": "",
+                    "warum": "",
+                    "vorschlaege": [],
+                    "empfohlen": false
+                },
+                "form": {
+                    "frage": "Wie soll die Erklärung aufgebaut sein?",
+                    "betont": "aufgebaut",
+                    "warum": "Dann kannst du die Erklärung direkt vor der Wiederholung nutzen.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Erst die Idee in einfachen Sätzen, dann die Reaktion Schritt für Schritt",
+                            "satz": "Erst die Idee in einfachen Sätzen, dann die Reaktion Schritt für Schritt"
+                        },
+                        {
+                            "knopf": "Die 3 Kontrollfragen am Ende, Antworten getrennt darunter",
+                            "satz": "Die 3 Kontrollfragen am Ende, Antworten getrennt darunter"
+                        },
+                        {
+                            "knopf": "Jeder Fachbegriff beim ersten Vorkommen in einem Satz erklärt",
+                            "satz": "Jeder Fachbegriff wird beim ersten Vorkommen in einem Satz erklärt."
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"umfang\":{\"frage\":\"\",\"betont\":\"\",\"warum\":\"\",\"vorschlaege\":[],\"empfohlen\":false},\"form\":{\"bekannt\":\"3 Kontrollfragen, Erklärung der Neutralisation, die KI soll warum Salz und Wasser entstehen erklären\",\"frage\":\"Wie soll die Erklärung aufgebaut sein?\",\"betont\":\"aufgebaut\",\"warum\":\"Dann kannst du die Erklärung direkt vor der Wiederholung nutzen.\",\"vorschlaege\":[{\"knopf\":\"Erst die Idee in einfachen Sätzen, dann die Reaktion Schritt für Schritt\",\"satz\":\"Zuerst kommt die Idee der Neutralisation in einfachen Sätzen, danach die Reaktion Schritt für Schritt.\"},{\"knopf\":\"Die 3 Kontrollfragen am Ende, Antworten getrennt darunter\",\"satz\":\"Am Ende stehen die 3 Kontrollfragen, ihre Antworten kommen getrennt darunter.\"},{\"knopf\":\"Jeder Fachbegriff beim ersten Vorkommen in einem Satz erklärt\",\"satz\":\"Jeder Fachbegriff wird beim ersten Vorkommen in einem Satz erklärt.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [
+                "form 1: satz mehr als knopf (zuerst, danach)",
+                "form 2: satz mehr als knopf (ihre)"
+            ],
+            "anfrage_sha256": "83fa61d7c4d7eaf54bd1bd2f2be1d3851a67a35eca270fccb0256f317a4d1060"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "form",
+            "bildschirm": "Frage: Wie soll die Erklärung aufgebaut sein?\nWarum? Dann kannst du die Erklärung direkt vor der Wiederholung nutzen.\n1. Erst die Idee in einfachen Sätzen, dann die Reaktion Schritt für Schritt\n2. Die 3 Kontrollfragen am Ende, Antworten getrennt darunter\n3. Jeder Fachbegriff beim ersten Vorkommen in einem Satz erklärt\n(mehrere wählbar, oder selbst schreiben)",
+            "knoepfe": [
+                "Erst die Idee in einfachen Sätzen, dann die Reaktion Schritt für Schritt",
+                "Die 3 Kontrollfragen am Ende, Antworten getrennt darunter",
+                "Jeder Fachbegriff beim ersten Vorkommen in einem Satz erklärt"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "1, 2 und 3",
+            "herkunft": "simuliert",
+            "gelesen": "Erst die Idee in einfachen Sätzen, dann die Reaktion Schritt für Schritt, Die 3 Kontrollfragen am Ende, Antworten getrennt darunter, Jeder Fachbegriff beim ersten Vorkommen in einem Satz erklärt"
+        },
+        {
+            "wer": "KI",
+            "dauer_s": 2.86,
+            "kosten_eur": 0.0006271977019879628,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 505,
+                "cache_read_input_tokens": 42276,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 505,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 403,
+                "output_tokens_details": {
+                    "thinking_tokens": 0
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 42276,
+                "ausgabe": 403,
+                "unbekannt": false
+            },
+            "json": {
+                "passt_wenn": {
+                    "frage": "Woran merkst du, dass dir die Erklärung hilft?",
+                    "betont": "hilft",
+                    "warum": "Die KI prüft ihre Antwort vor dem Abschicken dagegen.",
+                    "vorschlaege": [
+                        {
+                            "knopf": "Die Erklärung sagt, woran man Säure und Base im Becher erkennt",
+                            "satz": "Die Erklärung sagt, woran man Säure und Base im Becher erkennt."
+                        },
+                        {
+                            "knopf": "Die Reaktion zeigt, wie aus Oxonium-Ion und Hydroxid-Ion Wasser wird",
+                            "satz": "Die Reaktion zeigt, wie aus Oxonium-Ion und Hydroxid-Ion Wasser wird."
+                        },
+                        {
+                            "knopf": "Die Erklärung sagt, warum beim Mischen ein Salz entsteht",
+                            "satz": "Die Erklärung sagt, warum beim Mischen ein Salz entsteht."
+                        }
+                    ],
+                    "empfohlen": false
+                }
+            },
+            "roh": [
+                "{\"passt_wenn\":{\"bekannt\":\"FORM legt Aufbau, Kontrollfragen am Ende und Fachbegriffe fest. Die Person will Salz und Wasser als Produkte verstehen.\",\"frage\":\"Woran merkst du, dass dir die Erklärung hilft?\",\"betont\":\"hilft\",\"warum\":\"Die KI prüft ihre Antwort vor dem Abschicken dagegen.\",\"vorschlaege\":[{\"knopf\":\"Die Erklärung sagt, woran man Säure und Base im Becher erkennt\",\"satz\":\"Die Erklärung sagt, woran man Säure und Base im Becher erkennt.\"},{\"knopf\":\"Die Reaktion zeigt, wie aus Oxonium-Ion und Hydroxid-Ion Wasser wird\",\"satz\":\"Die Reaktion zeigt, wie aus Oxonium-Ion und Hydroxid-Ion Wasser wird.\"},{\"knopf\":\"Die Erklärung sagt, warum beim Mischen ein Salz entsteht\",\"satz\":\"Die Erklärung sagt, warum beim Mischen ein Salz entsteht.\"}],\"empfohlen\":false}}"
+            ],
+            "problem": null,
+            "maengel": [],
+            "anfrage_sha256": "2ee39f12f5b03aeff30d25f65f2d9a68c6d76a01a954b323ff992d48d41d0ac6"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "passt_wenn",
+            "bildschirm": "Frage: Woran merkst du, dass dir die Erklärung hilft?\nWarum? Die KI prüft ihre Antwort vor dem Abschicken dagegen.\n1. Die Erklärung sagt, woran man Säure und Base im Becher erkennt\n2. Die Reaktion zeigt, wie aus Oxonium-Ion und Hydroxid-Ion Wasser wird\n3. Die Erklärung sagt, warum beim Mischen ein Salz entsteht\n(mehrere wählbar, oder selbst schreiben)",
+            "knoepfe": [
+                "Die Erklärung sagt, woran man Säure und Base im Becher erkennt",
+                "Die Reaktion zeigt, wie aus Oxonium-Ion und Hydroxid-Ion Wasser wird",
+                "Die Erklärung sagt, warum beim Mischen ein Salz entsteht"
+            ]
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "2 und 3",
+            "herkunft": "simuliert",
+            "gelesen": "Die Reaktion zeigt, wie aus Oxonium-Ion und Hydroxid-Ion Wasser wird, Die Erklärung sagt, warum beim Mischen ein Salz entsteht"
+        },
+        {
+            "wer": "Seite",
+            "schritt": "ergaenzung",
+            "bildschirm": "Frage: Fehlt noch etwas Wichtiges?\nWarum? Jetzt kannst du dazuschreiben, wonach bisher nicht gefragt wurde. Fällt dir nichts ein? Dann tipp einfach auf „Prompt fertigstellen“.\nSchreibfeld (grau darin, bis du tippst): Zum Beispiel: „Skonto muss dabei sein“, „das Great Barrier Reef soll vorkommen“ oder „bitte mit Quellenangaben“\nKnopf: Prompt fertigstellen\n(freiwillig: selbst schreiben, oder „weiter“ für „Prompt fertigstellen“ ohne Text)",
+            "knoepfe": []
+        },
+        {
+            "wer": "Jugendliche\/r",
+            "text": "selbst: beispiel salzsäure und natronlauge, weiß nicht ob reaktionsgleichungen verlangt werden",
+            "herkunft": "simuliert",
+            "gelesen": "beispiel salzsäure und natronlauge, weiß nicht ob reaktionsgleichungen verlangt werden"
+        },
+        {
+            "wer": "Seite",
+            "text": "ROHFASSUNG:\nAUFGABE: Erklär mir die Neutralisation in Chemie.\n\nWOZU: Ich bereite mich auf die Wiederholung in der nächsten Stunde vor und will die Begriffe verstehen.\n\nHINTERGRUND: Ich gehe in Österreich in die 8. Schulstufe (4. Klasse Mittelschule). Warum salz und wasser entstehen. Halte dich an diese Angaben: Oxonium-Ion und Hydroxid-Ion; Salz und Wasser als Produkte; beispiel salzsäure und natronlauge, weiß nicht ob reaktionsgleichungen verlangt werden.\n\nFORM: Erst die Idee in einfachen Sätzen, dann die Reaktion Schritt für Schritt. Die 3 Kontrollfragen am Ende, Antworten getrennt darunter. Jeder Fachbegriff wird beim ersten Vorkommen in einem Satz erklärt. 3 kontrollfragen.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Die Reaktion zeigt, wie aus Oxonium-Ion und Hydroxid-Ion Wasser wird. Die Erklärung sagt, warum beim Mischen ein Salz entsteht. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        },
+        {
+            "wer": "KI",
+            "teil": "zuordnen",
+            "dauer_s": 11.81,
+            "kosten_eur": 0.0015724101769104505,
+            "usage": {
+                "input_tokens": 4,
+                "cache_creation_input_tokens": 1101,
+                "cache_read_input_tokens": 20928,
+                "cache_creation": {
+                    "ephemeral_5m_input_tokens": 1101,
+                    "ephemeral_1h_input_tokens": 0
+                },
+                "output_tokens": 2754,
+                "output_tokens_details": {
+                    "thinking_tokens": 2212
+                },
+                "service_tier": "standard",
+                "inference_geo": "global",
+                "speed": "standard",
+                "modell": "claude-haiku-5-5",
+                "anbieter": "claude",
+                "eingabe": 4,
+                "cache_lesen": 20928,
+                "ausgabe": 2754,
+                "unbekannt": false
+            },
+            "json": {
+                "aufgabe": "Erklär mir die Neutralisation in der Chemie.",
+                "wozu": "Ich bereite mich auf die Wiederholung in der nächsten Stunde vor und will die Begriffe verstehen.",
+                "lage": "Ich verstehe die Neutralisation noch nicht. Ich verstehe nicht, warum Salz und Wasser entstehen.",
+                "offen": [
+                    "Ich weiß nicht, ob Reaktionsgleichungen verlangt werden."
+                ],
+                "fehlt": [],
+                "stoff": [
+                    "Oxonium-Ion",
+                    "Hydroxid-Ion",
+                    "Salz als Produkt",
+                    "Wasser als Produkt"
+                ],
+                "form": "Erklär zuerst die Idee der Neutralisation in einfachen Sätzen. Zeig danach die Reaktion Schritt für Schritt und nimm als Beispiel Salzsäure und Natronlauge. Erkläre jeden Fachbegriff beim ersten Vorkommen in einem Satz. Stell am Ende 3 Kontrollfragen und gib die Antworten getrennt darunter an.",
+                "passt_wenn": [],
+                "passt_weg": [],
+                "erst_fragen": "",
+                "fachwissen": "Das ist Stoff aus Chemie. Bei der Neutralisation reagieren Oxonium-Ionen mit Hydroxid-Ionen zu Wasser, und aus dem restlichen Teil der Säure und der Base entsteht ein Salz. Häufig verwechselt man dabei die Ionen der Säure mit denen des Salzes oder meint, das Salz sei das Wasser."
+            },
+            "anfrage_sha256": "3d7452785daeeb40098c5597e52ccdd76a8a0fa4672cadfe4514f279ef4feb4d"
+        },
+        {
+            "wer": "Seite",
+            "text": "SCHLUSS: gilt zuordnung1",
+            "schritte": [
+                {
+                    "prompt": "AUFGABE: Erklär mir die Neutralisation in der Chemie.\n\nWOZU: Ich bereite mich auf die Wiederholung in der nächsten Stunde vor und will die Begriffe verstehen.\n\nHINTERGRUND: Ich gehe in Österreich in die 8. Schulstufe (4. Klasse Mittelschule). Ich verstehe die Neutralisation noch nicht. Ich verstehe nicht, warum Salz und Wasser entstehen. Halte dich an diese Angaben: Oxonium-Ion, Hydroxid-Ion, Salz als Produkt, Wasser als Produkt. Das ist Stoff aus Chemie. Bei der Neutralisation reagieren Oxonium-Ionen mit Hydroxid-Ionen zu Wasser, und aus dem restlichen Teil der Säure und der Base entsteht ein Salz. Häufig verwechselt man dabei die Ionen der Säure mit denen des Salzes oder meint, das Salz sei das Wasser. Ich weiß nicht, ob Reaktionsgleichungen verlangt werden. Geh auf das, was ich nicht weiß, trotzdem kurz ein und sag dazu, was davon unsicher ist.\n\nFORM: Erklär zuerst die Idee der Neutralisation in einfachen Sätzen. Zeig danach die Reaktion Schritt für Schritt und nimm als Beispiel Salzsäure und Natronlauge. Erkläre jeden Fachbegriff beim ersten Vorkommen in einem Satz. Stell am Ende 3 Kontrollfragen und gib die Antworten getrennt darunter an.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Die Reaktion zeigt, wie aus Oxonium-Ion und Hydroxid-Ion Wasser wird. Die Erklärung sagt, warum beim Mischen ein Salz entsteht. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los.",
+                    "zuordnung": {
+                        "aufgabe": "Erklär mir die Neutralisation in der Chemie.",
+                        "wozu": "Ich bereite mich auf die Wiederholung in der nächsten Stunde vor und will die Begriffe verstehen.",
+                        "lage": "Ich verstehe die Neutralisation noch nicht. Ich verstehe nicht, warum Salz und Wasser entstehen.",
+                        "form": "Erklär zuerst die Idee der Neutralisation in einfachen Sätzen. Zeig danach die Reaktion Schritt für Schritt und nimm als Beispiel Salzsäure und Natronlauge. Erkläre jeden Fachbegriff beim ersten Vorkommen in einem Satz. Stell am Ende 3 Kontrollfragen und gib die Antworten getrennt darunter an.",
+                        "offen": [
+                            "Ich weiß nicht, ob Reaktionsgleichungen verlangt werden."
+                        ],
+                        "fehlt": [],
+                        "stoff": [
+                            "Oxonium-Ion",
+                            "Hydroxid-Ion",
+                            "Salz als Produkt",
+                            "Wasser als Produkt"
+                        ],
+                        "passt_wenn": [],
+                        "erst_fragen": "",
+                        "fachwissen": "Das ist Stoff aus Chemie. Bei der Neutralisation reagieren Oxonium-Ionen mit Hydroxid-Ionen zu Wasser, und aus dem restlichen Teil der Säure und der Base entsteht ein Salz. Häufig verwechselt man dabei die Ionen der Säure mit denen des Salzes oder meint, das Salz sei das Wasser.",
+                        "passt_weg": []
+                    },
+                    "server_maengel": [],
+                    "befunde": [],
+                    "vermerke": [],
+                    "versuch": 1
+                }
+            ]
+        },
+        {
+            "wer": "Seite",
+            "text": "FERTIGER PROMPT:\nAUFGABE: Erklär mir die Neutralisation in der Chemie.\n\nWOZU: Ich bereite mich auf die Wiederholung in der nächsten Stunde vor und will die Begriffe verstehen.\n\nHINTERGRUND: Ich gehe in Österreich in die 8. Schulstufe (4. Klasse Mittelschule). Ich verstehe die Neutralisation noch nicht. Ich verstehe nicht, warum Salz und Wasser entstehen. Halte dich an diese Angaben: Oxonium-Ion, Hydroxid-Ion, Salz als Produkt, Wasser als Produkt. Das ist Stoff aus Chemie. Bei der Neutralisation reagieren Oxonium-Ionen mit Hydroxid-Ionen zu Wasser, und aus dem restlichen Teil der Säure und der Base entsteht ein Salz. Häufig verwechselt man dabei die Ionen der Säure mit denen des Salzes oder meint, das Salz sei das Wasser. Ich weiß nicht, ob Reaktionsgleichungen verlangt werden. Geh auf das, was ich nicht weiß, trotzdem kurz ein und sag dazu, was davon unsicher ist.\n\nFORM: Erklär zuerst die Idee der Neutralisation in einfachen Sätzen. Zeig danach die Reaktion Schritt für Schritt und nimm als Beispiel Salzsäure und Natronlauge. Erkläre jeden Fachbegriff beim ersten Vorkommen in einem Satz. Stell am Ende 3 Kontrollfragen und gib die Antworten getrennt darunter an.\n\nEHRLICHKEIT: Wenn du dir bei etwas nicht sicher bist, sag es, statt zu raten. Bei Fakten sag dazu, woher du es hast.\n\nPASST WENN: Die Reaktion zeigt, wie aus Oxonium-Ion und Hydroxid-Ion Wasser wird. Die Erklärung sagt, warum beim Mischen ein Salz entsteht. Prüf deine Antwort vor dem Abschicken Punkt für Punkt dagegen, auch gegen die FORM und die Angaben im HINTERGRUND, an jedem einzelnen Teil, und ergänze, was fehlt.\n\nERST FRAGEN: Wenn dir etwas Wichtiges fehlt, frag mich zuerst. Sonst leg los."
+        }
+    ],
+    "konzepttreu": true,
+    "messabbruch": false,
+    "trocken": false,
+    "anleitungen": {
+        "lehrplan\/lehrplan_ahs.json": "d96a8a01d40871869ca6757a6d616583cdf1c0074f089ffeb4aec9ae93dba2b1",
+        "lehrplan\/lehrplan_bafep.json": "b799ad409b93ce550dbd67dfbd453b50662c6d4ff9d35065e716676b5e088b2e",
+        "lehrplan\/lehrplan_berufsschule.json": "e35abf8a1a13fc3089061d517519d9edb824b19f4c865d9f62e55b0a8af3acf4",
+        "lehrplan\/lehrplan_fachschule.json": "d9c8e7e547631c5d66ee292478daa4b304fbe8aecf3ddcb3bd6309f5bab31968",
+        "lehrplan\/lehrplan_hak.json": "0b8aff5fd5b5f906e546f20af4dce14ca314625726e3e454a36f358a433911ec",
+        "lehrplan\/lehrplan_hlw.json": "31dd7134b1a5e4c3f9b341426fc97dca776d65b97db0e0cc4fc11ccdcfa02c47",
+        "lehrplan\/lehrplan_htl.json": "98a66c2ee406da6d7e1cbe314c38bcad34b2aac077c4661eebc80cf48ffa9fec",
+        "lehrplan\/lehrplan_land_und_forstwirtschaft.json": "354b607030ef715bbfd3f17d0ccb2736e54a53d2cea736ea594a49e35c3c5e0c",
+        "lehrplan\/lehrplan_mittelschule.json": "d5e7e1d646e863f0f441394bdf0ddbeab62641f71ddfd5355b5fc79bfd114330",
+        "lehrplan\/lehrplan_poly.json": "572879da22995a4c13947e2b8493b51306fd15fd6d879f0ee8c4da76d2641de9",
+        "lehrplan\/lehrplan_volksschule.json": "8de0a7364e8e659f1129ad621bb1b9278e32277a78e11431611c761224e36cd1",
+        "prompts\/deuten.txt": "00f5bd5d5ec8fea4d90e93146ad6ed22b761cb4557c3cf2319c4ab4359211e2f",
+        "prompts\/system-prompt.txt": "05e9ba44d513b43ea6c447be000f718aaa37aeb2d68d14f4229ad9c9e91cbc07",
+        "prompts\/zuordnen.txt": "07dcdbe73565877214836c0f183b207166151b05fedb64cf475e1d8a2f0aad8b"
+    },
+    "messabbruch_grund": "",
+    "art": "standard",
+    "schluss": {
+        "fassung": "zuordnung1",
+        "zweiter_versuch": false,
+        "befunde": []
+    },
+    "ohne_server_befund": true,
+    "bau": {
+        "idee": "chemie neutralisation versteh ich nicht kannst du das einfach erklären",
+        "aufgabe": "Erklär mir die Neutralisation in Chemie.",
+        "wozu": "Ich bereite mich auf die Wiederholung in der nächsten Stunde vor und will die Begriffe verstehen.",
+        "form": "Erst die Idee in einfachen Sätzen, dann die Reaktion Schritt für Schritt. Die 3 Kontrollfragen am Ende, Antworten getrennt darunter. Jeder Fachbegriff wird beim ersten Vorkommen in einem Satz erklärt.",
+        "klasse": "4. Klasse Mittelschule",
+        "hintergrund_satz": "",
+        "inhalte": [
+            "Oxonium-Ion und Hydroxid-Ion",
+            "Salz und Wasser als Produkte"
+        ],
+        "haengt": [
+            "warum salz und wasser entstehen"
+        ],
+        "eigener_text": "",
+        "angabe": "",
+        "kind": "",
+        "passt_wenn": [
+            "Die Reaktion zeigt, wie aus Oxonium-Ion und Hydroxid-Ion Wasser wird.",
+            "Die Erklärung sagt, warum beim Mischen ein Salz entsteht."
+        ],
+        "beispiel": "",
+        "ergaenzung": "beispiel salzsäure und natronlauge, weiß nicht ob reaktionsgleichungen verlangt werden",
+        "stichwort_frage": "",
+        "stichwort": "",
+        "eckdaten": [],
+        "eckdaten_eigen": "3 kontrollfragen",
+        "eckdaten_fragen": [],
+        "offen": [],
+        "inhalte_frage": ""
+    },
+    "zuordnung_anfragen": 1,
+    "zuordnung_kosten_eur": 0.0015724101769104505,
+    "teil": "A",
+    "schwierigkeit": "mittel",
+    "fach": "Chemie",
+    "aufgabenart": "verstehen",
+    "material_art": "nein",
+    "ergebnis": "Erklärung mit Kontrollfragen",
+    "tippt": "person",
+    "muss": [
+        {
+            "punkt": "Neutralisation: H⁺ und OH⁻ werden zu Wasser, der Rest bildet Salz",
+            "baustein": "A"
+        },
+        {
+            "punkt": "Beispiel Salzsäure und Natronlauge",
+            "baustein": "H"
+        },
+        {
+            "punkt": "Niveau 8. Schulstufe, pH-Skala als Vorwissen",
+            "baustein": "H"
+        },
+        {
+            "punkt": "3 Kontrollfragen",
+            "baustein": "F"
+        }
+    ],
+    "steckbrief": "4. Klasse Mittelschule, Chemie. Du bist 14. Thema Säuren und Basen, morgen ist Stundenwiederholung. Du verstehst nicht, warum bei einer Neutralisation Salz und Wasser entstehen und was das mit H⁺ und OH⁻ zu tun hat. Die pH-Skala kannst du. Du willst eine einfache Erklärung mit dem Beispiel Salzsäure und Natronlauge und 3 Fragen zum Selbst-Prüfen. Weißt du nicht: ob Reaktionsgleichungen verlangt werden.",
+    "erste_eingabe": "chemie neutralisation versteh ich nicht kannst du das einfach erklären",
+    "wiedergabe": null,
+    "ki_wiedergabe": null
+}

@@ -1,0 +1,12 @@
+/* Infoteil unter der App: echter Text für Suchmaschinen und KI-Suchen */
+.ueber{padding:28px 20px 12px;border-top:1px solid #23363d;font-size:14px;line-height:1.6;color:#cfdadd}
+.ueber h1{font-size:22px;line-height:1.25;color:#eef3f4;margin:0 0 10px}
+.ueber h2{font-size:16px;margin:22px 0 6px;color:#eef3f4}
+.ueber h3{font-size:14px;margin:14px 0 2px;color:#eef3f4}
+.ueber p{margin:0 0 8px}
+.ueber ol{margin:6px 0 8px;padding-left:20px}
+.ueber a{color:#9fd8ea}
+/* Schließen oben und „Zurück zum Prompt“ unten; ohne JavaScript verborgen */
+.ueber .zu{display:flex;margin:0 0 12px auto;align-items:center;gap:6px;background:#15262d;color:#eef3f4;border:1px solid #23363d;border-radius:999px;padding:6px 12px;font:600 13px Poppins,sans-serif;cursor:pointer}
+.ueber .zu-unten{display:block;margin:18px auto 4px;background:#f2e14b;color:#0b1519;border:0;border-radius:12px;padding:12px 22px;font:700 14px Poppins,sans-serif;cursor:pointer}
+html:not(.js) .ueber .zu,html:not(.js) .ueber .zu-unten{display:none}
